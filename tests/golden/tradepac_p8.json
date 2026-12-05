@@ -1,0 +1,212 @@
+{
+  "pdf": "downloads/2026-09/tradepac_1NHO2XDvRI3UmrAaGR0YhgzHpGLQFb1Gn.pdf",
+  "page_number": 8,
+  "complete": true,
+  "notes": "Scanned page (no text layer). Intel system bundle cards 6-15 and 21-30 (16-20 are not printed; AMD bundles 16-20 are on page 7), one row per card with the card's headline price; component lines carry no prices and are not rows. Top strip continues Intel bundles 1-5 whose headers and headline prices are on page 7; only their priced add-on lines are labelled here. Priced add-on lines inside cards (Windows licence, keyboard/mouse, air cooler, SSD upgrade, WiFi card) are rows with variant 'Bundle N Intel System add-on'. Two top-edge lines are clipped by the page boundary and marked uncertain. 'FREE ASSEMBLY' and unpriced 'WINDOWS 11 HOME /11 PRO (UNACTIVATED)' lines are not rows. Transcribed from 300dpi render; every price re-checked on separate header-band and zoomed crops.",
+  "rows": [
+    {
+      "category": "System Bundle",
+      "product": "BUNDLE - 6 INTEL SYSTEM",
+      "price_sgd": 1108
+    },
+    {
+      "category": "System Bundle",
+      "product": "BUNDLE - 7 INTEL SYSTEM",
+      "price_sgd": 2148
+    },
+    {
+      "category": "System Bundle",
+      "product": "BUNDLE - 8 INTEL SYSTEM",
+      "price_sgd": 2088
+    },
+    {
+      "category": "System Bundle",
+      "product": "BUNDLE - 9 INTEL SYSTEM",
+      "price_sgd": 818
+    },
+    {
+      "category": "System Bundle",
+      "product": "BUNDLE - 10 INTEL SYSTEM",
+      "price_sgd": 1658
+    },
+    {
+      "category": "System Bundle",
+      "product": "BUNDLE - 11 INTEL SYSTEM",
+      "price_sgd": 2828
+    },
+    {
+      "category": "System Bundle",
+      "product": "BUNDLE - 12 INTEL SYSTEM",
+      "price_sgd": 3318
+    },
+    {
+      "category": "System Bundle",
+      "product": "BUNDLE - 13 INTEL SYSTEM",
+      "price_sgd": 3268
+    },
+    {
+      "category": "System Bundle",
+      "product": "BUNDLE - 14 INTEL SYSTEM",
+      "price_sgd": 2628
+    },
+    {
+      "category": "System Bundle",
+      "product": "BUNDLE - 15 INTEL SYSTEM",
+      "price_sgd": 1788
+    },
+    {
+      "category": "System Bundle",
+      "product": "BUNDLE - 21 INTEL SYSTEM",
+      "price_sgd": 1698
+    },
+    {
+      "category": "System Bundle",
+      "product": "BUNDLE - 22 INTEL SYSTEM",
+      "price_sgd": 2958
+    },
+    {
+      "category": "System Bundle",
+      "product": "BUNDLE - 23 INTEL SYSTEM",
+      "price_sgd": 2618
+    },
+    {
+      "category": "System Bundle",
+      "product": "BUNDLE - 24 INTEL SYSTEM",
+      "price_sgd": 3868
+    },
+    {
+      "category": "System Bundle",
+      "product": "BUNDLE - 25 INTEL SYSTEM",
+      "price_sgd": 4048
+    },
+    {
+      "category": "System Bundle",
+      "product": "BUNDLE - 26 INTEL SYSTEM",
+      "price_sgd": 2898
+    },
+    {
+      "category": "System Bundle",
+      "product": "BUNDLE - 27 INTEL SYSTEM",
+      "price_sgd": 3598
+    },
+    {
+      "category": "System Bundle",
+      "product": "BUNDLE - 28 INTEL SYSTEM",
+      "price_sgd": 3198
+    },
+    {
+      "category": "System Bundle",
+      "product": "BUNDLE - 29 INTEL SYSTEM",
+      "price_sgd": 8668
+    },
+    {
+      "category": "System Bundle",
+      "product": "BUNDLE - 30 INTEL SYSTEM",
+      "price_sgd": 5088
+    },
+    {
+      "category": "Bundle Add-on",
+      "product": "WINDOWS 11 HOME",
+      "variant": "Bundle 1 Intel System add-on",
+      "price_sgd": 165
+    },
+    {
+      "category": "Bundle Add-on",
+      "product": "WIN 11 PRO",
+      "variant": "Bundle 1 Intel System add-on",
+      "price_sgd": 208
+    },
+    {
+      "category": "Bundle Add-on",
+      "product": "HP KEYBOARD AND MOUSE WIRE",
+      "variant": "Bundle 1 Intel System add-on",
+      "price_sgd": 12
+    },
+    {
+      "category": "Bundle Add-on",
+      "product": "WINDOWS 11 HOME",
+      "variant": "Bundle 2 Intel System add-on",
+      "price_sgd": 165
+    },
+    {
+      "category": "Bundle Add-on",
+      "product": "WIN 11 PRO",
+      "variant": "Bundle 2 Intel System add-on",
+      "price_sgd": 208
+    },
+    {
+      "category": "Bundle Add-on",
+      "product": "HP KEYBOARD AND MOUSE WIRE",
+      "variant": "Bundle 2 Intel System add-on",
+      "price_sgd": 12
+    },
+    {
+      "category": "Bundle Add-on",
+      "product": "LEXAR NM620 NVME M.2 1TB ADD",
+      "variant": "Bundle 3 Intel System add-on",
+      "price_sgd": 35,
+      "uncertain": "line clipped at top page edge; '(1TB $35 ADD)' only half visible"
+    },
+    {
+      "category": "Bundle Add-on",
+      "product": "ADD AIR COOLER",
+      "variant": "Bundle 3 Intel System add-on",
+      "price_sgd": 35
+    },
+    {
+      "category": "Bundle Add-on",
+      "product": "ADD AIR COOLER",
+      "variant": "Bundle 4 Intel System add-on",
+      "price_sgd": 35
+    },
+    {
+      "category": "Bundle Add-on",
+      "product": "LEXAR NM790 2TB NVME GEN4 upgrade",
+      "variant": "Bundle 5 Intel System add-on",
+      "price_sgd": null,
+      "uncertain": "line clipped at top page edge; any price on it is illegible"
+    },
+    {
+      "category": "Bundle Add-on",
+      "product": "LEXAR NM620 NVME M.2 1TB ADD",
+      "variant": "Bundle 9 Intel System add-on",
+      "price_sgd": 40
+    },
+    {
+      "category": "Bundle Add-on",
+      "product": "WINDOWS 11 HOME",
+      "variant": "Bundle 9 Intel System add-on",
+      "price_sgd": 155
+    },
+    {
+      "category": "Bundle Add-on",
+      "product": "WIN 11 PRO",
+      "variant": "Bundle 9 Intel System add-on",
+      "price_sgd": 205
+    },
+    {
+      "category": "Bundle Add-on",
+      "product": "HP KEYBOARD AND MOUSE WIRE",
+      "variant": "Bundle 9 Intel System add-on",
+      "price_sgd": 12
+    },
+    {
+      "category": "Bundle Add-on",
+      "product": "ADD AIR COOLER",
+      "variant": "Bundle 9 Intel System add-on",
+      "price_sgd": 35
+    },
+    {
+      "category": "Bundle Add-on",
+      "product": "ADD AIR COOLER",
+      "variant": "Bundle 10 Intel System add-on",
+      "price_sgd": 35
+    },
+    {
+      "category": "Bundle Add-on",
+      "product": "ADD WIFI CARD",
+      "variant": "Bundle 11 Intel System add-on",
+      "price_sgd": 45
+    }
+  ]
+}

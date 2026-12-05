@@ -42,6 +42,7 @@ class GoldenPage:
     page_number: int
     complete: bool
     rows: list[PriceRow]
+    uncertain_products: list[PriceRow]
 
 
 @dataclass
@@ -74,7 +75,16 @@ def load_golden_pages(vendors: set[str] | None) -> list[GoldenPage]:
                 pdf_path=Path(payload["pdf"]),
                 page_number=payload["page_number"],
                 complete=payload.get("complete", True),
-                rows=[PriceRow.model_validate(row) for row in payload["rows"]],
+                rows=[
+                    PriceRow.model_validate(row)
+                    for row in payload["rows"]
+                    if not row.get("uncertain")
+                ],
+                uncertain_products=[
+                    PriceRow(product=row["product"], variant=row.get("variant"), price_sgd=1)
+                    for row in payload["rows"]
+                    if row.get("uncertain")
+                ],
             )
         )
     return pages
@@ -232,10 +242,18 @@ def evaluate_page(page: GoldenPage, providers: list[str]) -> list[MethodOutcome]
     return outcomes
 
 
+def drop_uncertain(page: GoldenPage, rows: list[PriceRow]) -> list[PriceRow]:
+    if not page.uncertain_products:
+        return rows
+    uncertain = restrict_to_golden_products(rows, page.uncertain_products)
+    return [row for row in rows if row not in uncertain]
+
+
 def scored_rows(page: GoldenPage, outcome: MethodOutcome) -> list[PriceRow]:
+    rows = drop_uncertain(page, outcome.rows)
     if page.complete:
-        return outcome.rows
-    return restrict_to_golden_products(outcome.rows, page.rows)
+        return rows
+    return restrict_to_golden_products(rows, page.rows)
 
 
 def format_row(page: GoldenPage, outcome: MethodOutcome) -> str:
