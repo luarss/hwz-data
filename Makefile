@@ -1,4 +1,4 @@
-.PHONY: install install-deps sync reqs test lint scan process rollup stats bakeoff dashboard serve
+.PHONY: install install-deps sync reqs test lint scan process rollup stats coverage hackrate bakeoff dashboard serve
 
 install: install-deps sync
 
@@ -37,6 +37,12 @@ rollup:
 
 stats:
 	@uv run python -m hwz_ocr stats
+
+coverage:
+	@uv run python -m hwz_ocr.coverage --check
+
+hackrate:
+	@uv run python -m hwz_ocr.hackrate
 
 bakeoff:
 	@uv run python -m hwz_ocr.bakeoff

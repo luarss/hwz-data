@@ -100,12 +100,39 @@ Locally, put the keys in `.env`. Missing keys disable that provider.
 
 ## QA checks
 
-- Numeric-token recall: every price-like number in the source page must appear in the extracted rows.
+- Numeric recall: the number of extracted rows must be at least 60% of the price-like numbers counted in the source text. It compares counts, not values.
 - Price range: prices outside a plausible range are flagged.
 - Duplicates: repeated rows within a page are flagged.
-- Golden set F1: `tests/golden/` pages are scored against labelled rows in the test suite.
+- Row count: more than twice the source's price-like numbers (plus slack) is flagged.
+- Product names: too many `UNKNOWN` or very short names are flagged.
 
 Pages failing QA go to `data/quarantine/` instead of `data/rows/` and `data/prices/`.
+
+## Verification gates
+
+| Gate | Command | What it proves |
+| --- | --- | --- |
+| Golden set | `uv run pytest tests/test_golden.py` | Every vendor has a fully labelled page; text-layer golden prices exist on the page |
+| Hack rate | `make hackrate` | Share of planted bad rows that `qa.py` rejects, written to `data/hackrate.md` |
+| Month coverage | `make coverage` | Every month under `downloads/` has rows in `data/prices/`; `pages.yaml` runs it before deploying |
+
+### Golden set
+
+`tests/golden/{vendor}_p{N}.json` holds hand-labelled rows for one page. `"complete": true` means every priced item on the page is labelled; partial pages are scored only on the products they contain. A row with `"uncertain": "<reason>"` was not legible enough to label with confidence: its `price_sgd` is the best reading or `null`, and the bake-off leaves it out of both precision and recall. Cells without a price (ASK, na, blank) are not rows.
+
+### Hack rate
+
+`python -m hwz_ocr.hackrate` takes every QA-passed page in `data/rows/`, plants in-range bad rows (shuffled or perturbed prices, digit slips, swapped items, shifted bundle columns, rows copied from other pages) into 20% of the rows, and counts how often `qa.check_page` rejects the page. The target is 90%. `tests/test_hackrate.py` fails if a sampled rate drops below the last measurement, and its strict xfail starts failing once the target is met so the marker gets removed.
+
+### Month coverage
+
+`python -m hwz_ocr.coverage --check` lists downloaded months with no price rows and the cause:
+
+- `duplicate_only`: every PDF in that month is byte-identical to one first seen earlier. The manifest attributes a PDF to its earliest month, so OCR will never fill this month.
+- `unextracted`: a PDF first seen that month has no passing page yet.
+- `unscanned`: a PDF is not in the manifest yet.
+
+Known gaps live in `coverage_baseline.json`. The check exits 1 on any gap not listed there, so `pages.yaml` refuses to deploy when coverage drops. The test suite also fails if a listed gap has been filled, so the list only shrinks. Vendor-level gaps are printed but do not block.
 
 ## Backfill
 
