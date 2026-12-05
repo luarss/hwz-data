@@ -191,6 +191,10 @@ def load_corpus(data_dir: Path = DATA_DIR, stride: int = 1) -> list[CorpusPage]:
     return pages
 
 
+def row_multiset(rows: list[PriceRow]) -> Counter:
+    return Counter(tuple(row.model_dump().values()) for row in rows)
+
+
 def passes_qa(page: CorpusPage, rows: list[PriceRow]) -> bool:
     result = PageResult(
         sha256=page.sha256,
@@ -222,7 +226,7 @@ def run_trials(corpus: list[CorpusPage], seed: int = DEFAULT_SEED) -> tuple[list
         donors = rng.sample(pool[page.vendor], min(DONOR_SAMPLE_SIZE, len(pool[page.vendor])))
         for name, mutation in MUTATIONS.items():
             mutated = mutation(page.rows, rng, donors)
-            if mutated is None or mutated == page.rows:
+            if mutated is None or row_multiset(mutated) == row_multiset(page.rows):
                 continue
             trials.append(Trial(page.vendor, name, not passes_qa(page, mutated)))
     return trials, rejected_controls

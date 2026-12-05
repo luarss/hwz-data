@@ -86,3 +86,14 @@ def test_bakeoff_scores_only_certain_rows():
         payload = load_golden(path)
         assert len(page.rows) == len(certain_rows(payload))
         assert len(page.uncertain_products) == len(uncertain_rows(payload))
+
+
+def test_uncertain_rows_only_mask_the_same_variant():
+    from hwz_ocr.bakeoff import GoldenPage, drop_uncertain
+
+    product = "LEXAR NM620 NVME M.2 1TB ADD"
+    certain = PriceRow(product=product, variant="Bundle 9 Intel System add-on", price_sgd=40)
+    uncertain = PriceRow(product=product, variant="Bundle 3 Intel System add-on", price_sgd=1)
+    page = GoldenPage("tradepac", Path("x.pdf"), 8, True, [certain], [uncertain])
+    predicted = [certain, uncertain.model_copy(update={"price_sgd": 35})]
+    assert drop_uncertain(page, predicted) == [certain]

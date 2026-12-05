@@ -104,3 +104,13 @@ def test_hack_rate_does_not_regress(sample_catch_rate):
 @pytest.mark.xfail(strict=True, reason="qa.py catches about 1% of planted rows; target is 90%")
 def test_hack_rate_meets_target(sample_catch_rate):
     assert sample_catch_rate >= TARGET_CATCH_RATE
+
+
+def test_equal_price_swap_is_not_counted_as_a_trial():
+    rows = [
+        PriceRow(product="Product Alpha", price_sgd=100),
+        PriceRow(product="Product Beta", price_sgd=100),
+    ]
+    page = make_page(rows)
+    trials, _ = run_trials([page])
+    assert [trial.mutation for trial in trials if trial.mutation == "swap_items"] == []
