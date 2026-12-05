@@ -1,0 +1,938 @@
+{
+  "pdf": "downloads/2026-09/pc_themes_1gGXCe_QFiYktp9M-H0dFq7_gJab_1t4j.pdf",
+  "page_number": 4,
+  "complete": true,
+  "notes": "Full page transcribed: every priced row in all three columns (casings: Lian Li, Hyte, HAVN, NZXT, Phanteks, Corsair, Darkflash, Montech, Silverstone, Razer, Inwin, Gigabyte, Deepcool, Tecware). Scanned page (no text layer). Read from 300dpi render in column strips, then every price re-checked against fresh 1.5x-upscaled crops with different strip boundaries. Chose p4 over completing p2: p2 is ~300 dense cells incl. an SSD capacity matrix; p4 is a clean single-price list that can be labelled completely with no uncertain cells. Bracketed colour/edition moved to variant, 'CASE'/'CASING' kept in product as printed. Brand taken from the product name: the HAVN and NZXT blocks sit under section headings misprinted 'HYTE'. 'LIAN LI V100R MINI ARGB [BLACK] CASE 95' is printed twice in the source; kept once. A third identical-name row at 85 is kept as a separate row. No ASK/na cells on this page; blank filler rows ignored. No uncertain cells. Phanteks EVOLV X2 ATX [BLACK] is 209 (looks like 269 at low resolution).",
+  "rows": [
+    {
+      "category": "Casing",
+      "brand": "LIAN LI",
+      "product": "LIAN LI PC-O11 DYNAMIC EVO RGB CASE",
+      "variant": "BLACK",
+      "price_sgd": 189
+    },
+    {
+      "category": "Casing",
+      "brand": "LIAN LI",
+      "product": "LIAN LI PC-O11 DYNAMIC EVO XL CASE",
+      "variant": "BLACK",
+      "price_sgd": 289
+    },
+    {
+      "category": "Casing",
+      "brand": "LIAN LI",
+      "product": "LIAN LI PC-O11 DYNAMIC EVO XL CASE",
+      "variant": "WHITE",
+      "price_sgd": 289
+    },
+    {
+      "category": "Casing",
+      "brand": "LIAN LI",
+      "product": "LIAN LI PC-O11D EVO RGB LAMBORGHINI EDITION CASE",
+      "price_sgd": 429
+    },
+    {
+      "category": "Casing",
+      "brand": "LIAN LI",
+      "product": "LIAN LI SUP01X CASE",
+      "variant": "BLACK",
+      "price_sgd": 99
+    },
+    {
+      "category": "Casing",
+      "brand": "LIAN LI",
+      "product": "LIAN LI SUP01X CASE",
+      "variant": "WHITE",
+      "price_sgd": 99
+    },
+    {
+      "category": "Casing",
+      "brand": "LIAN LI",
+      "product": "LIAN LI V100R MINI ARGB CASE",
+      "variant": "BLACK",
+      "price_sgd": 95
+    },
+    {
+      "category": "Casing",
+      "brand": "LIAN LI",
+      "product": "LIAN LI V100R MINI ARGB CASE",
+      "variant": "BLACK",
+      "price_sgd": 85
+    },
+    {
+      "category": "Casing",
+      "brand": "LIAN LI",
+      "product": "LIAN LI V150 INF CASE",
+      "variant": "BLACK",
+      "price_sgd": 125
+    },
+    {
+      "category": "Casing",
+      "brand": "HYTE",
+      "product": "HYTE X50 Mesh CASE",
+      "variant": "Pitch Black",
+      "price_sgd": 187
+    },
+    {
+      "category": "Casing",
+      "brand": "HYTE",
+      "product": "HYTE X50 Mesh CASE",
+      "variant": "Snow White",
+      "price_sgd": 189
+    },
+    {
+      "category": "Casing",
+      "brand": "HYTE",
+      "product": "HYTE X50 TG CASE",
+      "variant": "Matcha",
+      "price_sgd": 229
+    },
+    {
+      "category": "Casing",
+      "brand": "HYTE",
+      "product": "HYTE X50 TG CASE",
+      "variant": "Pitch Black",
+      "price_sgd": 229
+    },
+    {
+      "category": "Casing",
+      "brand": "HYTE",
+      "product": "HYTE X50 TG CASE",
+      "variant": "Snow White",
+      "price_sgd": 229
+    },
+    {
+      "category": "Casing",
+      "brand": "HYTE",
+      "product": "HYTE X50 TG CASE",
+      "variant": "Strawberry Milk",
+      "price_sgd": 229
+    },
+    {
+      "category": "Casing",
+      "brand": "HYTE",
+      "product": "HYTE X50 TG CASE",
+      "variant": "Taro Milk",
+      "price_sgd": 229
+    },
+    {
+      "category": "Casing",
+      "brand": "HYTE",
+      "product": "HYTE Y60 TG CASE",
+      "variant": "BLACK",
+      "price_sgd": 240
+    },
+    {
+      "category": "Casing",
+      "brand": "HYTE",
+      "product": "HYTE Y70 TG CASE",
+      "variant": "BLACK",
+      "price_sgd": 319
+    },
+    {
+      "category": "Casing",
+      "brand": "HYTE",
+      "product": "HYTE Y70 TG CASE",
+      "variant": "HSR FIREFLY JAPANESE",
+      "price_sgd": 469
+    },
+    {
+      "category": "Casing",
+      "brand": "HYTE",
+      "product": "HYTE Y70 TG CASE",
+      "variant": "Snow White",
+      "price_sgd": 319
+    },
+    {
+      "category": "Casing",
+      "brand": "HYTE",
+      "product": "HYTE Y70 TG CASE",
+      "variant": "SUISEI",
+      "price_sgd": 469
+    },
+    {
+      "category": "Casing",
+      "brand": "HYTE",
+      "product": "HYTE Y70 TG TOUCH INFINITE CASE",
+      "variant": "GUNDAM WING",
+      "price_sgd": 699
+    },
+    {
+      "category": "Casing",
+      "brand": "HYTE",
+      "product": "HYTE Y70 TG TOUCH INFINITE CASE",
+      "variant": "PITCH BLACK",
+      "price_sgd": 569
+    },
+    {
+      "category": "Casing",
+      "brand": "HYTE",
+      "product": "HYTE Y70 TG TOUCH INFINITE CASE",
+      "variant": "Snow White",
+      "price_sgd": 569
+    },
+    {
+      "category": "Casing",
+      "brand": "HAVN",
+      "product": "HAVN BF 360 FLOW CASE",
+      "variant": "BLACK",
+      "price_sgd": 229
+    },
+    {
+      "category": "Casing",
+      "brand": "HAVN",
+      "product": "HAVN BF 360 FLOW CASE",
+      "variant": "WHITE",
+      "price_sgd": 229
+    },
+    {
+      "category": "Casing",
+      "brand": "HAVN",
+      "product": "HAVN HS 420 VGPU CASE",
+      "variant": "WHITE",
+      "price_sgd": 329
+    },
+    {
+      "category": "Casing",
+      "brand": "HAVN",
+      "product": "HAVN HS 420 VGPU CASE",
+      "variant": "BLACK",
+      "price_sgd": 329
+    },
+    {
+      "category": "Casing",
+      "brand": "NZXT",
+      "product": "NZXT H2 FLOW CASE",
+      "variant": "BLACK",
+      "price_sgd": 209
+    },
+    {
+      "category": "Casing",
+      "brand": "NZXT",
+      "product": "NZXT H2 FLOW CASE",
+      "variant": "WHITE",
+      "price_sgd": 209
+    },
+    {
+      "category": "Casing",
+      "brand": "NZXT",
+      "product": "NZXT H3 FLOW RGB CASE",
+      "variant": "BLACK",
+      "price_sgd": 99
+    },
+    {
+      "category": "Casing",
+      "brand": "NZXT",
+      "product": "NZXT H3 FLOW RGB CASE",
+      "variant": "WHITE",
+      "price_sgd": 99
+    },
+    {
+      "category": "Casing",
+      "brand": "NZXT",
+      "product": "NZXT H5 FLOW (2024) CASE",
+      "variant": "WHITE",
+      "price_sgd": 99
+    },
+    {
+      "category": "Casing",
+      "brand": "NZXT",
+      "product": "NZXT H5 FLOW CASE",
+      "variant": "BLACK",
+      "price_sgd": 99
+    },
+    {
+      "category": "Casing",
+      "brand": "NZXT",
+      "product": "NZXT H5 FLOW RGB CASE",
+      "variant": "BLACK",
+      "price_sgd": 129
+    },
+    {
+      "category": "Casing",
+      "brand": "NZXT",
+      "product": "NZXT H5 FLOW RGB CASE",
+      "variant": "WHITE",
+      "price_sgd": 129
+    },
+    {
+      "category": "Casing",
+      "brand": "NZXT",
+      "product": "NZXT H6 CASE",
+      "variant": "BLACK",
+      "price_sgd": 159
+    },
+    {
+      "category": "Casing",
+      "brand": "NZXT",
+      "product": "NZXT H6 CASE",
+      "variant": "WHITE",
+      "price_sgd": 159
+    },
+    {
+      "category": "Casing",
+      "brand": "NZXT",
+      "product": "NZXT H6 RGB+ CASE",
+      "variant": "BLACK",
+      "price_sgd": 299
+    },
+    {
+      "category": "Casing",
+      "brand": "NZXT",
+      "product": "NZXT H6 RGB+ CASE",
+      "variant": "WHITE",
+      "price_sgd": 299
+    },
+    {
+      "category": "Casing",
+      "brand": "NZXT",
+      "product": "NZXT H7 FLOW CASE",
+      "variant": "BLACK",
+      "price_sgd": 189
+    },
+    {
+      "category": "Casing",
+      "brand": "NZXT",
+      "product": "NZXT H7 FLOW CASE",
+      "variant": "WHITE",
+      "price_sgd": 189
+    },
+    {
+      "category": "Casing",
+      "brand": "NZXT",
+      "product": "NZXT H7 FLOW RGB CASE",
+      "variant": "BLACK",
+      "price_sgd": 219
+    },
+    {
+      "category": "Casing",
+      "brand": "NZXT",
+      "product": "NZXT H7 FLOW RGB CASE",
+      "variant": "WHITE",
+      "price_sgd": 219
+    },
+    {
+      "category": "Casing",
+      "brand": "NZXT",
+      "product": "NZXT H9 FLOW RGB CASE",
+      "variant": "BLACK",
+      "price_sgd": 259
+    },
+    {
+      "category": "Casing",
+      "brand": "NZXT",
+      "product": "NZXT H9 FLOW RGB CASE",
+      "variant": "WHITE",
+      "price_sgd": 259
+    },
+    {
+      "category": "Casing",
+      "brand": "PHANTEKS",
+      "product": "PHANTEKS EVOLV SHIFT XT ITX CASE",
+      "variant": "SILVER",
+      "price_sgd": 179
+    },
+    {
+      "category": "Casing",
+      "brand": "PHANTEKS",
+      "product": "PHANTEKS EVOLV X2 ATX CASE",
+      "variant": "BLACK",
+      "price_sgd": 209
+    },
+    {
+      "category": "Casing",
+      "brand": "PHANTEKS",
+      "product": "PHANTEKS EVOLV X2 ATX CASE",
+      "variant": "WHITE",
+      "price_sgd": 215
+    },
+    {
+      "category": "Casing",
+      "brand": "PHANTEKS",
+      "product": "PHANTEKS EVOLV X2 M-ATX CASE",
+      "variant": "CHARCOAL BLACK",
+      "price_sgd": 285
+    },
+    {
+      "category": "Casing",
+      "brand": "PHANTEKS",
+      "product": "PHANTEKS EVOLV X2 M-ATX CASE",
+      "variant": "CHARCOAL GREY WHITE",
+      "price_sgd": 285
+    },
+    {
+      "category": "Casing",
+      "brand": "PHANTEKS",
+      "product": "PHANTEKS NV5S DRGB TG SATIN CASE",
+      "variant": "BLACK",
+      "price_sgd": 115
+    },
+    {
+      "category": "Casing",
+      "brand": "PHANTEKS",
+      "product": "PHANTEKS NV7 ATX TG DRGB CASE",
+      "variant": "WHITE",
+      "price_sgd": 245
+    },
+    {
+      "category": "Casing",
+      "brand": "PHANTEKS",
+      "product": "PHANTEKS XT M3 MATX TG CASE",
+      "variant": "BLACK",
+      "price_sgd": 78
+    },
+    {
+      "category": "Casing",
+      "brand": "PHANTEKS",
+      "product": "PHANTEKS XT M3 MATX TG CASE",
+      "variant": "WHITE",
+      "price_sgd": 78
+    },
+    {
+      "category": "Casing",
+      "brand": "PHANTEKS",
+      "product": "PHANTEKS XT SERIES VIEW TG CASE",
+      "variant": "BLACK",
+      "price_sgd": 105
+    },
+    {
+      "category": "Casing",
+      "brand": "PHANTEKS",
+      "product": "PHANTEKS XT SERIES VIEW TG CASE",
+      "variant": "WHITE",
+      "price_sgd": 105
+    },
+    {
+      "category": "Casing",
+      "brand": "PHANTEKS",
+      "product": "PHANTEKS XT V3 TG M-ATX CASE",
+      "variant": "BLACK",
+      "price_sgd": 95
+    },
+    {
+      "category": "Casing",
+      "brand": "PHANTEKS",
+      "product": "PHANTEKS XT V5 TG ATX CASE",
+      "variant": "BLACK",
+      "price_sgd": 105
+    },
+    {
+      "category": "Casing",
+      "brand": "CORSAIR",
+      "product": "CORSAIR 2000D AIRFLOW ITX MESH CASE",
+      "variant": "BLACK",
+      "price_sgd": 185
+    },
+    {
+      "category": "Casing",
+      "brand": "CORSAIR",
+      "product": "CORSAIR 2000D AIRFLOW ITX MESH CASE",
+      "variant": "WHITE",
+      "price_sgd": 185
+    },
+    {
+      "category": "Casing",
+      "brand": "CORSAIR",
+      "product": "CORSAIR 2000D AIRFLOW RGB ITX MESH CASE",
+      "variant": "WHITE",
+      "price_sgd": 251
+    },
+    {
+      "category": "Casing",
+      "brand": "CORSAIR",
+      "product": "CORSAIR 2000D AIRFLOW RGB ITX MESH CASE",
+      "variant": "BLACK",
+      "price_sgd": 251
+    },
+    {
+      "category": "Casing",
+      "brand": "CORSAIR",
+      "product": "CORSAIR 3500X LINK RGB TG CASE",
+      "variant": "BLACK",
+      "price_sgd": 189
+    },
+    {
+      "category": "Casing",
+      "brand": "CORSAIR",
+      "product": "CORSAIR 3500X RGB TG CASE",
+      "variant": "BLACK",
+      "price_sgd": 140
+    },
+    {
+      "category": "Casing",
+      "brand": "CORSAIR",
+      "product": "CORSAIR 3500X TG CASE",
+      "variant": "BLACK",
+      "price_sgd": 111
+    },
+    {
+      "category": "Casing",
+      "brand": "CORSAIR",
+      "product": "CORSAIR 3500X TG CASE",
+      "variant": "WHITE",
+      "price_sgd": 111
+    },
+    {
+      "category": "Casing",
+      "brand": "CORSAIR",
+      "product": "CORSAIR 480T AIRFLOW TG CASE",
+      "variant": "BLACK",
+      "price_sgd": 85
+    },
+    {
+      "category": "Casing",
+      "brand": "CORSAIR",
+      "product": "CORSAIR FRAME 4000D RS ARGB TG CASE",
+      "variant": "BLACK",
+      "price_sgd": 159
+    },
+    {
+      "category": "Casing",
+      "brand": "CORSAIR",
+      "product": "CORSAIR FRAME 4000D RS ARGB TG CASE",
+      "variant": "WHITE",
+      "price_sgd": 159
+    },
+    {
+      "category": "Casing",
+      "brand": "CORSAIR",
+      "product": "CORSAIR FRAME 4000D RS TG CASE",
+      "variant": "BLACK",
+      "price_sgd": 139
+    },
+    {
+      "category": "Casing",
+      "brand": "CORSAIR",
+      "product": "CORSAIR FRAME 4000D RS TG CASE",
+      "variant": "WHITE",
+      "price_sgd": 139
+    },
+    {
+      "category": "Casing",
+      "brand": "DARKFLASH",
+      "product": "DARKFLASH DS900M MATX CASE",
+      "variant": "BLACK",
+      "price_sgd": 62
+    },
+    {
+      "category": "Casing",
+      "brand": "MONTECH",
+      "product": "MONTECH AIR 903 BASE CASE",
+      "variant": "BLACK",
+      "price_sgd": 89
+    },
+    {
+      "category": "Casing",
+      "brand": "MONTECH",
+      "product": "MONTECH AIR 903 MAX ARGB CASE",
+      "variant": "BLACK",
+      "price_sgd": 99
+    },
+    {
+      "category": "Casing",
+      "brand": "MONTECH",
+      "product": "MONTECH AIR 903 MAX ARGB CASE",
+      "variant": "WHITE",
+      "price_sgd": 109
+    },
+    {
+      "category": "Casing",
+      "brand": "MONTECH",
+      "product": "MONTECH HS01 MESH CASE",
+      "variant": "BLACK",
+      "price_sgd": 89
+    },
+    {
+      "category": "Casing",
+      "brand": "MONTECH",
+      "product": "MONTECH HS01 MESH CASE",
+      "variant": "WHITE",
+      "price_sgd": 89
+    },
+    {
+      "category": "Casing",
+      "brand": "MONTECH",
+      "product": "MONTECH HS01 PRO CASE",
+      "variant": "BLACK",
+      "price_sgd": 129
+    },
+    {
+      "category": "Casing",
+      "brand": "MONTECH",
+      "product": "MONTECH HS01 PRO CASE",
+      "variant": "WHITE",
+      "price_sgd": 129
+    },
+    {
+      "category": "Casing",
+      "brand": "MONTECH",
+      "product": "MONTECH HS02 CASE",
+      "variant": "BLACK",
+      "price_sgd": 99
+    },
+    {
+      "category": "Casing",
+      "brand": "MONTECH",
+      "product": "MONTECH HS02 CASE",
+      "variant": "WHITE",
+      "price_sgd": 99
+    },
+    {
+      "category": "Casing",
+      "brand": "MONTECH",
+      "product": "MONTECH HS02 PRO CASE",
+      "variant": "BLACK",
+      "price_sgd": 149
+    },
+    {
+      "category": "Casing",
+      "brand": "MONTECH",
+      "product": "MONTECH KING 15 PRO CASE",
+      "variant": "BLACK",
+      "price_sgd": 149
+    },
+    {
+      "category": "Casing",
+      "brand": "MONTECH",
+      "product": "MONTECH KING 15 PRO CASE",
+      "variant": "WHITE",
+      "price_sgd": 149
+    },
+    {
+      "category": "Casing",
+      "brand": "MONTECH",
+      "product": "MONTECH KING 45 PRO CASE",
+      "variant": "BLACK",
+      "price_sgd": 169
+    },
+    {
+      "category": "Casing",
+      "brand": "MONTECH",
+      "product": "MONTECH KING 45 PRO CASE",
+      "variant": "WHITE",
+      "price_sgd": 169
+    },
+    {
+      "category": "Casing",
+      "brand": "MONTECH",
+      "product": "MONTECH KING 65 PRO CASE",
+      "variant": "BLACK",
+      "price_sgd": 139
+    },
+    {
+      "category": "Casing",
+      "brand": "MONTECH",
+      "product": "MONTECH SKY 3 CASE",
+      "variant": "BLACK",
+      "price_sgd": 139
+    },
+    {
+      "category": "Casing",
+      "brand": "MONTECH",
+      "product": "MONTECH SKY 3 CASE",
+      "variant": "WHITE",
+      "price_sgd": 139
+    },
+    {
+      "category": "Casing",
+      "brand": "MONTECH",
+      "product": "MONTECH SKY TWO CASE",
+      "variant": "WHITE",
+      "price_sgd": 129
+    },
+    {
+      "category": "Casing",
+      "brand": "MONTECH",
+      "product": "MONTECH TEN CASE",
+      "variant": "BLACK",
+      "price_sgd": 99
+    },
+    {
+      "category": "Casing",
+      "brand": "MONTECH",
+      "product": "MONTECH TEN CASE",
+      "variant": "WHITE",
+      "price_sgd": 99
+    },
+    {
+      "category": "Casing",
+      "brand": "MONTECH",
+      "product": "MONTECH X5 CASE",
+      "variant": "WHITE",
+      "price_sgd": 90
+    },
+    {
+      "category": "Casing",
+      "brand": "MONTECH",
+      "product": "MONTECH X5M CASE",
+      "variant": "WHITE",
+      "price_sgd": 79
+    },
+    {
+      "category": "Casing",
+      "brand": "MONTECH",
+      "product": "MONTECH XR CASE",
+      "variant": "BLACK",
+      "price_sgd": 89
+    },
+    {
+      "category": "Casing",
+      "brand": "SILVERSTONE",
+      "product": "SILVERSTONE PS16 CASE",
+      "variant": "BLACK",
+      "price_sgd": 57
+    },
+    {
+      "category": "Casing",
+      "brand": "RAZER",
+      "product": "RAZER TOMAHAWK ITX CASE",
+      "variant": "BLACK",
+      "price_sgd": 171
+    },
+    {
+      "category": "Casing",
+      "brand": "INWIN",
+      "product": "INWIN CHOPIN WITH 150W PSU CASE",
+      "variant": "SILVER",
+      "price_sgd": 132
+    },
+    {
+      "category": "Casing",
+      "brand": "INWIN",
+      "product": "INWIN CHOPIN WITH 150W PSU CASE",
+      "variant": "BLACK",
+      "price_sgd": 132
+    },
+    {
+      "category": "Casing",
+      "brand": "INWIN",
+      "product": "INWIN A1 WITH 600W PSU CASE",
+      "variant": "WHITE",
+      "price_sgd": 233
+    },
+    {
+      "category": "Casing",
+      "brand": "GIGABYTE",
+      "product": "GIGABYTE C301G AORUS ARGB ATX TG CASE",
+      "variant": "BLACK",
+      "price_sgd": 111
+    },
+    {
+      "category": "Casing",
+      "brand": "GIGABYTE",
+      "product": "GIGABYTE C301G AORUS ARGB ATX TG CASE",
+      "variant": "WHITE",
+      "price_sgd": 122
+    },
+    {
+      "category": "Casing",
+      "brand": "DEEPCOOL",
+      "product": "DEEPCOOL CG330 3F CASE",
+      "variant": "BLACK",
+      "price_sgd": 87
+    },
+    {
+      "category": "Casing",
+      "brand": "DEEPCOOL",
+      "product": "DEEPCOOL CG330 3F CASE",
+      "variant": "WHITE",
+      "price_sgd": 87
+    },
+    {
+      "category": "Casing",
+      "brand": "DEEPCOOL",
+      "product": "DEEPCOOL CG380 3F CASE",
+      "variant": "BLACK",
+      "price_sgd": 87
+    },
+    {
+      "category": "Casing",
+      "brand": "DEEPCOOL",
+      "product": "DEEPCOOL CG380 3F CASE",
+      "variant": "WHITE",
+      "price_sgd": 87
+    },
+    {
+      "category": "Casing",
+      "brand": "DEEPCOOL",
+      "product": "DEEPCOOL CG380U 3F CASE",
+      "variant": "BLACK",
+      "price_sgd": 87
+    },
+    {
+      "category": "Casing",
+      "brand": "DEEPCOOL",
+      "product": "DEEPCOOL CG530 4F CASE",
+      "variant": "BLACK",
+      "price_sgd": 87
+    },
+    {
+      "category": "Casing",
+      "brand": "DEEPCOOL",
+      "product": "DEEPCOOL CG530 4F CASE",
+      "variant": "WHITE",
+      "price_sgd": 87
+    },
+    {
+      "category": "Casing",
+      "brand": "DEEPCOOL",
+      "product": "DEEPCOOL CG530 4F U CASE",
+      "variant": "BLACK",
+      "price_sgd": 119
+    },
+    {
+      "category": "Casing",
+      "brand": "DEEPCOOL",
+      "product": "DEEPCOOL CG530 4F U CASE",
+      "variant": "WHITE",
+      "price_sgd": 119
+    },
+    {
+      "category": "Casing",
+      "brand": "DEEPCOOL",
+      "product": "DEEPCOOL CG580 4F V2 CASE",
+      "variant": "BLACK",
+      "price_sgd": 99
+    },
+    {
+      "category": "Casing",
+      "brand": "DEEPCOOL",
+      "product": "DEEPCOOL CG580 4F V2 CASE",
+      "variant": "WHITE",
+      "price_sgd": 99
+    },
+    {
+      "category": "Casing",
+      "brand": "DEEPCOOL",
+      "product": "DEEPCOOL CG590U 5F CASE",
+      "variant": "WHITE",
+      "price_sgd": 149
+    },
+    {
+      "category": "Casing",
+      "brand": "DEEPCOOL",
+      "product": "DEEPCOOL CH160 PLUS ITX CASE",
+      "variant": "BLACK",
+      "price_sgd": 89
+    },
+    {
+      "category": "Casing",
+      "brand": "DEEPCOOL",
+      "product": "DEEPCOOL CH160 PLUS ITX CASE",
+      "variant": "WHITE",
+      "price_sgd": 89
+    },
+    {
+      "category": "Casing",
+      "brand": "DEEPCOOL",
+      "product": "DEEPCOOL CH170 PLUS CASE",
+      "variant": "BLACK",
+      "price_sgd": 99
+    },
+    {
+      "category": "Casing",
+      "brand": "DEEPCOOL",
+      "product": "DEEPCOOL CH170 PLUS CASE",
+      "variant": "WHITE",
+      "price_sgd": 99
+    },
+    {
+      "category": "Casing",
+      "brand": "DEEPCOOL",
+      "product": "DEEPCOOL CH260 CASE",
+      "variant": "BLACK",
+      "price_sgd": 89
+    },
+    {
+      "category": "Casing",
+      "brand": "DEEPCOOL",
+      "product": "DEEPCOOL CH260 CASE",
+      "variant": "WHITE",
+      "price_sgd": 89
+    },
+    {
+      "category": "Casing",
+      "brand": "DEEPCOOL",
+      "product": "DEEPCOOL CH260 CASE",
+      "variant": "WOOD BLACK",
+      "price_sgd": 99
+    },
+    {
+      "category": "Casing",
+      "brand": "DEEPCOOL",
+      "product": "DEEPCOOL CH260 CASE",
+      "variant": "WOOD WHITE",
+      "price_sgd": 99
+    },
+    {
+      "category": "Casing",
+      "brand": "DEEPCOOL",
+      "product": "DEEPCOOL CH270 DIGITAL CASE",
+      "variant": "BLACK",
+      "price_sgd": 109
+    },
+    {
+      "category": "Casing",
+      "brand": "DEEPCOOL",
+      "product": "DEEPCOOL CH270 DIGITAL CASING",
+      "variant": "WHITE",
+      "price_sgd": 119
+    },
+    {
+      "category": "Casing",
+      "brand": "TECWARE",
+      "product": "TECWARE CORE MINI WITH 250W PSU CASE -3M",
+      "variant": "BLACK",
+      "price_sgd": 69
+    },
+    {
+      "category": "Casing",
+      "brand": "TECWARE",
+      "product": "TECWARE NEO M2 STEEL CASE",
+      "variant": "BLACK",
+      "price_sgd": 59
+    },
+    {
+      "category": "Casing",
+      "brand": "TECWARE",
+      "product": "TECWARE TIMBER M CASE",
+      "variant": "BLACK",
+      "price_sgd": 59
+    },
+    {
+      "category": "Casing",
+      "brand": "TECWARE",
+      "product": "TECWARE TIMBER M CASE",
+      "variant": "WHITE",
+      "price_sgd": 65
+    },
+    {
+      "category": "Casing",
+      "brand": "TECWARE",
+      "product": "TECWARE TITAN M TG MATX CASE",
+      "variant": "BLACK",
+      "price_sgd": 49
+    },
+    {
+      "category": "Casing",
+      "brand": "TECWARE",
+      "product": "TECWARE TITAN TG ATX CASE",
+      "variant": "BLACK",
+      "price_sgd": 56
+    },
+    {
+      "category": "Casing",
+      "brand": "TECWARE",
+      "product": "TECWARE VERTEX TG MATX CASE",
+      "variant": "BLACK",
+      "price_sgd": 59
+    },
+    {
+      "category": "Casing",
+      "brand": "TECWARE",
+      "product": "TECWARE VX PRISM M TG MATX CASE",
+      "variant": "BLACK",
+      "price_sgd": 89
+    }
+  ]
+}

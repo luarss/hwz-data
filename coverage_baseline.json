@@ -1,0 +1,8 @@
+{
+  "known_missing_months": ["2026-01", "2026-07", "2026-12"],
+  "reasons": {
+    "2026-01": "duplicate_only: every PDF in downloads/2026-01 is byte-identical to one first seen in 2025-12, so the manifest attributes it to 2025-12",
+    "2026-07": "duplicate_only: every PDF in downloads/2026-07 is byte-identical to one first seen in 2026-05 or 2026-06",
+    "2026-12": "duplicate_only: every PDF in downloads/2026-12 is byte-identical to one first seen in 2026-11"
+  }
+}

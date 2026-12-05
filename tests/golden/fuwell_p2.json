@@ -1,9 +1,1422 @@
 {
   "pdf": "downloads/2026-09/fuwell_1YG84yiFPeZzEYqG9LzifoIBcNslLe9nA.pdf",
   "page_number": 2,
-  "complete": false,
-  "notes": "Right column only (NVIDIA 5000 series and Radeon 9000 series GPUs). Colour suffixes (WHITE)/(BLACK) moved to variant; '( NEW !!!!!!!! )' markers dropped.",
+  "complete": true,
+  "notes": "Full page, all three columns plus the 3.5in HDD capacity matrix (capacity as variant; '-' cells are not rows: Seagate B/cuda Compute, Ironwolf Pro, Toshiba N300 PRO, Synology HAT3310/HAT3320, Seagate EXOS, Toshiba Enterprise and WD UltraStar have no prices). Trailing (WHITE)/(BLACK) colour suffixes moved to variant; '( NEW !!!!!!!! )' markers dropped. Drafted from the pdfplumber text layer and verified cell by cell against a 300dpi render; prices cross-checked against pdftotext -layout. No uncertain cells.",
   "rows": [
+    {
+      "category": "3.5\" Internal HDD",
+      "brand": "Seagate",
+      "product": "Seagate Ironwolf NAS 5400rpm(3Yrs)",
+      "variant": "4TB",
+      "price_sgd": 319
+    },
+    {
+      "category": "3.5\" Internal HDD",
+      "brand": "Seagate",
+      "product": "Seagate Ironwolf NAS 5400rpm(3Yrs)",
+      "variant": "10TB",
+      "price_sgd": 659
+    },
+    {
+      "category": "3.5\" Internal HDD",
+      "brand": "WD",
+      "product": "WD Red Plus 5400rpm(3Yrs)",
+      "variant": "4TB",
+      "price_sgd": 319
+    },
+    {
+      "category": "3.5\" Internal HDD",
+      "brand": "WD",
+      "product": "WD Red Plus 5400rpm(3Yrs)",
+      "variant": "6TB",
+      "price_sgd": 429
+    },
+    {
+      "category": "3.5\" Internal HDD",
+      "brand": "WD",
+      "product": "WD Red Plus 5400rpm(3Yrs)",
+      "variant": "8TB",
+      "price_sgd": 539
+    },
+    {
+      "category": "3.5\" Internal HDD",
+      "brand": "WD",
+      "product": "WD Red Plus 5400rpm(3Yrs)",
+      "variant": "10TB",
+      "price_sgd": 639
+    },
+    {
+      "category": "3.5\" Internal HDD",
+      "brand": "WD",
+      "product": "WD Red Plus 5400rpm(3Yrs)",
+      "variant": "12TB",
+      "price_sgd": 759
+    },
+    {
+      "category": "3.5\" Internal HDD",
+      "brand": "WD",
+      "product": "WD Red Pro 7200rpm(5Yrs)",
+      "variant": "8TB",
+      "price_sgd": 609
+    },
+    {
+      "category": "3.5\" Internal HDD",
+      "brand": "Toshiba",
+      "product": "Toshiba P300 NAS 7200rpm(2yrs)",
+      "variant": "2TB",
+      "price_sgd": 179
+    },
+    {
+      "category": "3.5\" Internal HDD",
+      "brand": "Toshiba",
+      "product": "Toshiba N300 NAS 7200rpm(3yrs)",
+      "variant": "4TB",
+      "price_sgd": 369
+    },
+    {
+      "category": "3.5\" Internal HDD",
+      "brand": "Toshiba",
+      "product": "Toshiba N300 NAS 7200rpm(3yrs)",
+      "variant": "6TB",
+      "price_sgd": 519
+    },
+    {
+      "category": "3.5\" Internal HDD",
+      "brand": "Toshiba",
+      "product": "Toshiba N300 NAS 7200rpm(3yrs)",
+      "variant": "8TB",
+      "price_sgd": 619
+    },
+    {
+      "category": "3.5\" Internal HDD",
+      "brand": "Toshiba",
+      "product": "Toshiba N300 NAS 7200rpm(3yrs)",
+      "variant": "10TB",
+      "price_sgd": 749
+    },
+    {
+      "category": "3.5\" Internal HDD",
+      "brand": "Toshiba",
+      "product": "Toshiba N300 NAS 7200rpm(3yrs)",
+      "variant": "12TB",
+      "price_sgd": 849
+    },
+    {
+      "category": "3.5\" Internal HDD",
+      "brand": "Toshiba",
+      "product": "Toshiba N300 NAS 7200rpm(3yrs)",
+      "variant": "14TB",
+      "price_sgd": 969
+    },
+    {
+      "category": "3.5\" Internal HDD",
+      "brand": "Toshiba",
+      "product": "Toshiba N300 NAS 7200rpm(3yrs)",
+      "variant": "16TB",
+      "price_sgd": 1059
+    },
+    {
+      "category": "3.5\" Internal HDD",
+      "brand": "Toshiba",
+      "product": "Toshiba N300 NAS 7200rpm(3yrs)",
+      "variant": "18TB",
+      "price_sgd": 1159
+    },
+    {
+      "category": "3.5\" Internal HDD",
+      "brand": "Synology",
+      "product": "Synology NAS 5400rpm(3yrs) HAT3300",
+      "variant": "4TB",
+      "price_sgd": 329
+    },
+    {
+      "category": "3.5\" Internal HDD",
+      "brand": "Synology",
+      "product": "Synology NAS 5400rpm(3yrs) HAT3300",
+      "variant": "6TB",
+      "price_sgd": 469
+    },
+    {
+      "category": "3.5\" Internal HDD",
+      "brand": "Synology",
+      "product": "Synology NAS 5400rpm(3yrs) HAT3300",
+      "variant": "12TB",
+      "price_sgd": 780
+    },
+    {
+      "category": "ATX Casing",
+      "brand": "APNX",
+      "product": "APNX V2 BLACK ATX 3-PANEL TG CASE (4X140MM ARGB CASE FAN)",
+      "price_sgd": 175
+    },
+    {
+      "category": "ATX Casing",
+      "brand": "APNX",
+      "product": "APNX V2 WHITE ATX 3-PANEL TG CASE (4X140MM ARGB CASE FAN)",
+      "price_sgd": 175
+    },
+    {
+      "category": "ATX Casing",
+      "brand": "CORSAIR",
+      "product": "CORSAIR 275R ATX TEMPERED GLASS",
+      "variant": "WHITE",
+      "price_sgd": 99
+    },
+    {
+      "category": "ATX Casing",
+      "brand": "CORSAIR",
+      "product": "CORSAIR FRAME 4000D RS ATX TEMPERED GLASS",
+      "variant": "BLACK",
+      "price_sgd": 160
+    },
+    {
+      "category": "ATX Casing",
+      "brand": "CORSAIR",
+      "product": "CORSAIR FRAME 4000D RS ATX TEMPERED GLASS",
+      "variant": "WHITE",
+      "price_sgd": 160
+    },
+    {
+      "category": "ATX Casing",
+      "brand": "CORSAIR",
+      "product": "CORSAIR FRAME 4000D RS ARGB ATX TEMPERED GLASS",
+      "variant": "BLACK",
+      "price_sgd": 179
+    },
+    {
+      "category": "ATX Casing",
+      "brand": "CORSAIR",
+      "product": "CORSAIR FRAME 4000D RS ARGB ATX TEMPERED GLASS",
+      "variant": "WHITE",
+      "price_sgd": 179
+    },
+    {
+      "category": "ATX Casing",
+      "brand": "CORSAIR",
+      "product": "CORSAIR ICUE 4000D RGB AIRFLOW ATX TEMPERED GLASS",
+      "variant": "BLACK",
+      "price_sgd": 199
+    },
+    {
+      "category": "ATX Casing",
+      "brand": "CORSAIR",
+      "product": "CORSAIR ICUE 4000D RGB AIRFLOW ATX TEMPERED GLASS",
+      "variant": "WHITE",
+      "price_sgd": 199
+    },
+    {
+      "category": "ATX Casing",
+      "brand": "DARKFLASH",
+      "product": "DARKFLASH DS900WSTYPE-C TG LIGHT BLACK (NO FAN)",
+      "price_sgd": 50
+    },
+    {
+      "category": "ATX Casing",
+      "brand": "DARKFLASH",
+      "product": "DARKFLASH DY460 BLACK ATX CASE FRONT/SIDE TG (4X120MM ARGB FANS)",
+      "price_sgd": 112
+    },
+    {
+      "category": "ATX Casing",
+      "brand": "Fractal Design",
+      "product": "FRACTAL DESIGN NORTH ATX MESH (CHARCOAL BLACK)",
+      "price_sgd": 225
+    },
+    {
+      "category": "ATX Casing",
+      "brand": "Fractal Design",
+      "product": "FRACTAL DESIGN NORTH ATX (CHARCOAL BLACK) TG DARK TINT",
+      "price_sgd": 225
+    },
+    {
+      "category": "ATX Casing",
+      "brand": "GAMEMAX",
+      "product": "GAMEMAX P31 MID TOWER ATX CASE",
+      "variant": "BLACK",
+      "price_sgd": 89
+    },
+    {
+      "category": "ATX Casing",
+      "brand": "GIGABYTE",
+      "product": "GIGABYTE C103 BLACK ATX CASE WITH 4 X ARGB FANS",
+      "price_sgd": 89
+    },
+    {
+      "category": "ATX Casing",
+      "brand": "Lian-Li",
+      "product": "LIAN-LI LANCOOL 217 INF BLACK ATX CASE",
+      "price_sgd": 189
+    },
+    {
+      "category": "ATX Casing",
+      "brand": "Lian-Li",
+      "product": "LIAN-LI LANCOOL 217 INF WHITE ATX CASE",
+      "price_sgd": 189
+    },
+    {
+      "category": "ATX Casing",
+      "brand": "Lian-Li",
+      "product": "LIAN-LI O11 VISION COMPACT ATX CASE (O11VPX) (BLACK) TYPE-C",
+      "price_sgd": 165
+    },
+    {
+      "category": "ATX Casing",
+      "brand": "Lian-Li",
+      "product": "LIAN-LI O11 VISION COMPACT ATX CASE (O11VPW) (WHITE) TYPE-C",
+      "price_sgd": 165
+    },
+    {
+      "category": "ATX Casing",
+      "brand": "ZALMAN",
+      "product": "ZALMAN CHRNOIX BLACK W/TG ATX CASE (3 X ARGB FANS)",
+      "price_sgd": 92
+    },
+    {
+      "category": "ATX Casing",
+      "brand": "ZALMAN",
+      "product": "ZALMAN CHRNOIX WHITE W/TG ATX CASE (3 X ARGB FANS)",
+      "price_sgd": 92
+    },
+    {
+      "category": "ATX Casing",
+      "brand": "ZALMAN",
+      "product": "ZALMAN P40 DS BLACK W/TG ATX CASE (4 X ARGB FANS)",
+      "price_sgd": 199
+    },
+    {
+      "category": "mATX Casing",
+      "brand": "Cooler Master",
+      "product": "CM ELITE 301 ARGB MATX W/TG (BLACK / WHITE) 4 x Fans",
+      "price_sgd": 69
+    },
+    {
+      "category": "mATX Casing",
+      "brand": "Cooler Master",
+      "product": "CM ELITE 302 ARGB MATX W/TG (BLACK / WHITE) 4 x Fans",
+      "price_sgd": 69
+    },
+    {
+      "category": "mATX Casing",
+      "brand": "DARKFLASH",
+      "product": "DARKFLASH WOODEN WD200 BLACK TYPE-C (WITH HANDLE) (NO FAN)",
+      "price_sgd": 66
+    },
+    {
+      "category": "mATX Casing",
+      "brand": "DARKFLASH",
+      "product": "DARKFLASH WOODEN DS900M (BLACK) 6 X ARGB FANS",
+      "price_sgd": 78
+    },
+    {
+      "category": "mATX Casing",
+      "brand": "GAMEMAX",
+      "product": "GAMEMAX SPARK AIR TG (BLACK) ( WITH HANDLE )",
+      "price_sgd": 72
+    },
+    {
+      "category": "mATX Casing",
+      "brand": "GAMEMAX",
+      "product": "GAMEMAX F36 DARK",
+      "variant": "BLACK",
+      "price_sgd": 85
+    },
+    {
+      "category": "mATX Casing",
+      "brand": "GAMEMAX",
+      "product": "GAMEMAX T20 PANORAMIC GLASS MATX SHOWCASE(BLACK)(SFX PSU SIZE)",
+      "price_sgd": 115
+    },
+    {
+      "category": "mATX Casing",
+      "brand": "GAMEMAX",
+      "product": "GAMEMAX T20 PANORAMIC GLASS MATX SHOWCASE(WHITE)(SFX PSU SIZE)",
+      "price_sgd": 119
+    },
+    {
+      "category": "mATX Casing",
+      "brand": "In Win",
+      "product": "IN-WIN CE685 SLIM MATX CASE W/300W PSU",
+      "price_sgd": 135
+    },
+    {
+      "category": "mATX Casing",
+      "brand": "Lian-Li",
+      "product": "LIAN-LI O11 VISION-M BLACK MATX CASE (1X140MM FAN)",
+      "price_sgd": 129
+    },
+    {
+      "category": "mATX Casing",
+      "brand": "Lian-Li",
+      "product": "LIAN-LI O11 VISION-M WHITE MATX CASE (1X140MM FAN)",
+      "price_sgd": 129
+    },
+    {
+      "category": "mATX Casing",
+      "brand": "SILVERSTONE",
+      "product": "SILVERSTONE PS16B MATX CASING W/TG",
+      "price_sgd": 69
+    },
+    {
+      "category": "mATX Casing",
+      "product": "M2802 MATX CASE WITH 500W PSU",
+      "variant": "BLACK",
+      "price_sgd": 79
+    },
+    {
+      "category": "mATX Casing",
+      "brand": "XASTRA",
+      "product": "XASTRA QW505M M-ATX CASE WITH 6 X ARGB FANS BLACK",
+      "price_sgd": 95
+    },
+    {
+      "category": "mATX Casing",
+      "brand": "XASTRA",
+      "product": "XASTRA QW505M M-ATX CASE WITH 6 X ARGB FANS WHITE",
+      "price_sgd": 95
+    },
+    {
+      "category": "mATX Casing",
+      "brand": "ZALMAN",
+      "product": "ZALMAN P30 PINK V2 MATX CASE WITH TG & 3 X 120MM ARGB FANS",
+      "price_sgd": 125
+    },
+    {
+      "category": "mATX Casing",
+      "brand": "ZALMAN",
+      "product": "ZALMAN P30 MINT V2 MATX CASE WITH TG & 3 X 120MM ARGB FANS",
+      "price_sgd": 125
+    },
+    {
+      "category": "Mini-ITX Casing",
+      "brand": "Fractal Design",
+      "product": "FRACTAL DESIGN TERRA M-ITX CASE (GRAPHITE) / (SILVER) / (JADE)",
+      "price_sgd": 299
+    },
+    {
+      "category": "Mini-ITX Casing",
+      "brand": "In Win",
+      "product": "IN-WIN CE052 M-ITX Case W/300W PSU",
+      "price_sgd": 135
+    },
+    {
+      "category": "Mini-ITX Casing",
+      "brand": "In Win",
+      "product": "IN-WIN BQ696S M-ITX Case W/150W PSU (Black / Silver)",
+      "price_sgd": 129
+    },
+    {
+      "category": "Mini-ITX Casing",
+      "brand": "XASTRA",
+      "product": "XASTRA Q400M M-ITX CASE WITH 5 x ARGB FANS",
+      "price_sgd": 79
+    },
+    {
+      "category": "Power Supply",
+      "brand": "GIGABYTE",
+      "product": "GIGABYTE GP P650G 650W 80+Gold PSU (3YRS)",
+      "price_sgd": 89
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Silverstone",
+      "product": "Silverstone Attis 650R 650W 80+Bronze PSU (3YRS)",
+      "price_sgd": 76
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Silverstone",
+      "product": "Silverstone Attis 750R 750W 80+Bronze PSU (3YRS)",
+      "price_sgd": 89
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Silverstone",
+      "product": "Silverstone Attis 850R 850W 80+Bronze PSU (3YRS) with 16pin",
+      "price_sgd": 105
+    },
+    {
+      "category": "SFX Power Supply",
+      "brand": "ASUS",
+      "product": "ASUS ROG LOKI 750W 80+PLATINUM SFXL PCIE5 (10YRS)",
+      "price_sgd": 309
+    },
+    {
+      "category": "SFX Power Supply",
+      "brand": "ASUS",
+      "product": "ASUS ROG LOKI 850W 80+PLATINUM SFXL PCIE5 (10YRS)",
+      "price_sgd": 349
+    },
+    {
+      "category": "SFX Power Supply",
+      "brand": "ASUS",
+      "product": "ASUS ROG LOKI 1000W 80+PLATINUM SFXL PCIE5 (10YRS)",
+      "price_sgd": 409
+    },
+    {
+      "category": "SFX Power Supply",
+      "brand": "CORSAIR",
+      "product": "CORSAIR SF850 850W 80+Plantinum SFX ATX3.0 PCIE5(7YRS)",
+      "price_sgd": 279
+    },
+    {
+      "category": "SFX Power Supply",
+      "brand": "CORSAIR",
+      "product": "CORSAIR SF750 750W 80+Plantinum SFX ATX3.0 PCIE5(7YRS)",
+      "price_sgd": 259
+    },
+    {
+      "category": "SFX Power Supply",
+      "brand": "Cooler Master",
+      "product": "COOLERMASTER V750 750W 80+GOLD SFX PCIE5 (10YRS)",
+      "price_sgd": 209
+    },
+    {
+      "category": "SFX Power Supply",
+      "brand": "Cooler Master",
+      "product": "COOLERMASTER V850 850W 80+GOLD SFX PCIE5 (10YRS)",
+      "price_sgd": 229
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Corsair",
+      "product": "Corsair RM750E 750W 80+Platinum ATX3.1 PCIE5(7YRS) Black",
+      "price_sgd": 189
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Corsair",
+      "product": "Corsair RM850X 850W 80+Gold ATX3.1 PCIE5(7YRS) Black",
+      "price_sgd": 229
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Corsair",
+      "product": "Corsair RM1000X 1000W 80+Platinum ATX3.1 PCIE5(7YRS)Black",
+      "price_sgd": 299
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Corsair",
+      "product": "Corsair RM750E 750W 80+Platinum ATX3.1 PCIE5(7YRS) White",
+      "price_sgd": 189
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Corsair",
+      "product": "Corsair RM850E 850W 80+Gold ATX3.1 PCIE5(7YRS) White",
+      "price_sgd": 229
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Corsair",
+      "product": "Corsair RM1000E 1000W 80+Platinum ATX3.1 PCIE5(7YRS)White",
+      "price_sgd": 299
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Corsair",
+      "product": "Corsair RM1200E 1200W 80+Gold ATX3.1 PCIE5(7YRS)Black",
+      "price_sgd": 299
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Corsair",
+      "product": "Corsair HX1500I 1500W 80+Platinum ATX3.0 PCIE5 PSU(10YRS)",
+      "price_sgd": 639
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Darkflash",
+      "product": "Darkflash PMT750 750W 80+Gold ATX3.1 PSU (5YRS) Black",
+      "price_sgd": 95
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Darkflash",
+      "product": "Darkflash PMT750 750W 80+Gold ATX3.1 PSU (5YRS) White",
+      "price_sgd": 99
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Darkflash",
+      "product": "Darkflash PMT850 850W 80+Gold ATX3.1 PSU (5YRS) Black",
+      "price_sgd": 110
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Darkflash",
+      "product": "Darkflash PMT850 850W 80+Gold ATX3.1 PSU (5YRS) White",
+      "price_sgd": 115
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Gigabyte",
+      "product": "Gigabyte GP-UD850GM PG5 V2 850W 80+Gold PSU(5Yrs)",
+      "price_sgd": 155
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Gigabyte",
+      "product": "Gigabyte GP-UD1000GM PG5 V2 1000W 80+Gold PSU(5Yrs)",
+      "price_sgd": 229
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Gigabyte",
+      "product": "Gigabyte GP-UD1300GM PG5 1300W 80+Gold PSU(5Yrs)",
+      "price_sgd": 399
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Phanteks",
+      "product": "Phanteks AMP GH 850W 80+Gold ATX3.1 Full Modular (8YRS)",
+      "price_sgd": 159
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Seasonic",
+      "product": "Seasonic Focus GX-750 V4 ATX3.1 750W 80+Gold (10YRS)",
+      "price_sgd": 215
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Seasonic",
+      "product": "Seasonic Focus GX-850 V4 ATX3.1 850W 80+Gold (10YRS)",
+      "price_sgd": 245
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Seasonic",
+      "product": "Seasonic Focus GX-1000 V4 ATX3.1 1000W 80+Gold (10YRS) BLACK",
+      "price_sgd": 299
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Seasonic",
+      "product": "Seasonic Focus GX-1000 V4 ATX3.1 1000W 80+Gold (10YRS) WHITE",
+      "price_sgd": 315
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Silverstone",
+      "product": "Silverstone TRITON 750RX 750W 80+Gold ATX3.1 PSU (3YRS) BLACK",
+      "price_sgd": 108
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Silverstone",
+      "product": "Silverstone TRITON 850RX 850W 80+Gold ATX3.1 PSU (3YRS) BLACK",
+      "price_sgd": 116
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Silverstone",
+      "product": "Silverstone DA750R GEN5 750W 80+Gold PSU (3YRS) BLACK",
+      "price_sgd": 125
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Silverstone",
+      "product": "Silverstone HELA GEN5 850W 80+Platinum PSU (5YRS)",
+      "price_sgd": 202
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Silverstone",
+      "product": "Silverstone HELA GEN5 1200W 80+Platinum PSU (5YRS)",
+      "price_sgd": 268
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Silverstone",
+      "product": "Silverstone HELA GEN5 1300W 80+Platinum PSU (5YRS)",
+      "price_sgd": 298
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Thermaltake",
+      "product": "Thermaltake ToughPower GT 750W ATX3.1 80+Gold PSU (5YRS)",
+      "price_sgd": 119
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Thermaltake",
+      "product": "Thermaltake ToughPower GT 850W ATX3.1 80+Gold PSU (5YRS)",
+      "price_sgd": 139
+    },
+    {
+      "category": "NAS",
+      "brand": "Asustor",
+      "product": "AS-1102TL 1GB 2-BAY NAS 1GbE",
+      "price_sgd": 299
+    },
+    {
+      "category": "NAS",
+      "brand": "Asustor",
+      "product": "AS-1202T 1GB 2-BAY NAS 2.5GbE",
+      "price_sgd": 359
+    },
+    {
+      "category": "NAS",
+      "brand": "Asustor",
+      "product": "AS-1204T 1GB 2-BAY NAS 2.5GbE",
+      "price_sgd": 499
+    },
+    {
+      "category": "NAS",
+      "brand": "Asustor",
+      "product": "AS-3302T V2 2GB 2-BAY NAS 2.5GbE",
+      "price_sgd": 459
+    },
+    {
+      "category": "NAS",
+      "brand": "Asustor",
+      "product": "AS-3304T V2 2GB 4-BAY NAS 2.5GbE",
+      "price_sgd": 588
+    },
+    {
+      "category": "NAS",
+      "brand": "Asustor",
+      "product": "AS-5202T 2GB 2-BAY NAS (NIMBUSTOR) 2.5GbE x 2 / HDMI 2.0a",
+      "price_sgd": 499
+    },
+    {
+      "category": "NAS",
+      "brand": "Asustor",
+      "product": "AS-5304T 4GB 4-BAY NAS (NIMBUSTOR) 2.5GbE x 2 / HDMI 2.0a",
+      "price_sgd": 709
+    },
+    {
+      "category": "NAS",
+      "brand": "Asustor",
+      "product": "AS-5402T 4GB 2-BAY NAS(NIMBUSTOR 2) 2.5GbE x 2 / HDMI 2.0a / M.2 x 4",
+      "price_sgd": 669
+    },
+    {
+      "category": "NAS",
+      "brand": "Asustor",
+      "product": "AS-5404T 4GB 4-BAY NAS(NIMBUSTOR 2) 2.5GbE x 2 / HDMI 2.0a / M.2 x 4",
+      "price_sgd": 969
+    },
+    {
+      "category": "NAS",
+      "brand": "Asustor",
+      "product": "AS-6508T 8GB 8-BAY NAS 2.5GbE / M.2 x 2 (10GbE x 2)",
+      "price_sgd": 1699
+    },
+    {
+      "category": "NAS",
+      "brand": "Asustor",
+      "product": "AS-6510T 8GB 10-BAY NAS 2.5GbE / M.2 x 2 (10GbE x 2)",
+      "price_sgd": 1999
+    },
+    {
+      "category": "NAS",
+      "brand": "Asustor",
+      "product": "AS-6702T V2 4GB 2-BAY NAS(LOCKERSTOR 2) 5GbE x 2 / HDMI 2.0b / M.2 x 4",
+      "price_sgd": 799
+    },
+    {
+      "category": "NAS",
+      "brand": "Asustor",
+      "product": "AS-6704T V2 4GB 4-BAY NAS(LOCKERSTOR 2) 5GbE x 2 / HDMI 2.0b / M.2 x 4",
+      "price_sgd": 1099
+    },
+    {
+      "category": "NAS",
+      "brand": "Asustor",
+      "product": "AS-6706T V2 4GB 4-BAY NAS(LOCKERSTOR 2) 5GbE x 2 / HDMI 2.0b / M.2 x 4",
+      "price_sgd": 1399
+    },
+    {
+      "category": "NAS",
+      "brand": "Asustor",
+      "product": "AS-6804T 16GB 4-BAY NAS 10GbE & 5GbE x 2 / Type-C x 2 / M.2 x 4",
+      "price_sgd": 2199
+    },
+    {
+      "category": "NAS",
+      "brand": "Asustor",
+      "product": "AS-6806T 16GB 6-BAY NAS 10GbE & 5GbE x 2 / Type-C x 2 / M.2 x 4",
+      "price_sgd": 2499
+    },
+    {
+      "category": "NAS",
+      "brand": "Asustor",
+      "product": "AS-6808T 16GB 8-BAY NAS 10GbE & 5GbE x 2 / Type-C x 2 / M.2 x 4",
+      "price_sgd": 2799
+    },
+    {
+      "category": "NAS",
+      "brand": "Asustor",
+      "product": "AS-6810T 16GB 10-BAY NAS 10GbE & 5GbE x 2 / Type-C x 2 / M.2 x 4",
+      "price_sgd": 2999
+    },
+    {
+      "category": "NAS",
+      "brand": "Asustor",
+      "product": "AS-FS6706T 4GB 6-BAY NAS(FLASHTOR) 2.5GbE x 2 / M.2 x 6 NVME",
+      "price_sgd": 799
+    },
+    {
+      "category": "NAS",
+      "brand": "Asustor",
+      "product": "AS-FS6712X 4GB 12-BAY NAS(FLASHTOR) 10GbE x 1 / M.2 x 12 NVME",
+      "price_sgd": 1399
+    },
+    {
+      "category": "NAS",
+      "brand": "Asustor",
+      "product": "AS-FS6806X 16GB 6-BAY NAS Gen2 10GbE x 2 / Type-C x 2 / M.2 x 6 NVMe",
+      "price_sgd": 1739
+    },
+    {
+      "category": "NAS",
+      "brand": "Asustor",
+      "product": "AS-FS6812X 16GB 12-BAY NAS Gen2 10GbE x 2 / Type-C x 2 / M.2 x 12 NVMe",
+      "price_sgd": 2369
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 23.8\" 24B36H FHD 1ms 100Hz IPS",
+      "price_sgd": 119
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 23.8\" 24G4H FHD 1ms 200Hz IPS",
+      "price_sgd": 199
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 24.5” 25G4S FHD 0.3ms 310Hz IPS Height/ADJ HDR400",
+      "price_sgd": 299
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 24.5\" 25B36X FHD 0.5ms 144Hz IPS",
+      "price_sgd": 129
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 27\" 27B36X FHD 0.5ms 144Hz HDR10 IPS",
+      "price_sgd": 149
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 27\" 27G4H FHD 1ms 200Hz IPS",
+      "price_sgd": 229
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 23.8” Q24G4E QHD 1ms 180Hz IPS HDR10",
+      "price_sgd": 259
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 27\" Q27B36 QHD 1ms 100Hz IPS",
+      "price_sgd": 199
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 27” Q27G4/D QHD 0.3ms 200Hz IPS Height/ADJ SPK HDR400",
+      "price_sgd": 299
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 27” Q27G4S QHD 0.3ms 300Hz IPS Height/ADJ SPK HDR400",
+      "price_sgd": 349
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 27” AG275QXL QHD 1ms 170Hz IPS Height/ADJ SPK",
+      "price_sgd": 399
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 27” AG275QXW QHD 1ms 180Hz IPS Height/ADJ SPK",
+      "variant": "WHITE",
+      "price_sgd": 399
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 27” CQ27G4 QHD Curved 0.5ms 180Hz HDR10 Height ADJ",
+      "price_sgd": 299
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 31.5” CQ32G4 QHD Curved 1ms 180Hz",
+      "price_sgd": 389
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 49\" AG493UCX2 DQHD 5K HDR400 Curved 1ms 165Hz",
+      "price_sgd": 1299
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 27” AG276QZD QHD 0.03ms 240Hz IPS Height/ADJ SPK OLED",
+      "price_sgd": 969
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 15.6” 16T20 USB Type-C / Mini HDMI Protable Monitor",
+      "price_sgd": 159
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 15.6” 16G3 FHD IPS 144HZ TYPE-C Protable Monitor",
+      "price_sgd": 299
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 21.5\" 22E1N1200A FHD 4ms 100Hz IPS Built-In Spk",
+      "price_sgd": 112
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 23.8\" 24E2G2200 FHD 4ms 144z IPS",
+      "price_sgd": 129
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 27\" 27E2G2200 FHD 4ms 144z IPS",
+      "price_sgd": 149
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 27\" 27E1N1200A FHD 4ms 100Hz IPS Built-In Spk",
+      "price_sgd": 159
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 23.8\" 24B2N2200G FHD 4ms 144z IPS",
+      "price_sgd": 139
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 27\" 27B2N2200G FHD 4ms 144z IPS",
+      "price_sgd": 165
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 31.5\" 32E1N3100LA FHD 1ms 75Hz Built-in SPK",
+      "price_sgd": 269
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 23.8\" 24E1N1100AW FHD 4ms 100Hz IPS Spk",
+      "variant": "WHITE",
+      "price_sgd": 129
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 27\" 27E1N1100AW FHD 1ms 100Hz IPS Spk",
+      "variant": "WHITE",
+      "price_sgd": 149
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 23.8\" 24B2N3200J QHD 1ms 120Hz IPS Built-In Spk",
+      "price_sgd": 179
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 23.8\" 24E1N5600E QHD 1ms 75Hz USB-C",
+      "price_sgd": 229
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 27\" 27E1N2500A QHD 1ms 120Hz IPS Built-In Spk",
+      "price_sgd": 199
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 27\" 27B2N3500J QHD 1ms 120Hz IPS Built-In Spk",
+      "price_sgd": 239
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 27\" 27B2U3601 QHD 4ms 120Hz IPS USB-C",
+      "price_sgd": 369
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 27\" 27E1N1800AE UHD 4K 4ms 60Hz IPS Built-In Spk",
+      "price_sgd": 369
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 27\" 27E1N1900AE UHD 4K 1ms 100Hz IPS Type-C Spk",
+      "price_sgd": 399
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 32\" 32E1N5800LA UHD 4K 4ms 60Hz Built-In Spk",
+      "price_sgd": 399
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 27\" 27B1U3900 UHD 4ms 60Hz Type-C /Spk",
+      "price_sgd": 429
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 32\" 32B1U3900 UHD 4ms 60Hz Type-C /Spk",
+      "price_sgd": 499
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 43\" 438P1 UHD 4K 5ms 60Hz IPS",
+      "price_sgd": 529
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 27\" 27B1U7903 UHD 4K Mini-LED TB4 HDR1400",
+      "price_sgd": 999
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 34\" 34B2U3600C WQHD 4ms 120Hz USB-C Curved",
+      "price_sgd": 559
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 34\" 34B1U5600CH WQHD 4ms 120Hz USB-C Curved/WebCam",
+      "price_sgd": 599
+    },
+    {
+      "category": "Monitor",
+      "brand": "Gigabyte",
+      "product": "Gigabyte 27\" M27Q2 QHD 210Hz 1ms QD IPS USB-C KVM",
+      "price_sgd": 355
+    },
+    {
+      "category": "Monitor",
+      "brand": "Gigabyte",
+      "product": "Gigabyte 27\" M27Q2 ICE QHD 210Hz 1ms QD IPS USB-C KVM",
+      "price_sgd": 389
+    },
+    {
+      "category": "Monitor",
+      "brand": "Gigabyte",
+      "product": "Gigabyte 27\" M27Q3 QHD 320hz 1ms IPS USB-C KVM",
+      "price_sgd": 429
+    },
+    {
+      "category": "Monitor",
+      "brand": "Gigabyte",
+      "product": "Gigabyte 27\" M27UP ICE UHD 4K 160hz 1ms IPS USB-C KVM SPK",
+      "price_sgd": 545
+    },
+    {
+      "category": "Monitor Arm",
+      "brand": "AOC",
+      "product": "AOC AM400B Mechanical Gas Spring Single Monitor ARM",
+      "variant": "BLACK",
+      "price_sgd": 69
+    },
+    {
+      "category": "Monitor Arm",
+      "brand": "AOC",
+      "product": "AOC AM400B Mechanical Gas Spring Single Monitor ARM (Gray)",
+      "price_sgd": 69
+    },
+    {
+      "category": "Monitor Arm",
+      "brand": "AOC",
+      "product": "AOC AM400B Mechanical Gas Spring Single Monitor ARM (Silver)",
+      "price_sgd": 69
+    },
+    {
+      "category": "Monitor Arm",
+      "brand": "AOC",
+      "product": "AOC AM400B Mechanical Gas Spring Single Monitor ARM (Pink)",
+      "price_sgd": 69
+    },
+    {
+      "category": "Monitor Arm",
+      "brand": "AOC",
+      "product": "AOC AM406B Mechanical Gas Spring Single Monitor ARM (Gray)",
+      "price_sgd": 79
+    },
+    {
+      "category": "Monitor Arm",
+      "brand": "AOC",
+      "product": "AOC AM406B Mechanical Gas Spring Single Monitor ARM",
+      "variant": "WHITE",
+      "price_sgd": 79
+    },
+    {
+      "category": "Monitor Arm",
+      "brand": "AOC",
+      "product": "AOC AM420B Mechanical Gas Spring Dual Monitor ARM",
+      "variant": "BLACK",
+      "price_sgd": 129
+    },
+    {
+      "category": "CPU Cooler",
+      "brand": "CRYORIG",
+      "product": "CRYORIG C5 CU LOW PROFILE AIR COOLER FULL COPPER",
+      "price_sgd": 73
+    },
+    {
+      "category": "CPU Cooler",
+      "brand": "XASTRA",
+      "product": "XASTRA AR400 DIGITAL BLACK CPU AIR COOLER",
+      "price_sgd": 35
+    },
+    {
+      "category": "CPU Cooler",
+      "brand": "Zalman",
+      "product": "Zalman CNPS14X Duo Black TDP 270W CPU Cooler",
+      "price_sgd": 59
+    },
+    {
+      "category": "CPU Cooler",
+      "brand": "Zalman",
+      "product": "Zalman ZET 5 Black CPU Cooler",
+      "price_sgd": 90
+    },
+    {
+      "category": "CPU Cooler",
+      "brand": "Zalman",
+      "product": "Zalman ZET 5 White CPU Cooler",
+      "price_sgd": 90
+    },
+    {
+      "category": "AIO Cooler",
+      "brand": "Aorus",
+      "product": "Aorus Waterforce II 240 ARGB AIO Cooler",
+      "variant": "BLACK",
+      "price_sgd": 160
+    },
+    {
+      "category": "AIO Cooler",
+      "brand": "Aorus",
+      "product": "Aorus Waterforce II 360 ARGB AIO Cooler",
+      "variant": "BLACK",
+      "price_sgd": 199
+    },
+    {
+      "category": "AIO Cooler",
+      "brand": "Aorus",
+      "product": "Aorus Waterforce II 360 ICE ARGB AIO Cooler",
+      "variant": "WHITE",
+      "price_sgd": 199
+    },
+    {
+      "category": "AIO Cooler",
+      "brand": "Gigabyte",
+      "product": "Gigabyte Eagle 360 ARGB AIO Cooler",
+      "variant": "BLACK",
+      "price_sgd": 125
+    },
+    {
+      "category": "AIO Cooler",
+      "brand": "Gigabyte",
+      "product": "Gigabyte Eagle 360 ICE ARGB AIO Cooler",
+      "variant": "WHITE",
+      "price_sgd": 129
+    },
+    {
+      "category": "AIO Cooler",
+      "brand": "Cooler Master",
+      "product": "CM MASTERLIQUID 360 ION ARGB",
+      "variant": "BLACK",
+      "price_sgd": 349
+    },
+    {
+      "category": "AIO Cooler",
+      "brand": "CORSAIR",
+      "product": "CORSAIR NAUTILUS 360 ARGB AIO COOLER 360MM",
+      "variant": "BLACK",
+      "price_sgd": 169
+    },
+    {
+      "category": "AIO Cooler",
+      "brand": "CORSAIR",
+      "product": "CORSAIR NAUTILUS 360 ARGB AIO COOLER 360MM",
+      "variant": "WHITE",
+      "price_sgd": 169
+    },
+    {
+      "category": "AIO Cooler",
+      "brand": "CORSAIR",
+      "product": "CORSAIR ICUE LINK TITAN 360 RX RGB",
+      "variant": "BLACK",
+      "price_sgd": 299
+    },
+    {
+      "category": "AIO Cooler",
+      "brand": "CORSAIR",
+      "product": "CORSAIR ICUE LINK TITAN 360 RX RGB",
+      "variant": "WHITE",
+      "price_sgd": 299
+    },
+    {
+      "category": "AIO Cooler",
+      "brand": "CORSAIR",
+      "product": "CORSAIR ICUE LINK TITAN 360 RX LCD",
+      "variant": "BLACK",
+      "price_sgd": 339
+    },
+    {
+      "category": "AIO Cooler",
+      "brand": "CORSAIR",
+      "product": "CORSAIR ICUE LINK TITAN 360 RX LCD",
+      "variant": "WHITE",
+      "price_sgd": 339
+    },
+    {
+      "category": "AIO Cooler",
+      "brand": "XASTRA",
+      "product": "XASTRA OCTANT LC360FS ARGB AIO COOLER BLACK",
+      "price_sgd": 139
+    },
+    {
+      "category": "AIO Cooler",
+      "brand": "XASTRA",
+      "product": "XASTRA OCTANT LC360FS ARGB AIO COOLER WHITE",
+      "price_sgd": 139
+    },
+    {
+      "category": "AIO Cooler",
+      "brand": "XASTRA",
+      "product": "XASTRA ASTRA LZ360 ARGB AIO COOLER W/LED DISPLAY BK",
+      "price_sgd": 205
+    },
+    {
+      "category": "AIO Cooler",
+      "brand": "ZALMAN",
+      "product": "ZALMAN ALPHA2 SE A36 BLACK AIO 360MM CPU COOLER",
+      "price_sgd": 95
+    },
+    {
+      "category": "AIO Cooler",
+      "brand": "ZALMAN",
+      "product": "ZALMAN ALPHA2 SE A36 WHITE AIO 360MM CPU COOLER",
+      "price_sgd": 95
+    },
+    {
+      "category": "Case Fan",
+      "brand": "Asus",
+      "product": "Asus TUF Gaming TF120 ARGB Fan (Single)",
+      "variant": "WHITE",
+      "price_sgd": 36
+    },
+    {
+      "category": "Case Fan",
+      "brand": "DARKFLASH",
+      "product": "DARKFLASH DM20 LINE ARGB PWM",
+      "variant": "BLACK",
+      "price_sgd": 15
+    },
+    {
+      "category": "Case Fan",
+      "brand": "DARKFLASH",
+      "product": "DARKFLASH DM20 LINE ARGB PWM",
+      "variant": "WHITE",
+      "price_sgd": 15
+    },
+    {
+      "category": "Case Fan",
+      "brand": "DARKFLASH",
+      "product": "DARKFLASH INF34 ARGB PWM",
+      "variant": "BLACK",
+      "price_sgd": 18
+    },
+    {
+      "category": "Case Fan",
+      "brand": "DARKFLASH",
+      "product": "DARKFLASH INF34R ARGB PWM (BLACK) (REVERSE)",
+      "price_sgd": 18
+    },
+    {
+      "category": "Case Fan",
+      "brand": "Lian-Li",
+      "product": "Lian-Li Uni Fan CL Wireless 120 (Single)",
+      "variant": "BLACK",
+      "price_sgd": 39
+    },
+    {
+      "category": "Case Fan",
+      "brand": "Lian-Li",
+      "product": "Lian-Li Uni Fan CL Wireless 120 (Single)",
+      "variant": "WHITE",
+      "price_sgd": 39
+    },
+    {
+      "category": "Case Fan",
+      "brand": "Lian-Li",
+      "product": "Lian-Li Uni Fan CL Wireless 120 (3-Pack)",
+      "variant": "BLACK",
+      "price_sgd": 85
+    },
+    {
+      "category": "Case Fan",
+      "brand": "Lian-Li",
+      "product": "Lian-Li Uni Fan CL Wireless 120 (3-Pack)",
+      "variant": "WHITE",
+      "price_sgd": 85
+    },
+    {
+      "category": "Case Fan",
+      "brand": "ThermaLRight",
+      "product": "ThermaLRight TL-C12C-S 120MM FAN (5-Pack)",
+      "variant": "BLACK",
+      "price_sgd": 39
+    },
+    {
+      "category": "Case Fan",
+      "brand": "ThermaLRight",
+      "product": "ThermaLRight TL-C12CW-S 120MM FAN (5-Pack)",
+      "variant": "WHITE",
+      "price_sgd": 39
+    },
+    {
+      "category": "Case Fan",
+      "brand": "Jonsbo",
+      "product": "Jonsbo ZB-120 120MM 28MM ARGB Infinity Mirror Series (1 fan)",
+      "price_sgd": 15
+    },
+    {
+      "category": "Case Fan",
+      "brand": "Jonsbo",
+      "product": "Jonsbo ZB-360 360MM 28MM ARGB Infinity Mirror Series (3 fans)",
+      "price_sgd": 45
+    },
+    {
+      "category": "Case Fan",
+      "brand": "GAMEMAX",
+      "product": "GAMEMAX KF300 (WHITE) ARGB FAN (3 X PCS)",
+      "price_sgd": 39
+    },
+    {
+      "category": "Case Fan",
+      "brand": "GAMEMAX",
+      "product": "GAMEMAX RQ300 (BLACK) ARGB FAN (3 X PCS)",
+      "price_sgd": 39
+    },
+    {
+      "category": "Case Fan",
+      "brand": "XASTRA",
+      "product": "XASTRA FN120B ARGB BLACK 120MM",
+      "price_sgd": 15
+    },
+    {
+      "category": "Case Fan",
+      "brand": "XASTRA",
+      "product": "XASTRA FN120B ARGB BLACK 120MM ( REVERSE )",
+      "price_sgd": 15
+    },
+    {
+      "category": "Case Fan",
+      "brand": "ZALMAN",
+      "product": "ZALMAN ZM-DF120 A3 BLACK ARGB 120MM FAN (3-PACK)",
+      "price_sgd": 62
+    },
+    {
+      "category": "Case Fan",
+      "brand": "ZALMAN",
+      "product": "ZALMAN ZM-DF120 A3 WHITE ARGB 120MM FAN (3-PACK)",
+      "price_sgd": 62
+    },
+    {
+      "category": "NAS",
+      "brand": "Synology",
+      "product": "DS223J 1GB 2-BAYS NAS",
+      "price_sgd": 329
+    },
+    {
+      "category": "NAS",
+      "brand": "Synology",
+      "product": "DS225+ 2GB 2-BAYS NAS",
+      "price_sgd": 585
+    },
+    {
+      "category": "NAS",
+      "brand": "Synology",
+      "product": "DS725+ 4GB 2-BAYS NAS",
+      "price_sgd": 1090
+    },
+    {
+      "category": "NAS",
+      "brand": "Synology",
+      "product": "DS425+ 2GB 4-BAYS NAS",
+      "price_sgd": 998
+    },
+    {
+      "category": "NAS",
+      "brand": "Synology",
+      "product": "DS925+ 4GB 4-BAY NAS",
+      "price_sgd": 1460
+    },
+    {
+      "category": "NAS",
+      "brand": "Synology",
+      "product": "DS1525+ 8GB 5-BAYS NAS",
+      "price_sgd": 1559
+    },
+    {
+      "category": "NAS",
+      "brand": "Synology",
+      "product": "DS1825+ 8GB 8-BAYS NAS",
+      "price_sgd": 1899
+    },
+    {
+      "category": "Accessories",
+      "brand": "Zalman",
+      "product": "Zalman ZM-VS3 DS GPU Holder W/LCD Display(Black / White)",
+      "price_sgd": 39
+    },
+    {
+      "category": "Accessories",
+      "brand": "Zalman",
+      "product": "Zalman ZM-MF916 9.16\" LCD INFO. Display (Black / White)",
+      "price_sgd": 85
+    },
     {
       "category": "Graphics Card",
       "brand": "ASUS",
