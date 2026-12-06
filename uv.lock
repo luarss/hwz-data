@@ -312,7 +312,7 @@ requires-dist = [
     { name = "python-dotenv", specifier = ">=1.1.1" },
     { name = "requests", specifier = ">=2.32.5" },
     { name = "selenium", specifier = ">=4.35.0" },
-    { name = "tollfree", git = "https://github.com/luarss/free-llm-router?subdirectory=python&rev=dce283632dc91b826935754898df4afd0227043b" },
+    { name = "tollfree", git = "https://github.com/luarss/free-llm-router?subdirectory=python&rev=5127d88ae3957fb63c59dca5b544eac731b9182b" },
     { name = "tqdm", specifier = ">=4.67.1" },
 ]
 
@@ -829,7 +829,7 @@ wheels = [
 [[package]]
 name = "tollfree"
 version = "0.2.0"
-source = { git = "https://github.com/luarss/free-llm-router?subdirectory=python&rev=dce283632dc91b826935754898df4afd0227043b#dce283632dc91b826935754898df4afd0227043b" }
+source = { git = "https://github.com/luarss/free-llm-router?subdirectory=python&rev=5127d88ae3957fb63c59dca5b544eac731b9182b#5127d88ae3957fb63c59dca5b544eac731b9182b" }
 dependencies = [
     { name = "openai" },
     { name = "python-dotenv" },
