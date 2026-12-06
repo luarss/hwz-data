@@ -39,4 +39,4 @@ line-length = 100
 select = ["E4", "E7", "E9", "F", "I"]
 
 [tool.uv.sources]
-tollfree = { git = "https://github.com/luarss/free-llm-router", subdirectory = "python", rev = "5127d88ae3957fb63c59dca5b544eac731b9182b" }
+tollfree = { git = "https://github.com/luarss/tollfree", subdirectory = "python", rev = "5127d88ae3957fb63c59dca5b544eac731b9182b" }
