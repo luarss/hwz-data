@@ -3,6 +3,7 @@ from datetime import date
 
 import pytest
 from openai import OpenAIError
+from tollfree import ProviderError
 
 from hwz_ocr.llm.providers import Provider
 from hwz_ocr.llm.router import Router, RouterExhausted
@@ -17,7 +18,7 @@ class StatusError(OpenAIError):
 def make_provider(name: str, *, supports_vision: bool = True, daily_limit: int = 10) -> Provider:
     return Provider(
         name=name,
-        client=None,
+        chain=None,
         text_model=f"{name}-text",
         vision_model=f"{name}-vision" if supports_vision else None,
         daily_limit=daily_limit,
@@ -164,7 +165,7 @@ def test_quota_rolls_over_during_run(tmp_path):
 def test_fallback_model_used_when_primary_unavailable(tmp_path):
     provider = Provider(
         name="gemini",
-        client=None,
+        chain=None,
         text_model="lite",
         vision_model="flash",
         daily_limit=10,
@@ -184,3 +185,10 @@ def test_fallback_model_used_when_primary_unavailable(tmp_path):
         "lite",
     )
     assert router.models_for(provider, needs_vision=False) == ["lite"]
+
+
+def test_network_provider_error_is_retried(tmp_path):
+    caller = FakeCaller({"gemini": [ProviderError("network: reset"), "ok"]})
+    router, sleeps = build_router(tmp_path, [make_provider("gemini")], caller)
+    assert router.complete(prompt="p", image_png=None, needs_vision=False)[0] == "ok:gemini"
+    assert len(sleeps) == 1

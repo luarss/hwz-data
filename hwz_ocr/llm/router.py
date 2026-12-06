@@ -7,6 +7,7 @@ from pathlib import Path
 
 from dotenv import load_dotenv
 from openai import APIConnectionError, OpenAIError
+from tollfree import ProviderError
 
 from hwz_ocr.llm.providers import Provider, build_providers, call
 from hwz_ocr.schema import QUOTA_PATH
@@ -26,6 +27,8 @@ class RouterExhausted(RuntimeError):
 
 def is_retryable(error: Exception) -> bool:
     if isinstance(error, APIConnectionError):
+        return True
+    if isinstance(error, ProviderError) and error.status_code is None:
         return True
     status_code = getattr(error, "status_code", None)
     return status_code == 429 or (isinstance(status_code, int) and status_code >= 500)
@@ -126,7 +129,7 @@ class Router:
                 return self.call_function(
                     provider, prompt=prompt, image_png=image_png, model=model, json_mode=True
                 )
-            except OpenAIError as error:
+            except (OpenAIError, ProviderError) as error:
                 logger.warning(
                     "%s/%s attempt %d failed: %s", provider.name, model, attempt + 1, error
                 )
