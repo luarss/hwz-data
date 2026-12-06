@@ -5,8 +5,8 @@ from collections.abc import Mapping
 from dataclasses import dataclass
 
 import requests
-from openai import OpenAI
 from PIL import Image
+from tollfree import ChainProvider, complete, resolve_provider
 
 DEFAULT_TIMEOUT_SECONDS = 300
 DEFAULT_MAX_OUTPUT_TOKENS = 16384
@@ -90,7 +90,7 @@ PROVIDER_SPECS = (
 @dataclass(frozen=True)
 class Provider:
     name: str
-    client: OpenAI
+    chain: ChainProvider
     text_model: str
     vision_model: str | None
     daily_limit: int
@@ -98,19 +98,26 @@ class Provider:
     max_output_tokens: int = DEFAULT_MAX_OUTPUT_TOKENS
     fallback_models: tuple[str, ...] = ()
     stream: bool = False
-    extra_body: dict | None = None
+
+
+def build_chain_provider(spec: ProviderSpec, api_key: str) -> ChainProvider:
+    chain_spec = {
+        "name": spec.name,
+        "base_url": spec.base_url,
+        "api_key": api_key,
+        "models": [spec.text_model],
+        "timeout": spec.timeout_seconds,
+        "max_retries": 0,
+        "stream": spec.stream,
+        "extra_body": spec.extra_body or {},
+    }
+    return resolve_provider(chain_spec, env={})
 
 
 def build_provider(spec: ProviderSpec, api_key: str) -> Provider:
-    client = OpenAI(
-        base_url=spec.base_url,
-        api_key=api_key,
-        max_retries=0,
-        timeout=spec.timeout_seconds,
-    )
     return Provider(
         name=spec.name,
-        client=client,
+        chain=build_chain_provider(spec, api_key),
         text_model=spec.text_model,
         vision_model=spec.vision_model,
         daily_limit=spec.daily_limit,
@@ -118,7 +125,6 @@ def build_provider(spec: ProviderSpec, api_key: str) -> Provider:
         max_output_tokens=spec.max_output_tokens,
         fallback_models=spec.fallback_models,
         stream=spec.stream,
-        extra_body=spec.extra_body,
     )
 
 
@@ -144,20 +150,11 @@ def build_content(prompt: str, image_png: bytes | None) -> str | list[dict]:
     ]
 
 
-def build_request(
-    provider: Provider, prompt: str, image_png: bytes | None, model: str, json_mode: bool
-) -> dict:
-    request = {
-        "model": model,
-        "messages": [{"role": "user", "content": build_content(prompt, image_png)}],
-        "temperature": 0,
-        "max_tokens": provider.max_output_tokens,
-    }
+def build_params(provider: Provider, json_mode: bool) -> dict:
+    params = {"temperature": 0, "max_tokens": provider.max_output_tokens}
     if json_mode:
-        request["response_format"] = {"type": "json_object"}
-    if provider.extra_body:
-        request["extra_body"] = provider.extra_body
-    return request
+        params["response_format"] = {"type": "json_object"}
+    return params
 
 
 def collect_stream(stream) -> str:
@@ -176,11 +173,11 @@ def call(
     model: str,
     json_mode: bool,
 ) -> str:
-    request = build_request(provider, prompt, image_png, model, json_mode)
+    messages = [{"role": "user", "content": build_content(prompt, image_png)}]
+    result = complete(provider.chain, model, messages, **build_params(provider, json_mode))
     if provider.stream:
-        return collect_stream(provider.client.chat.completions.create(**request, stream=True))
-    response = provider.client.chat.completions.create(**request)
-    return response.choices[0].message.content or ""
+        return collect_stream(result.response)
+    return result.text or ""
 
 
 def shrink_for_inline_upload(image_png: bytes) -> tuple[str, bytes]:
