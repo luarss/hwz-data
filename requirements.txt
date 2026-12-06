@@ -96,7 +96,7 @@ sortedcontainers==2.4.0
     # via trio
 soupsieve==2.8
     # via beautifulsoup4
-tollfree @ git+https://github.com/luarss/tollfree@5127d88ae3957fb63c59dca5b544eac731b9182b#subdirectory=python
+tollfree==0.2.0
     # via hwz-data (pyproject.toml)
 tqdm==4.67.1
     # via hwz-data (pyproject.toml)
