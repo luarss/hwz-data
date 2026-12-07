@@ -11,6 +11,7 @@ on:
     paths:
       - 'site/**'
       - 'hwz_ocr/dashboard.py'
+      - 'hwz_ocr/coverage.py'
       - '.github/workflows/pages.yaml'
   workflow_dispatch:
 
@@ -37,6 +38,8 @@ jobs:
         uses: astral-sh/setup-uv@c18668ad3cf93ea998bef934396af7bb5c839dc7 # v10.2.0
       - name: Sync Python dependencies
         run: uv sync
+      - name: Refuse deploy when price coverage drops
+        run: uv run python -m hwz_ocr coverage --no-drop
       - name: Build dashboard data
         run: uv run python -m hwz_ocr.dashboard
       - name: Configure Pages

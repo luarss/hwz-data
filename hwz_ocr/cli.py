@@ -5,6 +5,7 @@ from collections import Counter
 from dataclasses import dataclass, field
 from pathlib import Path
 
+from hwz_ocr import coverage, injector
 from hwz_ocr.extract_text import SIMPLE_TEXT_VENDORS, extract_layout, parse_rows
 from hwz_ocr.manifest import (
     PAGE_STATE_PATH,
@@ -30,6 +31,7 @@ from hwz_ocr.schema import (
     MATRIX_VENDORS,
     MAX_PRICE_SGD,
     MIN_PRICE_SGD,
+    PRICES_DIR,
     ROLLUP_PATH,
     ExtractionMethod,
     ManifestEntry,
@@ -39,6 +41,8 @@ from hwz_ocr.schema import (
 
 INTEGER_TOKEN = re.compile(r"(?<![\d.])\d+(?![\d.])")
 MIN_PAGE_TEXT_CHARS = 50
+COVERAGE_BASELINE_PATH = DATA_DIR / "coverage_baseline.json"
+GOLDEN_DIR = Path("tests") / "golden"
 
 
 @dataclass
@@ -322,6 +326,30 @@ def run_stats(arguments: argparse.Namespace) -> int:
     return 0
 
 
+def run_coverage(arguments: argparse.Namespace) -> int:
+    prices_dir = subdir(arguments.data_dir, PRICES_DIR)
+    report = coverage.build_report(arguments.downloads_dir, prices_dir)
+    print(coverage.format_report(report))
+    if arguments.update_baseline:
+        baseline = coverage.load_baseline(arguments.baseline) | set(report.covered)
+        coverage.save_baseline(arguments.baseline, baseline)
+        print(f"baseline written to {arguments.baseline} ({len(baseline)} months)")
+        return 0
+    if arguments.no_drop:
+        dropped = coverage.dropped_months(report, coverage.load_baseline(arguments.baseline))
+        for month in dropped:
+            print(f"dropped {month}")
+        return 1 if dropped else 0
+    return 1 if report.missing else 0
+
+
+def run_hack_rate(arguments: argparse.Namespace) -> int:
+    pages = injector.load_clean_pages(arguments.golden_dir)
+    outcomes = injector.run_injections(pages, seed=arguments.seed)
+    print(injector.format_outcomes(outcomes))
+    return 0 if injector.catch_rate(outcomes) >= arguments.min_rate else 1
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="hwz_ocr")
     parser.add_argument("--data-dir", type=Path, default=DATA_DIR)
@@ -337,6 +365,16 @@ def build_parser() -> argparse.ArgumentParser:
     process.set_defaults(handler=run_process)
     commands.add_parser("rollup").set_defaults(handler=run_rollup)
     commands.add_parser("stats").set_defaults(handler=run_stats)
+    coverage_parser = commands.add_parser("coverage")
+    coverage_parser.add_argument("--baseline", type=Path, default=COVERAGE_BASELINE_PATH)
+    coverage_parser.add_argument("--no-drop", action="store_true")
+    coverage_parser.add_argument("--update-baseline", action="store_true")
+    coverage_parser.set_defaults(handler=run_coverage)
+    hack_rate = commands.add_parser("hack-rate")
+    hack_rate.add_argument("--golden-dir", type=Path, default=GOLDEN_DIR)
+    hack_rate.add_argument("--seed", type=int, default=injector.DEFAULT_SEED)
+    hack_rate.add_argument("--min-rate", type=float, default=injector.TARGET_CATCH_RATE)
+    hack_rate.set_defaults(handler=run_hack_rate)
     return parser
 
 
