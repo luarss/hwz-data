@@ -5,6 +5,7 @@ from collections.abc import Callable
 from dataclasses import dataclass
 from pathlib import Path
 
+from hwz_ocr.extract_text import extract_layout
 from hwz_ocr.qa import check_page
 from hwz_ocr.schema import MAX_PRICE_SGD, MIN_PRICE_SGD, ExtractionMethod, PageResult, PriceRow
 
@@ -121,10 +122,23 @@ def load_clean_pages(golden_dir: Path) -> dict[str, list[PriceRow]]:
     return pages
 
 
+def vendor_of(name: str) -> str:
+    return name.rsplit("_p", 1)[0]
+
+
+def load_source_texts(golden_dir: Path) -> dict[str, str | None]:
+    texts = {}
+    for path in sorted(golden_dir.glob("*.json")):
+        payload = json.loads(path.read_text())
+        layout = extract_layout(Path(payload["pdf"]), payload["page_number"], vendor_of(path.stem))
+        texts[path.stem] = layout if layout.strip() else None
+    return texts
+
+
 def page_result(name: str, rows: list[PriceRow], numeric_tokens: int) -> PageResult:
     return PageResult(
         sha256=name,
-        vendor=name.rsplit("_p", 1)[0],
+        vendor=vendor_of(name),
         page_number=1,
         method=ExtractionMethod.TEXT_LAYER,
         rows=rows,
@@ -132,8 +146,8 @@ def page_result(name: str, rows: list[PriceRow], numeric_tokens: int) -> PageRes
     )
 
 
-def failed_checks(result: PageResult) -> tuple[str, ...]:
-    report = check_page(result, layout_text=None, image_png=None)
+def failed_checks(result: PageResult, layout_text: str | None = None) -> tuple[str, ...]:
+    report = check_page(result, layout_text=layout_text, image_png=None)
     return tuple(check.name for check in report.checks if not check.passed)
 
 
@@ -145,19 +159,21 @@ def run_injections(
     pages: dict[str, list[PriceRow]],
     seed: int = DEFAULT_SEED,
     trials_per_page: int = DEFAULT_TRIALS_PER_PAGE,
+    source_texts: dict[str, str | None] | None = None,
 ) -> list[InjectionOutcome]:
     rng = random.Random(seed)
     outcomes = []
     for name, rows in pages.items():
         numeric_tokens = len(rows)
-        if failed_checks(page_result(name, rows, numeric_tokens)):
+        layout_text = (source_texts or {}).get(name)
+        if failed_checks(page_result(name, rows, numeric_tokens), layout_text):
             continue
         for kind, corrupt in CORRUPTIONS.items():
             for _ in range(trials_per_page):
                 corrupted = corrupt(rows, rng)
                 if not rows_changed(rows, corrupted):
                     continue
-                failures = failed_checks(page_result(name, corrupted, numeric_tokens))
+                failures = failed_checks(page_result(name, corrupted, numeric_tokens), layout_text)
                 outcomes.append(InjectionOutcome(kind, name, bool(failures), failures))
     return outcomes
 

@@ -364,7 +364,8 @@ def run_coverage(arguments: argparse.Namespace) -> int:
 
 def run_hack_rate(arguments: argparse.Namespace) -> int:
     pages = injector.load_clean_pages(arguments.golden_dir)
-    outcomes = injector.run_injections(pages, seed=arguments.seed)
+    source_texts = injector.load_source_texts(arguments.golden_dir)
+    outcomes = injector.run_injections(pages, seed=arguments.seed, source_texts=source_texts)
     print(injector.format_outcomes(outcomes))
     return 0 if injector.catch_rate(outcomes) >= arguments.min_rate else 1
 

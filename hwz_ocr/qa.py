@@ -2,6 +2,7 @@ import re
 import string
 from collections import Counter
 
+from hwz_ocr.grounding import SourceLayout
 from hwz_ocr.schema import MAX_PRICE_SGD, MIN_PRICE_SGD, PageResult, PriceRow, QaCheck, QaReport
 
 NUMERIC_RECALL_THRESHOLD = 0.6
@@ -12,6 +13,9 @@ UNKNOWN_PRODUCT_RATIO_LIMIT = 0.20
 MIN_PRODUCT_LENGTH = 3
 COVER_PAGE_MAX_TOKENS = 5
 COVER_PAGE_KEYWORDS = ("terms", "warranty", "opening hours", "address")
+UNGROUNDED_ROW_RATIO_LIMIT = 0.05
+UNGROUNDED_EXAMPLES = 3
+GROUNDING_GATED_VENDORS = frozenset({"fuwell", "infinity"})
 
 MONTH_NAMES = (
     r"(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|jun(?:e)?|jul(?:y)?|aug(?:ust)?"
@@ -194,6 +198,31 @@ def check_product_names_sane(result: PageResult) -> QaCheck:
     )
 
 
+def describe_row(row: PriceRow) -> str:
+    return f"{row.item} = {row.price_sgd}"
+
+
+def check_rows_grounded(result: PageResult, layout_text: str | None) -> QaCheck:
+    if not result.rows or not layout_text:
+        return QaCheck(name="rows_grounded", passed=True, detail="no source text")
+    if result.vendor not in GROUNDING_GATED_VENDORS:
+        return QaCheck(name="rows_grounded", passed=True, detail="vendor layout not grounded")
+    source = SourceLayout(layout_text)
+    if not source.has_prices:
+        return QaCheck(name="rows_grounded", passed=True, detail="no prices in source text")
+    ungrounded = [row for row in result.rows if not source.is_grounded(row)]
+    ratio = len(ungrounded) / len(result.rows)
+    examples = ", ".join(describe_row(row) for row in ungrounded[:UNGROUNDED_EXAMPLES])
+    detail = f"{len(ungrounded)}/{len(result.rows)} not found in source"
+    if ungrounded:
+        detail = f"{detail}: {examples}"
+    return QaCheck(
+        name="rows_grounded",
+        passed=ratio <= UNGROUNDED_ROW_RATIO_LIMIT,
+        detail=detail,
+    )
+
+
 def check_page(result: PageResult, layout_text: str | None, image_png: bytes | None) -> QaReport:
     cover = is_cover_page(layout_text)
     checks = [
@@ -203,6 +232,7 @@ def check_page(result: PageResult, layout_text: str | None, image_png: bytes | N
         check_row_count_plausible(result),
         check_not_empty(result, cover),
         check_product_names_sane(result),
+        check_rows_grounded(result, layout_text),
     ]
     return QaReport(sha256=result.sha256, page_number=result.page_number, checks=checks)
 

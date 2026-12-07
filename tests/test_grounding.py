@@ -1,0 +1,94 @@
+from hwz_ocr.grounding import SourceLayout, ungrounded_rows
+from hwz_ocr.schema import PriceRow
+
+LIST_LAYOUT = "\n".join(
+    [
+        "   CASING FAN                          MONITORS",
+        "   Aerocool Shark 14 Cm LED      15    MSI PRO MP25          24”  119",
+        "   Artic P8 8 cm PWM PST Fan     10    MSI PRO MP275E14L     27”  139",
+        "   Artic P12 PRO  Reverse        13    AOC 24B36H          23.8”  117",
+    ]
+)
+
+MATRIX_LAYOUT = "\n".join(
+    [
+        "   Intel Z890 Motherboard              U5 245K  U7 265K  U9 285K",
+        "   ASUS PRIME Z890-P WIFI7      OFFER     509      544     1147",
+        "   MSI PRO Z890-P WIFI7         OFFER     493      528     1131",
+    ]
+)
+
+CARD_LAYOUT = "\n".join(
+    [
+        "      FREEZER III PRO 240              FX240 LCD",
+        "        BLACK  $ 1 20.00               BLACK  $  85.00",
+        "                                       WHITE  $  95.00",
+    ]
+)
+
+
+def row(product: str, price: float, **fields) -> PriceRow:
+    return PriceRow(product=product, price_sgd=price, **fields)
+
+
+def test_list_rows_ground_on_their_own_line():
+    rows = [
+        row("Aerocool Shark 14 Cm LED", 15),
+        row("Artic P8 8 cm PWM PST Fan", 10),
+        row("Artic P12 PRO Reverse", 13),
+        row("MSI PRO MP275E14L", 139),
+    ]
+    assert ungrounded_rows(rows, LIST_LAYOUT) == []
+
+
+def test_price_from_neighbouring_row_is_not_grounded():
+    swapped = row("Artic P8 8 cm PWM PST Fan", 15)
+    assert ungrounded_rows([swapped], LIST_LAYOUT) == [swapped]
+
+
+def test_price_absent_from_source_is_not_grounded():
+    perturbed = row("Aerocool Shark 14 Cm LED", 17)
+    assert ungrounded_rows([perturbed], LIST_LAYOUT) == [perturbed]
+
+
+def test_product_absent_from_source_is_not_grounded():
+    invented = row("Noctua NF-A12x25 Chromax", 15)
+    assert ungrounded_rows([invented], LIST_LAYOUT) == [invented]
+
+
+def test_digits_in_product_must_match():
+    wrong_model = row("Artic P14 PRO Reverse", 13)
+    assert ungrounded_rows([wrong_model], LIST_LAYOUT) == [wrong_model]
+
+
+def test_matrix_rows_ground_through_the_line_label():
+    rows = [
+        row("ASUS PRIME Z890-P WIFI7", 509, bundle_cpu="U5 245K"),
+        row("ASUS PRIME Z890-P WIFI7", 1147, bundle_cpu="U9 285K"),
+        row("MSI PRO Z890-P WIFI7", 528, bundle_cpu="U7 265K"),
+    ]
+    assert ungrounded_rows(rows, MATRIX_LAYOUT) == []
+
+
+def test_matrix_price_from_other_board_is_not_grounded():
+    swapped = row("MSI PRO Z890-P WIFI7", 544, bundle_cpu="U7 265K")
+    assert ungrounded_rows([swapped], MATRIX_LAYOUT) == [swapped]
+
+
+def test_card_layout_variants_ground_under_their_product():
+    rows = [
+        row("FREEZER III PRO 240", 120, variant="BLACK"),
+        row("FX240 LCD", 85, variant="BLACK"),
+        row("FX240 LCD", 95, variant="WHITE"),
+    ]
+    assert ungrounded_rows(rows, CARD_LAYOUT) == []
+
+
+def test_card_layout_price_from_other_card_is_not_grounded():
+    swapped = row("FREEZER III PRO 240", 95, variant="BLACK")
+    assert ungrounded_rows([swapped], CARD_LAYOUT) == [swapped]
+
+
+def test_layout_without_prices_has_no_priced_blocks():
+    assert not SourceLayout("Terms and conditions apply").has_prices
+    assert SourceLayout(LIST_LAYOUT).has_prices

@@ -4,6 +4,8 @@ from pathlib import Path
 import pytest
 
 from hwz_ocr import injector
+from hwz_ocr.grounding import ungrounded_rows
+from hwz_ocr.qa import GROUNDING_GATED_VENDORS
 from hwz_ocr.schema import PriceRow
 
 GOLDEN_DIR = Path(__file__).parent / "golden"
@@ -45,14 +47,57 @@ def test_duplicate_rows_are_caught():
     assert all(outcome.caught for outcome in duplicates)
 
 
+@pytest.fixture(scope="module")
+def golden_pages():
+    return injector.load_clean_pages(GOLDEN_DIR)
+
+
+@pytest.fixture(scope="module")
+def source_texts():
+    return injector.load_source_texts(GOLDEN_DIR)
+
+
+@pytest.fixture(scope="module")
+def golden_outcomes(golden_pages, source_texts):
+    return injector.run_injections(golden_pages, source_texts=source_texts)
+
+
+def test_clean_golden_pages_pass_qa_with_their_source_text(golden_pages, source_texts):
+    for name, rows in golden_pages.items():
+        result = injector.page_result(name, rows, len(rows))
+        assert injector.failed_checks(result, source_texts[name]) == ()
+
+
+def test_every_text_layer_golden_row_grounds_in_its_source(golden_pages, source_texts):
+    for name, rows in golden_pages.items():
+        if source_texts[name]:
+            assert ungrounded_rows(rows, source_texts[name]) == [], name
+
+
+@pytest.mark.parametrize(
+    "kind", ["shuffle_prices", "shuffle_items", "perturb_prices", "digit_slip", "fabricate_rows"]
+)
+def test_grounding_catches_row_corruption_on_gated_text_layer_pages(
+    golden_outcomes, source_texts, kind
+):
+    text_pages = {
+        name
+        for name, text in source_texts.items()
+        if text and injector.vendor_of(name) in GROUNDING_GATED_VENDORS
+    }
+    subset = [o for o in golden_outcomes if o.kind == kind and o.page in text_pages]
+    assert subset
+    assert all("rows_grounded" in outcome.failed_checks for outcome in subset)
+
+
 @pytest.mark.xfail(
     strict=True,
-    reason="qa.py has no source cross-check, so in-range price/item corruption passes; "
-    "measured ~13% on golden pages, target is 90%",
+    reason="rows_grounded gates only fuwell and infinity (other vendors' real text layers "
+    "ground too poorly), scanned pages have no text, and dropped rows or same-line swaps "
+    "stay in-source; measured ~27% on golden pages, target is 90%",
 )
-def test_qa_catches_planted_bad_rows_on_golden_pages(capsys):
-    pages = injector.load_clean_pages(GOLDEN_DIR)
-    outcomes = injector.run_injections(pages)
+def test_qa_catches_planted_bad_rows_on_golden_pages(golden_outcomes, capsys):
+    outcomes = golden_outcomes
     with capsys.disabled():
         print("\n" + injector.format_outcomes(outcomes))
     assert injector.catch_rate(outcomes) >= injector.TARGET_CATCH_RATE
