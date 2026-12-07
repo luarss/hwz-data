@@ -27,7 +27,7 @@
     {
       "category": null,
       "brand": null,
-      "product": "AMD RS 5600G 6C/12T",
+      "product": "AMD RS 7500F 6C/12T",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -36,7 +36,7 @@
     {
       "category": null,
       "brand": null,
-      "product": "AMD RS 5600G 6C/12T",
+      "product": "AMD R7 5700X 8C/16T",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -45,7 +45,7 @@
     {
       "category": null,
       "brand": null,
-      "product": "AMD RS 5500 6CL12T",
+      "product": "AMD R7 7700 8C/16T",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -54,7 +54,7 @@
     {
       "category": null,
       "brand": null,
-      "product": "AMD RS 5600 6CL12T",
+      "product": "AMD R7 7700 8C/16T",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -63,7 +63,7 @@
     {
       "category": null,
       "brand": null,
-      "product": "AMD RS 5600 6CL12T",
+      "product": "AMD RS 7600X 6C/12T",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -72,7 +72,7 @@
     {
       "category": null,
       "brand": null,
-      "product": "AMD RS 7500F 6C/12T",
+      "product": "AMD RS 7600X 6C/12T",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -81,7 +81,7 @@
     {
       "category": null,
       "brand": null,
-      "product": "AMD R7 5700X 8C/16T",
+      "product": "AMD R7 7700X 8C/16T",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -90,7 +90,7 @@
     {
       "category": null,
       "brand": null,
-      "product": "AMD R7 7700 8C/16T",
+      "product": "AMD RS 7600X 6C/12T",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -99,7 +99,7 @@
     {
       "category": null,
       "brand": null,
-      "product": "AMD R7 7700 8C/16T",
+      "product": "AMD R7 5800X 8CL16T",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -126,7 +126,7 @@
     {
       "category": null,
       "brand": null,
-      "product": "AMD RS S~X 6C /12T",
+      "product": "AMD RS 5600X 6C /12T",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -135,7 +135,7 @@
     {
       "category": null,
       "brand": null,
-      "product": "AMD R7 5800X 8CL16T",
+      "product": "AMD R7 7700X 8C/16T",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -144,7 +144,7 @@
     {
       "category": null,
       "brand": null,
-      "product": "AMD R7 7800X3D scii~",
+      "product": "AMD R7 5800X 8CL16T",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -153,7 +153,7 @@
     {
       "category": null,
       "brand": null,
-      "product": "~_r.16][_780QX308C/__1_6T",
+      "product": "AMD R7 7800X3D 8C/16T",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -162,7 +162,7 @@
     {
       "category": null,
       "brand": null,
-      "product": "A\"'1_D_R7_IB_ixi&r:i.~c}__1~T",
+      "product": "AMD R7 7800X3D 8C/16T",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -171,7 +171,7 @@
     {
       "category": null,
       "brand": null,
-      "product": "A!J!D.~7 7800~3_1)_ sc{i~T",
+      "product": "AMD R7 7800X3D 8C/16T",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -180,7 +180,7 @@
     {
       "category": null,
       "brand": null,
-      "product": "AMIJ R7 7800X3D 8C/16T",
+      "product": "AMD R7 7800X3D 8C/16T",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -189,7 +189,7 @@
     {
       "category": null,
       "brand": null,
-      "product": "INTEL 13-12100 4C/8T",
+      "product": "AMD R7 7800X3D 8C/16T",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -199,5 +199,5 @@
   "numeric_tokens_in_source": 81,
   "status": "quarantined",
   "quarantine_reason": "numeric_recall: 21/81 = 0.26",
-  "raw_response": "{\"rows\": [\n  {\"product\": \"AMD RS 5600G 6C/12T\", \"price_sgd\": 838},\n  {\"product\": \"AMD RS 5500 6CL12T\", \"price_sgd\": 1168},\n  {\"product\": \"AMD RS 5600G 6C/12T\", \"price_sgd\": 1188},\n  {\"product\": \"AMD RS 5600G 6C/12T\", \"price_sgd\": 1198},\n  {\"product\": \"AMD RS 5500 6CL12T\", \"price_sgd\": 1528},\n  {\"product\": \"AMD RS 5600 6CL12T\", \"price_sgd\": 1998},\n  {\"product\": \"AMD RS 5600 6CL12T\", \"price_sgd\": 1258},\n  {\"product\": \"AMD RS 7500F 6C/12T\", \"price_sgd\": 1438},\n  {\"product\": \"AMD R7 5700X 8C/16T\", \"price_sgd\": 1978},\n  {\"product\": \"AMD R7 7700 8C/16T\", \"price_sgd\": 1628},\n  {\"product\": \"AMD R7 7700 8C/16T\", \"price_sgd\": 1648},\n  {\"product\": \"AMD RS 7600X 6C/12T\", \"price_sgd\": 1998},\n  {\"product\": \"AMD R7 7700X 8C/16T\", \"price_sgd\": 2323},\n  {\"product\": \"AMD RS S~X 6C /12T\", \"price_sgd\": 2978},\n  {\"product\": \"AMD R7 5800X 8CL16T\", \"price_sgd\": 3098},\n  {\"product\": \"AMD R7 7800X3D scii~\", \"price_sgd\": 2138},\n  {\"product\": \"~_r.16][_780QX308C/__1_6T\", \"price_sgd\": 448},\n  {\"product\": \"A\\\"'1_D_R7_IB_ixi&r:i.~c}__1~T\", \"price_sgd\": 618},\n  {\"product\": \"A!J!D.~7 7800~3_1)_ sc{i~T\", \"price_sgd\": 858},\n  {\"product\": \"AMIJ R7 7800X3D 8C/16T\", \"price_sgd\": 1198},\n  {\"product\": \"INTEL 13-12100 4C/8T\", \"price_sgd\": 1288}\n]}"
+  "raw_response": "{\"rows\": [\n  {\"product\": \"AMD RS 5600G 6C/12T\", \"price_sgd\": 838},\n  {\"product\": \"AMD RS 5500 6CL12T\", \"price_sgd\": 1168},\n  {\"product\": \"AMD RS 7500F 6C/12T\", \"price_sgd\": 1188},\n  {\"product\": \"AMD R7 5700X 8C/16T\", \"price_sgd\": 1198},\n  {\"product\": \"AMD R7 7700 8C/16T\", \"price_sgd\": 1528},\n  {\"product\": \"AMD R7 7700 8C/16T\", \"price_sgd\": 1998},\n  {\"product\": \"AMD RS 7600X 6C/12T\", \"price_sgd\": 1258},\n  {\"product\": \"AMD RS 7600X 6C/12T\", \"price_sgd\": 1438},\n  {\"product\": \"AMD R7 7700X 8C/16T\", \"price_sgd\": 1978},\n  {\"product\": \"AMD RS 7600X 6C/12T\", \"price_sgd\": 1628},\n  {\"product\": \"AMD R7 5800X 8CL16T\", \"price_sgd\": 1648},\n  {\"product\": \"AMD RS 7600X 6C/12T\", \"price_sgd\": 1998},\n  {\"product\": \"AMD R7 7700X 8C/16T\", \"price_sgd\": 2323},\n  {\"product\": \"AMD RS 5600X 6C /12T\", \"price_sgd\": 2978},\n  {\"product\": \"AMD R7 7700X 8C/16T\", \"price_sgd\": 3098},\n  {\"product\": \"AMD R7 5800X 8CL16T\", \"price_sgd\": 2138},\n  {\"product\": \"AMD R7 7800X3D 8C/16T\", \"price_sgd\": 448},\n  {\"product\": \"AMD R7 7800X3D 8C/16T\", \"price_sgd\": 618},\n  {\"product\": \"AMD R7 7800X3D 8C/16T\", \"price_sgd\": 858},\n  {\"product\": \"AMD R7 7800X3D 8C/16T\", \"price_sgd\": 1198},\n  {\"product\": \"AMD R7 7800X3D 8C/16T\", \"price_sgd\": 1288}\n]}"
 }
