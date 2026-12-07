@@ -15,10 +15,10 @@ def make_row(product: str, price: float, bundle_cpu: str | None = None, **extra)
     return PriceRow(product=product, price_sgd=price, bundle_cpu=bundle_cpu, **extra)
 
 
-def make_result(rows: list[PriceRow], numeric_tokens: int) -> PageResult:
+def make_result(rows: list[PriceRow], numeric_tokens: int, vendor: str = "laser") -> PageResult:
     return PageResult(
         sha256="abc",
-        vendor="laser",
+        vendor=vendor,
         page_number=2,
         method=ExtractionMethod.TEXT_LAYER,
         rows=rows,
@@ -118,6 +118,36 @@ def test_recall_on_dot_leader_page_still_counts_price_matrices():
     rows = [make_row(f"Item {index}", 100 + index) for index in range(18)]
     report = check_page(make_result(rows, count_numeric_tokens(layout)), layout, None)
     assert not check_named(report, "numeric_recall").passed
+
+
+def bundle_page(builds: int) -> str:
+    lines = []
+    for index in range(builds):
+        lines.append(
+            f"Bizgram KPC-{index}  Phantom Spirit 120  Legend 960  FSP 850  S$1{index:03d}"
+        )
+    return "\n".join(lines)
+
+
+def test_recall_on_bizgram_bundle_page_ignores_spec_numbers():
+    layout = bundle_page(24)
+    rows = [make_row(f"Bizgram KPC-{index}", 1000 + index) for index in range(24)]
+    result = make_result(rows, count_numeric_tokens(layout), vendor="bizgram")
+    assert check_named(check_page(result, layout, None), "numeric_recall").passed
+
+
+def test_recall_on_bizgram_bundle_page_catches_missing_builds():
+    layout = bundle_page(24)
+    rows = [make_row(f"Bizgram KPC-{index}", 1000 + index) for index in range(12)]
+    result = make_result(rows, count_numeric_tokens(layout), vendor="bizgram")
+    assert not check_named(check_page(result, layout, None), "numeric_recall").passed
+
+
+def test_marked_price_rule_is_limited_to_bizgram():
+    layout = bundle_page(24)
+    rows = [make_row(f"Bizgram KPC-{index}", 1000 + index) for index in range(24)]
+    result = make_result(rows, count_numeric_tokens(layout), vendor="tradepac")
+    assert not check_named(check_page(result, layout, None), "numeric_recall").passed
 
 
 def test_cover_page_detection():

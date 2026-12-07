@@ -14,6 +14,8 @@ MIN_PRODUCT_LENGTH = 3
 COVER_PAGE_MAX_TOKENS = 5
 DOT_LEADER_LAYOUT_MIN_PRICES = 20
 NUMERIC_RUN_MIN_LENGTH = 3
+MARKED_PRICE_LAYOUT_MIN_PRICES = 20
+MARKED_PRICE_LAYOUT_VENDORS = frozenset({"bizgram"})
 COVER_PAGE_KEYWORDS = ("terms", "warranty", "opening hours", "address")
 UNGROUNDED_ROW_RATIO_LIMIT = 0.05
 UNGROUNDED_EXAMPLES = 3
@@ -153,16 +155,27 @@ def is_definite_price(match: re.Match, run: list[re.Match]) -> bool:
     return match.group("prefix") is not None or len(run) >= NUMERIC_RUN_MIN_LENGTH
 
 
-def count_definite_prices(text: str) -> int:
-    prepared = prepare_text(text)
-    runs = numeric_runs(prepared, price_candidates(prepared))
+def count_definite_prices(prepared: str, candidates: list[re.Match]) -> int:
+    runs = numeric_runs(prepared, candidates)
     return sum(1 for run in runs for match in run if is_definite_price(match, run))
 
 
+def count_marked_prices(candidates: list[re.Match]) -> int:
+    return sum(1 for match in candidates if match.group("prefix") is not None)
+
+
 def recall_denominator(result: PageResult, layout_text: str | None) -> int:
-    if layout_text and is_dot_leader_layout(layout_text):
-        return min(count_definite_prices(layout_text), result.numeric_tokens_in_source)
-    return result.numeric_tokens_in_source
+    if not layout_text:
+        return result.numeric_tokens_in_source
+    prepared = prepare_text(layout_text)
+    candidates = price_candidates(prepared)
+    marked_layout = (
+        result.vendor in MARKED_PRICE_LAYOUT_VENDORS
+        and count_marked_prices(candidates) >= MARKED_PRICE_LAYOUT_MIN_PRICES
+    )
+    if not (marked_layout or is_dot_leader_layout(layout_text)):
+        return result.numeric_tokens_in_source
+    return min(count_definite_prices(prepared, candidates), result.numeric_tokens_in_source)
 
 
 def is_cover_page(layout_text: str | None) -> bool:
