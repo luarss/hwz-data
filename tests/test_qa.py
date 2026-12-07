@@ -253,3 +253,49 @@ def test_restrict_to_golden_products_drops_unlabelled_products():
     ]
     restricted = restrict_to_golden_products(predicted, golden)
     assert [row.product for row in restricted] == ["Gigabyte Z890 AORUS MASTER"]
+
+
+GROUNDING_LAYOUT = "\n".join(
+    [
+        "   Aerocool Shark 14 Cm LED      15    MSI PRO MP25          24”  119",
+        "   Artic P8 8 cm PWM PST Fan     10    MSI PRO MP275E14L     27”  139",
+    ]
+)
+
+
+def grounding_rows(first_price: float = 15) -> list[PriceRow]:
+    return [
+        make_row("Aerocool Shark 14 Cm LED", first_price),
+        make_row("Artic P8 8 cm PWM PST Fan", 10),
+        make_row("MSI PRO MP25", 119),
+        make_row("MSI PRO MP275E14L", 139),
+    ]
+
+
+def grounded_vendor_result(rows: list[PriceRow]) -> PageResult:
+    return make_result(rows, len(rows)).model_copy(update={"vendor": "fuwell"})
+
+
+def test_rows_grounded_passes_when_every_row_is_in_source():
+    report = check_page(grounded_vendor_result(grounding_rows()), GROUNDING_LAYOUT, None)
+    assert check_named(report, "rows_grounded").passed
+
+
+def test_rows_grounded_fails_when_a_price_is_not_beside_its_product():
+    result = grounded_vendor_result(grounding_rows(first_price=10))
+    report = check_page(result, GROUNDING_LAYOUT, None)
+    check = check_named(report, "rows_grounded")
+    assert not check.passed
+    assert "Aerocool Shark 14 Cm LED = 10" in check.detail
+
+
+def test_rows_grounded_skips_vendors_whose_text_layer_is_not_reliable():
+    result = make_result(grounding_rows(first_price=10), 4).model_copy(update={"vendor": "bizgram"})
+    check = check_named(check_page(result, GROUNDING_LAYOUT, None), "rows_grounded")
+    assert check.passed
+    assert check.detail == "vendor layout not grounded"
+
+
+def test_rows_grounded_skips_pages_without_source_text():
+    report = check_page(grounded_vendor_result(grounding_rows(first_price=10)), None, None)
+    assert check_named(report, "rows_grounded").passed

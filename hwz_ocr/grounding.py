@@ -1,0 +1,345 @@
+import re
+import string
+from collections.abc import Iterable
+from dataclasses import dataclass, field
+
+from hwz_ocr.schema import PriceRow
+
+CELL = re.compile(r"\S+(?: \S+)*")
+WORD = re.compile(r"\S+")
+NUMBER_CELL = re.compile(r"^\(?(?:S?\$)?(\d{1,3}(?:,\d{3})+|\d+)(\.\d{1,2})?\)?\*?$")
+INLINE_NUMBER = re.compile(r"[$=]\s?(\d{1,3}(?:,\d{3})+|\d+)(\.\d{1,2})?")
+SPLIT_DOLLAR = re.compile(r"\$ +(\d{1,2}) (\d{1,2}\.\d{2})\b")
+SPACED_DOLLAR = re.compile(r"\$ +(?=\d)")
+DOT_LEADER = re.compile(r"\.{3,}|…+")
+PUNCTUATION_TABLE = str.maketrans({character: " " for character in string.punctuation + "“”″’"})
+
+NEARBY_LINES = 3
+LABEL_LINES = 4
+LEFT_SLACK = 6
+RIGHT_SLACK = 12
+NUMBER_RUN_GAP = 30
+TEXT_MERGE_GAP = 2
+MAX_LABEL_TOKENS = 2
+MIN_TOKEN_FRACTION = 0.6
+MIN_COMPACT_TOKEN_LENGTH = 3
+PARTIAL_TOKEN_WEIGHT = 0.9
+FULL_MATCH = 1.0
+
+
+def tokenize(text: str | None) -> list[str]:
+    spelled = (text or "").lower().replace("+", " plus ")
+    return spelled.translate(PUNCTUATION_TABLE).split()
+
+
+def to_value(number: str, decimals: str | None) -> float:
+    value = float(number.replace(",", "") + (decimals or ""))
+    return int(value) if value == int(value) else round(value, 2)
+
+
+def right_aligned(replacement: str, original: str) -> str:
+    return " " * (len(original) - len(replacement)) + replacement
+
+
+def prepare_line(line: str) -> str:
+    joined = SPLIT_DOLLAR.sub(
+        lambda match: right_aligned(f"${match.group(1)}{match.group(2)}", match.group()), line
+    )
+    spaced = SPACED_DOLLAR.sub(lambda match: right_aligned("$", match.group()), joined)
+    return DOT_LEADER.sub(lambda match: " " * len(match.group()), spaced)
+
+
+@dataclass
+class Block:
+    line: int
+    start: int
+    end: int
+    text: str
+    text_end: int
+    lead: str = ""
+    cell_prices: list[float] = field(default_factory=list)
+    adopted_prices: list[float] = field(default_factory=list)
+    label_prices: list[float] = field(default_factory=list)
+
+    @property
+    def owned_prices(self) -> list[float]:
+        return self.cell_prices + self.adopted_prices
+
+    def overlaps(self, other: "Block") -> bool:
+        return other.start < self.end + RIGHT_SLACK and other.end > self.start - LEFT_SLACK
+
+    def text_overlaps(self, other: "Block") -> bool:
+        return (
+            other.start < self.text_end + RIGHT_SLACK and other.text_end > self.start - LEFT_SLACK
+        )
+
+    def covers(self, center: float) -> bool:
+        return self.start - LEFT_SLACK <= center <= self.end + RIGHT_SLACK
+
+
+@dataclass(frozen=True)
+class LooseNumber:
+    line: int
+    center: float
+    value: float
+
+
+@dataclass
+class ParsedLayout:
+    blocks: list[Block]
+    loose_numbers: list[LooseNumber]
+    all_numbers: list[LooseNumber]
+
+
+def starts_new_block(current: Block | None, start: int) -> bool:
+    if current is None or current.cell_prices:
+        return True
+    return start - current.end > TEXT_MERGE_GAP
+
+
+def attaches_to_block(current: Block | None, start: int) -> bool:
+    if current is None:
+        return False
+    return not current.cell_prices or start - current.end <= NUMBER_RUN_GAP
+
+
+def parse_layout(layout_text: str) -> ParsedLayout:
+    parsed = ParsedLayout(blocks=[], loose_numbers=[], all_numbers=[])
+    for line_index, raw_line in enumerate(layout_text.splitlines()):
+        parse_line(line_index, prepare_line(raw_line), parsed)
+    return parsed
+
+
+@dataclass(frozen=True)
+class Piece:
+    start: int
+    end: int
+    text: str
+
+
+def split_leading_numbers(match: re.Match) -> tuple[list[Piece], Piece | None]:
+    numbers = []
+    for word in WORD.finditer(match.group()):
+        if not NUMBER_CELL.match(word.group()):
+            break
+        numbers.append(
+            Piece(match.start() + word.start(), match.start() + word.end(), word.group())
+        )
+    rest_offset = numbers[-1].end - match.start() if numbers else 0
+    rest = match.group()[rest_offset:].strip()
+    if not rest:
+        return numbers, None
+    return numbers, Piece(match.end() - len(rest), match.end(), rest)
+
+
+def parse_line(line_index: int, line: str, parsed: ParsedLayout) -> None:
+    current = None
+    for match in CELL.finditer(line):
+        numbers, rest = split_leading_numbers(match)
+        for number in numbers:
+            current = add_cell(line_index, number, current, parsed)
+        if rest is not None:
+            lead = " ".join(number.text for number in numbers)
+            current = add_cell(line_index, rest, current, parsed, lead)
+
+
+def add_cell(
+    line_index: int, piece: Piece, current: Block | None, parsed: ParsedLayout, lead: str = ""
+) -> Block | None:
+    start, end, text = piece.start, piece.end, piece.text
+    number = NUMBER_CELL.match(text)
+    if number is None:
+        if starts_new_block(current, start):
+            current = Block(line_index, start, end, text, text_end=end, lead=lead)
+            parsed.blocks.append(current)
+        else:
+            current.text += " " + text
+            current.end = end
+            current.text_end = end
+        return current
+    value = to_value(number.group(1), number.group(2))
+    center = (start + end) / 2
+    parsed.all_numbers.append(LooseNumber(line_index, center, value))
+    if attaches_to_block(current, start):
+        current.cell_prices.append(value)
+        current.end = end
+    else:
+        parsed.loose_numbers.append(LooseNumber(line_index, center, value))
+    return current
+
+
+def adopt_loose_numbers(blocks: list[Block], loose_numbers: Iterable[LooseNumber]) -> None:
+    for number in loose_numbers:
+        above = [
+            block
+            for block in blocks
+            if 1 <= number.line - block.line <= NEARBY_LINES and block.covers(number.center)
+        ]
+        if above:
+            owner = max(
+                above,
+                key=lambda block: (block.line, -abs((block.start + block.end) / 2 - number.center)),
+            )
+            owner.adopted_prices.append(number.value)
+
+
+def is_label(block: Block) -> bool:
+    return len(tokenize(block.text)) <= MAX_LABEL_TOKENS and bool(block.owned_prices)
+
+
+def propagate_label_prices(blocks: list[Block]) -> None:
+    for label in [block for block in blocks if is_label(block)]:
+        for block in blocks:
+            if 1 <= label.line - block.line <= LABEL_LINES and block.text_overlaps(label):
+                block.label_prices.extend(label.owned_prices)
+
+
+@dataclass
+class MatchText:
+    tokens: set[str]
+    compacted: str
+
+    @classmethod
+    def of(cls, parts: list[str]) -> "MatchText":
+        tokens = tokenize(" ".join(parts))
+        return cls(tokens=set(tokens), compacted="".join(tokens))
+
+    def contains(self, token: str) -> bool:
+        if token in self.tokens:
+            return True
+        return len(token) >= MIN_COMPACT_TOKEN_LENGTH and token in self.compacted
+
+    def token_weight(self, token: str) -> float:
+        if token in self.tokens:
+            return 1.0
+        return PARTIAL_TOKEN_WEIGHT if self.contains(token) else 0.0
+
+    def score(self, wanted: list[str]) -> float:
+        if not all(self.contains(token) for token in wanted if any(c.isdigit() for c in token)):
+            return 0.0
+        return sum(self.token_weight(token) for token in wanted) / len(wanted)
+
+
+class SourceLayout:
+    def __init__(self, layout_text: str):
+        parsed = parse_layout(layout_text)
+        self.blocks = parsed.blocks
+        adopt_loose_numbers(self.blocks, parsed.loose_numbers)
+        propagate_label_prices(self.blocks)
+        self.numbers_by_line: dict[int, list[LooseNumber]] = {}
+        for number in parsed.all_numbers:
+            self.numbers_by_line.setdefault(number.line, []).append(number)
+        self.line_indices: dict[int, list[int]] = {}
+        for index, block in enumerate(self.blocks):
+            self.line_indices.setdefault(block.line, []).append(index)
+        self.consumer: dict[int, int] = {}
+        prefixes = [self.prefix(index) for index in range(len(self.blocks))]
+        self.own_texts = [
+            MatchText.of([other.text for other in prefix] + [block.lead, block.text])
+            for block, prefix in zip(self.blocks, prefixes)
+        ]
+        self.wrapped_texts = [
+            MatchText.of(
+                [other.text for other in prefix]
+                + [block.lead, block.text]
+                + self.wrapped_lines(block)
+            )
+            for block, prefix in zip(self.blocks, prefixes)
+        ]
+        self.own_tokens = [set(tokenize(block.text)) for block in self.blocks]
+        self.nearby_prices = [self.prices_near(block) for block in self.blocks]
+        self.prefix_members: dict[int, set[int]] = {}
+        for member, owner in self.consumer.items():
+            self.prefix_members.setdefault(owner, set()).add(member)
+        self.eligible = [
+            index
+            for index in range(len(self.blocks))
+            if self.nearby_prices[index] or index in self.consumer
+        ]
+        self.candidate_cache: dict[tuple[str, str | None], list[int]] = {}
+
+    @property
+    def has_prices(self) -> bool:
+        return any(block.owned_prices for block in self.blocks)
+
+    def prefix(self, index: int) -> list[Block]:
+        block = self.blocks[index]
+        if not block.cell_prices:
+            return []
+        prefix = []
+        earlier = [
+            other_index
+            for other_index in self.line_indices[block.line]
+            if self.blocks[other_index].end <= block.start
+        ]
+        for other_index in reversed(earlier):
+            if self.blocks[other_index].cell_prices:
+                break
+            prefix.insert(0, self.blocks[other_index])
+            self.consumer.setdefault(other_index, index)
+        return prefix
+
+    def wrapped_lines(self, block: Block) -> list[str]:
+        neighbours = [
+            self.blocks[index]
+            for line in (block.line - 1, block.line + 1)
+            for index in self.line_indices.get(line, [])
+        ]
+        return [other.lead + " " + other.text for other in neighbours if block.text_overlaps(other)]
+
+    def prices_near(self, block: Block) -> set[float]:
+        inline = [to_value(m.group(1), m.group(2)) for m in INLINE_NUMBER.finditer(block.text)]
+        prices = set(block.owned_prices) | set(block.label_prices) | set(inline)
+        if block.cell_prices:
+            return prices
+        for offset in range(1, NEARBY_LINES + 1):
+            for number in self.numbers_by_line.get(block.line + offset, []):
+                if block.covers(number.center):
+                    prices.add(number.value)
+        return prices
+
+    def match_scores(self, wanted: list[str], texts: list[MatchText]) -> dict[int, float]:
+        required = [token for token in wanted if any(c.isdigit() for c in token)]
+        return {
+            index: texts[index].score(wanted)
+            for index in self.eligible
+            if all(token in texts[index].compacted for token in required)
+        }
+
+    def candidates(self, product: str, variant: str | None = None) -> list[int]:
+        key = (product, variant)
+        if key not in self.candidate_cache:
+            self.candidate_cache[key] = self.best_matches(tokenize(product), tokenize(variant))
+        return self.candidate_cache[key]
+
+    def best_matches(self, wanted: list[str], variant: list[str]) -> list[int]:
+        if not wanted:
+            return []
+        scores = self.match_scores(wanted, self.own_texts)
+        if max(scores.values(), default=0.0) < FULL_MATCH:
+            for index, score in self.match_scores(wanted, self.wrapped_texts).items():
+                scores[index] = max(score, scores.get(index, 0.0))
+        best = max(scores.values(), default=0.0)
+        if best < MIN_TOKEN_FRACTION:
+            return []
+        described = set(wanted) | set(variant)
+        tied = [index for index, score in scores.items() if score == best]
+        extras = {index: len(self.own_tokens[index] - described) for index in tied}
+        fewest = min(extras.values())
+        chosen = [index for index in tied if extras[index] == fewest]
+        return sorted({member for index in chosen for member in self.chain(index)})
+
+    def chain(self, index: int) -> set[int]:
+        head = self.consumer.get(index, index)
+        return {head} | self.prefix_members.get(head, set())
+
+    def is_grounded(self, row: PriceRow) -> bool:
+        return any(
+            row.price_sgd in self.nearby_prices[index]
+            for index in self.candidates(row.product, row.variant)
+        )
+
+
+def ungrounded_rows(rows: list[PriceRow], layout_text: str) -> list[PriceRow]:
+    source = SourceLayout(layout_text)
+    return [row for row in rows if not source.is_grounded(row)]
