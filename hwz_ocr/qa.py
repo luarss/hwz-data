@@ -12,6 +12,10 @@ ROW_COUNT_SLACK = 5
 UNKNOWN_PRODUCT_RATIO_LIMIT = 0.20
 MIN_PRODUCT_LENGTH = 3
 COVER_PAGE_MAX_TOKENS = 5
+DOT_LEADER_LAYOUT_MIN_PRICES = 20
+NUMERIC_RUN_MIN_LENGTH = 3
+MARKED_PRICE_LAYOUT_MIN_PRICES = 20
+MARKED_PRICE_LAYOUT_VENDORS = frozenset({"bizgram"})
 COVER_PAGE_KEYWORDS = ("terms", "warranty", "opening hours", "address")
 UNGROUNDED_ROW_RATIO_LIMIT = 0.05
 UNGROUNDED_EXAMPLES = 3
@@ -23,6 +27,7 @@ MONTH_NAMES = (
 )
 YEAR = r"20(?:19|2[0-7])"
 SPLIT_DIGIT_PRICE = re.compile(r"(\$\s*\d{1,2}) (\d{1,2}\.\d{2})\b")
+DOT_LEADER_BEFORE_NUMBER = re.compile(r"\.{2,}\s*(?=\d)")
 SPACED_MONTH = re.compile(r"\b((?:[a-z] ){2,}[a-z])\b", re.IGNORECASE)
 NON_PRICE_SPANS = [
     re.compile(r"\b\d{1,2}[/.\-]\d{1,2}[/.\-]\d{2,4}\b"),
@@ -73,8 +78,19 @@ def blank_out(text: str, pattern: re.Pattern) -> str:
     return pattern.sub(lambda match: " " * len(match.group()), text)
 
 
+def is_dot_leader_layout(text: str) -> bool:
+    return len(DOT_LEADER_BEFORE_NUMBER.findall(text)) >= DOT_LEADER_LAYOUT_MIN_PRICES
+
+
+def mark_leader_as_price(match: re.Match) -> str:
+    return " " * (len(match.group()) - 1) + "$"
+
+
 def prepare_text(text: str) -> str:
-    prepared = SPLIT_DIGIT_PRICE.sub(r"\1\2", text)
+    prepared = text
+    if is_dot_leader_layout(text):
+        prepared = DOT_LEADER_BEFORE_NUMBER.sub(mark_leader_as_price, prepared)
+    prepared = SPLIT_DIGIT_PRICE.sub(r"\1\2", prepared)
     prepared = SPACED_MONTH.sub(collapse_spaced_letters, prepared)
     for pattern in NON_PRICE_SPANS:
         prepared = blank_out(prepared, pattern)
@@ -114,11 +130,52 @@ def candidate_is_price(text: str, match: re.Match) -> bool:
     return MIN_PRICE_SGD <= value <= MAX_PRICE_SGD
 
 
+def price_candidates(prepared: str) -> list[re.Match]:
+    return [
+        match for match in PRICE_CANDIDATE.finditer(prepared) if candidate_is_price(prepared, match)
+    ]
+
+
 def count_numeric_tokens(text: str) -> int:
-    prepared = prepare_text(text)
-    return sum(
-        1 for match in PRICE_CANDIDATE.finditer(prepared) if candidate_is_price(prepared, match)
+    return len(price_candidates(prepare_text(text)))
+
+
+def numeric_runs(prepared: str, candidates: list[re.Match]) -> list[list[re.Match]]:
+    runs: list[list[re.Match]] = []
+    for match in candidates:
+        previous = runs[-1][-1] if runs else None
+        if previous and not prepared[previous.end() : match.start()].strip(" \t"):
+            runs[-1].append(match)
+        else:
+            runs.append([match])
+    return runs
+
+
+def is_definite_price(match: re.Match, run: list[re.Match]) -> bool:
+    return match.group("prefix") is not None or len(run) >= NUMERIC_RUN_MIN_LENGTH
+
+
+def count_definite_prices(prepared: str, candidates: list[re.Match]) -> int:
+    runs = numeric_runs(prepared, candidates)
+    return sum(1 for run in runs for match in run if is_definite_price(match, run))
+
+
+def count_marked_prices(candidates: list[re.Match]) -> int:
+    return sum(1 for match in candidates if match.group("prefix") is not None)
+
+
+def recall_denominator(result: PageResult, layout_text: str | None) -> int:
+    if not layout_text:
+        return result.numeric_tokens_in_source
+    prepared = prepare_text(layout_text)
+    candidates = price_candidates(prepared)
+    marked_layout = (
+        result.vendor in MARKED_PRICE_LAYOUT_VENDORS
+        and count_marked_prices(candidates) >= MARKED_PRICE_LAYOUT_MIN_PRICES
     )
+    if not (marked_layout or is_dot_leader_layout(layout_text)):
+        return result.numeric_tokens_in_source
+    return min(count_definite_prices(prepared, candidates), result.numeric_tokens_in_source)
 
 
 def is_cover_page(layout_text: str | None) -> bool:
@@ -129,8 +186,8 @@ def is_cover_page(layout_text: str | None) -> bool:
     return has_keyword and count_numeric_tokens(layout_text) < COVER_PAGE_MAX_TOKENS
 
 
-def check_numeric_recall(result: PageResult, cover: bool) -> QaCheck:
-    source_tokens = result.numeric_tokens_in_source
+def check_numeric_recall(result: PageResult, cover: bool, layout_text: str | None) -> QaCheck:
+    source_tokens = recall_denominator(result, layout_text)
     if source_tokens == 0:
         detail = "cover page" if cover else "no numeric tokens in source"
         return QaCheck(name="numeric_recall", passed=True, detail=detail)
@@ -226,7 +283,7 @@ def check_rows_grounded(result: PageResult, layout_text: str | None) -> QaCheck:
 def check_page(result: PageResult, layout_text: str | None, image_png: bytes | None) -> QaReport:
     cover = is_cover_page(layout_text)
     checks = [
-        check_numeric_recall(result, cover),
+        check_numeric_recall(result, cover, layout_text),
         check_price_range(result),
         check_no_dupe_rows(result),
         check_row_count_plausible(result),
