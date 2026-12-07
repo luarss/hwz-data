@@ -151,3 +151,27 @@ def test_no_llm_budget_skips_pages_needing_llm(workspace, monkeypatch, capsys):
     output = capsys.readouterr().out
     assert "total pages=2 done=1 quarantined=0 pending=1" in output
     assert only_entry(data_dir).pages_done == 1
+
+
+def test_retry_quarantined_resumes_after_cursor(workspace, monkeypatch, capsys):
+    data_dir, common = workspace
+    monkeypatch.setitem(sys.modules, "hwz_ocr.structure", fake_structure_module(19.9))
+    monkeypatch.setitem(sys.modules, "hwz_ocr.qa", fake_qa_module(passed=False))
+    assert main([*common, "process", "--vendor", "fuwell"]) == 0
+    sha256 = only_entry(data_dir).sha256
+    first_output = capsys.readouterr().out
+    assert "quarantined=2" in first_output
+    assert first_output.rstrip().splitlines()[-1] == f"last_page={sha256}:2"
+
+    monkeypatch.setitem(sys.modules, "hwz_ocr.qa", fake_qa_module(passed=True))
+    retry = [*common, "process", "--vendor", "fuwell", "--retry-quarantined"]
+    assert main([*retry, "--after", f"{sha256}:1"]) == 0
+    retry_output = capsys.readouterr().out
+    assert "total pages=1 done=1" in retry_output
+    assert retry_output.rstrip().splitlines()[-1] == f"last_page={sha256}:2"
+    assert only_entry(data_dir).pages_done == 1
+
+    assert main([*retry, "--after", f"{sha256}:2"]) == 0
+    exhausted_output = capsys.readouterr().out
+    assert "total pages=0" in exhausted_output
+    assert exhausted_output.rstrip().splitlines()[-1] == "last_page="

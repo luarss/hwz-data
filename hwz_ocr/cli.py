@@ -251,12 +251,27 @@ def run_scan(arguments: argparse.Namespace) -> int:
     return 0
 
 
+def queue_key(entry: ManifestEntry, page_number: int) -> tuple[str, str, str, int]:
+    return entry.vendor, entry.month, entry.sha256, page_number
+
+
+def page_cursor(entry: ManifestEntry, page_number: int) -> str:
+    return f"{entry.sha256}:{page_number}"
+
+
+def cursor_key(cursor: str, manifest: dict[str, ManifestEntry]) -> tuple[str, str, str, int]:
+    sha256, page_number = cursor.rsplit(":", 1)
+    return queue_key(manifest[sha256], int(page_number))
+
+
 def page_queue(arguments: argparse.Namespace, manifest: dict[str, ManifestEntry]):
     state_path = page_state_path_for(arguments.data_dir)
     entries = select_entries(manifest, arguments.vendor, arguments.sha, not arguments.no_llm)
+    after = cursor_key(arguments.after, manifest) if arguments.after else None
     for entry in entries:
         for page_number in pending_pages(entry, state_path, arguments.retry_quarantined):
-            yield entry, page_number
+            if after is None or queue_key(entry, page_number) > after:
+                yield entry, page_number
 
 
 def counted_toward_budget(totals: ProcessTotals, use_llm: bool) -> int:
@@ -274,6 +289,7 @@ def run_process(arguments: argparse.Namespace) -> int:
     manifest = load_manifest(manifest_path)
     use_llm = not arguments.no_llm
     totals = ProcessTotals()
+    last_page = ""
     for entry, page_number in page_queue(arguments, manifest):
         if budget_exhausted(totals, use_llm, arguments.max_pages):
             break
@@ -281,6 +297,8 @@ def run_process(arguments: argparse.Namespace) -> int:
         print(describe_page(entry, page_number, result), flush=True)
         totals.statuses[result.status if result else PageStatus.PENDING] += 1
         totals.rows += len(result.rows) if result else 0
+        if result:
+            last_page = page_cursor(entry, page_number)
         save_manifest(manifest, manifest_path)
     print(
         f"total pages={sum(totals.statuses.values())} "
@@ -288,6 +306,7 @@ def run_process(arguments: argparse.Namespace) -> int:
         f"quarantined={totals.statuses[PageStatus.QUARANTINED]} "
         f"pending={totals.statuses[PageStatus.PENDING]} rows={totals.rows}"
     )
+    print(f"last_page={last_page}")
     return 0
 
 
@@ -362,6 +381,7 @@ def build_parser() -> argparse.ArgumentParser:
     process.add_argument("--max-pages", type=int)
     process.add_argument("--no-llm", action="store_true")
     process.add_argument("--retry-quarantined", action="store_true")
+    process.add_argument("--after")
     process.set_defaults(handler=run_process)
     commands.add_parser("rollup").set_defaults(handler=run_rollup)
     commands.add_parser("stats").set_defaults(handler=run_stats)

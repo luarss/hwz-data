@@ -22,6 +22,16 @@ on:
         type: boolean
         required: false
         default: false
+      retry_quarantined:
+        description: Also retry quarantined pages, one pass, resuming after the cursor
+        type: boolean
+        required: false
+        default: false
+      after:
+        description: Resume cursor (sha256:page) for retry_quarantined
+        type: string
+        required: false
+        default: ''
 
 concurrency:
   group: hwz-commits
@@ -45,6 +55,8 @@ jobs:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       INPUT_VENDOR: ${{ inputs.vendor }}
       INPUT_MAX_PAGES: ${{ inputs.max_pages || 60 }}
+      INPUT_RETRY_QUARANTINED: ${{ inputs.retry_quarantined }}
+      INPUT_AFTER: ${{ inputs.after }}
     steps:
       - name: Checkout code
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -61,11 +73,18 @@ jobs:
         run: uv run python -m hwz_ocr scan
       - name: Process pages
         run: |
+          set -o pipefail
           args=(--max-pages "$INPUT_MAX_PAGES")
           if [ -n "$INPUT_VENDOR" ]; then
             args+=(--vendor "$INPUT_VENDOR")
           fi
-          uv run python -m hwz_ocr process "${args[@]}"
+          if [ "$INPUT_RETRY_QUARANTINED" = "true" ]; then
+            args+=(--retry-quarantined)
+            if [ -n "$INPUT_AFTER" ]; then
+              args+=(--after "$INPUT_AFTER")
+            fi
+          fi
+          uv run python -m hwz_ocr process "${args[@]}" | tee "$RUNNER_TEMP/process.txt"
       - name: Roll up prices
         run: uv run python -m hwz_ocr rollup
       - name: Ratchet coverage baseline
@@ -86,11 +105,18 @@ jobs:
       - name: Continue backfill
         if: github.event_name == 'workflow_dispatch' && inputs.backfill
         run: |
-          if grep -Eq '^total_pending=0$' "$RUNNER_TEMP/stats.txt"; then
+          args=(-f backfill=true -f max_pages="$INPUT_MAX_PAGES")
+          if [ "$INPUT_RETRY_QUARANTINED" = "true" ]; then
+            cursor=$(sed -n 's/^last_page=//p' "$RUNNER_TEMP/process.txt")
+            if [ -z "$cursor" ]; then
+              echo "Retry pass complete or stalled; resume with after=$INPUT_AFTER"
+              exit 0
+            fi
+            args+=(-f retry_quarantined=true -f after="$cursor")
+          elif grep -Eq '^total_pending=0$' "$RUNNER_TEMP/stats.txt"; then
             echo "Backfill complete"
             exit 0
           fi
-          args=(-f backfill=true -f max_pages="$INPUT_MAX_PAGES")
           if [ -n "$INPUT_VENDOR" ]; then
             args+=(-f vendor="$INPUT_VENDOR")
           fi
