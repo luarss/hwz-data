@@ -74,6 +74,52 @@ def test_count_numeric_tokens_counts_matrix_rows():
     assert count_numeric_tokens(line) == 8
 
 
+def dot_leader_page(entries: list[str]) -> str:
+    filler = [f"Filler Item {chr(65 + index)} ........{100 + index}" for index in range(20)]
+    return "\n".join([*entries, *filler])
+
+
+@pytest.mark.parametrize(
+    ("entry", "expected"),
+    [
+        ("TP-Link Archer GE800 ..................................633", 1),
+        ("Razer Atheris - Mobile Mouse ............84.9", 1),
+        ("Corsair Cherry MX Blue ....... 255  Anker Lightning Cable ...32.9", 2),
+        ("TP-Link UB400 .................................................6", 1),
+        ("Asus TUF GAMING M3 .......................", 0),
+        ("Bizgram KPC-37 ...... 120mm", 0),
+    ],
+)
+def test_count_numeric_tokens_reads_dot_leader_prices(entry, expected):
+    assert count_numeric_tokens(dot_leader_page([entry])) == 20 + expected
+
+
+def test_count_numeric_tokens_ignores_dot_leaders_on_sparse_pages():
+    assert count_numeric_tokens("Pi RackMate T0 .............149") == 0
+
+
+def test_recall_on_dot_leader_page_counts_only_marked_prices():
+    layout = dot_leader_page(["Jabra LINK 14201-33 Adapter for Avaya 14XX ......... 89"])
+    rows = [make_row(f"Item {index}", 100 + index) for index in range(21)]
+    report = check_page(make_result(rows, count_numeric_tokens(layout) + 40), layout, None)
+    assert check_named(report, "numeric_recall").passed
+
+
+def test_recall_on_dot_leader_page_catches_missing_prices():
+    layout = dot_leader_page([])
+    rows = [make_row(f"Item {index}", 100 + index) for index in range(11)]
+    report = check_page(make_result(rows, count_numeric_tokens(layout)), layout, None)
+    assert not check_named(report, "numeric_recall").passed
+
+
+def test_recall_on_dot_leader_page_still_counts_price_matrices():
+    matrix = "Gigabyte Z890 EAGLE WIFI 7 ($390)  810  787  935  920  1229  721  699  734  924  905"
+    layout = dot_leader_page([matrix])
+    rows = [make_row(f"Item {index}", 100 + index) for index in range(18)]
+    report = check_page(make_result(rows, count_numeric_tokens(layout)), layout, None)
+    assert not check_named(report, "numeric_recall").passed
+
+
 def test_cover_page_detection():
     cover_text = "Terms & Conditions\nOpening Hours: Mon-Sun 11am - 8pm\nAddress: Sim Lim Square"
     assert is_cover_page(cover_text)
