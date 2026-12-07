@@ -5,7 +5,7 @@ from collections import Counter
 from dataclasses import dataclass, field
 from pathlib import Path
 
-from hwz_ocr import coverage, injector
+from hwz_ocr import coverage, injector, requalify
 from hwz_ocr.extract_text import SIMPLE_TEXT_VENDORS, extract_layout, parse_rows
 from hwz_ocr.manifest import (
     PAGE_STATE_PATH,
@@ -362,6 +362,26 @@ def run_coverage(arguments: argparse.Namespace) -> int:
     return 1 if report.missing else 0
 
 
+def run_requalify(arguments: argparse.Namespace) -> int:
+    manifest_path = manifest_path_for(arguments.data_dir)
+    manifest = load_manifest(manifest_path)
+    vendor = arguments.vendor
+    before = requalify.quarantine_share(manifest, vendor, 0)
+    report = requalify.requalify(
+        manifest,
+        arguments.data_dir,
+        page_state_path_for(arguments.data_dir),
+        vendor=vendor,
+        dry_run=arguments.dry_run,
+    )
+    released = sum(report.requalified.values()) if arguments.dry_run else 0
+    if not arguments.dry_run:
+        save_manifest(manifest, manifest_path)
+    after = requalify.quarantine_share(manifest, vendor, released)
+    print(requalify.format_report(report, arguments.dry_run, before, after))
+    return 0
+
+
 def run_hack_rate(arguments: argparse.Namespace) -> int:
     pages = injector.load_clean_pages(arguments.golden_dir)
     source_texts = injector.load_source_texts(arguments.golden_dir)
@@ -391,6 +411,10 @@ def build_parser() -> argparse.ArgumentParser:
     coverage_parser.add_argument("--no-drop", action="store_true")
     coverage_parser.add_argument("--update-baseline", action="store_true")
     coverage_parser.set_defaults(handler=run_coverage)
+    requalify_parser = commands.add_parser("requalify")
+    requalify_parser.add_argument("--vendor")
+    requalify_parser.add_argument("--dry-run", action="store_true")
+    requalify_parser.set_defaults(handler=run_requalify)
     hack_rate = commands.add_parser("hack-rate")
     hack_rate.add_argument("--golden-dir", type=Path, default=GOLDEN_DIR)
     hack_rate.add_argument("--seed", type=int, default=injector.DEFAULT_SEED)
