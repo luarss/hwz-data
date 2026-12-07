@@ -68,6 +68,8 @@ jobs:
           uv run python -m hwz_ocr process "${args[@]}"
       - name: Roll up prices
         run: uv run python -m hwz_ocr rollup
+      - name: Ratchet coverage baseline
+        run: uv run python -m hwz_ocr coverage --update-baseline
       - name: Report stats
         run: uv run python -m hwz_ocr stats | tee "$RUNNER_TEMP/stats.txt"
       - name: Get current date
