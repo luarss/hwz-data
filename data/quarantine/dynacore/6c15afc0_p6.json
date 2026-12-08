@@ -1,0 +1,95 @@
+{
+  "sha256": "6c15afc0b25bfe93c969047f26abd1023fd6ad2d913a872182ef8f8b554a2b97",
+  "vendor": "dynacore",
+  "page_number": 6,
+  "method": "text_layer_llm",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "rows": [
+    {
+      "category": null,
+      "brand": null,
+      "product": "01 Ryzen 5 5600 + RTX 3060 12GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1299.0
+    },
+    {
+      "category": null,
+      "brand": null,
+      "product": "02 Ryzen 5 5600 + RTX 5060 8GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1459.0
+    },
+    {
+      "category": null,
+      "brand": null,
+      "product": "03 Ryzen 5 8400F + RTX 5060 8GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1539.0
+    },
+    {
+      "category": null,
+      "brand": null,
+      "product": "04 Ryzen 5 7500F + RX 9060XT 16GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1869.0
+    },
+    {
+      "category": null,
+      "brand": null,
+      "product": "05 Ryzen 5 7500F + RTX 5060 8GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1709.0
+    },
+    {
+      "category": null,
+      "brand": null,
+      "product": "06 Ryzen 5 7500F + RX 9070 GRE 12GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1909.0
+    },
+    {
+      "category": null,
+      "brand": null,
+      "product": "07 Ryzen 7 7700 + RTX 5060 8GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1789.0
+    },
+    {
+      "category": null,
+      "brand": null,
+      "product": "08 Ryzen 7 7700 + RX 9060XT 16GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1949.0
+    },
+    {
+      "category": null,
+      "brand": null,
+      "product": "09 Ryzen 7 7700 + RTX 5060Ti 8GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1919.0
+    }
+  ],
+  "numeric_tokens_in_source": 25,
+  "status": "quarantined",
+  "quarantine_reason": "numeric_recall: 9/25 = 0.36",
+  "raw_response": "{\n  \"rows\": [\n    {\n      \"product\": \"01 Ryzen 5 5600 + RTX 3060 12GB\",\n      \"price_sgd\": 1299\n    },\n    {\n      \"product\": \"02 Ryzen 5 5600 + RTX 5060 8GB\",\n      \"price_sgd\": 1459\n    },\n    {\n      \"product\": \"03 Ryzen 5 8400F + RTX 5060 8GB\",\n      \"price_sgd\": 1539\n    },\n    {\n      \"product\": \"04 Ryzen 5 7500F + RX 9060XT 16GB\",\n      \"price_sgd\": 1869\n    },\n    {\n      \"product\": \"05 Ryzen 5 7500F + RTX 5060 8GB\",\n      \"price_sgd\": 1709\n    },\n    {\n      \"product\": \"06 Ryzen 5 7500F + RX 9070 GRE 12GB\",\n      \"price_sgd\": 1909\n    },\n    {\n      \"product\": \"07 Ryzen 7 7700 + RTX 5060 8GB\",\n      \"price_sgd\": 1789\n    },\n    {\n      \"product\": \"08 Ryzen 7 7700 + RX 9060XT 16GB\",\n      \"price_sgd\": 1949\n    },\n    {\n      \"product\": \"09 Ryzen 7 7700 + RTX 5060Ti 8GB\",\n      \"price_sgd\": 1919\n    }\n  ]\n}"
+}

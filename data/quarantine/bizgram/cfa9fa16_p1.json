@@ -1,0 +1,13 @@
+{
+  "sha256": "cfa9fa16b36576aa5b199c2db6cdf28ba1dbb8e9d811eafb2db07c39b9ec0ad0",
+  "vendor": "bizgram",
+  "page_number": 1,
+  "method": "text_layer_llm",
+  "provider": null,
+  "model": null,
+  "rows": [],
+  "numeric_tokens_in_source": 1937,
+  "status": "quarantined",
+  "quarantine_reason": "numeric_recall: 0/1811 = 0.00; not_empty: no rows extracted",
+  "raw_response": null
+}

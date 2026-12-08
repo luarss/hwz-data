@@ -1,0 +1,95 @@
+{
+  "sha256": "6c15afc0b25bfe93c969047f26abd1023fd6ad2d913a872182ef8f8b554a2b97",
+  "vendor": "dynacore",
+  "page_number": 10,
+  "method": "text_layer_llm",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "rows": [
+    {
+      "category": "PC Systems",
+      "brand": "AMD",
+      "product": "Ryzen 7 7700 + RX9070XT 16GB",
+      "variant": "16GB | 1TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2709.0
+    },
+    {
+      "category": "PC Systems",
+      "brand": "AMD",
+      "product": "Ryzen 7 7800X3D + RTX 5070Ti 16GB",
+      "variant": "32GB | 2TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3789.0
+    },
+    {
+      "category": "PC Systems",
+      "brand": "INTEL",
+      "product": "Core U5 225 + IGPU Office",
+      "variant": "16GB | 500GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 989.0
+    },
+    {
+      "category": "PC Systems",
+      "brand": "INTEL",
+      "product": "i5-14400 + IGPU Office",
+      "variant": "16GB | 500GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 909.0
+    },
+    {
+      "category": "PC Systems",
+      "brand": "AMD",
+      "product": "Ryzen 5 7500F + RX9070XT 16GB",
+      "variant": "16GB | 1TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2569.0
+    },
+    {
+      "category": "PC Systems",
+      "brand": "AMD",
+      "product": "Ryzen 9 9950X3D + RTX 5090 32GB",
+      "variant": "64GB | 4TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 16959.0
+    },
+    {
+      "category": "PC Systems",
+      "brand": "AMD",
+      "product": "Ryzen 7 9800X3D + RTX 5080 16GB",
+      "variant": "32GB | 1TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 5259.0
+    },
+    {
+      "category": "PC Systems",
+      "brand": "AMD",
+      "product": "Ryzen 9 9950X3D + RTX 5080 16GB",
+      "variant": "32GB | 2TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 6159.0
+    },
+    {
+      "category": "PC Systems",
+      "brand": "AMD",
+      "product": "Amd R7 5700G IGPU Office PC",
+      "variant": "16GB | 500GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 999.0
+    }
+  ],
+  "numeric_tokens_in_source": 29,
+  "status": "quarantined",
+  "quarantine_reason": "numeric_recall: 9/29 = 0.31",
+  "raw_response": "{\"rows\": [\n  {\"category\": \"PC Systems\", \"brand\": \"AMD\", \"product\": \"Ryzen 7 7700 + RX9070XT 16GB\", \"variant\": \"16GB | 1TB\", \"price_sgd\": 2709},\n  {\"category\": \"PC Systems\", \"brand\": \"AMD\", \"product\": \"Ryzen 7 7800X3D + RTX 5070Ti 16GB\", \"variant\": \"32GB | 2TB\", \"price_sgd\": 3789},\n  {\"category\": \"PC Systems\", \"brand\": \"INTEL\", \"product\": \"Core U5 225 + IGPU Office\", \"variant\": \"16GB | 500GB\", \"price_sgd\": 989},\n  {\"category\": \"PC Systems\", \"brand\": \"INTEL\", \"product\": \"i5-14400 + IGPU Office\", \"variant\": \"16GB | 500GB\", \"price_sgd\": 909},\n  {\"category\": \"PC Systems\", \"brand\": \"AMD\", \"product\": \"Ryzen 5 7500F + RX9070XT 16GB\", \"variant\": \"16GB | 1TB\", \"price_sgd\": 2569},\n  {\"category\": \"PC Systems\", \"brand\": \"AMD\", \"product\": \"Ryzen 9 9950X3D + RTX 5090 32GB\", \"variant\": \"64GB | 4TB\", \"price_sgd\": 16959},\n  {\"category\": \"PC Systems\", \"brand\": \"AMD\", \"product\": \"Ryzen 7 9800X3D + RTX 5080 16GB\", \"variant\": \"32GB | 1TB\", \"price_sgd\": 5259},\n  {\"category\": \"PC Systems\", \"brand\": \"AMD\", \"product\": \"Ryzen 9 9950X3D + RTX 5080 16GB\", \"variant\": \"32GB | 2TB\", \"price_sgd\": 6159},\n  {\"category\": \"PC Systems\", \"brand\": \"AMD\", \"product\": \"Amd R7 5700G IGPU Office PC\", \"variant\": \"16GB | 500GB\", \"price_sgd\": 999}\n]}"
+}

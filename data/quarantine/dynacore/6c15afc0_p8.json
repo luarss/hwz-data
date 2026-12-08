@@ -1,0 +1,77 @@
+{
+  "sha256": "6c15afc0b25bfe93c969047f26abd1023fd6ad2d913a872182ef8f8b554a2b97",
+  "vendor": "dynacore",
+  "page_number": 8,
+  "method": "text_layer_llm",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "rows": [
+    {
+      "category": null,
+      "brand": "AMD",
+      "product": "Ryzen 7 7800X3D + RX 9070XT 16GB",
+      "variant": "19",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3359.0
+    },
+    {
+      "category": null,
+      "brand": "AMD",
+      "product": "Ryzen 7 9800X3D + RTX 5070 12GB",
+      "variant": "20",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3369.0
+    },
+    {
+      "category": null,
+      "brand": "AMD",
+      "product": "Ryzen 7 9800X3D + RTX 5070Ti 16GB",
+      "variant": "21",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3879.0
+    },
+    {
+      "category": null,
+      "brand": "AMD",
+      "product": "Ryzen 7 9800X3D + RTX 5080 16GB",
+      "variant": "22",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 4999.0
+    },
+    {
+      "category": null,
+      "brand": "AMD",
+      "product": "Ryzen 7 9800X3D + RX 9070XT 16GB",
+      "variant": "23",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3519.0
+    },
+    {
+      "category": null,
+      "brand": "AMD",
+      "product": "Ryzen 9 9950X + AI PRO R9700 32GB",
+      "variant": "24",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 5289.0
+    },
+    {
+      "category": null,
+      "brand": "MSI",
+      "product": "R7 9800X3D + RTX 5080",
+      "variant": "DRACO EPIC EDITION SET",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 9769.0
+    }
+  ],
+  "numeric_tokens_in_source": 29,
+  "status": "quarantined",
+  "quarantine_reason": "numeric_recall: 7/29 = 0.24",
+  "raw_response": "{\n  \"rows\": [\n    {\n      \"brand\": \"AMD\",\n      \"product\": \"Ryzen 7 7800X3D + RX 9070XT 16GB\",\n      \"variant\": \"19\",\n      \"price_sgd\": 3359\n    },\n    {\n      \"brand\": \"AMD\",\n      \"product\": \"Ryzen 7 9800X3D + RTX 5070 12GB\",\n      \"variant\": \"20\",\n      \"price_sgd\": 3369\n    },\n    {\n      \"brand\": \"AMD\",\n      \"product\": \"Ryzen 7 9800X3D + RTX 5070Ti 16GB\",\n      \"variant\": \"21\",\n      \"price_sgd\": 3879\n    },\n    {\n      \"brand\": \"AMD\",\n      \"product\": \"Ryzen 7 9800X3D + RTX 5080 16GB\",\n      \"variant\": \"22\",\n      \"price_sgd\": 4999\n    },\n    {\n      \"brand\": \"AMD\",\n      \"product\": \"Ryzen 7 9800X3D + RX 9070XT 16GB\",\n      \"variant\": \"23\",\n      \"price_sgd\": 3519\n    },\n    {\n      \"brand\": \"AMD\",\n      \"product\": \"Ryzen 9 9950X + AI PRO R9700 32GB\",\n      \"variant\": \"24\",\n      \"price_sgd\": 5289\n    },\n    {\n      \"brand\": \"ASUS\",\n      \"product\": \"R9 9950X3D + RTX 5090\",\n      \"variant\": \"ROG EDITION 20\",\n      \"price_sgd\": 22829\n    },\n    {\n      \"brand\": \"MSI\",\n      \"product\": \"R7 9800X3D + RTX 5080\",\n      \"variant\": \"DRACO EPIC EDITION SET\",\n      \"price_sgd\": 9769\n    }\n  ]\n}"
+}

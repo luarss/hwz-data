@@ -1,0 +1,13 @@
+{
+  "sha256": "9a40273dcea8ec8052fe25fc0a865b2f4d8a4aac53fee8f51be8bdbcacbbb708",
+  "vendor": "techdeals",
+  "page_number": 2,
+  "method": "text_layer_llm",
+  "provider": null,
+  "model": null,
+  "rows": [],
+  "numeric_tokens_in_source": 707,
+  "status": "quarantined",
+  "quarantine_reason": "numeric_recall: 0/707 = 0.00; not_empty: no rows extracted",
+  "raw_response": null
+}

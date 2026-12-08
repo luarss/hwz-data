@@ -1,0 +1,40 @@
+{
+  "rows": [
+    {
+      "product": "01 Ryzen 5 5600 + RTX 3060 12GB",
+      "price_sgd": 1299
+    },
+    {
+      "product": "02 Ryzen 5 5600 + RTX 5060 8GB",
+      "price_sgd": 1459
+    },
+    {
+      "product": "03 Ryzen 5 8400F + RTX 5060 8GB",
+      "price_sgd": 1539
+    },
+    {
+      "product": "04 Ryzen 5 7500F + RX 9060XT 16GB",
+      "price_sgd": 1869
+    },
+    {
+      "product": "05 Ryzen 5 7500F + RTX 5060 8GB",
+      "price_sgd": 1709
+    },
+    {
+      "product": "06 Ryzen 5 7500F + RX 9070 GRE 12GB",
+      "price_sgd": 1909
+    },
+    {
+      "product": "07 Ryzen 7 7700 + RTX 5060 8GB",
+      "price_sgd": 1789
+    },
+    {
+      "product": "08 Ryzen 7 7700 + RX 9060XT 16GB",
+      "price_sgd": 1949
+    },
+    {
+      "product": "09 Ryzen 7 7700 + RTX 5060Ti 8GB",
+      "price_sgd": 1919
+    }
+  ]
+}

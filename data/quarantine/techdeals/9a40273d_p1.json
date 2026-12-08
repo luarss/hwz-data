@@ -1,0 +1,743 @@
+{
+  "sha256": "9a40273dcea8ec8052fe25fc0a865b2f4d8a4aac53fee8f51be8bdbcacbbb708",
+  "vendor": "techdeals",
+  "page_number": 1,
+  "method": "text_layer_llm",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "rows": [
+    {
+      "category": "POWER SUPPLY ATX",
+      "brand": "ASUS",
+      "product": "UGen Intel® Arc™ Pro B70 32GB GD6",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2798.0
+    },
+    {
+      "category": "POWER SUPPLY ATX",
+      "brand": null,
+      "product": "12+4pin PCIe Gen5 Type-4 Cable",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 25.0
+    },
+    {
+      "category": "POWER SUPPLY ATX",
+      "brand": "CORSAIR",
+      "product": "CX550 550w 80+ Bronze Atx Psu",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 66.0
+    },
+    {
+      "category": "POWER SUPPLY ATX",
+      "brand": "CORSAIR",
+      "product": "CX650 650w 80+ Bronze Atx Psu",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": "POWER SUPPLY ATX",
+      "brand": "CORSAIR",
+      "product": "CX750 750w 80+ Bronze Atx Psu",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 88.0
+    },
+    {
+      "category": "POWER SUPPLY ATX",
+      "brand": "CORSAIR",
+      "product": "RM850x 850w FM Cybenetics Gold ATX 3.1 PSU",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 215.0
+    },
+    {
+      "category": "POWER SUPPLY ATX",
+      "brand": "CORSAIR",
+      "product": "RM1000x 1000w FM Cybenetics Gold ATX 3.1 PSU",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 288.0
+    },
+    {
+      "category": "POWER SUPPLY ATX",
+      "brand": "CORSAIR",
+      "product": "RM650e 650w FM Cybenetics Gold ATX 3.1 PSU",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 130.0
+    },
+    {
+      "category": "POWER SUPPLY ATX",
+      "brand": "CORSAIR",
+      "product": "RM750e 750w FM Cybenetics Gold ATX 3.1 PSU",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 150.0
+    },
+    {
+      "category": "POWER SUPPLY ATX",
+      "brand": "CORSAIR",
+      "product": "RM850e 850w FM Cybenetics Gold ATX 3.1 PSU",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 185.0
+    },
+    {
+      "category": "POWER SUPPLY ATX",
+      "brand": "CORSAIR",
+      "product": "RM1000e 1000w FM Cybenetics Gold ATX 3.1",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 225.0
+    },
+    {
+      "category": "POWER SUPPLY ATX",
+      "brand": "CORSAIR",
+      "product": "RM1200e 1200w FM Cybenetics Gold ATX 3.1",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 265.0
+    },
+    {
+      "category": "POWER SUPPLY ATX",
+      "brand": "CORSAIR",
+      "product": "RM850x SHIFT 850w 80 Plus Gold FM ATX PSU",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 199.0
+    },
+    {
+      "category": "POWER SUPPLY ATX",
+      "brand": "CORSAIR",
+      "product": "RM1000x SHIFT 1000w 80 Plus Gold FM ATX PSU",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 308.0
+    },
+    {
+      "category": "POWER SUPPLY ATX",
+      "brand": "CORSAIR",
+      "product": "RM1200x SHIFT 1200w 80 Plus Gold FM ATX PSU",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 355.0
+    },
+    {
+      "category": "POWER SUPPLY ATX",
+      "brand": "CORSAIR",
+      "product": "HX1500i 1500W FM Ultra-Low Noise Platinum ATX",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 459.0
+    },
+    {
+      "category": "POWER SUPPLY ATX",
+      "brand": "DARK FLASH",
+      "product": "EMT750 750w 80+ Bronze Psu",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 79.0
+    },
+    {
+      "category": "POWER SUPPLY ATX",
+      "brand": "DARK FLASH",
+      "product": "EMT850 850w 80+ Bronze Psu",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 89.0
+    },
+    {
+      "category": "POWER SUPPLY ATX",
+      "brand": null,
+      "product": "DG 750w 80+ Gold F.Mod ATX3.1 Psu",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 99.0
+    },
+    {
+      "category": "POWER SUPPLY ATX",
+      "brand": null,
+      "product": "DG 1050w 80+ Gold F.Mod ATX3.1 Psu",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 168.0
+    },
+    {
+      "category": "POWER SUPPLY ATX",
+      "brand": "DEEP COOL",
+      "product": "PF750X 750W Silver",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 68.0
+    },
+    {
+      "category": "POWER SUPPLY ATX",
+      "brand": "DEEP COOL",
+      "product": "PQ850G 850W Platinum FM (ATX3.1+PCIe5.1)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 118.0
+    },
+    {
+      "category": "POWER SUPPLY ATX",
+      "brand": "DEEP COOL",
+      "product": "PQ1000G 1000W Plat.FM (ATX3.1+PCIe5.1)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 148.0
+    },
+    {
+      "category": "POWER SUPPLY ATX",
+      "brand": "FSP",
+      "product": "VITA GM 1000W 80+ Gold FM ATX3.1+Gen5.1",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 179.0
+    },
+    {
+      "category": "POWER SUPPLY ATX",
+      "brand": "FSP",
+      "product": "HYDRO PTM PRO 1200W 80+ Plat.FM ATX3.0+PCIe Gen5",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 320.0
+    },
+    {
+      "category": "POWER SUPPLY ATX",
+      "brand": null,
+      "product": "Cannon PRO 2000W (12V-2x6) 80+ Gold PCIe 5.1",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 489.0
+    },
+    {
+      "category": "POWER SUPPLY ATX",
+      "brand": "HEADWAY",
+      "product": "Headway 500W - Bulk Pack",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 25.0
+    },
+    {
+      "category": "POWER SUPPLY ATX",
+      "brand": "ICUTE",
+      "product": "iCute 500W Switching PSU",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 35.0
+    },
+    {
+      "category": "POWER SUPPLY ATX",
+      "brand": "NZXT",
+      "product": "C850 Core Platinum 850W Full modular - Black",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 188.0
+    },
+    {
+      "category": "POWER SUPPLY ATX",
+      "brand": "NZXT",
+      "product": "C1000 Core PSU - 1000W, Platinum, Full Modular",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 198.0
+    },
+    {
+      "category": "POWER SUPPLY ATX",
+      "brand": "SEASONIC",
+      "product": "S12III-650W 80+ Bronze",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 95.0
+    },
+    {
+      "category": "POWER SUPPLY ATX",
+      "brand": "SEASONIC",
+      "product": "G12 GM-750 80+ Gold Semi Mod.ATX2.4 PSU",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 135.0
+    },
+    {
+      "category": "POWER SUPPLY ATX",
+      "brand": "SEASONIC",
+      "product": "G12 GM-850 80+ Gold Semi Mod.ATX2.4 PSU",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 155.0
+    },
+    {
+      "category": "POWER SUPPLY ATX",
+      "brand": "SEASONIC",
+      "product": "Focus GX-750 80+ Gold FM ATX 3.1 PCI-e 5.1",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 205.0
+    },
+    {
+      "category": "POWER SUPPLY ATX",
+      "brand": "SEASONIC",
+      "product": "Focus GX-850 80+ Gold FM ATX 3.1 PCI-e 5.1",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 235.0
+    },
+    {
+      "category": "POWER SUPPLY ATX",
+      "brand": "SEASONIC",
+      "product": "Focus GX-1000 80+ Gold FM ATX 3.1 PCI-e 5.1",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 288.0
+    },
+    {
+      "category": "POWER SUPPLY ATX",
+      "brand": "SEASONIC",
+      "product": "Focus GX-750 White 80+ Gold FM ATX 3.1 PCI-e 5.1",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 188.0
+    },
+    {
+      "category": "POWER SUPPLY ATX",
+      "brand": "SEASONIC",
+      "product": "Focus GX-850 White 80+ Gold FM ATX 3.1 PCI-e 5.1",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 259.0
+    },
+    {
+      "category": "POWER SUPPLY ATX",
+      "brand": "SEASONIC",
+      "product": "Focus GX-1000 White 80+ Gold FM ATX 3.1 PCI-e 5.1",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 308.0
+    },
+    {
+      "category": "POWER SUPPLY ATX",
+      "brand": "SILVERSTONE",
+      "product": "VIVA650 650w 80+ Gold Psu",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 99.0
+    },
+    {
+      "category": "POWER SUPPLY ATX",
+      "brand": "DARKFLASH",
+      "product": "EMT750 750w 80+ Bronze Black",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 69.0
+    },
+    {
+      "category": "POWER SUPPLY ATX",
+      "brand": "DARKFLASH",
+      "product": "EMT850 850w 80+ Bronze Black",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 80.0
+    },
+    {
+      "category": "POWER SUPPLY ATX",
+      "brand": "SUPERFLOWER",
+      "product": "PCIe NON PRO5.0 12VHPWR Cable(Rectangle 8 pin)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 15.0
+    },
+    {
+      "category": "POWER SUPPLY ATX",
+      "brand": "SUPERFLOWER",
+      "product": "PCIe PRO5.0 12VHPWR Cable(Square 9 pin)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 15.0
+    },
+    {
+      "category": "POWER SUPPLY ATX",
+      "brand": "SUPERFLOWER",
+      "product": "Leadex III Gold 850W (ATX3.1 +Gen5.1)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 139.0
+    },
+    {
+      "category": "POWER SUPPLY ATX",
+      "brand": "SUPERFLOWER",
+      "product": "Leadex VIII Platinum Pro 1000W(ATX3.1+PCIe5.1)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 225.0
+    },
+    {
+      "category": "GRAPHIC CARDS",
+      "brand": "ASROCK",
+      "product": "RX 9070 GRE Challnger 12GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1079.0
+    },
+    {
+      "category": "GRAPHIC CARDS",
+      "brand": "POWERCOLOR",
+      "product": "Reaper Black RX 9060 XT 8GB GDDR6",
+      "variant": "8GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 625.0
+    },
+    {
+      "category": "GRAPHIC CARDS",
+      "brand": "POWERCOLOR",
+      "product": "Reaper Black RX 9060 XT 16GB GDDR6",
+      "variant": "16GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 905.0
+    },
+    {
+      "category": "GRAPHIC CARDS",
+      "brand": "POWERCOLOR",
+      "product": "Hellhound RX 9060 XT 16GB GDDR6",
+      "variant": "16GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 930.0
+    },
+    {
+      "category": "GRAPHIC CARDS",
+      "brand": "POWERCOLOR",
+      "product": "Reaper RX 9070 GRE 12GB GDDR6",
+      "variant": "12GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 828.0
+    },
+    {
+      "category": "GRAPHIC CARDS",
+      "brand": "POWERCOLOR",
+      "product": "Reaper RX 9070 XT 16GB GDDR6",
+      "variant": "16GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1295.0
+    },
+    {
+      "category": "GRAPHIC CARDS",
+      "brand": "POWERCOLOR",
+      "product": "Hellhound RX 9070 XT 16GB GDDR6",
+      "variant": "16GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1349.0
+    },
+    {
+      "category": "GRAPHIC CARDS",
+      "brand": "DARK FLASH",
+      "product": "AI PRO R9700 32GB GDDR6",
+      "variant": "32GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2418.0
+    },
+    {
+      "category": "GRAPHIC CARDS",
+      "brand": "SAPPHIRE",
+      "product": "PULSE RX 9070 XT GAMING 16GB",
+      "variant": "16GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1345.0
+    },
+    {
+      "category": "GRAPHIC CARDS",
+      "brand": "SAPPHIRE",
+      "product": "AI PRO R9700 32GB",
+      "variant": "32GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3588.0
+    },
+    {
+      "category": "NVIDIA CHIPSET GRAPHIC CARDS",
+      "brand": "ASUS",
+      "product": "GT730-SL-2GD5-BRK GD5",
+      "variant": "2GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 185.0
+    },
+    {
+      "category": "NVIDIA CHIPSET GRAPHIC CARDS",
+      "brand": "MSI",
+      "product": "RTX3050 VENTUS 2X E OC 6G",
+      "variant": "6GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 425.0
+    },
+    {
+      "category": "NVIDIA QUADRO",
+      "brand": "NVIDIA",
+      "product": "RTX PRO 5000 BLACKWELL 48GB GD7 ECC",
+      "variant": "48GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 14975.0
+    },
+    {
+      "category": "NVIDIA QUADRO",
+      "brand": "NVIDIA",
+      "product": "RTX PRO 4500 BLACKWELL 32GB GD7 ECC",
+      "variant": "32GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 8888.0
+    },
+    {
+      "category": "NVIDIA QUADRO",
+      "brand": "NVIDIA",
+      "product": "RTX PRO 4000 BLACKWELL 24GB GD7 ECC",
+      "variant": "24GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 5648.0
+    },
+    {
+      "category": "NVIDIA QUADRO",
+      "brand": "NVIDIA",
+      "product": "RTX PRO 2000 BLACKWELL LP 16GB GD7 ECC",
+      "variant": "16GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3045.0
+    },
+    {
+      "category": "NVIDIA QUADRO",
+      "brand": "NVIDIA",
+      "product": "RTX A400 4GB (Ampere)",
+      "variant": "4GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 588.0
+    },
+    {
+      "category": "NVIDIA QUADRO",
+      "brand": "PALIT",
+      "product": "RTX 3050 STORMX 6GB",
+      "variant": "6GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 395.0
+    },
+    {
+      "category": "NVIDIA QUADRO",
+      "brand": "PALIT",
+      "product": "RTX 5060 INFINITY 2 OC 8GB",
+      "variant": "8GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 719.0
+    },
+    {
+      "category": "NVIDIA QUADRO",
+      "brand": "PALIT",
+      "product": "RTX 5070 WHITE OC 12GB",
+      "variant": "12GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1429.0
+    },
+    {
+      "category": "NVIDIA QUADRO",
+      "brand": "PALIT",
+      "product": "RTX 5080 INFINITY 3 16GB",
+      "variant": "16GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2899.0
+    },
+    {
+      "category": "NVIDIA QUADRO",
+      "brand": "PNY",
+      "product": "RTX 5050 8GB DUAL FAN - Black",
+      "variant": "8GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 578.0
+    },
+    {
+      "category": "NVIDIA QUADRO",
+      "brand": "ZOTAC GAMING",
+      "product": "GT 710 2GB DDR3",
+      "variant": "2GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": "NVIDIA QUADRO",
+      "brand": "ZOTAC GAMING",
+      "product": "GT 1030 LP 2GB DDR5 1468Mhz",
+      "variant": "2GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 155.0
+    },
+    {
+      "category": "NVIDIA QUADRO",
+      "brand": "ZOTAC GAMING",
+      "product": "RTX 5050 LP 8GB",
+      "variant": "8GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 575.0
+    },
+    {
+      "category": "NVIDIA QUADRO",
+      "brand": "ZOTAC GAMING",
+      "product": "RTX 5050 TWIN EDGE OC 8GB",
+      "variant": "8GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 588.0
+    },
+    {
+      "category": "NVIDIA QUADRO",
+      "brand": "ZOTAC GAMING",
+      "product": "RTX 5060 SOLO 8GB / LP 8GB",
+      "variant": "8GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 735.0
+    },
+    {
+      "category": "NVIDIA QUADRO",
+      "brand": "ZOTAC GAMING",
+      "product": "RTX 5060 Ti AMP 8GB",
+      "variant": "8GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 855.0
+    },
+    {
+      "category": "NVIDIA QUADRO",
+      "brand": "ZOTAC GAMING",
+      "product": "RTX 5060 Ti TWIN EDGE OC 8GB - White",
+      "variant": "8GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 868.0
+    },
+    {
+      "category": "NVIDIA QUADRO",
+      "brand": "ZOTAC GAMING",
+      "product": "RTX 5060 Ti 16GB AMP",
+      "variant": "16GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1259.0
+    },
+    {
+      "category": "NVIDIA QUADRO",
+      "brand": "ZOTAC GAMING",
+      "product": "RTX 5070 TWIN EDGE OC 12GB",
+      "variant": "12GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1428.0
+    },
+    {
+      "category": "NVIDIA QUADRO",
+      "brand": "ZOTAC GAMING",
+      "product": "RTX 5070 Ti SOLID CORE OC 16GB - WHITE",
+      "variant": "16GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2148.0
+    },
+    {
+      "category": "NVIDIA QUADRO",
+      "brand": "ZOTAC GAMING",
+      "product": "RTX 5080 SOLID CORE OC 16GB",
+      "variant": "16GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2708.0
+    },
+    {
+      "category": "NVIDIA QUADRO",
+      "brand": "ZOTAC GAMING",
+      "product": "RTX 5080 SOLID OC 16GB - White",
+      "variant": "16GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2718.0
+    },
+    {
+      "category": "NVIDIA QUADRO",
+      "brand": "ZOTAC GAMING",
+      "product": "RTX 5090 SOLID OC 32GB",
+      "variant": "32GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 12499.0
+    }
+  ],
+  "numeric_tokens_in_source": 2301,
+  "status": "quarantined",
+  "quarantine_reason": "numeric_recall: 81/2301 = 0.04",
+  "raw_response": "{\"rows\": [\n  {\"category\": \"POWER SUPPLY ATX\", \"brand\": \"ASUS\", \"product\": \"UGen Intel® Arc™ Pro B70 32GB GD6\", \"price_sgd\": 2798},\n  {\"category\": \"POWER SUPPLY ATX\", \"product\": \"12+4pin PCIe Gen5 Type-4 Cable\", \"price_sgd\": 25},\n  {\"category\": \"POWER SUPPLY ATX\", \"brand\": \"CORSAIR\", \"product\": \"CX550 550w 80+ Bronze Atx Psu\", \"price_sgd\": 66},\n  {\"category\": \"POWER SUPPLY ATX\", \"brand\": \"CORSAIR\", \"product\": \"CX650 650w 80+ Bronze Atx Psu\", \"price_sgd\": 75},\n  {\"category\": \"POWER SUPPLY ATX\", \"brand\": \"CORSAIR\", \"product\": \"CX750 750w 80+ Bronze Atx Psu\", \"price_sgd\": 88},\n  {\"category\": \"POWER SUPPLY ATX\", \"brand\": \"CORSAIR\", \"product\": \"RM850x 850w FM Cybenetics Gold ATX 3.1 PSU\", \"price_sgd\": 215},\n  {\"category\": \"POWER SUPPLY ATX\", \"brand\": \"CORSAIR\", \"product\": \"RM1000x 1000w FM Cybenetics Gold ATX 3.1 PSU\", \"price_sgd\": 288},\n  {\"category\": \"POWER SUPPLY ATX\", \"brand\": \"CORSAIR\", \"product\": \"RM650e 650w FM Cybenetics Gold ATX 3.1 PSU\", \"price_sgd\": 130},\n  {\"category\": \"POWER SUPPLY ATX\", \"brand\": \"CORSAIR\", \"product\": \"RM750e 750w FM Cybenetics Gold ATX 3.1 PSU\", \"price_sgd\": 150},\n  {\"category\": \"POWER SUPPLY ATX\", \"brand\": \"CORSAIR\", \"product\": \"RM850e 850w FM Cybenetics Gold ATX 3.1 PSU\", \"price_sgd\": 185},\n  {\"category\": \"POWER SUPPLY ATX\", \"brand\": \"CORSAIR\", \"product\": \"RM1000e 1000w FM Cybenetics Gold ATX 3.1\", \"price_sgd\": 225},\n  {\"category\": \"POWER SUPPLY ATX\", \"brand\": \"CORSAIR\", \"product\": \"RM1200e 1200w FM Cybenetics Gold ATX 3.1\", \"price_sgd\": 265},\n  {\"category\": \"POWER SUPPLY ATX\", \"brand\": \"CORSAIR\", \"product\": \"RM850x SHIFT 850w 80 Plus Gold FM ATX PSU\", \"price_sgd\": 199},\n  {\"category\": \"POWER SUPPLY ATX\", \"brand\": \"CORSAIR\", \"product\": \"RM1000x SHIFT 1000w 80 Plus Gold FM ATX PSU\", \"price_sgd\": 308},\n  {\"category\": \"POWER SUPPLY ATX\", \"brand\": \"CORSAIR\", \"product\": \"RM1200x SHIFT 1200w 80 Plus Gold FM ATX PSU\", \"price_sgd\": 355},\n  {\"category\": \"POWER SUPPLY ATX\", \"brand\": \"CORSAIR\", \"product\": \"HX1500i 1500W FM Ultra-Low Noise Platinum ATX\", \"price_sgd\": 459},\n  {\"category\": \"POWER SUPPLY ATX\", \"brand\": \"DARK FLASH\", \"product\": \"EMT750 750w 80+ Bronze Psu\", \"price_sgd\": 79},\n  {\"category\": \"POWER SUPPLY ATX\", \"brand\": \"DARK FLASH\", \"product\": \"EMT850 850w 80+ Bronze Psu\", \"price_sgd\": 89},\n  {\"category\": \"POWER SUPPLY ATX\", \"product\": \"DG 750w 80+ Gold F.Mod ATX3.1 Psu\", \"price_sgd\": 99},\n  {\"category\": \"POWER SUPPLY ATX\", \"product\": \"DG 1050w 80+ Gold F.Mod ATX3.1 Psu\", \"price_sgd\": 168},\n  {\"category\": \"POWER SUPPLY ATX\", \"brand\": \"DEEP COOL\", \"product\": \"PF750X 750W Silver\", \"price_sgd\": 68},\n  {\"category\": \"POWER SUPPLY ATX\", \"brand\": \"DEEP COOL\", \"product\": \"PQ850G 850W Platinum FM (ATX3.1+PCIe5.1)\", \"price_sgd\": 118},\n  {\"category\": \"POWER SUPPLY ATX\", \"brand\": \"DEEP COOL\", \"product\": \"PQ1000G 1000W Plat.FM (ATX3.1+PCIe5.1)\", \"price_sgd\": 148},\n  {\"category\": \"POWER SUPPLY ATX\", \"brand\": \"FSP\", \"product\": \"VITA GM 1000W 80+ Gold FM ATX3.1+Gen5.1\", \"price_sgd\": 179},\n  {\"category\": \"POWER SUPPLY ATX\", \"brand\": \"FSP\", \"product\": \"HYDRO PTM PRO 1200W 80+ Plat.FM ATX3.0+PCIe Gen5\", \"price_sgd\": 320},\n  {\"category\": \"POWER SUPPLY ATX\", \"product\": \"Cannon PRO 2000W (12V-2x6) 80+ Gold PCIe 5.1\", \"price_sgd\": 489},\n  {\"category\": \"POWER SUPPLY ATX\", \"brand\": \"HEADWAY\", \"product\": \"Headway 500W - Bulk Pack\", \"price_sgd\": 25},\n  {\"category\": \"POWER SUPPLY ATX\", \"brand\": \"ICUTE\", \"product\": \"iCute 500W Switching PSU\", \"price_sgd\": 35},\n  {\"category\": \"POWER SUPPLY ATX\", \"brand\": \"NZXT\", \"product\": \"C850 Core Platinum 850W Full modular - Black\", \"price_sgd\": 188},\n  {\"category\": \"POWER SUPPLY ATX\", \"brand\": \"NZXT\", \"product\": \"C1000 Core PSU - 1000W, Platinum, Full Modular\", \"price_sgd\": 198},\n  {\"category\": \"POWER SUPPLY ATX\", \"brand\": \"SEASONIC\", \"product\": \"S12III-650W 80+ Bronze\", \"price_sgd\": 95},\n  {\"category\": \"POWER SUPPLY ATX\", \"brand\": \"SEASONIC\", \"product\": \"G12 GM-750 80+ Gold Semi Mod.ATX2.4 PSU\", \"price_sgd\": 135},\n  {\"category\": \"POWER SUPPLY ATX\", \"brand\": \"SEASONIC\", \"product\": \"G12 GM-850 80+ Gold Semi Mod.ATX2.4 PSU\", \"price_sgd\": 155},\n  {\"category\": \"POWER SUPPLY ATX\", \"brand\": \"SEASONIC\", \"product\": \"Focus GX-750 80+ Gold FM ATX 3.1 PCI-e 5.1\", \"price_sgd\": 205},\n  {\"category\": \"POWER SUPPLY ATX\", \"brand\": \"SEASONIC\", \"product\": \"Focus GX-850 80+ Gold FM ATX 3.1 PCI-e 5.1\", \"price_sgd\": 235},\n  {\"category\": \"POWER SUPPLY ATX\", \"brand\": \"SEASONIC\", \"product\": \"Focus GX-1000 80+ Gold FM ATX 3.1 PCI-e 5.1\", \"price_sgd\": 288},\n  {\"category\": \"POWER SUPPLY ATX\", \"brand\": \"SEASONIC\", \"product\": \"Focus GX-750 White 80+ Gold FM ATX 3.1 PCI-e 5.1\", \"price_sgd\": 188},\n  {\"category\": \"POWER SUPPLY ATX\", \"brand\": \"SEASONIC\", \"product\": \"Focus GX-850 White 80+ Gold FM ATX 3.1 PCI-e 5.1\", \"price_sgd\": 259},\n  {\"category\": \"POWER SUPPLY ATX\", \"brand\": \"SEASONIC\", \"product\": \"Focus GX-1000 White 80+ Gold FM ATX 3.1 PCI-e 5.1\", \"price_sgd\": 308},\n  {\"category\": \"POWER SUPPLY ATX\", \"brand\": \"SILVERSTONE\", \"product\": \"VIVA650 650w 80+ Gold Psu\", \"price_sgd\": 99},\n  {\"category\": \"POWER SUPPLY ATX\", \"brand\": \"DARKFLASH\", \"product\": \"EMT750 750w 80+ Bronze Black\", \"price_sgd\": 69},\n  {\"category\": \"POWER SUPPLY ATX\", \"brand\": \"DARKFLASH\", \"product\": \"EMT850 850w 80+ Bronze Black\", \"price_sgd\": 80},\n  {\"category\": \"POWER SUPPLY ATX\", \"brand\": \"SUPERFLOWER\", \"product\": \"PCIe NON PRO5.0 12VHPWR Cable(Rectangle 8 pin)\", \"price_sgd\": 15},\n  {\"category\": \"POWER SUPPLY ATX\", \"brand\": \"SUPERFLOWER\", \"product\": \"PCIe PRO5.0 12VHPWR Cable(Square 9 pin)\", \"price_sgd\": 15},\n  {\"category\": \"POWER SUPPLY ATX\", \"brand\": \"SUPERFLOWER\", \"product\": \"Leadex III Gold 850W (ATX3.1 +Gen5.1)\", \"price_sgd\": 139},\n  {\"category\": \"POWER SUPPLY ATX\", \"brand\": \"SUPERFLOWER\", \"product\": \"Leadex VIII Platinum Pro 1000W(ATX3.1+PCIe5.1)\", \"price_sgd\": 225},\n  {\"category\": \"GRAPHIC CARDS\", \"brand\": \"ASROCK\", \"product\": \"RX 9070 GRE Challnger 12GB\", \"price_sgd\": 1079},\n  {\"category\": \"GRAPHIC CARDS\", \"brand\": \"GIGABYTE\", \"product\": \"GV R9060XTGAMING OC-8GD\", \"variant\": \"8GB\", \"price_sgd\": 0},\n  {\"category\": \"GRAPHIC CARDS\", \"brand\": \"GIGABYTE\", \"product\": \"GV R9060XTGAMING OC-16GD\", \"variant\": \"16GB\", \"price_sgd\": 0},\n  {\"category\": \"GRAPHIC CARDS\", \"brand\": \"GIGABYTE\", \"product\": \"GV R906XGAMINGOCICE-16GD\", \"variant\": \"16GB\", \"price_sgd\": 0},\n  {\"category\": \"GRAPHIC CARDS\", \"brand\": \"GIGABYTE\", \"product\": \"GV R9070GAMING OC-16GD\", \"variant\": \"16GB\", \"price_sgd\": 0},\n  {\"category\": \"GRAPHIC CARDS\", \"brand\": \"POWERCOLOR\", \"product\": \"Reaper Black RX 9060 XT 8GB GDDR6\", \"variant\": \"8GB\", \"price_sgd\": 625},\n  {\"category\": \"GRAPHIC CARDS\", \"brand\": \"POWERCOLOR\", \"product\": \"Reaper Black RX 9060 XT 16GB GDDR6\", \"variant\": \"16GB\", \"price_sgd\": 905},\n  {\"category\": \"GRAPHIC CARDS\", \"brand\": \"POWERCOLOR\", \"product\": \"Hellhound RX 9060 XT 16GB GDDR6\", \"variant\": \"16GB\", \"price_sgd\": 930},\n  {\"category\": \"GRAPHIC CARDS\", \"brand\": \"POWERCOLOR\", \"product\": \"Reaper RX 9070 GRE 12GB GDDR6\", \"variant\": \"12GB\", \"price_sgd\": 828},\n  {\"category\": \"GRAPHIC CARDS\", \"brand\": \"POWERCOLOR\", \"product\": \"Reaper RX 9070 XT 16GB GDDR6\", \"variant\": \"16GB\", \"price_sgd\": 1295},\n  {\"category\": \"GRAPHIC CARDS\", \"brand\": \"POWERCOLOR\", \"product\": \"Hellhound RX 9070 XT 16GB GDDR6\", \"variant\": \"16GB\", \"price_sgd\": 1349},\n  {\"category\": \"GRAPHIC CARDS\", \"brand\": \"DARK FLASH\", \"product\": \"AI PRO R9700 32GB GDDR6\", \"variant\": \"32GB\", \"price_sgd\": 2418},\n  {\"category\": \"GRAPHIC CARDS\", \"brand\": \"SAPPHIRE\", \"product\": \"NITRO+ RX 6750 XT GAMING OC12G\", \"variant\": \"12GB\", \"price_sgd\": 0},\n  {\"category\": \"GRAPHIC CARDS\", \"brand\": \"SAPPHIRE\", \"product\": \"PULSE RX 9060 XT OC 16GB\", \"variant\": \"16GB\", \"price_sgd\": 0},\n  {\"category\": \"GRAPHIC CARDS\", \"brand\": \"SAPPHIRE\", \"product\": \"PURE RX 9060 XT OC 16GB\", \"variant\": \"16GB\", \"price_sgd\": 0},\n  {\"category\": \"GRAPHIC CARDS\", \"brand\": \"SAPPHIRE\", \"product\": \"NITRO+ RX 9060 XT OC 16GB\", \"variant\": \"16GB\", \"price_sgd\": 0},\n  {\"category\": \"GRAPHIC CARDS\", \"brand\": \"SAPPHIRE\", \"product\": \"PULSE RX9070 GRE Gaming OC 12GB GD6\", \"variant\": \"12GB\", \"price_sgd\": 0},\n  {\"category\": \"GRAPHIC CARDS\", \"brand\": \"SAPPHIRE\", \"product\": \"PULSE RX 9070 XT GAMING 16GB\", \"variant\": \"16GB\", \"price_sgd\": 1345},\n  {\"category\": \"GRAPHIC CARDS\", \"brand\": \"SAPPHIRE\", \"product\": \"NITRO+ RX 9070 XT GAMING OC 16GB\", \"variant\": \"16GB\", \"price_sgd\": 0},\n  {\"category\": \"GRAPHIC CARDS\", \"brand\": \"SAPPHIRE\", \"product\": \"AI PRO R9700 32GB\", \"variant\": \"32GB\", \"price_sgd\": 3588},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"ASUS\", \"product\": \"GT730-SL-2GD5-BRK GD5\", \"variant\": \"2GB\", \"price_sgd\": 185},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"ASUS\", \"product\": \"GT730-4H-SL-2GD5 4 x HDMI\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"ASUS\", \"product\": \"GT1030-SL-2G-BRK LOW PROFILE\", \"variant\": \"2GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"ASUS\", \"product\": \"DUAL-RTX5050-O8G\", \"variant\": \"8GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"ASUS\", \"product\": \"DUAL-RTX5060-O8G\", \"variant\": \"8GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"ASUS\", \"product\": \"PRIME-RTX5060-O8G\", \"variant\": \"8GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"ASUS\", \"product\": \"DUAL-RTX5060TI-O8G\", \"variant\": \"8GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"ASUS\", \"product\": \"PRIME-RTX5060TI-O8G\", \"variant\": \"8GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"ASUS\", \"product\": \"DUAL-RTX5060TI-O16G\", \"variant\": \"16GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"ASUS\", \"product\": \"PRIME-RTX5060Ti-O16G\", \"variant\": \"16GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"ASUS\", \"product\": \"TUF-RTX5060Ti-O16G-GAMING\", \"variant\": \"16GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"ASUS\", \"product\": \"DUAL-RTX5070-O12G\", \"variant\": \"12GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"ASUS\", \"product\": \"PRIME-RTX5070-O12G\", \"variant\": \"12GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"ASUS\", \"product\": \"PRIME-RTX5070TI-O16G\", \"variant\": \"16GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"ASUS\", \"product\": \"TUF-RTX5070TI-O16G-GAMING\", \"variant\": \"16GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"ASUS\", \"product\": \"PRIME-RTX5080-O16G\", \"variant\": \"16GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"ASUS\", \"product\": \"TUF-RTX5080-O16G-GAMING\", \"variant\": \"16GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"GIGABYTE\", \"product\": \"GV N5050WF2OC-8GD\", \"variant\": \"8GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"GIGABYTE\", \"product\": \"GV N5050OC-8GL\", \"variant\": \"8GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"GIGABYTE\", \"product\": \"GV N5050GAMING OC-8GD\", \"variant\": \"8GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"GIGABYTE\", \"product\": \"GV N5060WF2OC-8GD\", \"variant\": \"8GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"GIGABYTE\", \"product\": \"GV N5060OC-8GL\", \"variant\": \"8GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"GIGABYTE\", \"product\": \"GV N5060EAGLE OC-8GD\", \"variant\": \"8GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"GIGABYTE\", \"product\": \"GV N5060EAGLEOC ICE-8GD\", \"variant\": \"8GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"GIGABYTE\", \"product\": \"GV N5060GAMING OC-8GD\", \"variant\": \"8GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"GIGABYTE\", \"product\": \"GV N506TWF2OC-8GD\", \"variant\": \"8GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"GIGABYTE\", \"product\": \"GV N506TGAMING OC-8GD\", \"variant\": \"8GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"GIGABYTE\", \"product\": \"GV N506TAERO OC-8GD\", \"variant\": \"8GD\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"GIGABYTE\", \"product\": \"GV N5070WF3OC-12GD\", \"variant\": \"12GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"GIGABYTE\", \"product\": \"GV N5070EAGLEOC ICE-12GD\", \"variant\": \"12GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"GIGABYTE\", \"product\": \"GV N5070GAMING OC-12GD\", \"variant\": \"12GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"GIGABYTE\", \"product\": \"GV N5070AERO OC-12GD\", \"variant\": \"12GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"GIGABYTE\", \"product\": \"GV N5070AORUS M-12GD\", \"variant\": \"12GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"GIGABYTE\", \"product\": \"GV N507TWF3OCV2-16GD\", \"variant\": \"16GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"GIGABYTE\", \"product\": \"GV N507TEAGLE OC-16GD\", \"variant\": \"16GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"GIGABYTE\", \"product\": \"GV N507TGAMING OC-16GD\", \"variant\": \"16GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"GIGABYTE\", \"product\": \"GV N507TAERO OC-16GD\", \"variant\": \"16GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"GIGABYTE\", \"product\": \"GV N5080WF3OC-16GD\", \"variant\": \"16GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"GIGABYTE\", \"product\": \"GV N5080GAMING OC-16GD\", \"variant\": \"16GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"GIGABYTE\", \"product\": \"GV N5080AERO OC-16GD\", \"variant\": \"16GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"GIGABYTE\", \"product\": \"GV N5080AORUS M-16GD\", \"variant\": \"16GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"GIGABYTE\", \"product\": \"GV N5080AORUSM ICE-16GD\", \"variant\": \"16GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"GIGABYTE\", \"product\": \"GV N5090WF3OC-32GD\", \"variant\": \"32GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"GIGABYTE\", \"product\": \"GV N5090GAMING OC-32GD\", \"variant\": \"32GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"GIGABYTE\", \"product\": \"GV N5090AORUS M-32GD\", \"variant\": \"32GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"GIGABYTE\", \"product\": \"GV N5090AORUSM ICE-32GD\", \"variant\": \"32GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"GIGABYTE\", \"product\": \"GV N5090AORUSST ICE-32GD\", \"variant\": \"32GD\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"GIGABYTE\", \"product\": \"GV N5090AORUSX W-32GD\", \"variant\": \"32GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"MSI\", \"product\": \"RTX3050 VENTUS 2X E OC 6G\", \"variant\": \"6GB\", \"price_sgd\": 425},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"MSI\", \"product\": \"RTX5050 SHADOW 2X OC 8G\", \"variant\": \"8GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"MSI\", \"product\": \"RTX5060 SHADOW 2X OC 8G\", \"variant\": \"8GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"MSI\", \"product\": \"RTX5060TI SHADOW 2X OC PLUS 8G D7\", \"variant\": \"8GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"MSI\", \"product\": \"RTX5070 SHADOW 2X OC 12G D7\", \"variant\": \"12GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA CHIPSET GRAPHIC CARDS\", \"brand\": \"MSI\", \"product\": \"RTX5070TI SHADOW 3X OC 16G D7\", \"variant\": \"16GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA QUADRO\", \"brand\": \"NVIDIA\", \"product\": \"RTX PRO 6000 BLACKWELL 96GB GD7 ECC WS\", \"variant\": \"96GB\", \"price_sgd\": 32988},\n  {\"category\": \"NVIDIA QUADRO\", \"brand\": \"NVIDIA\", \"product\": \"RTX PRO 5500 BLACKWELL 84GB GD7 ECC\", \"variant\": \"84GB\", \"price_sgd\": 26268},\n  {\"category\": \"NVIDIA QUADRO\", \"brand\": \"NVIDIA\", \"product\": \"RTX PRO 5000 BLACKWELL 48GB GD7 ECC\", \"variant\": \"48GB\", \"price_sgd\": 14975},\n  {\"category\": \"NVIDIA QUADRO\", \"brand\": \"NVIDIA\", \"product\": \"RTX PRO 4500 BLACKWELL 32GB GD7 ECC\", \"variant\": \"32GB\", \"price_sgd\": 8888},\n  {\"category\": \"NVIDIA QUADRO\", \"brand\": \"NVIDIA\", \"product\": \"RTX PRO 4000 BLACKWELL 24GB GD7 ECC\", \"variant\": \"24GB\", \"price_sgd\": 5648},\n  {\"category\": \"NVIDIA QUADRO\", \"brand\": \"NVIDIA\", \"product\": \"RTX PRO 2000 BLACKWELL LP 16GB GD7 ECC\", \"variant\": \"16GB\", \"price_sgd\": 3045},\n  {\"category\": \"NVIDIA QUADRO\", \"brand\": \"NVIDIA\", \"product\": \"RTX A1000 8GB (Ampere)\", \"variant\": \"8GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA QUADRO\", \"brand\": \"NVIDIA\", \"product\": \"RTX A400 4GB (Ampere)\", \"variant\": \"4GB\", \"price_sgd\": 588},\n  {\"category\": \"NVIDIA QUADRO\", \"brand\": \"PALIT\", \"product\": \"RTX 3050 STORMX 6GB\", \"variant\": \"6GB\", \"price_sgd\": 395},\n  {\"category\": \"NVIDIA QUADRO\", \"brand\": \"PALIT\", \"product\": \"RTX 5050 STORMX 8GB\", \"variant\": \"8GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA QUADRO\", \"brand\": \"PALIT\", \"product\": \"RTX 5060 INFINITY 2 OC 8GB\", \"variant\": \"8GB\", \"price_sgd\": 719},\n  {\"category\": \"NVIDIA QUADRO\", \"brand\": \"PALIT\", \"product\": \"RTX 5060 WHITE OC 8GB\", \"variant\": \"8GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA QUADRO\", \"brand\": \"PALIT\", \"product\": \"RTX 5060 Ti 8GB DUAL\", \"variant\": \"8GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA QUADRO\", \"brand\": \"PALIT\", \"product\": \"RTX 5070 INFINITY 3 12GB\", \"variant\": \"12GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA QUADRO\", \"brand\": \"PALIT\", \"product\": \"RTX 5070 WHITE OC 12GB\", \"variant\": \"12GB\", \"price_sgd\": 1429},\n  {\"category\": \"NVIDIA QUADRO\", \"brand\": \"PALIT\", \"product\": \"RTX5070Ti GAMING PRO S 16G\", \"variant\": \"16GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA QUADRO\", \"brand\": \"PALIT\", \"product\": \"RTX 5080 INFINITY 3 16GB\", \"variant\": \"16GB\", \"price_sgd\": 2899},\n  {\"category\": \"NVIDIA QUADRO\", \"brand\": \"PALIT\", \"product\": \"RTX5080 GAMING PRO OC 16G\", \"variant\": \"16GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA QUADRO\", \"brand\": \"PNY\", \"product\": \"RTX 5050 8GB DUAL FAN - Black\", \"variant\": \"8GB\", \"price_sgd\": 578},\n  {\"category\": \"NVIDIA QUADRO\", \"brand\": \"PNY\", \"product\": \"RTX 5070Ti 16GB TRIPLE FAN ARGB OC\", \"variant\": \"16GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA QUADRO\", \"brand\": \"PNY\", \"product\": \"RTX 5080 16GB TRIPLE FAN - Black\", \"variant\": \"16GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA QUADRO\", \"brand\": \"ZOTAC GAMING\", \"product\": \"GT 710 2GB DDR3\", \"variant\": \"2GB\", \"price_sgd\": 75},\n  {\"category\": \"NVIDIA QUADRO\", \"brand\": \"ZOTAC GAMING\", \"product\": \"GT 1030 LP 2GB DDR5 1468Mhz\", \"variant\": \"2GB\", \"price_sgd\": 155},\n  {\"category\": \"NVIDIA QUADRO\", \"brand\": \"ZOTAC GAMING\", \"product\": \"RTX 3050 SOLO 6GB\", \"variant\": \"6GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA QUADRO\", \"brand\": \"ZOTAC GAMING\", \"product\": \"RTX 3050 6GB LP\", \"variant\": \"6GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA QUADRO\", \"brand\": \"ZOTAC GAMING\", \"product\": \"RTX 3050 ECO SOLO 8GB\", \"variant\": \"8GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA QUADRO\", \"brand\": \"ZOTAC GAMING\", \"product\": \"RTX 5050 LP 8GB\", \"variant\": \"8GB\", \"price_sgd\": 575},\n  {\"category\": \"NVIDIA QUADRO\", \"brand\": \"ZOTAC GAMING\", \"product\": \"RTX 5050 TWIN EDGE OC 8GB\", \"variant\": \"8GB\", \"price_sgd\": 588},\n  {\"category\": \"NVIDIA QUADRO\", \"brand\": \"ZOTAC GAMING\", \"product\": \"RTX 5060 SOLO 8GB / LP 8GB\", \"variant\": \"8GB\", \"price_sgd\": 735},\n  {\"category\": \"NVIDIA QUADRO\", \"brand\": \"ZOTAC GAMING\", \"product\": \"RTX 5060 TWIN EDGE PLUS 8GB\", \"variant\": \"8GB\", \"price_sgd\": 0},\n  {\"category\": \"NVIDIA QUADRO\", \"brand\": \"ZOTAC GAMING\", \"product\": \"RTX 5060 Ti AMP 8GB\", \"variant\": \"8GB\", \"price_sgd\": 855},\n  {\"category\": \"NVIDIA QUADRO\", \"brand\": \"ZOTAC GAMING\", \"product\": \"RTX 5060 Ti TWIN EDGE OC 8GB - White\", \"variant\": \"8GB\", \"price_sgd\": 868},\n  {\"category\": \"NVIDIA QUADRO\", \"brand\": \"ZOTAC GAMING\", \"product\": \"RTX 5060 Ti 16GB AMP\", \"variant\": \"16GB\", \"price_sgd\": 1259},\n  {\"category\": \"NVIDIA QUADRO\", \"brand\": \"ZOTAC GAMING\", \"product\": \"RTX 5070 TWIN EDGE OC 12GB\", \"variant\": \"12GB\", \"price_sgd\": 1428},\n  {\"category\": \"NVIDIA QUADRO\", \"brand\": \"ZOTAC GAMING\", \"product\": \"RTX 5070 Ti SOLID CORE OC 16GB - WHITE\", \"variant\": \"16GB\", \"price_sgd\": 2148},\n  {\"category\": \"NVIDIA QUADRO\", \"brand\": \"ZOTAC GAMING\", \"product\": \"RTX 5080 SOLID CORE OC 16GB\", \"variant\": \"16GB\", \"price_sgd\": 2708},\n  {\"category\": \"NVIDIA QUADRO\", \"brand\": \"ZOTAC GAMING\", \"product\": \"RTX 5080 SOLID OC 16GB - White\", \"variant\": \"16GB\", \"price_sgd\": 2718},\n  {\"category\": \"NVIDIA QUADRO\", \"brand\": \"ZOTAC GAMING\", \"product\": \"RTX 5090 SOLID OC 32GB\", \"variant\": \"32GB\", \"price_sgd\": 12499}\n]}"
+}

@@ -1,0 +1,44 @@
+{
+  "rows": [
+    {
+      "product": "i5-14400F + RTX 5060 8GB",
+      "variant": "16GB | 1TB",
+      "price_sgd": 11589
+    },
+    {
+      "product": "Core U5 225F + RTX 5060 8GB",
+      "variant": "16GB | 1TB",
+      "price_sgd": 11729
+    },
+    {
+      "product": "Core U5 225F + RX 9060XT 16GB",
+      "variant": "16GB | 1TB",
+      "price_sgd": 11899
+    },
+    {
+      "product": "Core U5 225F + RTX 5060Ti 8GB",
+      "variant": "16GB | 1TB",
+      "price_sgd": 11789
+    },
+    {
+      "product": "Core U5 225F + RTX 5070 12GB",
+      "variant": "16GB | 2TB",
+      "price_sgd": 2529
+    },
+    {
+      "product": "Core U5 250K + RTX 5060Ti 16GB",
+      "variant": "32GB | 2TB",
+      "price_sgd": 2469
+    },
+    {
+      "product": "Core U5 250K + RTX 5070 12GB",
+      "variant": "32GB | 2TB",
+      "price_sgd": 2899
+    },
+    {
+      "product": "Core U7 270K + RTX 5070Ti 16GB",
+      "variant": "32GB | 2TB",
+      "price_sgd": 3959
+    }
+  ]
+}

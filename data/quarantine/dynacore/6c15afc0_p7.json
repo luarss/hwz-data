@@ -1,0 +1,95 @@
+{
+  "sha256": "6c15afc0b25bfe93c969047f26abd1023fd6ad2d913a872182ef8f8b554a2b97",
+  "vendor": "dynacore",
+  "page_number": 7,
+  "method": "text_layer_llm",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "rows": [
+    {
+      "category": null,
+      "brand": null,
+      "product": "Ryzen 7 7700 + RX 9070XT 16GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2499.0
+    },
+    {
+      "category": null,
+      "brand": null,
+      "product": "Ryzen 5 7500X3D + RTX 5060 8GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1809.0
+    },
+    {
+      "category": null,
+      "brand": null,
+      "product": "Ryzen 7 7700 + RTX 5060Ti 16GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2129.0
+    },
+    {
+      "category": null,
+      "brand": null,
+      "product": "Ryzen 5 7500X3D + RTX 5070 12GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2629.0
+    },
+    {
+      "category": null,
+      "brand": null,
+      "product": "Ryzen 5 7500X3D + RX 9070 GRE 12GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2279.0
+    },
+    {
+      "category": null,
+      "brand": null,
+      "product": "Ryzen 7 7800X3D + RX 9070XT 16GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2919.0
+    },
+    {
+      "category": null,
+      "brand": null,
+      "product": "Ryzen 7 7800X3D + RTX 5070 12GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3019.0
+    },
+    {
+      "category": null,
+      "brand": null,
+      "product": "Ryzen 7 7800X3D + RTX 5070Ti 16GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3759.0
+    },
+    {
+      "category": null,
+      "brand": null,
+      "product": "Ryzen 7 7800X3D + RTX 5080 16GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 4759.0
+    }
+  ],
+  "numeric_tokens_in_source": 30,
+  "status": "quarantined",
+  "quarantine_reason": "numeric_recall: 9/30 = 0.30",
+  "raw_response": "{\"rows\": [\n  {\"product\": \"Ryzen 7 7700 + RX 9070XT 16GB\", \"price_sgd\": 2499},\n  {\"product\": \"Ryzen 5 7500X3D + RTX 5060 8GB\", \"price_sgd\": 1809},\n  {\"product\": \"Ryzen 7 7700 + RTX 5060Ti 16GB\", \"price_sgd\": 2129},\n  {\"product\": \"Ryzen 5 7500X3D + RTX 5070 12GB\", \"price_sgd\": 2629},\n  {\"product\": \"Ryzen 5 7500X3D + RX 9070 GRE 12GB\", \"price_sgd\": 2279},\n  {\"product\": \"Ryzen 7 7800X3D + RX 9070XT 16GB\", \"price_sgd\": 2919},\n  {\"product\": \"Ryzen 7 7800X3D + RTX 5070 12GB\", \"price_sgd\": 3019},\n  {\"product\": \"Ryzen 7 7800X3D + RTX 5070Ti 16GB\", \"price_sgd\": 3759},\n  {\"product\": \"Ryzen 7 7800X3D + RTX 5080 16GB\", \"price_sgd\": 4759}\n]}"
+}

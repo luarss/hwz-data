@@ -1,0 +1,212 @@
+{
+  "sha256": "6c15afc0b25bfe93c969047f26abd1023fd6ad2d913a872182ef8f8b554a2b97",
+  "vendor": "dynacore",
+  "page_number": 13,
+  "method": "text_layer_llm",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "rows": [
+    {
+      "category": "Mini PC",
+      "brand": null,
+      "product": "R7",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1599.0
+    },
+    {
+      "category": "Mini PC",
+      "brand": null,
+      "product": "i7",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1088.0
+    },
+    {
+      "category": "Mini PC",
+      "brand": null,
+      "product": "i5",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 849.0
+    },
+    {
+      "category": "Mini PC",
+      "brand": null,
+      "product": "R5",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 649.0
+    },
+    {
+      "category": "Mini PC",
+      "brand": "GMKtec",
+      "product": "EVO-X5 Pro",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 11999.0
+    },
+    {
+      "category": "Mini PC",
+      "brand": "GMKtec",
+      "product": "EVO-X2",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 5899.0
+    },
+    {
+      "category": "Mini PC",
+      "brand": "GMKtec",
+      "product": "EVO-X1 Pro",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2299.0
+    },
+    {
+      "category": "Mini PC",
+      "brand": "NVIDIA",
+      "product": "NVIDIA DGX SPARK AI SUPERCOMPUTER MiniPC FULL SET",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 8488.0
+    },
+    {
+      "category": "Mini PC",
+      "brand": "ASUS",
+      "product": "U9",
+      "variant": "BLK",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 5899.0
+    },
+    {
+      "category": "Mini PC",
+      "brand": "ASUS",
+      "product": "U9",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 4999.0
+    },
+    {
+      "category": "Mini PC",
+      "brand": "ASUS",
+      "product": "U9",
+      "variant": "WHITE",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 5999.0
+    },
+    {
+      "category": "Mini PC",
+      "brand": "ASUS",
+      "product": "ASUS ROG NUC 16 RNUC15JNK9X489A0 FULL SET",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3999.0
+    },
+    {
+      "category": "Mini PC",
+      "brand": "ASUS",
+      "product": "ASUS ASCENT GX10 AI SUPERCOMPUTER FULL SET",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 11499.0
+    },
+    {
+      "category": "Mini PC",
+      "brand": "ASUS",
+      "product": "U9 ROG",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 11888.0
+    },
+    {
+      "category": "Mini PC",
+      "brand": "ASUS",
+      "product": "U9",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2488.0
+    },
+    {
+      "category": "Mini PC",
+      "brand": "DELL",
+      "product": "DELL PRO MAX GB10 FCM1253 FULL SET",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 11999.0
+    },
+    {
+      "category": "Mini PC",
+      "brand": "PRITTEC",
+      "product": "i5",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 876.0
+    },
+    {
+      "category": "Mini PC",
+      "brand": "PRITTEC",
+      "product": "i7",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1188.0
+    },
+    {
+      "category": "Mini PC",
+      "brand": "GEEKOM",
+      "product": "Ai 9",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2218.0
+    },
+    {
+      "category": "Mini PC",
+      "brand": "GEEKOM",
+      "product": "Ai 9",
+      "variant": "MEGA",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 5728.0
+    },
+    {
+      "category": "Mini PC",
+      "brand": null,
+      "product": "X9",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2199.0
+    },
+    {
+      "category": "Mini PC",
+      "brand": null,
+      "product": "X7",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2099.0
+    }
+  ],
+  "numeric_tokens_in_source": 47,
+  "status": "quarantined",
+  "quarantine_reason": "numeric_recall: 22/47 = 0.47; product_names_sane: 12/22 unknown or short",
+  "raw_response": "{\"rows\":[{\"category\":\"Mini PC\",\"product\":\"R7\",\"price_sgd\":1599},{\"category\":\"Mini PC\",\"product\":\"i7\",\"price_sgd\":1088},{\"category\":\"Mini PC\",\"product\":\"i5\",\"price_sgd\":849},{\"category\":\"Mini PC\",\"product\":\"R5\",\"price_sgd\":649},{\"category\":\"Mini PC\",\"brand\":\"GMKtec\",\"product\":\"EVO-X5 Pro\",\"price_sgd\":11999},{\"category\":\"Mini PC\",\"brand\":\"GMKtec\",\"product\":\"EVO-X2\",\"price_sgd\":5899},{\"category\":\"Mini PC\",\"brand\":\"GMKtec\",\"product\":\"EVO-X1 Pro\",\"price_sgd\":2299},{\"category\":\"Mini PC\",\"brand\":\"NVIDIA\",\"product\":\"NVIDIA DGX SPARK AI SUPERCOMPUTER MiniPC FULL SET\",\"price_sgd\":8488},{\"category\":\"Mini PC\",\"brand\":\"ASUS\",\"product\":\"U9\",\"variant\":\"BLK\",\"price_sgd\":5899},{\"category\":\"Mini PC\",\"brand\":\"ASUS\",\"product\":\"U9\",\"price_sgd\":4999},{\"category\":\"Mini PC\",\"brand\":\"ASUS\",\"product\":\"U9\",\"variant\":\"WHITE\",\"price_sgd\":5999},{\"category\":\"Mini PC\",\"brand\":\"ASUS\",\"product\":\"ASUS ROG NUC 16 RNUC15JNK9X489A0 FULL SET\",\"price_sgd\":3999},{\"category\":\"Mini PC\",\"brand\":\"ASUS\",\"product\":\"ASUS ASCENT GX10 AI SUPERCOMPUTER FULL SET\",\"price_sgd\":11499},{\"category\":\"Mini PC\",\"brand\":\"ASUS\",\"product\":\"U9 ROG\",\"price_sgd\":11888},{\"category\":\"Mini PC\",\"brand\":\"ASUS\",\"product\":\"U9\",\"price_sgd\":2488},{\"category\":\"Mini PC\",\"brand\":\"DELL\",\"product\":\"DELL PRO MAX GB10 FCM1253 FULL SET\",\"price_sgd\":11999},{\"category\":\"Mini PC\",\"brand\":\"PRITTEC\",\"product\":\"i5\",\"price_sgd\":876},{\"category\":\"Mini PC\",\"brand\":\"PRITTEC\",\"product\":\"i7\",\"price_sgd\":1188},{\"category\":\"Mini PC\",\"brand\":\"GEEKOM\",\"product\":\"Ai 9\",\"price_sgd\":2218},{\"category\":\"Mini PC\",\"brand\":\"GEEKOM\",\"product\":\"Ai 9\",\"variant\":\"MEGA\",\"price_sgd\":5728},{\"category\":\"Mini PC\",\"product\":\"X9\",\"price_sgd\":2199},{\"category\":\"Mini PC\",\"product\":\"X7\",\"price_sgd\":2099}]}"
+}

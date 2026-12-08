@@ -1,0 +1,86 @@
+{
+  "sha256": "6c15afc0b25bfe93c969047f26abd1023fd6ad2d913a872182ef8f8b554a2b97",
+  "vendor": "dynacore",
+  "page_number": 9,
+  "method": "text_layer_llm",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "rows": [
+    {
+      "category": null,
+      "brand": null,
+      "product": "i5-14400F + RTX 5060 8GB",
+      "variant": "16GB | 1TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 11589.0
+    },
+    {
+      "category": null,
+      "brand": null,
+      "product": "Core U5 225F + RTX 5060 8GB",
+      "variant": "16GB | 1TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 11729.0
+    },
+    {
+      "category": null,
+      "brand": null,
+      "product": "Core U5 225F + RX 9060XT 16GB",
+      "variant": "16GB | 1TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 11899.0
+    },
+    {
+      "category": null,
+      "brand": null,
+      "product": "Core U5 225F + RTX 5060Ti 8GB",
+      "variant": "16GB | 1TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 11789.0
+    },
+    {
+      "category": null,
+      "brand": null,
+      "product": "Core U5 225F + RTX 5070 12GB",
+      "variant": "16GB | 2TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2529.0
+    },
+    {
+      "category": null,
+      "brand": null,
+      "product": "Core U5 250K + RTX 5060Ti 16GB",
+      "variant": "32GB | 2TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2469.0
+    },
+    {
+      "category": null,
+      "brand": null,
+      "product": "Core U5 250K + RTX 5070 12GB",
+      "variant": "32GB | 2TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2899.0
+    },
+    {
+      "category": null,
+      "brand": null,
+      "product": "Core U7 270K + RTX 5070Ti 16GB",
+      "variant": "32GB | 2TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3959.0
+    }
+  ],
+  "numeric_tokens_in_source": 29,
+  "status": "quarantined",
+  "quarantine_reason": "numeric_recall: 8/29 = 0.28",
+  "raw_response": "{\n  \"rows\": [\n    {\n      \"product\": \"i5-14400F + RTX 5060 8GB\",\n      \"variant\": \"16GB | 1TB\",\n      \"price_sgd\": 11589\n    },\n    {\n      \"product\": \"Core U5 225F + RTX 5060 8GB\",\n      \"variant\": \"16GB | 1TB\",\n      \"price_sgd\": 11729\n    },\n    {\n      \"product\": \"Core U5 225F + RX 9060XT 16GB\",\n      \"variant\": \"16GB | 1TB\",\n      \"price_sgd\": 11899\n    },\n    {\n      \"product\": \"Core U5 225F + RTX 5060Ti 8GB\",\n      \"variant\": \"16GB | 1TB\",\n      \"price_sgd\": 11789\n    },\n    {\n      \"product\": \"Core U5 225F + RTX 5070 12GB\",\n      \"variant\": \"16GB | 2TB\",\n      \"price_sgd\": 2529\n    },\n    {\n      \"product\": \"Core U5 250K + RTX 5060Ti 16GB\",\n      \"variant\": \"32GB | 2TB\",\n      \"price_sgd\": 2469\n    },\n    {\n      \"product\": \"Core U5 250K + RTX 5070 12GB\",\n      \"variant\": \"32GB | 2TB\",\n      \"price_sgd\": 2899\n    },\n    {\n      \"product\": \"Core U7 270K + RTX 5070Ti 16GB\",\n      \"variant\": \"32GB | 2TB\",\n      \"price_sgd\": 3959\n    }\n  ]\n}"
+}

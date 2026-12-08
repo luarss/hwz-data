@@ -1,0 +1,194 @@
+{
+  "sha256": "b9c22241421af00e231a46d01a4add9a4e99426b07ea8efd8e8ea3c5f8e1fe69",
+  "vendor": "pc_themes",
+  "page_number": 4,
+  "method": "text_layer_llm",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "rows": [
+    {
+      "category": "CPU",
+      "brand": "ASUS",
+      "product": "ASUS PRIME H610M-A WIFI D5",
+      "variant": "Intel i3 14100",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 219.0
+    },
+    {
+      "category": "CPU",
+      "brand": "ASUS",
+      "product": "ASUS PRIME H610M-A WIFI D5",
+      "variant": "Intel i5 14400",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 377.0
+    },
+    {
+      "category": "CPU",
+      "brand": "ASUS",
+      "product": "ASUS PRIME H610M-A WIFI D5",
+      "variant": "Intel i7 14700",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 457.0
+    },
+    {
+      "category": "CPU",
+      "brand": "ASUS",
+      "product": "ASUS PRIME H610M-A WIFI D5",
+      "variant": "Intel i9 14900K",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 700.0
+    },
+    {
+      "category": "CPU",
+      "brand": "ASUS",
+      "product": "ASUS PRIME H610M-A WIFI D5",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 918.0
+    },
+    {
+      "category": "CPU",
+      "brand": "ASUS",
+      "product": "ASUS PRIME B760M-K",
+      "variant": "Intel i3 14100",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 219.0
+    },
+    {
+      "category": "CPU",
+      "brand": "ASUS",
+      "product": "ASUS PRIME B760M-K",
+      "variant": "Intel i5 14400",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 345.0
+    },
+    {
+      "category": "CPU",
+      "brand": "ASUS",
+      "product": "ASUS PRIME B760M-K",
+      "variant": "Intel i7 14700",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 424.0
+    },
+    {
+      "category": "CPU",
+      "brand": "ASUS",
+      "product": "ASUS PRIME B760M-K",
+      "variant": "Intel i9 14900K",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 668.0
+    },
+    {
+      "category": "CPU",
+      "brand": "ASUS",
+      "product": "ASUS PRIME B760M-K",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 886.0
+    },
+    {
+      "category": "CPU",
+      "brand": "ASUS",
+      "product": "ASUS PRIME B760M-A WIFI D5",
+      "variant": "Intel i3 14100",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 259.0
+    },
+    {
+      "category": "CPU",
+      "brand": "ASUS",
+      "product": "ASUS PRIME B760M-A WIFI D5",
+      "variant": "Intel i5 14400",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 372.0
+    },
+    {
+      "category": "CPU",
+      "brand": "ASUS",
+      "product": "ASUS PRIME B760M-A WIFI D5",
+      "variant": "Intel i7 14700",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 451.0
+    },
+    {
+      "category": "CPU",
+      "brand": "ASUS",
+      "product": "ASUS PRIME B760M-A WIFI D5",
+      "variant": "Intel i9 14900K",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 695.0
+    },
+    {
+      "category": "CPU",
+      "brand": "ASUS",
+      "product": "ASUS PRIME B760M-A WIFI D5",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 913.0
+    },
+    {
+      "category": "CPU",
+      "brand": "ASUS",
+      "product": "ASUS TUF Gaming B760M-Plus Wi-Fi D5",
+      "variant": "Intel i3 14100",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 310.0
+    },
+    {
+      "category": "CPU",
+      "brand": "ASUS",
+      "product": "ASUS TUF Gaming B760M-Plus Wi-Fi D5",
+      "variant": "Intel i5 14400",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 448.0
+    },
+    {
+      "category": "CPU",
+      "brand": "ASUS",
+      "product": "ASUS TUF Gaming B760M-Plus Wi-Fi D5",
+      "variant": "Intel i7 14700",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 528.0
+    },
+    {
+      "category": "CPU",
+      "brand": "ASUS",
+      "product": "ASUS TUF Gaming B760M-Plus Wi-Fi D5",
+      "variant": "Intel i9 14900K",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 771.0
+    },
+    {
+      "category": "CPU",
+      "brand": "ASUS",
+      "product": "ASUS TUF Gaming B760M-Plus Wi-Fi D5",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 989.0
+    }
+  ],
+  "numeric_tokens_in_source": 913,
+  "status": "quarantined",
+  "quarantine_reason": "numeric_recall: 20/913 = 0.02",
+  "raw_response": "{\n  \"rows\": [\n    {\n      \"category\": \"CPU\",\n      \"brand\": \"ASUS\",\n      \"product\": \"ASUS PRIME H610M-A WIFI D5\",\n      \"variant\": \"Intel i3 14100\",\n      \"price_sgd\": 219\n    },\n    {\n      \"category\": \"CPU\",\n      \"brand\": \"ASUS\",\n      \"product\": \"ASUS PRIME H610M-A WIFI D5\",\n      \"variant\": \"Intel i5 14400\",\n      \"price_sgd\": 377\n    },\n    {\n      \"category\": \"CPU\",\n      \"brand\": \"ASUS\",\n      \"product\": \"ASUS PRIME H610M-A WIFI D5\",\n      \"variant\": \"Intel i7 14700\",\n      \"price_sgd\": 457\n    },\n    {\n      \"category\": \"CPU\",\n      \"brand\": \"ASUS\",\n      \"product\": \"ASUS PRIME H610M-A WIFI D5\",\n      \"variant\": \"Intel i9 14900K\",\n      \"price_sgd\": 700\n    },\n    {\n      \"category\": \"CPU\",\n      \"brand\": \"ASUS\",\n      \"product\": \"ASUS PRIME H610M-A WIFI D5\",\n      \"price_sgd\": 918\n    },\n    {\n      \"category\": \"CPU\",\n      \"brand\": \"ASUS\",\n      \"product\": \"ASUS PRIME B760M-K\",\n      \"variant\": \"Intel i3 14100\",\n      \"price_sgd\": 219\n    },\n    {\n      \"category\": \"CPU\",\n      \"brand\": \"ASUS\",\n      \"product\": \"ASUS PRIME B760M-K\",\n      \"variant\": \"Intel i5 14400\",\n      \"price_sgd\": 345\n    },\n    {\n      \"category\": \"CPU\",\n      \"brand\": \"ASUS\",\n      \"product\": \"ASUS PRIME B760M-K\",\n      \"variant\": \"Intel i7 14700\",\n      \"price_sgd\": 424\n    },\n    {\n      \"category\": \"CPU\",\n      \"brand\": \"ASUS\",\n      \"product\": \"ASUS PRIME B760M-K\",\n      \"variant\": \"Intel i9 14900K\",\n      \"price_sgd\": 668\n    },\n    {\n      \"category\": \"CPU\",\n      \"brand\": \"ASUS\",\n      \"product\": \"ASUS PRIME B760M-K\",\n      \"price_sgd\": 886\n    },\n    {\n      \"category\": \"CPU\",\n      \"brand\": \"ASUS\",\n      \"product\": \"ASUS PRIME B760M-A WIFI D5\",\n      \"variant\": \"Intel i3 14100\",\n      \"price_sgd\": 259\n    },\n    {\n      \"category\": \"CPU\",\n      \"brand\": \"ASUS\",\n      \"product\": \"ASUS PRIME B760M-A WIFI D5\",\n      \"variant\": \"Intel i5 14400\",\n      \"price_sgd\": 372\n    },\n    {\n      \"category\": \"CPU\",\n      \"brand\": \"ASUS\",\n      \"product\": \"ASUS PRIME B760M-A WIFI D5\",\n      \"variant\": \"Intel i7 14700\",\n      \"price_sgd\": 451\n    },\n    {\n      \"category\": \"CPU\",\n      \"brand\": \"ASUS\",\n      \"product\": \"ASUS PRIME B760M-A WIFI D5\",\n      \"variant\": \"Intel i9 14900K\",\n      \"price_sgd\": 695\n    },\n    {\n      \"category\": \"CPU\",\n      \"brand\": \"ASUS\",\n      \"product\": \"ASUS PRIME B760M-A WIFI D5\",\n      \"price_sgd\": 913\n    },\n    {\n      \"category\": \"CPU\",\n      \"brand\": \"ASUS\",\n      \"product\": \"ASUS TUF Gaming B760M-Plus Wi-Fi D5\",\n      \"variant\": \"Intel i3 14100\",\n      \"price_sgd\": 310\n    },\n    {\n      \"category\": \"CPU\",\n      \"brand\": \"ASUS\",\n      \"product\": \"ASUS TUF Gaming B760M-Plus Wi-Fi D5\",\n      \"variant\": \"Intel i5 14400\",\n      \"price_sgd\": 448\n    },\n    {\n      \"category\": \"CPU\",\n      \"brand\": \"ASUS\",\n      \"product\": \"ASUS TUF Gaming B760M-Plus Wi-Fi D5\",\n      \"variant\": \"Intel i7 14700\",\n      \"price_sgd\": 528\n    },\n    {\n      \"category\": \"CPU\",\n      \"brand\": \"ASUS\",\n      \"product\": \"ASUS TUF Gaming B760M-Plus Wi-Fi D5\",\n      \"variant\": \"Intel i9 14900K\",\n      \"price_sgd\": 771\n    },\n    {\n      \"category\": \"CPU\",\n      \"brand\": \"ASUS\",\n      \"product\": \"ASUS TUF Gaming B760M-Plus Wi-Fi D5\",\n      \"price_sgd\": 989\n    }\n    \n  ]\n}"
+}

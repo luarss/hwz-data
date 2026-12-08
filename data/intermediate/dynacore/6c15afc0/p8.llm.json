@@ -1,0 +1,52 @@
+{
+  "rows": [
+    {
+      "brand": "AMD",
+      "product": "Ryzen 7 7800X3D + RX 9070XT 16GB",
+      "variant": "19",
+      "price_sgd": 3359
+    },
+    {
+      "brand": "AMD",
+      "product": "Ryzen 7 9800X3D + RTX 5070 12GB",
+      "variant": "20",
+      "price_sgd": 3369
+    },
+    {
+      "brand": "AMD",
+      "product": "Ryzen 7 9800X3D + RTX 5070Ti 16GB",
+      "variant": "21",
+      "price_sgd": 3879
+    },
+    {
+      "brand": "AMD",
+      "product": "Ryzen 7 9800X3D + RTX 5080 16GB",
+      "variant": "22",
+      "price_sgd": 4999
+    },
+    {
+      "brand": "AMD",
+      "product": "Ryzen 7 9800X3D + RX 9070XT 16GB",
+      "variant": "23",
+      "price_sgd": 3519
+    },
+    {
+      "brand": "AMD",
+      "product": "Ryzen 9 9950X + AI PRO R9700 32GB",
+      "variant": "24",
+      "price_sgd": 5289
+    },
+    {
+      "brand": "ASUS",
+      "product": "R9 9950X3D + RTX 5090",
+      "variant": "ROG EDITION 20",
+      "price_sgd": 22829
+    },
+    {
+      "brand": "MSI",
+      "product": "R7 9800X3D + RTX 5080",
+      "variant": "DRACO EPIC EDITION SET",
+      "price_sgd": 9769
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "sha256": "b9c22241421af00e231a46d01a4add9a4e99426b07ea8efd8e8ea3c5f8e1fe69",
+  "vendor": "pc_themes",
+  "page_number": 1,
+  "method": "text_layer_llm",
+  "provider": null,
+  "model": null,
+  "rows": [],
+  "numeric_tokens_in_source": 403,
+  "status": "quarantined",
+  "quarantine_reason": "numeric_recall: 0/403 = 0.00; not_empty: no rows extracted",
+  "raw_response": null
+}
