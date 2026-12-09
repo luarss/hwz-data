@@ -115,8 +115,8 @@
       "price_sgd": 25.0
     }
   ],
-  "numeric_tokens_in_source": 76,
+  "numeric_tokens_in_source": 683,
   "status": "quarantined",
-  "quarantine_reason": "numeric_recall: 12/76 = 0.16",
+  "quarantine_reason": "numeric_recall: 12/608 = 0.02",
   "raw_response": "{\"rows\": [\n  {\"category\": \"Sound Card Internal and External\", \"product\": \"PCI OEM Sound Card Creative/CMI\", \"price_sgd\": 25},\n  {\"category\": \"Sound Card Internal and External\", \"product\": \"Creative USB sound card Play 4 etc\", \"price_sgd\": 60},\n  {\"category\": \"PCIE / PCI IO Cards\", \"product\": \"PCIE SATA 2 Port Card\", \"price_sgd\": 55},\n  {\"category\": \"PCIE / PCI IO Cards\", \"product\": \"PCIE IDE + SATA Card\", \"price_sgd\": 65},\n  {\"category\": \"PCIE / PCI IO Cards\", \"product\": \"PCIE Serial 2 Port Low Profile\", \"price_sgd\": 60},\n  {\"category\": \"PCIE / PCI IO Cards\", \"product\": \"PCIE Serial 2 Port Card\", \"price_sgd\": 55},\n  {\"category\": \"PCIE / PCI IO Cards\", \"product\": \"PCIE Parallel Port LPT1 Card\", \"price_sgd\": 55},\n  {\"category\": \"PCIE / PCI IO Cards\", \"product\": \"PCIE Gigabit Lan card\", \"price_sgd\": 25},\n  {\"category\": \"PCIE / PCI IO Cards\", \"product\": \"PCIE USB3.0 Card 4 Port\", \"price_sgd\": 55},\n  {\"category\": \"PCIE / PCI IO Cards\", \"product\": \"PCIE USB3.0 Card 2 Port\", \"price_sgd\": 30},\n  {\"category\": \"PCIE / PCI IO Cards\", \"product\": \"PCIE Sound Card\", \"price_sgd\": 45},\n  {\"category\": \"PCIE / PCI IO Cards\", \"product\": \"PCI Lan Card\", \"price_sgd\": 25}\n]}"
 }
