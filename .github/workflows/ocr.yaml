@@ -91,6 +91,8 @@ jobs:
         run: uv run python -m hwz_ocr coverage --update-baseline
       - name: Report stats
         run: uv run python -m hwz_ocr stats | tee "$RUNNER_TEMP/stats.txt"
+      - name: Sync with master before committing
+        run: .github/scripts/sync-with-master.sh
       - name: Get current date
         run: echo "NOW=$(date +'%Y-%m-%dT%H:%M:%S')" >> "$GITHUB_ENV"
       - name: Run auto-commit action
