@@ -188,3 +188,36 @@ def test_tall_card_does_not_take_next_products_price():
     )
     wrong = row("Alpha Gaming Desktop", 468)
     assert ungrounded_rows([wrong], layout) == [wrong]
+
+
+SIBLING_LAYOUT = "\n".join(
+    [
+        "   Asus TUF RTX5070 OC 12GB          1529",
+        "   Asus TUF RTX5070 Ti OC 16GB       2099",
+        "   Deco X10(3-pack)  AX1500 WF6       155",
+        "   Deco X10(2-pack)  AX1500 WF6       112",
+    ]
+)
+
+
+def test_exact_name_match_does_not_take_a_siblings_price():
+    stolen = row("Asus TUF RTX5070 OC 12GB", 2099)
+    assert ungrounded_rows([stolen], SIBLING_LAYOUT) == [stolen]
+
+
+def test_ambiguous_name_grounds_against_any_full_match():
+    rows = [row("AX1500 WF6", 155), row("AX1500 WF6", 112)]
+    assert ungrounded_rows(rows, SIBLING_LAYOUT) == []
+
+
+def test_ambiguous_name_still_rejects_an_absent_price():
+    wrong = row("AX1500 WF6", 1529)
+    assert ungrounded_rows([wrong], SIBLING_LAYOUT) == [wrong]
+
+
+def test_price_glued_to_name_by_one_space_grounds():
+    layout = "   JCD387ESK UltraDrive Kit USB C Modular Dock 8 in 1 58     USB4.0 240W CABLE   39"
+    assert (
+        ungrounded_rows([row("JCD387ESK UltraDrive Kit USB C Modular Dock 8 in 1", 58)], layout)
+        == []
+    )
