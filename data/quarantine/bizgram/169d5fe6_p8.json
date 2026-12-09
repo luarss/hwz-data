@@ -9,7 +9,43 @@
     {
       "category": null,
       "brand": null,
-      "product": "UNKNOWN",
+      "product": "WINDOWS 11 HOME",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 165.0
+    },
+    {
+      "category": null,
+      "brand": null,
+      "product": "WIN 11 PRO",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 208.0
+    },
+    {
+      "category": null,
+      "brand": null,
+      "product": "WINDOWS 11 HOME",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 165.0
+    },
+    {
+      "category": null,
+      "brand": null,
+      "product": "WIN 11 PRO",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 208.0
+    },
+    {
+      "category": null,
+      "brand": null,
+      "product": "LEXAR NM620 256GB NVME M.2 GEN3 / HEADWAY M07 SLIM CASE 500W PSU / WINDOWS 11 HOME /11 PRO (UNACTIVATED) / HP KEYBOARD AND MOUSE / FREE ASSEMBLY",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -18,7 +54,7 @@
     {
       "category": null,
       "brand": null,
-      "product": "UNKNOWN",
+      "product": "LEXAR NM620 512GB NVME M.2 / TECWARE MATX + FSP 550W PSU BRONZE / WINDOWS 11 HOME /11 PRO (UNACTIVATED) / HP KEYBOARD AND MOUSE WIRE / FREE ASSEMBLY",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -27,7 +63,7 @@
     {
       "category": null,
       "brand": null,
-      "product": "UNKNOWN",
+      "product": "LEXAR NM620 512GB NVME M.2 / ZOTAC GAMING RTX 3050 ECO SOLO 8GB / FSP 550W 80+ BRONZE PSU / TECWARE MATX CASE 3FANS ARGB / WINDOWS 11 HOME /11 PRO (UNACTIVATED) / ADD AIR COOLER $35",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -36,7 +72,7 @@
     {
       "category": null,
       "brand": null,
-      "product": "UNKNOWN",
+      "product": "LEXAR NM620 512GB NVME M.2 / ZOTAC RTX 4060 TWIN EDGE OC 8GB / FSP 650W 80+ BRONZE PSU / TECWARE MATX CASE 3FANS ARGB / WINDOWS 11 HOME /11 PRO (UNACTIVATED) / ADD AIR COOLER $35",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -45,7 +81,7 @@
     {
       "category": null,
       "brand": null,
-      "product": "UNKNOWN",
+      "product": "LEXAR NM620 1TB NVME M.2 / ZOTAC RTX 4060 TWIN EDGE OC 8GB / FSP 650W 80+ BRONZE PSU / TECWARE MATX CASE 3FANS ARGB / DEEPCOOL SE-214-XT ARGB COOLER / WINDOWS 11 HOME /11 PRO (UNACTIVATED)",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -53,8 +89,143 @@
     },
     {
       "category": null,
-      "brand": null,
-      "product": "UNKNOWN",
+      "brand": "KLEVV",
+      "product": "KLEW 2X8 16GB 3600MHz BOLT X Cl18",
+      "variant": "2X8 16GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3600.0
+    },
+    {
+      "category": null,
+      "brand": "CORSAIR",
+      "product": "CORSAIR 2X16 32GB LPX 3600MHz CL18",
+      "variant": "2X16 32GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3600.0
+    },
+    {
+      "category": null,
+      "brand": "ADATA",
+      "product": "ADA TA UDIMM DDRS-5600 CL46 16GB",
+      "variant": "16GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 5600.0
+    },
+    {
+      "category": null,
+      "brand": "CRUCIAL",
+      "product": "CRUCIAL 8GB DDR4 DIMM 3200MHz X02",
+      "variant": "16GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 8.0
+    },
+    {
+      "category": null,
+      "brand": "KLEVV",
+      "product": "KLEW 2X8 16GB 3600MHz BOLT X CL18",
+      "variant": "2X8 16GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3600.0
+    },
+    {
+      "category": null,
+      "brand": "LEXAR",
+      "product": "LEXAR NM620 512GB NVME M.2",
+      "variant": "512GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 620.0
+    },
+    {
+      "category": null,
+      "brand": "SAMSUNG",
+      "product": "SAMSUNG 980 PRO 1TB NVME M.2 GEN3",
+      "variant": "1TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 980.0
+    },
+    {
+      "category": null,
+      "brand": "LEXAR",
+      "product": "LEXAR NM790 1T~~!.M.2GEN_4_..",
+      "variant": "1T",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 790.0
+    },
+    {
+      "category": null,
+      "brand": "LEXAR",
+      "product": "LEXAR NM620 512GB NVME M.2",
+      "variant": "512GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 620.0
+    },
+    {
+      "category": null,
+      "brand": "LEXAR",
+      "product": "LEXAR-NM620 512GB NVME M.2",
+      "variant": "512GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 620.0
+    },
+    {
+      "category": null,
+      "brand": "ZOTAC",
+      "product": "ZOTAC GAMING RTX 3050 ECO SOLO 8GB",
+      "variant": "8GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3050.0
+    },
+    {
+      "category": null,
+      "brand": "ZOTAC",
+      "product": "ZOTAC RTX 4060TI TWIN EDGE OC 8GB",
+      "variant": "8GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 4060.0
+    },
+    {
+      "category": null,
+      "brand": "ZOTAC",
+      "product": "ZOTAC RTX 4070 SUPER TWIN EDGE OC 12GB",
+      "variant": "12GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 4070.0
+    },
+    {
+      "category": null,
+      "brand": "HEADWAY",
+      "product": "HEADWAY 608 CASE WITH 500W PSU",
+      "variant": "500W",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 608.0
+    },
+    {
+      "category": null,
+      "brand": "ZOTAC",
+      "product": "ZOTAC GAMING RTX 3050 ECO SOLO 8GB",
+      "variant": "8GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3050.0
+    },
+    {
+      "category": null,
+      "brand": "TECWARE",
+      "product": "TECWARE MATX CASE 3FANS ARGB / FSP 550W 80+ BRONZE PSU / WINDOWS 11 HOME /11 PRO (UNACTIVATED) / FREE ASSEMBLY",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -62,8 +233,8 @@
     },
     {
       "category": null,
-      "brand": null,
-      "product": "UNKNOWN",
+      "brand": "TECWARE",
+      "product": "TECWARE AIR TG 4FANS / THERMALRIGHT TG 650W 80+ Gold FULL MOD / THERMALRIGHT ASSASSIN X 120 R SE / WINDOWS 11 HOME /11 PRO (UNACTIVATED)",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -71,8 +242,8 @@
     },
     {
       "category": null,
-      "brand": null,
-      "product": "UNKNOWN",
+      "brand": "TECWARE",
+      "product": "TECWARE MATX CASE 3FANS ARGB / THERMALRIGHT TG 850W 80+ Gold FULL MOD / ID COOLING SE-224·XTS ARGB COOLER / WINDOWS 11 HOME /11 PRO (UNACTIVATED)",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -81,159 +252,51 @@
     {
       "category": null,
       "brand": null,
-      "product": "UNKNOWN",
+      "product": "WINDOWS 11 HOME",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 1118.0
+      "price_sgd": 155.0
     },
     {
       "category": null,
       "brand": null,
-      "product": "UNKNOWN",
+      "product": "WIN 11 PRO",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 205.0
+    },
+    {
+      "category": null,
+      "brand": "HP",
+      "product": "HP KEYBOARD AND MOUSE WIRE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 12.0
+    },
+    {
+      "category": null,
+      "brand": null,
+      "product": "ADD AIR COOLER",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 35.0
+    },
+    {
+      "category": null,
+      "brand": "TECWARE",
+      "product": "TECWARE MATX CASE 3FANS ARGB / FSP 550W So+ BRONZE PSU / WINDOWS 11 HOME /11 PRO (UNACTIVATED) / ADD AIR COOLER",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 1378.0
-    },
-    {
-      "category": null,
-      "brand": null,
-      "product": "UNKNOWN",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 1618.0
-    },
-    {
-      "category": null,
-      "brand": null,
-      "product": "UNKNOWN",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 2058.0
-    },
-    {
-      "category": null,
-      "brand": null,
-      "product": "UNKNOWN",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 2598.0
-    },
-    {
-      "category": null,
-      "brand": null,
-      "product": "UNKNOWN",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 1698.0
-    },
-    {
-      "category": null,
-      "brand": null,
-      "product": "UNKNOWN",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 3318.0
-    },
-    {
-      "category": null,
-      "brand": null,
-      "product": "UNKNOWN",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 2398.0
-    },
-    {
-      "category": null,
-      "brand": null,
-      "product": "UNKNOWN",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 2428.0
-    },
-    {
-      "category": null,
-      "brand": null,
-      "product": "UNKNOWN",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 2125.0
-    },
-    {
-      "category": null,
-      "brand": null,
-      "product": "UNKNOWN",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 3998.0
-    },
-    {
-      "category": null,
-      "brand": null,
-      "product": "UNKNOWN",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 5598.0
-    },
-    {
-      "category": null,
-      "brand": null,
-      "product": "UNKNOWN",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 2398.0
-    },
-    {
-      "category": null,
-      "brand": null,
-      "product": "UNKNOWN",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 3428.0
-    },
-    {
-      "category": null,
-      "brand": null,
-      "product": "UNKNOWN",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 2125.0
-    },
-    {
-      "category": null,
-      "brand": null,
-      "product": "UNKNOWN",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 4998.0
-    },
-    {
-      "category": null,
-      "brand": null,
-      "product": "UNKNOWN",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 5598.0
     }
   ],
   "numeric_tokens_in_source": 99,
   "status": "quarantined",
-  "quarantine_reason": "numeric_recall: 25/99 = 0.25; no_dupe_rows: 4 extra rows (16%): [('UNKNOWN', None, None, 2428), ('UNKNOWN', None, None, 2398), ('UNKNOWN', None, None, 2125)]; product_names_sane: 25/25 unknown or short",
-  "raw_response": "{\"rows\": [\n  {\"product\": \"UNKNOWN\", \"price_sgd\": 908},\n  {\"product\": \"UNKNOWN\", \"price_sgd\": 1638},\n  {\"product\": \"UNKNOWN\", \"price_sgd\": 1868},\n  {\"product\": \"UNKNOWN\", \"price_sgd\": 888},\n  {\"product\": \"UNKNOWN\", \"price_sgd\": 1268},\n  {\"product\": \"UNKNOWN\", \"price_sgd\": 2428},\n  {\"product\": \"UNKNOWN\", \"price_sgd\": 3038},\n  {\"product\": \"UNKNOWN\", \"price_sgd\": 3545},\n  {\"product\": \"UNKNOWN\", \"price_sgd\": 1118},\n  {\"product\": \"UNKNOWN\", \"price_sgd\": 1378},\n  {\"product\": \"UNKNOWN\", \"price_sgd\": 1618},\n  {\"product\": \"UNKNOWN\", \"price_sgd\": 2058},\n  {\"product\": \"UNKNOWN\", \"price_sgd\": 2598},\n  {\"product\": \"UNKNOWN\", \"price_sgd\": 1698},\n  {\"product\": \"UNKNOWN\", \"price_sgd\": 3318},\n  {\"product\": \"UNKNOWN\", \"price_sgd\": 2398},\n  {\"product\": \"UNKNOWN\", \"price_sgd\": 2428},\n  {\"product\": \"UNKNOWN\", \"price_sgd\": 2125},\n  {\"product\": \"UNKNOWN\", \"price_sgd\": 3998},\n  {\"product\": \"UNKNOWN\", \"price_sgd\": 5598},\n  {\"product\": \"UNKNOWN\", \"price_sgd\": 2398},\n  {\"product\": \"UNKNOWN\", \"price_sgd\": 3428},\n  {\"product\": \"UNKNOWN\", \"price_sgd\": 2125},\n  {\"product\": \"UNKNOWN\", \"price_sgd\": 4998},\n  {\"product\": \"UNKNOWN\", \"price_sgd\": 5598}\n]}"
+  "quarantine_reason": "no_dupe_rows: 4 extra rows (12%): [('WINDOWS 11 HOME', None, None, 165), ('WIN 11 PRO', None, None, 208), ('LEXAR NM620 512GB NVME M.2', '512GB', None, 620)]",
+  "raw_response": "{\n  \"rows\": [\n    {\n      \"product\": \"WINDOWS 11 HOME\",\n      \"price_sgd\": 165\n    },\n    {\n      \"product\": \"WIN 11 PRO\",\n      \"price_sgd\": 208\n    },\n    {\n      \"product\": \"WINDOWS 11 HOME\",\n      \"price_sgd\": 165\n    },\n    {\n      \"product\": \"WIN 11 PRO\",\n      \"price_sgd\": 208\n    },\n    {\n      \"product\": \"LEXAR NM620 256GB NVME M.2 GEN3 / HEADWAY M07 SLIM CASE 500W PSU / WINDOWS 11 HOME /11 PRO (UNACTIVATED) / HP KEYBOARD AND MOUSE / FREE ASSEMBLY\",\n      \"price_sgd\": 908\n    },\n    {\n      \"product\": \"LEXAR NM620 512GB NVME M.2 / TECWARE MATX + FSP 550W PSU BRONZE / WINDOWS 11 HOME /11 PRO (UNACTIVATED) / HP KEYBOARD AND MOUSE WIRE / FREE ASSEMBLY\",\n      \"price_sgd\": 1638\n    },\n    {\n      \"product\": \"LEXAR NM620 512GB NVME M.2 / ZOTAC GAMING RTX 3050 ECO SOLO 8GB / FSP 550W 80+ BRONZE PSU / TECWARE MATX CASE 3FANS ARGB / WINDOWS 11 HOME /11 PRO (UNACTIVATED) / ADD AIR COOLER $35\",\n      \"price_sgd\": 1868\n    },\n    {\n      \"product\": \"LEXAR NM620 512GB NVME M.2 / ZOTAC RTX 4060 TWIN EDGE OC 8GB / FSP 650W 80+ BRONZE PSU / TECWARE MATX CASE 3FANS ARGB / WINDOWS 11 HOME /11 PRO (UNACTIVATED) / ADD AIR COOLER $35\",\n      \"price_sgd\": 888\n    },\n    {\n      \"product\": \"LEXAR NM620 1TB NVME M.2 / ZOTAC RTX 4060 TWIN EDGE OC 8GB / FSP 650W 80+ BRONZE PSU / TECWARE MATX CASE 3FANS ARGB / DEEPCOOL SE-214-XT ARGB COOLER / WINDOWS 11 HOME /11 PRO (UNACTIVATED)\",\n      \"price_sgd\": 1268\n    }\n  ]\n}\n{\"rows\": [\n  {\"category\": null, \"brand\": \"KLEVV\", \"product\": \"KLEW 2X8 16GB 3600MHz BOLT X Cl18\", \"variant\": \"2X8 16GB\", \"price_sgd\": 3600},\n  {\"category\": null, \"brand\": \"CORSAIR\", \"product\": \"CORSAIR 2X16 32GB LPX 3600MHz CL18\", \"variant\": \"2X16 32GB\", \"price_sgd\": 3600},\n  {\"category\": null, \"brand\": \"ADATA\", \"product\": \"ADA TA UDIMM DDRS-5600 CL46 16GB\", \"variant\": \"16GB\", \"price_sgd\": 5600},\n  {\"category\": null, \"brand\": \"CRUCIAL\", \"product\": \"CRUCIAL 8GB DDR4 DIMM 3200MHz X02\", \"variant\": \"16GB\", \"price_sgd\": 8},\n  {\"category\": null, \"brand\": \"KLEVV\", \"product\": \"KLEW 2X8 16GB 3600MHz BOLT X CL18\", \"variant\": \"2X8 16GB\", \"price_sgd\": 3600},\n  {\"category\": null, \"brand\": \"LEXAR\", \"product\": \"LEXAR NM620 512GB NVME M.2\", \"variant\": \"512GB\", \"price_sgd\": 620},\n  {\"category\": null, \"brand\": \"SAMSUNG\", \"product\": \"SAMSUNG 980 PRO 1TB NVME M.2 GEN3\", \"variant\": \"1TB\", \"price_sgd\": 980},\n  {\"category\": null, \"brand\": \"LEXAR\", \"product\": \"LEXAR NM790 1T~~!.M.2GEN_4_..\", \"variant\": \"1T\", \"price_sgd\": 790},\n  {\"category\": null, \"brand\": \"LEXAR\", \"product\": \"LEXAR NM620 512GB NVME M.2\", \"variant\": \"512GB\", \"price_sgd\": 620},\n  {\"category\": null, \"brand\": \"LEXAR\", \"product\": \"LEXAR-NM620 512GB NVME M.2\", \"variant\": \"512GB\", \"price_sgd\": 620},\n  {\"category\": null, \"brand\": \"ZOTAC\", \"product\": \"ZOTAC GAMING RTX 3050 ECO SOLO 8GB\", \"variant\": \"8GB\", \"price_sgd\": 3050},\n  {\"category\": null, \"brand\": \"ZOTAC\", \"product\": \"ZOTAC RTX 4060TI TWIN EDGE OC 8GB\", \"variant\": \"8GB\", \"price_sgd\": 4060},\n  {\"category\": null, \"brand\": \"ZOTAC\", \"product\": \"ZOTAC RTX 4070 SUPER TWIN EDGE OC 12GB\", \"variant\": \"12GB\", \"price_sgd\": 4070},\n  {\"category\": null, \"brand\": \"HEADWAY\", \"product\": \"HEADWAY 608 CASE WITH 500W PSU\", \"variant\": \"500W\", \"price_sgd\": 608},\n  {\"category\": null, \"brand\": \"ZOTAC\", \"product\": \"ZOTAC GAMING RTX 3050 ECO SOLO 8GB\", \"variant\": \"8GB\", \"price_sgd\": 3050}\n]}\n{\"rows\": [\n  {\"category\": null, \"brand\": \"TECWARE\", \"product\": \"TECWARE MATX CASE 3FANS ARGB / FSP 550W 80+ BRONZE PSU / WINDOWS 11 HOME /11 PRO (UNACTIVATED) / FREE ASSEMBLY\", \"price_sgd\": 2428},\n  {\"category\": null, \"brand\": \"TECWARE\", \"product\": \"TECWARE AIR TG 4FANS / THERMALRIGHT TG 650W 80+ Gold FULL MOD / THERMALRIGHT ASSASSIN X 120 R SE / WINDOWS 11 HOME /11 PRO (UNACTIVATED)\", \"price_sgd\": 3038},\n  {\"category\": null, \"brand\": \"TECWARE\", \"product\": \"TECWARE MATX CASE 3FANS ARGB / THERMALRIGHT TG 850W 80+ Gold FULL MOD / ID COOLING SE-224·XTS ARGB COOLER / WINDOWS 11 HOME /11 PRO (UNACTIVATED)\", \"price_sgd\": 3545},\n  {\"category\": null, \"brand\": null, \"product\": \"WINDOWS 11 HOME\", \"price_sgd\": 155},\n  {\"category\": null, \"brand\": null, \"product\": \"WIN 11 PRO\", \"price_sgd\": 205},\n  {\"category\": null, \"brand\": \"HP\", \"product\": \"HP KEYBOARD AND MOUSE WIRE\", \"price_sgd\": 12},\n  {\"category\": null, \"brand\": null, \"product\": \"ADD AIR COOLER\", \"price_sgd\": 35},\n  {\"category\": null, \"brand\": \"TECWARE\", \"product\": \"TECWARE MATX CASE 3FANS ARGB / FSP 550W So+ BRONZE PSU / WINDOWS 11 HOME /11 PRO (UNACTIVATED) / ADD AIR COOLER\", \"price_sgd\": 1378}\n]}\n{\"rows\": []}"
 }
