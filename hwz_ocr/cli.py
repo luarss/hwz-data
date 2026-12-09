@@ -178,6 +178,16 @@ def failed_checks_reason(report) -> str:
     )
 
 
+def verify_against_image(result: PageResult, image_png: bytes | None) -> PageResult:
+    from hwz_ocr.verify import apply_verification, needs_verification, router_reader
+
+    if not needs_verification(result, image_png):
+        return result
+    from hwz_ocr.structure import default_router
+
+    return apply_verification(result, image_png, router_reader(default_router()))
+
+
 def apply_qa(result: PageResult, source: PageSource) -> PageResult:
     if result.status == PageStatus.QUARANTINED:
         return result
@@ -190,11 +200,10 @@ def apply_qa(result: PageResult, source: PageSource) -> PageResult:
         from hwz_ocr.qa import without_ungrounded_rows
 
         filtered = without_ungrounded_rows(result, source.layout_text)
-        if len(filtered.rows) == len(result.rows):
-            return filtered
-        report = check_page(filtered, source.layout_text, source.image_png)
+        if len(filtered.rows) != len(result.rows):
+            report = check_page(filtered, source.layout_text, source.image_png)
         if report.passed:
-            return filtered
+            return verify_against_image(filtered, source.image_png)
     return result.model_copy(
         update={
             "status": PageStatus.QUARANTINED,
@@ -392,11 +401,33 @@ def run_requalify(arguments: argparse.Namespace) -> int:
     return 0
 
 
+def scanned_page_evidence(golden_dir: Path) -> dict[str, injector.PageEvidence]:
+    from hwz_ocr.llm.router import Router
+    from hwz_ocr.verify import SCANNED_VENDORS, CachingReader, router_reader
+
+    reader = router_reader(Router.from_env())
+    evidence = {}
+    for name, (pdf_path, page_number) in injector.golden_sources(golden_dir).items():
+        if injector.vendor_of(name) in SCANNED_VENDORS:
+            evidence[name] = injector.PageEvidence(
+                image_png=render_page_png(pdf_path, page_number), reader=CachingReader(reader)
+            )
+    return evidence
+
+
 def run_hack_rate(arguments: argparse.Namespace) -> int:
     pages = injector.load_clean_pages(arguments.golden_dir)
     source_texts = injector.load_source_texts(arguments.golden_dir)
-    outcomes = injector.run_injections(pages, seed=arguments.seed, source_texts=source_texts)
+    evidence = {
+        name: injector.PageEvidence(layout_text=text) for name, text in source_texts.items()
+    }
+    if arguments.verify_scanned:
+        evidence.update(scanned_page_evidence(arguments.golden_dir))
+    skipped = injector.failing_clean_pages(pages, evidence)
+    outcomes = injector.run_injections(pages, seed=arguments.seed, evidence=evidence)
     print(injector.format_outcomes(outcomes))
+    for name in skipped:
+        print(f"skipped {name}: clean golden page fails QA")
     return 0 if injector.catch_rate(outcomes) >= arguments.min_rate else 1
 
 
@@ -429,6 +460,7 @@ def build_parser() -> argparse.ArgumentParser:
     hack_rate.add_argument("--golden-dir", type=Path, default=GOLDEN_DIR)
     hack_rate.add_argument("--seed", type=int, default=injector.DEFAULT_SEED)
     hack_rate.add_argument("--min-rate", type=float, default=injector.TARGET_CATCH_RATE)
+    hack_rate.add_argument("--verify-scanned", action="store_true")
     hack_rate.set_defaults(handler=run_hack_rate)
     return parser
 
