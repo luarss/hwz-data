@@ -223,3 +223,45 @@ def test_live_structure_page(provider_name, page_kind, tmp_path):
         f"rows={len(result.rows)} seconds={elapsed:.1f} reason={result.quarantine_reason}"
     )
     assert len(result.rows) > 5
+
+
+def chunked_matrix_text(rows: int) -> str:
+    header = [
+        "BIZGRAM",
+        "AMD Board   9600X  9700X  9950X  7800X3D",
+        "            $376   $547   $1,015  $575",
+    ]
+    boards = [
+        f"Board {index} ($200)   {500 + index}  {600 + index}  {700 + index}"
+        for index in range(rows)
+    ]
+    return "\n".join(header + boards)
+
+
+def test_dense_matrix_page_is_extracted_chunk_by_chunk():
+    chunk_rows = [
+        '{"rows": [{"product": "Board %d", "bundle_cpu": "9600X", "price_sgd": %d}]}'
+        % (index, 500 + index)
+        for index in range(3)
+    ]
+    router = FakeRouter(chunk_rows)
+    result = run(router, layout_text=chunked_matrix_text(45))
+    assert result.status == PageStatus.DONE
+    assert len(router.prompts) == 3
+    assert all("AMD Board" in prompt for prompt in router.prompts)
+    assert [row.price_sgd for row in result.rows] == [500, 501, 502]
+    assert result.numeric_tokens_in_source == 42
+
+
+def test_failed_chunk_quarantines_the_whole_page():
+    router = FakeRouter([VALID_ROWS_JSON, "not json", "still not json"])
+    result = run(router, layout_text=chunked_matrix_text(70))
+    assert result.status == PageStatus.QUARANTINED
+    assert result.quarantine_reason.startswith("invalid_response")
+
+
+@pytest.mark.parametrize("vendor", ["fuwell", "dynacore"])
+def test_only_bizgram_is_chunked(vendor):
+    router = FakeRouter([VALID_ROWS_JSON])
+    run(router, layout_text=chunked_matrix_text(70), vendor=vendor)
+    assert len(router.prompts) == 1
