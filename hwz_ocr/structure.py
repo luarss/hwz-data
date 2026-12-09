@@ -1,13 +1,15 @@
 import json
 import logging
 import re
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 
 from openai import OpenAIError
 from pydantic import ValidationError
 
+from hwz_ocr.chunking import chunk_matrix_layout
 from hwz_ocr.llm.prompts import STRICT_JSON_SUFFIX, build_prompt
 from hwz_ocr.llm.router import Router, RouterExhausted
+from hwz_ocr.qa import count_numeric_tokens
 from hwz_ocr.schema import (
     MATRIX_VENDORS,
     ExtractionMethod,
@@ -18,6 +20,7 @@ from hwz_ocr.schema import (
 
 logger = logging.getLogger(__name__)
 
+CHUNKED_VENDORS = frozenset({"bizgram"})
 CODE_FENCE_PATTERN = re.compile(r"```(?:json)?\s*(.*?)```", re.DOTALL)
 FLAT_OBJECT_PATTERN = re.compile(r"\{[^{}\[\]]*\}")
 
@@ -146,6 +149,8 @@ def structure_page(
         vendor, sha256, page_number, layout_text, numeric_tokens_in_source, preferred
     )
     image_png = choose_image(vendor, layout_text, image_png, use_image_for_matrix)
+    if image_png is None and vendor in CHUNKED_VENDORS and layout_text is not None:
+        return run_chunked_attempts(active_router, request)
     result = run_attempts(active_router, request, image_png)
     can_fall_back_to_text = image_png is not None and layout_text is not None
     if result.quarantine_reason == "router_exhausted" and can_fall_back_to_text:
@@ -186,6 +191,36 @@ def run_attempts(router: Router, request: PageRequest, image_png: bytes | None) 
         result.rows = parsed.rows
         return result
     return quarantine(result, failure_reason)
+
+
+def chunk_requests(request: PageRequest) -> list[PageRequest]:
+    chunks = chunk_matrix_layout(request.layout_text or "")
+    if len(chunks) == 1:
+        return [request]
+    return [
+        replace(request, layout_text=chunk, numeric_tokens_in_source=count_numeric_tokens(chunk))
+        for chunk in chunks
+    ]
+
+
+def run_chunked_attempts(router: Router, request: PageRequest) -> PageResult:
+    merged = PageResult(
+        sha256=request.sha256,
+        vendor=request.vendor,
+        page_number=request.page_number,
+        method=ExtractionMethod.TEXT_LAYER_LLM,
+        numeric_tokens_in_source=request.numeric_tokens_in_source,
+    )
+    responses = []
+    for chunk_request in chunk_requests(request):
+        chunk_result = run_attempts(router, chunk_request, None)
+        merged.provider, merged.model = chunk_result.provider, chunk_result.model
+        responses.append(chunk_result.raw_response or "")
+        merged.raw_response = "\n".join(responses)
+        if chunk_result.status == PageStatus.QUARANTINED:
+            return quarantine(merged, chunk_result.quarantine_reason or "chunk_failed")
+        merged.rows.extend(chunk_result.rows)
+    return merged
 
 
 def log_dropped_rows(result: PageResult, invalid_count: int) -> None:
