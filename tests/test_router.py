@@ -6,7 +6,12 @@ from openai import OpenAIError
 from tollfree import ProviderError
 
 from hwz_ocr.llm.providers import Provider
-from hwz_ocr.llm.router import Router, RouterExhausted
+from hwz_ocr.llm.router import (
+    BASE_BACKOFF_SECONDS,
+    MAX_ATTEMPTS_PER_PROVIDER,
+    Router,
+    RouterExhausted,
+)
 
 
 class StatusError(OpenAIError):
@@ -87,8 +92,10 @@ def test_rate_limit_backs_off_then_falls_back(tmp_path):
     router, sleeps = build_router(tmp_path, providers, caller)
     _, provider_name, _ = router.complete(prompt="p", image_png=None, needs_vision=False)
     assert provider_name == "nvidia"
-    assert [name for name, _ in caller.calls] == ["gemini", "gemini", "gemini", "nvidia"]
-    assert sleeps == [2.0, 4.0]
+    assert [name for name, _ in caller.calls] == ["gemini"] * MAX_ATTEMPTS_PER_PROVIDER + ["nvidia"]
+    assert sleeps == [
+        BASE_BACKOFF_SECONDS * 2**attempt for attempt in range(MAX_ATTEMPTS_PER_PROVIDER - 1)
+    ]
 
 
 def test_server_error_recovers_on_retry(tmp_path):
@@ -96,7 +103,7 @@ def test_server_error_recovers_on_retry(tmp_path):
     router, sleeps = build_router(tmp_path, [make_provider("gemini")], caller)
     response, _, _ = router.complete(prompt="p", image_png=None, needs_vision=False)
     assert response == "ok:gemini"
-    assert sleeps == [2.0]
+    assert sleeps == [BASE_BACKOFF_SECONDS]
 
 
 def test_client_error_moves_on_without_retry(tmp_path):

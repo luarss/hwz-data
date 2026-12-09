@@ -10,6 +10,7 @@ from tollfree import ChainProvider, complete, resolve_provider
 
 DEFAULT_TIMEOUT_SECONDS = 300
 DEFAULT_MAX_OUTPUT_TOKENS = 16384
+OPTIONAL_PROVIDER_DAILY_BUDGET = 300
 NEMOTRON_PARSE_MODEL = "nvidia/nemotron-parse"
 NEMOTRON_PARSE_URL = "https://integrate.api.nvidia.com/v1/chat/completions"
 NEMOTRON_PARSE_MAX_IMAGE_BYTES = 180_000
@@ -42,7 +43,7 @@ PROVIDER_SPECS = (
         vision_model="gemini-3.8-flash",
         daily_limit=1500,
         max_output_tokens=65536,
-        fallback_models=("gemini-3.5-flash-lite",),
+        fallback_models=("gemini-3.8-flash",),
     ),
     ProviderSpec(
         name="ollama",
@@ -57,7 +58,7 @@ PROVIDER_SPECS = (
         name="nvidia",
         base_url="https://integrate.api.nvidia.com/v1",
         key_env="NVIDIA_API_KEY",
-        text_model="nvidia/nemotron-3-super-120b-a12b",
+        text_model="nvidia/nemotron-3-ultra-550b-a55b",
         vision_model=None,
         daily_limit=300,
         max_output_tokens=32768,
@@ -73,6 +74,68 @@ PROVIDER_SPECS = (
         vision_model="qwen/qwen3.8-27b",
         daily_limit=100,
         max_output_tokens=16384,
+    ),
+    ProviderSpec(
+        name="runcrate",
+        base_url="https://api.runcrate.ai/v1",
+        key_env="RUNCRATE_API_KEY",
+        text_model="deepseek-ai/DeepSeek-V4.1-Flash",
+        vision_model=None,
+        daily_limit=OPTIONAL_PROVIDER_DAILY_BUDGET,
+        fallback_models=("zai-org/GLM-5.3-Flash", "openai/gpt-oss-120b"),
+    ),
+    ProviderSpec(
+        name="openrouter",
+        base_url="https://openrouter.ai/api/v1",
+        key_env="OPENROUTER_API_KEY",
+        text_model="google/gemma-4-31b-it:free",
+        vision_model=None,
+        daily_limit=OPTIONAL_PROVIDER_DAILY_BUDGET,
+        fallback_models=("nvidia/nemotron-3.5-lightning:free",),
+    ),
+    ProviderSpec(
+        name="requesty",
+        base_url="https://router.requesty.ai/v1",
+        key_env="REQUESTY_API_KEY",
+        text_model="google/gemma-4-31b-it",
+        vision_model=None,
+        daily_limit=OPTIONAL_PROVIDER_DAILY_BUDGET,
+        fallback_models=("nvidia/nemotron-3.5-lightning-30b-a3b",),
+    ),
+    ProviderSpec(
+        name="aihubmix",
+        base_url="https://aihubmix.com/v1",
+        key_env="AIHUBMIX_API_KEY",
+        text_model="glm-4.7-flash-free",
+        vision_model=None,
+        daily_limit=OPTIONAL_PROVIDER_DAILY_BUDGET,
+        fallback_models=("gemma-4-31b-it-free",),
+    ),
+    ProviderSpec(
+        name="meganova",
+        base_url="https://api.meganova.ai/v1",
+        key_env="MEGANOVA_API_KEY",
+        text_model="zai-org/GLM-4.7-Flash",
+        vision_model=None,
+        daily_limit=OPTIONAL_PROVIDER_DAILY_BUDGET,
+        fallback_models=("mistralai/Mistral-Small-3.2-24B-Instruct-2506",),
+    ),
+    ProviderSpec(
+        name="sealion",
+        base_url="https://api.sea-lion.ai/v1",
+        key_env="SEALION_API_KEY",
+        text_model="aisingapore/Qwen-SEA-LION-v4.5-27B-IT",
+        vision_model=None,
+        daily_limit=OPTIONAL_PROVIDER_DAILY_BUDGET,
+    ),
+    ProviderSpec(
+        name="cerebras",
+        base_url="https://api.cerebras.ai/v1",
+        key_env="CEREBRAS_API_KEY",
+        text_model="gpt-oss-120b",
+        vision_model=None,
+        daily_limit=OPTIONAL_PROVIDER_DAILY_BUDGET,
+        fallback_models=("qwen-3.8-27b",),
     ),
     ProviderSpec(
         name="zai",

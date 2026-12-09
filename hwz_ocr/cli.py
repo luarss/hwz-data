@@ -179,6 +179,8 @@ def failed_checks_reason(report) -> str:
 
 
 def apply_qa(result: PageResult, source: PageSource) -> PageResult:
+    if result.status == PageStatus.QUARANTINED:
+        return result
     try:
         from hwz_ocr.qa import check_page
     except ImportError:

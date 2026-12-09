@@ -14,11 +14,24 @@ from hwz_ocr.schema import QUOTA_PATH
 
 logger = logging.getLogger(__name__)
 
-TEXT_ORDER = ("gemini", "nvidia", "zai", "groq", "ollama")
+TEXT_ORDER = (
+    "gemini",
+    "zai",
+    "runcrate",
+    "openrouter",
+    "requesty",
+    "aihubmix",
+    "meganova",
+    "cerebras",
+    "groq",
+    "nvidia",
+    "sealion",
+    "ollama",
+)
 VISION_ORDER = ("gemini", "groq", "zai")
 DEFAULT_ORDER = TEXT_ORDER
-MAX_ATTEMPTS_PER_PROVIDER = 3
-BASE_BACKOFF_SECONDS = 2.0
+MAX_ATTEMPTS_PER_PROVIDER = 4
+BASE_BACKOFF_SECONDS = 5.0
 
 
 class RouterExhausted(RuntimeError):
