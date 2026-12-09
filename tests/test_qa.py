@@ -7,6 +7,7 @@ from hwz_ocr.qa import (
     price_only_recall,
     restrict_to_golden_products,
     row_f1,
+    without_ungrounded_rows,
 )
 from hwz_ocr.schema import ExtractionMethod, PageResult, PriceRow
 
@@ -375,3 +376,19 @@ def test_rows_grounded_skips_vendors_whose_text_layer_is_not_reliable():
 def test_rows_grounded_skips_pages_without_source_text():
     report = check_page(grounded_vendor_result(grounding_rows(first_price=10)), None, None)
     assert check_named(report, "rows_grounded").passed
+
+
+def test_without_ungrounded_rows_drops_only_rows_missing_from_source():
+    rows = grounding_rows(first_price=10)
+    kept = without_ungrounded_rows(grounded_vendor_result(rows), GROUNDING_LAYOUT).rows
+    assert kept == rows[1:]
+
+
+def test_without_ungrounded_rows_keeps_everything_for_ungated_vendors():
+    result = make_result(grounding_rows(first_price=10), 4).model_copy(update={"vendor": "bizgram"})
+    assert without_ungrounded_rows(result, GROUNDING_LAYOUT).rows == result.rows
+
+
+def test_without_ungrounded_rows_keeps_everything_without_source_text():
+    result = grounded_vendor_result(grounding_rows(first_price=10))
+    assert without_ungrounded_rows(result, None).rows == result.rows
