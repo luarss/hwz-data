@@ -38,3 +38,16 @@ def test_budget_stops_starting_new_pages_but_keeps_finished_ones(tmp_path, monke
     assert "bizgram p1" in table
     assert "laser p1" not in table
     assert "not run (time budget reached): laser p1" in capsys.readouterr().out
+
+
+def test_provider_is_tested_alone_and_fails_fast(monkeypatch):
+    class Named:
+        def __init__(self, name):
+            self.name = name
+
+    monkeypatch.setattr(
+        "hwz_ocr.llm.providers.build_providers", lambda: [Named("gemini"), Named("zai")]
+    )
+    router = bakeoff.build_single_provider_router("gemini")
+    assert list(router.providers) == ["gemini"]
+    assert router.max_attempts == bakeoff.BAKEOFF_MAX_ATTEMPTS == 2

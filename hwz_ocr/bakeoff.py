@@ -1,6 +1,5 @@
 import argparse
 import hashlib
-import inspect
 import io
 import json
 import re
@@ -24,6 +23,8 @@ GOLDEN_DIR = Path("tests/golden")
 DEFAULT_PROVIDERS = ("gemini", "nvidia", "groq")
 DEFAULT_OUTPUT = DATA_DIR / "bakeoff.md"
 RENDER_DPI = 200
+BAKEOFF_MAX_ATTEMPTS = 2
+BAKEOFF_BACKOFF_SECONDS = 2.0
 RECOVERABLE_ERRORS = (RuntimeError, ValueError, OSError, KeyError, TypeError, AttributeError)
 TABLE_HEADER = (
     "| vendor | method | precision | recall | f1 | price_only_recall | latency "
@@ -178,7 +179,11 @@ def build_single_provider_router(provider_name: str):
     providers = [provider for provider in build_providers() if provider.name == provider_name]
     if not providers:
         raise RuntimeError(f"provider {provider_name!r} not configured (missing API key?)")
-    return Router(providers)
+    return Router(
+        providers,
+        max_attempts=BAKEOFF_MAX_ATTEMPTS,
+        base_backoff_seconds=BAKEOFF_BACKOFF_SECONDS,
+    )
 
 
 def run_provider(page: GoldenPage, page_input: PageInput, provider_name: str) -> list[PriceRow]:
@@ -193,27 +198,15 @@ def run_provider(page: GoldenPage, page_input: PageInput, provider_name: str) ->
         layout_text=page_input.layout_text or None,
         image_png=page_input.image_png,
         numeric_tokens_in_source=page_input.numeric_tokens,
-        **routing_arguments(structure_page, provider_name),
+        **routing_arguments(provider_name),
     )
     if result.status == "quarantined" and not result.rows:
         raise RuntimeError(f"quarantined: {result.quarantine_reason}")
-    if result.provider and result.provider != provider_name:
-        raise RuntimeError(f"fell back to provider {result.provider}")
     return result.rows
 
 
-def supports_preferred(structure_page: Callable) -> bool:
-    return "preferred" in inspect.signature(structure_page).parameters
-
-
-def routing_arguments(structure_page: Callable, provider_name: str) -> dict:
-    if not supports_preferred(structure_page):
-        return {"router": build_single_provider_router(provider_name)}
-    try:
-        from hwz_ocr.llm.router import Router
-    except ImportError as error:
-        raise RuntimeError(f"LLM router not available: {error}") from error
-    return {"router": Router.from_env(), "preferred": [provider_name]}
+def routing_arguments(provider_name: str) -> dict:
+    return {"router": build_single_provider_router(provider_name)}
 
 
 def timed(vendor: str, method: str, action: Callable[[], list[PriceRow]]) -> MethodOutcome:
