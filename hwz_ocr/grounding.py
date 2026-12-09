@@ -9,6 +9,7 @@ CELL = re.compile(r"\S+(?: \S+)*")
 WORD = re.compile(r"\S+")
 NUMBER_CELL = re.compile(r"^\(?(?:S?\$)?(\d{1,3}(?:,\d{3})+|\d+)(\.\d{1,2})?\)?\*?$")
 SLASH_PRICES = re.compile(r"(?<![\w/.])([1-9]\d{1,4}(?:/[1-9]\d{1,4})+)(?![\w/.])")
+TRAILING_PRICE = re.compile(r"\S\s(\d{2,5}(?:\.\d{1,2})?)$")
 SLASH_SPEC = re.compile(
     r"\s*(?:mm|cm|m|w|hz|mhz|ghz|gb|tb|mb|rpm|v|ms|in|inch|pin|port|ports|\"|”)\b",
     re.IGNORECASE,
@@ -174,6 +175,11 @@ def add_cell(
     return add_number(line_index, start, end, value, current, parsed)
 
 
+def trailing_price(text: str) -> set[float]:
+    match = TRAILING_PRICE.search(text)
+    return {to_value(match.group(1), None)} if match else set()
+
+
 def inline_prices(text: str) -> set[float]:
     marked = {to_value(m.group(1), m.group(2)) for m in INLINE_NUMBER.finditer(text)}
     slashed = {
@@ -328,6 +334,7 @@ class SourceLayout:
         prices = set(block.owned_prices) | set(block.label_prices) | inline_prices(block.text)
         if block.cell_prices:
             return prices
+        prices.update(trailing_price(block.text))
         for offset in range(1, NEARBY_LINES + 1):
             prices.update(self.covered_numbers(block, block.line + offset))
         if prices:
@@ -399,8 +406,8 @@ class SourceLayout:
         described = set(wanted) | set(variant)
         tied = [index for index, score in scores.items() if score == best]
         extras = {index: len(self.own_tokens[index] - described) for index in tied}
-        fewest = min(extras.values())
-        chosen = [index for index in tied if extras[index] == fewest]
+        exact = [index for index in tied if extras[index] == 0]
+        chosen = exact or tied
         return sorted({member for index in chosen for member in self.chain(index)})
 
     def chain(self, index: int) -> set[int]:
