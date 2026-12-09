@@ -154,3 +154,37 @@ def test_inline_price_on_wrapped_line_below_grounds():
 def test_inline_price_in_other_column_is_not_grounded():
     stolen = row("Asus NUC Mini Desktop", 275)
     assert ungrounded_rows([stolen], WRAPPED_INLINE_LAYOUT) == [stolen]
+
+
+def test_slash_specification_is_not_a_price():
+    layout = "   Arctic Case Fan 120/140 mm PWM       35"
+    assert ungrounded_rows([row("Arctic Case Fan 120/140 mm PWM", 35)], layout) == []
+    wrong = row("Arctic Case Fan 120/140 mm PWM", 120)
+    assert ungrounded_rows([wrong], layout) == [wrong]
+
+
+def test_priced_product_does_not_take_inline_price_from_line_below():
+    layout = "\n".join(
+        [
+            "   Alpha Gaming Desktop $999",
+            "   Beta Office Desktop @ $468",
+        ]
+    )
+    wrong = row("Alpha Gaming Desktop", 468)
+    assert ungrounded_rows([wrong], layout) == [wrong]
+
+
+def test_tall_card_does_not_take_next_products_price():
+    layout = "\n".join(
+        [
+            "   Alpha Gaming Desktop",
+            "     ASRock B450M-HDV",
+            "     AMD Ryzen 3 3200G",
+            "     Crucial 8GB DDR4",
+            "     256GB NVMe SSD",
+            "     ROKU M-Atx Case",
+            "   Beta Office Desktop  468",
+        ]
+    )
+    wrong = row("Alpha Gaming Desktop", 468)
+    assert ungrounded_rows([wrong], layout) == [wrong]
