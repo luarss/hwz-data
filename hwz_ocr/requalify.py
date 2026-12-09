@@ -65,7 +65,14 @@ def requalified_result(result: PageResult, layout_text: str) -> tuple[PageResult
     failures = [check.name for check in report.checks if not check.passed]
     if failures:
         return candidate, failures
-    return without_ungrounded_rows(candidate, layout_text), failures
+    filtered = without_ungrounded_rows(candidate, layout_text)
+    if len(filtered.rows) == len(candidate.rows):
+        return filtered, failures
+    report = check_page(filtered, layout_text, None)
+    failures = [check.name for check in report.checks if not check.passed]
+    if failures:
+        return candidate, failures
+    return filtered, failures
 
 
 def promote(

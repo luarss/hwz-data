@@ -187,7 +187,12 @@ def apply_qa(result: PageResult, source: PageSource) -> PageResult:
     if report.passed:
         from hwz_ocr.qa import without_ungrounded_rows
 
-        return without_ungrounded_rows(result, source.layout_text)
+        filtered = without_ungrounded_rows(result, source.layout_text)
+        if len(filtered.rows) == len(result.rows):
+            return filtered
+        report = check_page(filtered, source.layout_text, source.image_png)
+        if report.passed:
+            return filtered
     return result.model_copy(
         update={
             "status": PageStatus.QUARANTINED,
