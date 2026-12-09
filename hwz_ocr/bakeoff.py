@@ -285,14 +285,35 @@ def format_row(page: GoldenPage, outcome: MethodOutcome) -> str:
     return "| " + " | ".join(cells) + " |"
 
 
-def render_table(results: list[tuple[GoldenPage, MethodOutcome]]) -> str:
+def row_key(line: str) -> tuple[str, str]:
+    cells = [cell.strip() for cell in line.strip().strip("|").split("|")]
+    return cells[0], cells[1]
+
+
+def existing_rows(path: Path) -> list[str]:
+    if not path.exists():
+        return []
+    return [
+        line
+        for line in path.read_text().splitlines()
+        if line.startswith("| ") and not line.startswith(("| vendor", "|---"))
+    ]
+
+
+def render_lines(body: list[str]) -> str:
     header = [
         TABLE_HEADER,
         "|---|---|---|---|---|---|---|---|---|",
     ]
-    body = [format_row(page, outcome) for page, outcome in results]
     footer = ["", PARTIAL_GOLDEN_FOOTNOTE]
     return "\n".join(header + body + footer) + "\n"
+
+
+def render_table(results: list[tuple[GoldenPage, MethodOutcome]], previous: list[str] = ()) -> str:
+    fresh = [format_row(page, outcome) for page, outcome in results]
+    replaced = {row_key(line) for line in fresh}
+    kept = [line for line in previous if row_key(line) not in replaced]
+    return render_lines(sorted([*kept, *fresh], key=row_key))
 
 
 def parse_list(value: str) -> list[str]:
@@ -304,6 +325,12 @@ def parse_arguments(argv: list[str] | None) -> argparse.Namespace:
     parser.add_argument("--providers", default=",".join(DEFAULT_PROVIDERS))
     parser.add_argument("--vendors", default="")
     parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT)
+    parser.add_argument(
+        "--budget-minutes",
+        type=float,
+        default=0,
+        help="stop starting new pages after this many minutes (0 = no limit)",
+    )
     return parser.parse_args(argv)
 
 
@@ -311,14 +338,25 @@ def main(argv: list[str] | None = None) -> None:
     arguments = parse_arguments(argv)
     providers = parse_list(arguments.providers)
     vendors = set(parse_list(arguments.vendors)) or None
+    previous = existing_rows(arguments.output)
+    deadline = (
+        time.monotonic() + arguments.budget_minutes * 60 if arguments.budget_minutes else None
+    )
     results = []
+    not_run = []
+    arguments.output.parent.mkdir(parents=True, exist_ok=True)
     for page in load_golden_pages(vendors):
+        if deadline is not None and time.monotonic() > deadline:
+            not_run.append(f"{page.vendor} p{page.page_number}")
+            continue
         for outcome in evaluate_page(page, providers):
             results.append((page, outcome))
-    table = render_table(results)
-    arguments.output.parent.mkdir(parents=True, exist_ok=True)
+        arguments.output.write_text(render_table(results, previous))
+    table = render_table(results, previous)
     arguments.output.write_text(table)
     print(table)
+    if not_run:
+        print("not run (time budget reached): " + ", ".join(not_run))
 
 
 if __name__ == "__main__":
