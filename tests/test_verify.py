@@ -126,3 +126,9 @@ def test_caching_reader_asks_only_for_new_products():
     assert len(router.prompts) == 2
     assert router.prompts[1].count("\n1. ") == 1
     assert "Router new" in router.prompts[1]
+
+
+def test_parse_prices_ignores_text_after_the_first_json_object():
+    keys = [("Widget", None, None), ("Gadget", None, None)]
+    response = 'Here you go:\n{"prices": [{"i": 1, "price_sgd": 10}]}\n{"note": "extra"} trailing'
+    assert parse_prices(response, keys) == {keys[0]: 10.0, keys[1]: None}
