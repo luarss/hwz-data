@@ -5,7 +5,10 @@ from collections.abc import Callable
 from dataclasses import dataclass
 from pathlib import Path
 
+from openai import OpenAIError
+
 from hwz_ocr.extract_text import extract_layout
+from hwz_ocr.llm.router import RouterExhausted
 from hwz_ocr.qa import check_page, without_ungrounded_rows
 from hwz_ocr.schema import MAX_PRICE_SGD, MIN_PRICE_SGD, ExtractionMethod, PageResult, PriceRow
 from hwz_ocr.verify import (
@@ -204,12 +207,19 @@ def bad_rows_dropped(
 
 def failing_clean_pages(
     pages: dict[str, list[PriceRow]], evidence: dict[str, PageEvidence]
-) -> list[str]:
-    return [
-        name
-        for name, rows in pages.items()
-        if screen(page_result(name, rows, len(rows)), evidence.get(name, PageEvidence()))[0]
-    ]
+) -> dict[str, str]:
+    skipped = {}
+    for name, rows in pages.items():
+        try:
+            failures = screen(
+                page_result(name, rows, len(rows)), evidence.get(name, PageEvidence())
+            )[0]
+        except (RouterExhausted, OpenAIError, ValueError) as error:
+            skipped[name] = f"verifier unavailable: {error}"
+            continue
+        if failures:
+            skipped[name] = "clean golden page fails QA"
+    return skipped
 
 
 def run_injections(

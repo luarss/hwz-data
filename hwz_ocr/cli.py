@@ -426,8 +426,8 @@ def run_hack_rate(arguments: argparse.Namespace) -> int:
     skipped = injector.failing_clean_pages(pages, evidence)
     outcomes = injector.run_injections(pages, seed=arguments.seed, evidence=evidence)
     print(injector.format_outcomes(outcomes))
-    for name in skipped:
-        print(f"skipped {name}: clean golden page fails QA")
+    for name, reason in skipped.items():
+        print(f"skipped {name}: {reason}")
     return 0 if injector.catch_rate(outcomes) >= arguments.min_rate else 1
 
 

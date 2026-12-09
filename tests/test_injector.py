@@ -5,6 +5,7 @@ import pytest
 
 from hwz_ocr import injector
 from hwz_ocr.grounding import ungrounded_rows
+from hwz_ocr.llm.router import RouterExhausted
 from hwz_ocr.qa import GROUNDING_GATED_VENDORS, UNGROUNDED_ROW_RATIO_LIMIT
 from hwz_ocr.schema import PriceRow
 
@@ -183,3 +184,16 @@ def test_verifier_drops_a_single_swapped_pair_on_a_scanned_page():
 def test_verifier_quarantines_a_scanned_page_with_many_wrong_prices():
     shuffled = injector.shuffle_prices(SCANNED_ROWS, random.Random(1))
     assert scanned_outcome(shuffled)[0] == ("rows_verified",)
+
+
+def exhausted_reader(image_png, keys):
+    raise RouterExhausted("no provider could complete the request")
+
+
+def test_scanned_page_is_skipped_with_a_reason_when_the_verifier_is_down():
+    pages = {"tradepac_p1": SCANNED_ROWS}
+    evidence = {"tradepac_p1": injector.PageEvidence(image_png=b"png", reader=exhausted_reader)}
+    skipped = injector.failing_clean_pages(pages, evidence)
+    assert list(skipped) == ["tradepac_p1"]
+    assert skipped["tradepac_p1"].startswith("verifier unavailable")
+    assert injector.run_injections(pages, evidence=evidence) == []
