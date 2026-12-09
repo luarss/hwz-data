@@ -347,7 +347,8 @@ def run_stats(arguments: argparse.Namespace) -> int:
 
 def run_coverage(arguments: argparse.Namespace) -> int:
     prices_dir = subdir(arguments.data_dir, PRICES_DIR)
-    report = coverage.build_report(arguments.downloads_dir, prices_dir)
+    manifest = load_manifest(manifest_path_for(arguments.data_dir))
+    report = coverage.build_report(arguments.downloads_dir, prices_dir, manifest)
     print(coverage.format_report(report))
     if arguments.update_baseline:
         baseline = coverage.load_baseline(arguments.baseline) | set(report.covered)
