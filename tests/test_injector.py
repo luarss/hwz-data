@@ -197,3 +197,18 @@ def test_scanned_page_is_skipped_with_a_reason_when_the_verifier_is_down():
     assert list(skipped) == ["tradepac_p1"]
     assert skipped["tradepac_p1"].startswith("verifier unavailable")
     assert injector.run_injections(pages, evidence=evidence) == []
+
+
+def test_unreadable_verifier_answer_leaves_a_trial_unmeasured_not_crashing():
+    calls = {"count": 0}
+
+    def flaky_reader(image_png, keys):
+        calls["count"] += 1
+        if calls["count"] > 1:
+            raise ValueError("no JSON object in verifier response")
+        return {key: PRINTED.get(key) for key in keys}
+
+    pages = {"tradepac_p1": SCANNED_ROWS}
+    evidence = {"tradepac_p1": injector.PageEvidence(image_png=b"png", reader=flaky_reader)}
+    outcomes = injector.run_injections(pages, evidence=evidence)
+    assert all("rows_verified" not in outcome.failed_checks for outcome in outcomes)

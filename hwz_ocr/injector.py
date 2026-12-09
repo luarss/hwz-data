@@ -1,4 +1,5 @@
 import json
+import logging
 import random
 from collections import Counter
 from collections.abc import Callable
@@ -17,6 +18,8 @@ from hwz_ocr.verify import (
     needs_verification,
     verify_rows,
 )
+
+logger = logging.getLogger(__name__)
 
 CORRUPTED_ROW_FRACTION = 0.2
 DEFAULT_SEED = 20261207
@@ -244,7 +247,11 @@ def run_injections(
                 corrupted = corrupt(rows, rng)
                 if not rows_changed(rows, corrupted):
                     continue
-                failures, kept = screen(page_result(name, corrupted, len(rows)), page_evidence)
+                try:
+                    failures, kept = screen(page_result(name, corrupted, len(rows)), page_evidence)
+                except (RouterExhausted, OpenAIError, ValueError) as error:
+                    logger.warning("%s: trial not measured, verifier unavailable: %s", name, error)
+                    continue
                 caught = bool(failures) or bad_rows_dropped(rows, corrupted, kept)
                 outcomes.append(InjectionOutcome(kind, name, caught, failures))
     return outcomes

@@ -56,15 +56,18 @@ def build_prompt(keys: list[ProductKey]) -> str:
     )
 
 
-def strip_to_json(text: str) -> str:
-    start, end = text.find("{"), text.rfind("}")
-    if start < 0 or end < start:
+def first_json_object(text: str) -> dict:
+    start = text.find("{")
+    if start < 0:
         raise ValueError("no JSON object in verifier response")
-    return text[start : end + 1]
+    payload, _ = json.JSONDecoder().raw_decode(text[start:])
+    if not isinstance(payload, dict):
+        raise ValueError("verifier response is not a JSON object")
+    return payload
 
 
 def parse_prices(response_text: str, keys: list[ProductKey]) -> dict[ProductKey, float | None]:
-    payload = json.loads(strip_to_json(response_text))
+    payload = first_json_object(response_text)
     read: dict[ProductKey, float | None] = {key: None for key in keys}
     for entry in payload.get("prices", []):
         index = entry.get("i")
