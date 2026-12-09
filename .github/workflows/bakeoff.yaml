@@ -1,0 +1,66 @@
+name: Provider bakeoff
+on:
+  workflow_dispatch:
+    inputs:
+      providers:
+        description: Comma-separated providers (blank for all)
+        type: string
+        required: false
+        default: ''
+      vendors:
+        description: Comma-separated vendors (blank for all)
+        type: string
+        required: false
+        default: ''
+
+concurrency:
+  group: hwz-commits
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  bakeoff:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+      ZAI_API_KEY: ${{ secrets.ZAI_API_KEY }}
+      OLLAMA_API_KEY: ${{ secrets.OLLAMA_API_KEY }}
+      INPUT_PROVIDERS: ${{ inputs.providers }}
+      INPUT_VENDORS: ${{ inputs.vendors }}
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: master
+      - name: Install uv
+        uses: astral-sh/setup-uv@c18668ad3cf93ea998bef934396af7bb5c839dc7 # v10.2.0
+      - name: Install system dependencies
+        run: make install-deps
+      - name: Sync Python dependencies
+        run: uv sync
+      - name: Run bakeoff
+        run: |
+          args=()
+          if [ -n "$INPUT_PROVIDERS" ]; then
+            args+=(--providers "$INPUT_PROVIDERS")
+          fi
+          if [ -n "$INPUT_VENDORS" ]; then
+            args+=(--vendors "$INPUT_VENDORS")
+          fi
+          uv run python -m hwz_ocr.bakeoff "${args[@]}"
+      - name: Get current date
+        run: echo "NOW=$(date +'%Y-%m-%dT%H:%M:%S')" >> "$GITHUB_ENV"
+      - name: Commit bakeoff results
+        uses: stefanzweifel/git-auto-commit-action@4a55954c782fc1ea30b9056cd3e7a2b40ca8887d # v7.2.0
+        with:
+          commit_message: "chore(bakeoff): score providers ${{ env.NOW }}"
+          file_pattern: "data/bakeoff.md data/quota.json"
+          commit_options: "--no-verify"
+          commit_user_name: "luarss"
+          commit_user_email: "39641663+luarss@users.noreply.github.com"
+          commit_author: "luarss <39641663+luarss@users.noreply.github.com>"
