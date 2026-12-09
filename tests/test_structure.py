@@ -260,8 +260,16 @@ def test_failed_chunk_quarantines_the_whole_page():
     assert result.quarantine_reason.startswith("invalid_response")
 
 
-@pytest.mark.parametrize("vendor", ["fuwell", "dynacore"])
-def test_only_bizgram_is_chunked(vendor):
+@pytest.mark.parametrize("vendor", ["fuwell", "infinity"])
+def test_unchunked_vendors_send_one_prompt(vendor):
     router = FakeRouter([VALID_ROWS_JSON])
     run(router, layout_text=chunked_matrix_text(70), vendor=vendor)
     assert len(router.prompts) == 1
+
+
+def test_dense_vendor_page_is_sent_in_several_chunks():
+    lines = ["DYNACORE", "CPU A  CPU B  CPU C"]
+    lines += [f"Board {i}  " + "  ".join(str(300 + i + k) for k in range(10)) for i in range(60)]
+    router = FakeRouter([VALID_ROWS_JSON] * 20)
+    run(router, layout_text="\n".join(lines), vendor="dynacore")
+    assert len(router.prompts) > 1

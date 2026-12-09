@@ -88,3 +88,47 @@ def chunk_matrix_layout(
         index += 1
     builder.flush()
     return builder.chunks if len(builder.chunks) > 1 else [layout_text]
+
+
+DENSE_CHUNK_MAX_TOKENS = 150
+DENSE_MIN_PAGE_TOKENS = 300
+DENSE_DATA_LINE_MIN_TOKENS = 3
+
+
+def chunk_dense_layout(
+    layout_text: str,
+    count_tokens,
+    max_tokens: int = DENSE_CHUNK_MAX_TOKENS,
+    min_page_tokens: int = DENSE_MIN_PAGE_TOKENS,
+) -> list[str]:
+    """Split a price-dense page into chunks the model can answer in one response.
+
+    Leading lines before the first data line (title and column headers) are
+    repeated in every chunk; data lines are grouped by price-token budget.
+    """
+    if count_tokens(layout_text) < min_page_tokens:
+        return [layout_text]
+    lines = [line for line in layout_text.splitlines() if line.strip()]
+    first_data = next(
+        (
+            index
+            for index, line in enumerate(lines)
+            if count_tokens(line) >= DENSE_DATA_LINE_MIN_TOKENS
+        ),
+        None,
+    )
+    if first_data is None:
+        return [layout_text]
+    header, data = lines[:first_data], lines[first_data:]
+    chunks: list[list[str]] = [[]]
+    budget = 0
+    for line in data:
+        tokens = count_tokens(line)
+        if chunks[-1] and budget + tokens > max_tokens:
+            chunks.append([])
+            budget = 0
+        chunks[-1].append(line)
+        budget += tokens
+    if len(chunks) == 1:
+        return [layout_text]
+    return ["\n".join([*header, *chunk]) for chunk in chunks]

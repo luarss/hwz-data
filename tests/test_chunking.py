@@ -1,4 +1,4 @@
-from hwz_ocr.chunking import chunk_matrix_layout
+from hwz_ocr.chunking import chunk_dense_layout, chunk_matrix_layout
 
 TITLE = "BIZGRAM ASIA PTE LTD Price for Bundles Only"
 AMD_HEADER = "AMD Motherboard   9600X  9700X  9950X  7800X3D"
@@ -66,3 +66,30 @@ def test_hidden_text_line_between_header_and_prices_is_kept():
     chunks = chunk_matrix_layout(text, max_data_lines=2)
     assert len(chunks) == 2
     assert all(chunk.splitlines()[1:4] == [AMD_HEADER, hidden, AMD_PRICES] for chunk in chunks)
+
+
+def dense_line(index: int) -> str:
+    return f"Board {index}   " + "  ".join(str(300 + index + step) for step in range(10))
+
+
+def price_count(text: str) -> int:
+    return sum(1 for token in text.split() if token.isdigit() and len(token) == 3)
+
+
+def dense_page(rows: int) -> str:
+    return "\n".join(["DYNACORE PRICE LIST", "CPU A  CPU B  CPU C", *map(dense_line, range(rows))])
+
+
+def test_small_dense_page_is_one_chunk():
+    text = dense_page(5)
+    assert chunk_dense_layout(text, price_count) == [text]
+
+
+def test_dense_page_splits_under_budget_and_repeats_header():
+    chunks = chunk_dense_layout(dense_page(60), price_count, max_tokens=100)
+    assert len(chunks) == 6
+    for chunk in chunks:
+        assert chunk.splitlines()[:2] == ["DYNACORE PRICE LIST", "CPU A  CPU B  CPU C"]
+        assert price_count(chunk) <= 100
+    data = [line for chunk in chunks for line in chunk.splitlines()[2:]]
+    assert data == [dense_line(index) for index in range(60)]
