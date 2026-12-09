@@ -6,7 +6,7 @@ from dataclasses import dataclass, field, replace
 from openai import OpenAIError
 from pydantic import ValidationError
 
-from hwz_ocr.chunking import chunk_matrix_layout
+from hwz_ocr.chunking import chunk_dense_layout, chunk_matrix_layout
 from hwz_ocr.llm.prompts import STRICT_JSON_SUFFIX, build_prompt
 from hwz_ocr.llm.router import Router, RouterExhausted
 from hwz_ocr.qa import count_numeric_tokens
@@ -21,6 +21,7 @@ from hwz_ocr.schema import (
 logger = logging.getLogger(__name__)
 
 CHUNKED_VENDORS = frozenset({"bizgram"})
+DENSE_CHUNKED_VENDORS = frozenset({"dynacore", "laser", "techdeals"})
 CODE_FENCE_PATTERN = re.compile(r"```(?:json)?\s*(.*?)```", re.DOTALL)
 FLAT_OBJECT_PATTERN = re.compile(r"\{[^{}\[\]]*\}")
 
@@ -149,7 +150,11 @@ def structure_page(
         vendor, sha256, page_number, layout_text, numeric_tokens_in_source, preferred
     )
     image_png = choose_image(vendor, layout_text, image_png, use_image_for_matrix)
-    if image_png is None and vendor in CHUNKED_VENDORS and layout_text is not None:
+    if (
+        image_png is None
+        and vendor in CHUNKED_VENDORS | DENSE_CHUNKED_VENDORS
+        and layout_text is not None
+    ):
         return run_chunked_attempts(active_router, request)
     result = run_attempts(active_router, request, image_png)
     can_fall_back_to_text = image_png is not None and layout_text is not None
@@ -194,7 +199,11 @@ def run_attempts(router: Router, request: PageRequest, image_png: bytes | None) 
 
 
 def chunk_requests(request: PageRequest) -> list[PageRequest]:
-    chunks = chunk_matrix_layout(request.layout_text or "")
+    layout_text = request.layout_text or ""
+    if request.vendor in DENSE_CHUNKED_VENDORS:
+        chunks = chunk_dense_layout(layout_text, count_numeric_tokens)
+    else:
+        chunks = chunk_matrix_layout(layout_text)
     if len(chunks) == 1:
         return [request]
     return [
