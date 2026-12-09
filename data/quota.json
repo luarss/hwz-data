@@ -1,8 +1,10 @@
 {
   "date": "2026-12-09",
   "counts": {
-    "gemini": 252,
-    "nvidia": 30,
-    "groq": 35
+    "gemini": 512,
+    "nvidia": 63,
+    "groq": 74,
+    "zai": 87,
+    "ollama": 9
   }
 }
