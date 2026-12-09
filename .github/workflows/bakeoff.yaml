@@ -30,6 +30,13 @@ jobs:
       NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
       ZAI_API_KEY: ${{ secrets.ZAI_API_KEY }}
       OLLAMA_API_KEY: ${{ secrets.OLLAMA_API_KEY }}
+      RUNCRATE_API_KEY: ${{ secrets.RUNCRATE_API_KEY }}
+      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      REQUESTY_API_KEY: ${{ secrets.REQUESTY_API_KEY }}
+      AIHUBMIX_API_KEY: ${{ secrets.AIHUBMIX_API_KEY }}
+      MEGANOVA_API_KEY: ${{ secrets.MEGANOVA_API_KEY }}
+      SEALION_API_KEY: ${{ secrets.SEALION_API_KEY }}
+      CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}
       INPUT_PROVIDERS: ${{ inputs.providers }}
       INPUT_VENDORS: ${{ inputs.vendors }}
     steps:
