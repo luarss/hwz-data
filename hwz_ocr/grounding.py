@@ -8,6 +8,11 @@ from hwz_ocr.schema import PriceRow
 CELL = re.compile(r"\S+(?: \S+)*")
 WORD = re.compile(r"\S+")
 NUMBER_CELL = re.compile(r"^\(?(?:S?\$)?(\d{1,3}(?:,\d{3})+|\d+)(\.\d{1,2})?\)?\*?$")
+SLASH_PRICES = re.compile(r"(?<![\w/.])([1-9]\d{1,4}(?:/[1-9]\d{1,4})+)(?![\w/.])")
+SLASH_SPEC = re.compile(
+    r"\s*(?:mm|cm|m|w|hz|mhz|ghz|gb|tb|mb|rpm|v|ms|in|inch|pin|port|ports|\"|”)\b",
+    re.IGNORECASE,
+)
 INLINE_NUMBER = re.compile(r"[$=]\s?(\d{1,3}(?:,\d{3})+|\d+)(\.\d{1,2})?")
 SPLIT_DOLLAR = re.compile(r"\$ +(\d{1,2}) (\d{1,2}\.\d{2})\b")
 SPACED_DOLLAR = re.compile(r"\$ +(?=\d)")
@@ -15,6 +20,7 @@ DOT_LEADER = re.compile(r"\.{3,}|…+")
 PUNCTUATION_TABLE = str.maketrans({character: " " for character in string.punctuation + "“”″’"})
 
 NEARBY_LINES = 3
+CARD_LINES = 8
 LABEL_LINES = 4
 LEFT_SLACK = 6
 RIGHT_SLACK = 12
@@ -72,6 +78,9 @@ class Block:
         return (
             other.start < self.text_end + RIGHT_SLACK and other.text_end > self.start - LEFT_SLACK
         )
+
+    def shares_columns(self, other: "Block") -> bool:
+        return other.start < self.text_end and other.text_end > self.start
 
     def covers(self, center: float) -> bool:
         return self.start - LEFT_SLACK <= center <= self.end + RIGHT_SLACK
@@ -147,6 +156,10 @@ def add_cell(
     line_index: int, piece: Piece, current: Block | None, parsed: ParsedLayout, lead: str = ""
 ) -> Block | None:
     start, end, text = piece.start, piece.end, piece.text
+    if SLASH_PRICES.fullmatch(text):
+        for value in slash_values(text):
+            current = add_number(line_index, start, end, value, current, parsed)
+        return current
     number = NUMBER_CELL.match(text)
     if number is None:
         if starts_new_block(current, start):
@@ -158,6 +171,27 @@ def add_cell(
             current.text_end = end
         return current
     value = to_value(number.group(1), number.group(2))
+    return add_number(line_index, start, end, value, current, parsed)
+
+
+def inline_prices(text: str) -> set[float]:
+    marked = {to_value(m.group(1), m.group(2)) for m in INLINE_NUMBER.finditer(text)}
+    slashed = {
+        value
+        for m in SLASH_PRICES.finditer(text)
+        if not SLASH_SPEC.match(text, m.end())
+        for value in slash_values(m.group(1))
+    }
+    return marked | slashed
+
+
+def slash_values(text: str) -> list[float]:
+    return [float(part) if "." in part else int(part) for part in text.split("/")]
+
+
+def add_number(
+    line_index: int, start: int, end: int, value: float, current: Block | None, parsed: ParsedLayout
+) -> Block | None:
     center = (start + end) / 2
     parsed.all_numbers.append(LooseNumber(line_index, center, value))
     if attaches_to_block(current, start):
@@ -226,6 +260,9 @@ class SourceLayout:
         self.blocks = parsed.blocks
         adopt_loose_numbers(self.blocks, parsed.loose_numbers)
         propagate_label_prices(self.blocks)
+        self.loose_by_line: dict[int, list[LooseNumber]] = {}
+        for number in parsed.loose_numbers:
+            self.loose_by_line.setdefault(number.line, []).append(number)
         self.numbers_by_line: dict[int, list[LooseNumber]] = {}
         for number in parsed.all_numbers:
             self.numbers_by_line.setdefault(number.line, []).append(number)
@@ -288,15 +325,52 @@ class SourceLayout:
         return [other.lead + " " + other.text for other in neighbours if block.text_overlaps(other)]
 
     def prices_near(self, block: Block) -> set[float]:
-        inline = [to_value(m.group(1), m.group(2)) for m in INLINE_NUMBER.finditer(block.text)]
-        prices = set(block.owned_prices) | set(block.label_prices) | set(inline)
+        prices = set(block.owned_prices) | set(block.label_prices) | inline_prices(block.text)
         if block.cell_prices:
             return prices
         for offset in range(1, NEARBY_LINES + 1):
-            for number in self.numbers_by_line.get(block.line + offset, []):
-                if block.covers(number.center):
-                    prices.add(number.value)
-        return prices
+            prices.update(self.covered_numbers(block, block.line + offset))
+        if prices:
+            return prices
+        return self.wrapped_inline_prices(block) or self.first_price_line_below(block)
+
+    def covered_numbers(self, block: Block, line: int) -> set[float]:
+        return {
+            number.value
+            for number in self.numbers_by_line.get(line, [])
+            if block.covers(number.center)
+        }
+
+    def column_blocks(self, block: Block, line: int) -> list[Block]:
+        return [
+            self.blocks[index]
+            for index in self.line_indices.get(line, [])
+            if block.shares_columns(self.blocks[index])
+        ]
+
+    def wrapped_inline_prices(self, block: Block) -> set[float]:
+        for line in range(block.line + 1, block.line + NEARBY_LINES + 1):
+            below = self.column_blocks(block, line)
+            if any(other.cell_prices for other in below):
+                return set()
+            for other in below:
+                found = inline_prices(other.text)
+                if found:
+                    return found
+        return set()
+
+    def first_price_line_below(self, block: Block) -> set[float]:
+        for line in range(block.line + NEARBY_LINES + 1, block.line + CARD_LINES + 1):
+            if any(other.cell_prices for other in self.column_blocks(block, line)):
+                return set()
+            found = {
+                number.value
+                for number in self.loose_by_line.get(line, [])
+                if block.covers(number.center)
+            }
+            if found:
+                return found
+        return set()
 
     def match_scores(self, wanted: list[str], texts: list[MatchText]) -> dict[int, float]:
         required = [token for token in wanted if any(c.isdigit() for c in token)]
