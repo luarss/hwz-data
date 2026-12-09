@@ -1,7 +1,10 @@
+from datetime import date
 from pathlib import Path
 
 from hwz_ocr import coverage
 from hwz_ocr.cli import main
+from hwz_ocr.manifest import save_manifest
+from hwz_ocr.schema import ManifestEntry
 
 
 def add_download(downloads_dir: Path, month: str) -> None:
@@ -60,6 +63,44 @@ def test_dropped_months_compares_against_baseline(tmp_path):
     report = coverage.build_report(downloads_dir, data_dir / "prices")
     assert coverage.dropped_months(report, {"2026-01", "2026-02"}) == []
     assert coverage.dropped_months(report, {"2026-01", "2026-03"}) == ["2026-03"]
+
+
+def manifest_entry(month: str, *download_months: str) -> ManifestEntry:
+    return ManifestEntry(
+        sha256=f"sha-{month}",
+        vendor="laser",
+        month=month,
+        paths=[f"downloads/{download}/laser_abc.pdf" for download in download_months],
+        page_count=1,
+        has_text_layer=True,
+        first_seen=date(2026, 1, 1),
+    )
+
+
+def test_month_of_only_earlier_documents_is_carried_over(tmp_path):
+    downloads_dir, data_dir = make_tree(tmp_path)
+    manifest = {"a": manifest_entry("2026-02", "2026-02", "2026-03")}
+    report = coverage.build_report(downloads_dir, data_dir / "prices", manifest)
+    assert report.carried_over == {"2026-03"}
+    assert report.missing == []
+
+
+def test_month_with_a_new_document_is_not_carried_over(tmp_path):
+    downloads_dir, data_dir = make_tree(tmp_path)
+    (downloads_dir / "2026-03" / "fuwell_new.pdf").write_bytes(b"%PDF")
+    manifest = {"a": manifest_entry("2026-02", "2026-02", "2026-03")}
+    report = coverage.build_report(downloads_dir, data_dir / "prices", manifest)
+    assert report.carried_over == set()
+    assert report.missing == ["2026-03"]
+
+
+def test_cli_strict_check_passes_when_gap_is_carried_over(tmp_path):
+    _, data_dir = make_tree(tmp_path)
+    data_dir.mkdir(exist_ok=True)
+    save_manifest(
+        {"a": manifest_entry("2026-02", "2026-02", "2026-03")}, data_dir / "manifest.jsonl"
+    )
+    assert run_cli(tmp_path) == 0
 
 
 def run_cli(tmp_path: Path, *extra: str) -> int:
