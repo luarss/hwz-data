@@ -60,7 +60,7 @@ jobs:
           if [ -n "$INPUT_VENDORS" ]; then
             args+=(--vendors "$INPUT_VENDORS")
           fi
-          uv run python -m hwz_ocr.bakeoff "${args[@]}"
+          uv run python -m hwz_ocr.bakeoff --budget-minutes 120 "${args[@]}"
       - name: Sync with master before committing
         run: .github/scripts/sync-with-master.sh
       - name: Get current date
