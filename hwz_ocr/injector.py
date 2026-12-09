@@ -8,6 +8,12 @@ from pathlib import Path
 from hwz_ocr.extract_text import extract_layout
 from hwz_ocr.qa import check_page, without_ungrounded_rows
 from hwz_ocr.schema import MAX_PRICE_SGD, MIN_PRICE_SGD, ExtractionMethod, PageResult, PriceRow
+from hwz_ocr.verify import (
+    MISMATCHED_ROW_RATIO_LIMIT,
+    PriceReader,
+    needs_verification,
+    verify_rows,
+)
 
 CORRUPTED_ROW_FRACTION = 0.2
 DEFAULT_SEED = 20261207
@@ -128,6 +134,14 @@ def vendor_of(name: str) -> str:
     return name.rsplit("_p", 1)[0]
 
 
+def golden_sources(golden_dir: Path) -> dict[str, tuple[Path, int]]:
+    sources = {}
+    for path in sorted(golden_dir.glob("*.json")):
+        payload = json.loads(path.read_text())
+        sources[path.stem] = (Path(payload["pdf"]), payload["page_number"])
+    return sources
+
+
 def load_source_texts(golden_dir: Path) -> dict[str, str | None]:
     texts = {}
     for path in sorted(golden_dir.glob("*.json")):
@@ -161,12 +175,41 @@ def planted_rows(clean: list[PriceRow], corrupted: list[PriceRow]) -> Counter:
     return Counter(map(repr, corrupted)) - Counter(map(repr, clean))
 
 
-def bad_rows_dropped(clean: list[PriceRow], result: PageResult, layout_text: str | None) -> bool:
-    planted = planted_rows(clean, result.rows)
-    if not planted:
-        return False
-    kept = Counter(map(repr, without_ungrounded_rows(result, layout_text).rows))
-    return not (planted & kept)
+@dataclass(frozen=True)
+class PageEvidence:
+    layout_text: str | None = None
+    image_png: bytes | None = None
+    reader: PriceReader | None = None
+
+
+def screen(result: PageResult, evidence: PageEvidence) -> tuple[tuple[str, ...], list[PriceRow]]:
+    failures = failed_checks(result, evidence.layout_text)
+    if failures:
+        return failures, []
+    kept = without_ungrounded_rows(result, evidence.layout_text).rows
+    if evidence.reader is None or not needs_verification(result, evidence.image_png):
+        return (), kept
+    verification = verify_rows(kept, evidence.image_png, evidence.reader)
+    if verification.mismatch_ratio > MISMATCHED_ROW_RATIO_LIMIT:
+        return ("rows_verified",), []
+    return (), verification.kept
+
+
+def bad_rows_dropped(
+    clean: list[PriceRow], corrupted: list[PriceRow], kept: list[PriceRow]
+) -> bool:
+    planted = planted_rows(clean, corrupted)
+    return bool(planted) and not (planted & Counter(map(repr, kept)))
+
+
+def failing_clean_pages(
+    pages: dict[str, list[PriceRow]], evidence: dict[str, PageEvidence]
+) -> list[str]:
+    return [
+        name
+        for name, rows in pages.items()
+        if screen(page_result(name, rows, len(rows)), evidence.get(name, PageEvidence()))[0]
+    ]
 
 
 def run_injections(
@@ -174,22 +217,25 @@ def run_injections(
     seed: int = DEFAULT_SEED,
     trials_per_page: int = DEFAULT_TRIALS_PER_PAGE,
     source_texts: dict[str, str | None] | None = None,
+    evidence: dict[str, PageEvidence] | None = None,
 ) -> list[InjectionOutcome]:
     rng = random.Random(seed)
+    evidence = evidence or {
+        name: PageEvidence(layout_text=text) for name, text in (source_texts or {}).items()
+    }
+    skipped = set(failing_clean_pages(pages, evidence))
     outcomes = []
     for name, rows in pages.items():
-        numeric_tokens = len(rows)
-        layout_text = (source_texts or {}).get(name)
-        if failed_checks(page_result(name, rows, numeric_tokens), layout_text):
+        if name in skipped:
             continue
+        page_evidence = evidence.get(name, PageEvidence())
         for kind, corrupt in CORRUPTIONS.items():
             for _ in range(trials_per_page):
                 corrupted = corrupt(rows, rng)
                 if not rows_changed(rows, corrupted):
                     continue
-                result = page_result(name, corrupted, numeric_tokens)
-                failures = failed_checks(result, layout_text)
-                caught = bool(failures) or bad_rows_dropped(rows, result, layout_text)
+                failures, kept = screen(page_result(name, corrupted, len(rows)), page_evidence)
+                caught = bool(failures) or bad_rows_dropped(rows, corrupted, kept)
                 outcomes.append(InjectionOutcome(kind, name, caught, failures))
     return outcomes
 

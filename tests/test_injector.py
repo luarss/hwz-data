@@ -122,18 +122,64 @@ LIST_ROWS = [
 ]
 
 
-def list_result(rows: list[PriceRow]):
-    return injector.page_result("fuwell_p1", rows, len(LIST_ROWS))
+LIST_EVIDENCE = injector.PageEvidence(layout_text=LIST_LAYOUT)
 
 
-def test_swapped_prices_are_caught_by_dropping_both_rows():
+def kept_rows(rows: list[PriceRow], evidence: injector.PageEvidence) -> list[PriceRow]:
+    failures, kept = injector.screen(
+        injector.page_result("fuwell_p1", rows, len(LIST_ROWS)), evidence
+    )
+    assert failures == ()
+    return kept
+
+
+def test_swapped_prices_on_a_small_page_quarantine_it():
     swapped = injector.rotate_field(LIST_ROWS, [0, 1], "price_sgd")
-    assert injector.bad_rows_dropped(LIST_ROWS, list_result(swapped), LIST_LAYOUT)
+    failures, _ = injector.screen(
+        injector.page_result("fuwell_p1", swapped, len(LIST_ROWS)), LIST_EVIDENCE
+    )
+    assert failures == ("rows_grounded",)
 
 
 def test_clean_rows_are_not_reported_as_planted():
-    assert not injector.bad_rows_dropped(LIST_ROWS, list_result(LIST_ROWS), LIST_LAYOUT)
+    assert not injector.bad_rows_dropped(LIST_ROWS, LIST_ROWS, kept_rows(LIST_ROWS, LIST_EVIDENCE))
 
 
 def test_dropped_rows_are_never_counted_as_row_level_catches():
-    assert not injector.bad_rows_dropped(LIST_ROWS, list_result(LIST_ROWS[2:]), LIST_LAYOUT)
+    remaining = LIST_ROWS[2:]
+    assert not injector.bad_rows_dropped(LIST_ROWS, remaining, remaining)
+
+
+SCANNED_ROWS = [
+    PriceRow(product=f"Scanned item {index}", price_sgd=100 + index) for index in range(60)
+]
+PRINTED = {(row.product, None, None): row.price_sgd for row in SCANNED_ROWS}
+
+
+def printed_reader(image_png, keys):
+    return {key: PRINTED.get(key) for key in keys}
+
+
+SCANNED_EVIDENCE = injector.PageEvidence(image_png=b"png", reader=printed_reader)
+
+
+def scanned_outcome(rows: list[PriceRow]):
+    return injector.screen(
+        injector.page_result("tradepac_p1", rows, len(SCANNED_ROWS)), SCANNED_EVIDENCE
+    )
+
+
+def test_verifier_passes_a_clean_scanned_page():
+    assert scanned_outcome(SCANNED_ROWS) == ((), SCANNED_ROWS)
+
+
+def test_verifier_drops_a_single_swapped_pair_on_a_scanned_page():
+    swapped = injector.rotate_field(SCANNED_ROWS, [0, 1], "price_sgd")
+    failures, kept = scanned_outcome(swapped)
+    assert failures == ()
+    assert injector.bad_rows_dropped(SCANNED_ROWS, swapped, kept)
+
+
+def test_verifier_quarantines_a_scanned_page_with_many_wrong_prices():
+    shuffled = injector.shuffle_prices(SCANNED_ROWS, random.Random(1))
+    assert scanned_outcome(shuffled)[0] == ("rows_verified",)
