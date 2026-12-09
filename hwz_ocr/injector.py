@@ -6,7 +6,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from hwz_ocr.extract_text import extract_layout
-from hwz_ocr.qa import check_page
+from hwz_ocr.qa import check_page, without_ungrounded_rows
 from hwz_ocr.schema import MAX_PRICE_SGD, MIN_PRICE_SGD, ExtractionMethod, PageResult, PriceRow
 
 CORRUPTED_ROW_FRACTION = 0.2
@@ -157,6 +157,18 @@ def rows_changed(clean: list[PriceRow], corrupted: list[PriceRow]) -> bool:
     return Counter(map(repr, clean)) != Counter(map(repr, corrupted))
 
 
+def planted_rows(clean: list[PriceRow], corrupted: list[PriceRow]) -> Counter:
+    return Counter(map(repr, corrupted)) - Counter(map(repr, clean))
+
+
+def bad_rows_dropped(clean: list[PriceRow], result: PageResult, layout_text: str | None) -> bool:
+    planted = planted_rows(clean, result.rows)
+    if not planted:
+        return False
+    kept = Counter(map(repr, without_ungrounded_rows(result, layout_text).rows))
+    return not (planted & kept)
+
+
 def run_injections(
     pages: dict[str, list[PriceRow]],
     seed: int = DEFAULT_SEED,
@@ -175,8 +187,10 @@ def run_injections(
                 corrupted = corrupt(rows, rng)
                 if not rows_changed(rows, corrupted):
                     continue
-                failures = failed_checks(page_result(name, corrupted, numeric_tokens), layout_text)
-                outcomes.append(InjectionOutcome(kind, name, bool(failures), failures))
+                result = page_result(name, corrupted, numeric_tokens)
+                failures = failed_checks(result, layout_text)
+                caught = bool(failures) or bad_rows_dropped(rows, result, layout_text)
+                outcomes.append(InjectionOutcome(kind, name, caught, failures))
     return outcomes
 
 

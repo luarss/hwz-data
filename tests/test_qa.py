@@ -1,5 +1,6 @@
 import pytest
 
+from hwz_ocr.cli import PageSource, apply_qa
 from hwz_ocr.qa import (
     check_page,
     count_numeric_tokens,
@@ -7,8 +8,10 @@ from hwz_ocr.qa import (
     price_only_recall,
     restrict_to_golden_products,
     row_f1,
+    without_ungrounded_rows,
 )
-from hwz_ocr.schema import ExtractionMethod, PageResult, PriceRow
+from hwz_ocr.requalify import requalified_result
+from hwz_ocr.schema import ExtractionMethod, PageResult, PageStatus, PriceRow
 
 
 def make_row(product: str, price: float, bundle_cpu: str | None = None, **extra) -> PriceRow:
@@ -375,3 +378,56 @@ def test_rows_grounded_skips_vendors_whose_text_layer_is_not_reliable():
 def test_rows_grounded_skips_pages_without_source_text():
     report = check_page(grounded_vendor_result(grounding_rows(first_price=10)), None, None)
     assert check_named(report, "rows_grounded").passed
+
+
+def test_without_ungrounded_rows_drops_only_rows_missing_from_source():
+    rows = grounding_rows(first_price=10)
+    kept = without_ungrounded_rows(grounded_vendor_result(rows), GROUNDING_LAYOUT).rows
+    assert kept == rows[1:]
+
+
+def test_without_ungrounded_rows_keeps_everything_for_ungated_vendors():
+    result = make_result(grounding_rows(first_price=10), 4).model_copy(update={"vendor": "bizgram"})
+    assert without_ungrounded_rows(result, GROUNDING_LAYOUT).rows == result.rows
+
+
+def test_without_ungrounded_rows_keeps_everything_without_source_text():
+    result = grounded_vendor_result(grounding_rows(first_price=10))
+    assert without_ungrounded_rows(result, None).rows == result.rows
+
+
+def letter_name(prefix: str, index: int) -> str:
+    return f"{prefix} {chr(65 + index // 26)}{chr(65 + index % 26)} Series"
+
+
+def borderline_page() -> tuple[PageResult, str]:
+    grounded = [make_row(letter_name("Gadget", index), 100 + index) for index in range(19)]
+    ghost = make_row("Phantom Widget Model", 500)
+    lines = [f"{row.product}   {int(row.price_sgd)}" for row in grounded]
+    lines += [f"{letter_name('Other', index)}   {200 + index}" for index in range(14)]
+    return grounded_vendor_result([*grounded, ghost]), "\n".join(lines)
+
+
+def test_borderline_page_passes_checks_but_fails_after_dropping_ungrounded_row():
+    result, layout = borderline_page()
+    result = result.model_copy(update={"numeric_tokens_in_source": count_numeric_tokens(layout)})
+    assert check_page(result, layout, None).passed
+    filtered = without_ungrounded_rows(result, layout)
+    assert len(filtered.rows) == 19
+    assert not check_page(filtered, layout, None).passed
+
+
+def test_apply_qa_quarantines_page_that_fails_after_dropping_ungrounded_rows():
+    result, layout = borderline_page()
+    result = result.model_copy(update={"numeric_tokens_in_source": count_numeric_tokens(layout)})
+    checked = apply_qa(result, PageSource(layout_text=layout))
+    assert checked.status == PageStatus.QUARANTINED
+    assert "numeric_recall" in checked.quarantine_reason
+    assert len(checked.rows) == 20
+
+
+def test_requalified_result_fails_when_filtered_page_no_longer_passes():
+    result, layout = borderline_page()
+    candidate, failures = requalified_result(result, layout)
+    assert failures == ["numeric_recall"]
+    assert len(candidate.rows) == 20

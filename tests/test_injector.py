@@ -96,10 +96,44 @@ def test_grounding_catches_row_corruption_on_gated_text_layer_pages(
     strict=True,
     reason="rows_grounded gates only fuwell and infinity (other vendors' real text layers "
     "ground too poorly), scanned pages have no text, and dropped rows or same-line swaps "
-    "stay in-source; measured 21.8% on golden pages, target is 90%",
+    "stay in-source; measured 23.2% on golden pages, target is 90%",
 )
 def test_qa_catches_planted_bad_rows_on_golden_pages(golden_outcomes, capsys):
     outcomes = golden_outcomes
     with capsys.disabled():
         print("\n" + injector.format_outcomes(outcomes))
     assert injector.catch_rate(outcomes) >= injector.TARGET_CATCH_RATE
+
+
+LIST_LAYOUT = "\n".join(
+    [
+        "   Aerocool Shark 14 Cm LED      15    MSI PRO MP25          24”  119",
+        "   Artic P8 8 cm PWM PST Fan     10    MSI PRO MP275E14L     27”  139",
+        "   Artic P12 PRO  Reverse        13    AOC 24B36H          23.8”  117",
+    ]
+)
+LIST_ROWS = [
+    PriceRow(product="Aerocool Shark 14 Cm LED", price_sgd=15),
+    PriceRow(product="Artic P8 8 cm PWM PST Fan", price_sgd=10),
+    PriceRow(product="Artic P12 PRO Reverse", price_sgd=13),
+    PriceRow(product="MSI PRO MP25", price_sgd=119),
+    PriceRow(product="MSI PRO MP275E14L", price_sgd=139),
+    PriceRow(product="AOC 24B36H", price_sgd=117),
+]
+
+
+def list_result(rows: list[PriceRow]):
+    return injector.page_result("fuwell_p1", rows, len(LIST_ROWS))
+
+
+def test_swapped_prices_are_caught_by_dropping_both_rows():
+    swapped = injector.rotate_field(LIST_ROWS, [0, 1], "price_sgd")
+    assert injector.bad_rows_dropped(LIST_ROWS, list_result(swapped), LIST_LAYOUT)
+
+
+def test_clean_rows_are_not_reported_as_planted():
+    assert not injector.bad_rows_dropped(LIST_ROWS, list_result(LIST_ROWS), LIST_LAYOUT)
+
+
+def test_dropped_rows_are_never_counted_as_row_level_catches():
+    assert not injector.bad_rows_dropped(LIST_ROWS, list_result(LIST_ROWS[2:]), LIST_LAYOUT)

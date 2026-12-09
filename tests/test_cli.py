@@ -35,6 +35,7 @@ def fake_qa_module(passed: bool) -> types.ModuleType:
 
     module.check_page = check_page
     module.count_numeric_tokens = lambda text: 0
+    module.without_ungrounded_rows = lambda result, layout_text: result
     return module
 
 

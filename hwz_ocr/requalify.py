@@ -4,7 +4,7 @@ from pathlib import Path
 
 from hwz_ocr.manifest import load_page_states, record_page_status
 from hwz_ocr.output import read_records, rows_csv_path, sha_prefix, subdir, write_page_rows
-from hwz_ocr.qa import check_page, count_numeric_tokens
+from hwz_ocr.qa import check_page, count_numeric_tokens, without_ungrounded_rows
 from hwz_ocr.schema import (
     INTERMEDIATE_DIR,
     QUARANTINE_DIR,
@@ -63,7 +63,16 @@ def requalified_result(result: PageResult, layout_text: str) -> tuple[PageResult
     )
     report = check_page(candidate, layout_text, None)
     failures = [check.name for check in report.checks if not check.passed]
-    return candidate, failures
+    if failures:
+        return candidate, failures
+    filtered = without_ungrounded_rows(candidate, layout_text)
+    if len(filtered.rows) == len(candidate.rows):
+        return filtered, failures
+    report = check_page(filtered, layout_text, None)
+    failures = [check.name for check in report.checks if not check.passed]
+    if failures:
+        return candidate, failures
+    return filtered, failures
 
 
 def promote(

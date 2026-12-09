@@ -280,6 +280,17 @@ def check_rows_grounded(result: PageResult, layout_text: str | None) -> QaCheck:
     )
 
 
+def without_ungrounded_rows(result: PageResult, layout_text: str | None) -> PageResult:
+    if not result.rows or not layout_text or result.vendor not in GROUNDING_GATED_VENDORS:
+        return result
+    source = SourceLayout(layout_text)
+    if not source.has_prices:
+        return result
+    return result.model_copy(
+        update={"rows": [row for row in result.rows if source.is_grounded(row)]}
+    )
+
+
 def check_page(result: PageResult, layout_text: str | None, image_png: bytes | None) -> QaReport:
     cover = is_cover_page(layout_text)
     checks = [
