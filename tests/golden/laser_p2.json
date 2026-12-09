@@ -1,8 +1,8 @@
 {
   "pdf": "downloads/2026-09/laser_16c9xLzdZ_SY2wDV_eToFcjUE0OCaNvCS.pdf",
   "page_number": 2,
-  "complete": false,
-  "notes": "Left two of four columns only (fans, grease, UPS, speakers, mouse pad, sound card, monitors, speakerphones, headsets). Omitted: 'na' prices. Cooler Master MP 511 SF6 19.9 is listed twice in the source; kept once. Source lists EATON 5E1600UI 339 twice; kept once.",
+  "complete": true,
+  "notes": "Full page, all four columns. Drafted from the text layer and verified cell by cell against a 250dpi render. Excluded (no price shown): Artic P14 Max 4 Pin Fan (na), Dual Monitor Arm, BenQ WiT Eye-Care Desk Lamp description lines, Nuance Power PDF Ver 2.0 (ASK), Logitech MX Anywhere 2 S (na), Logitech MX Anywhere 3 S (blank), Sandisk Ultra MicroSD 256GB/512GB/1TB and Kioxia Exceria Plus 128GB/256GB (blank), Asus DVD Internal Writer oem and Asus Ext DVD Writer SDRW08D2s (blank). Source duplicates kept once: Cooler Master MP 511 SF6 19.9, EATON 5E1600UI 339. TP Link TAPO C610 KIT w/ Solar is listed twice at different prices (130 and 129); both kept. Truncated source names kept as printed in the text layer (PMC2002 '1600D', 2139C3 '10Gbp').",
   "rows": [
     {
       "category": "Casing Fan",
@@ -551,6 +551,552 @@
       "brand": "Tecware",
       "product": "Tecware Q1 Wireless Gaming Headset",
       "price_sgd": 36
+    },
+    {
+      "category": "Software",
+      "brand": "Microsoft",
+      "product": "Windows 11 Home 64 bit",
+      "price_sgd": 172
+    },
+    {
+      "category": "Software",
+      "brand": "Microsoft",
+      "product": "Windows 11 Pro 64 bit",
+      "price_sgd": 218
+    },
+    {
+      "category": "Software",
+      "brand": "Microsoft",
+      "product": "Ms Office Home & Business 2024",
+      "price_sgd": 335
+    },
+    {
+      "category": "Presentation Remote",
+      "brand": "HP",
+      "product": "HP Presenter",
+      "price_sgd": 20
+    },
+    {
+      "category": "Keyboard",
+      "brand": "A4Tech",
+      "product": "A4Tech FBK25 Wireless & Bluetooth",
+      "price_sgd": 29
+    },
+    {
+      "category": "Keyboard",
+      "brand": "A4Tech",
+      "product": "A4TECH FG1112 Wireless KB+MSE",
+      "price_sgd": 28
+    },
+    {
+      "category": "Keyboard",
+      "brand": "A4Tech",
+      "product": "A4 Tech FK 11",
+      "price_sgd": 16
+    },
+    {
+      "category": "Keyboard",
+      "brand": "Corsair",
+      "product": "CORSAIR K65 RGB MINI",
+      "price_sgd": 159
+    },
+    {
+      "category": "Keyboard",
+      "brand": "Tecware",
+      "product": "Tecware Phantom L-Outemu Blue LP Switch",
+      "price_sgd": 30
+    },
+    {
+      "category": "Keyboard",
+      "brand": "Tecware",
+      "product": "Tecware Phantom+ RGB 104 Keys Linear",
+      "price_sgd": 38
+    },
+    {
+      "category": "Keyboard",
+      "brand": "Tecware",
+      "product": "Tecware PBT PUDDING KEYCAP SET Black",
+      "price_sgd": 12
+    },
+    {
+      "category": "Keyboard",
+      "brand": "Keychron",
+      "product": "Keychron Q1 75% Mechanical Keyboard",
+      "price_sgd": 118
+    },
+    {
+      "category": "Keyboard + Mouse",
+      "brand": "Cherry",
+      "product": "Cherry DW2300 Keyboard+Mouse",
+      "price_sgd": 25
+    },
+    {
+      "category": "Keyboard + Mouse",
+      "brand": "Logitech",
+      "product": "Logitech MK120 Wired ComBo USB",
+      "price_sgd": 21
+    },
+    {
+      "category": "Keyboard + Mouse",
+      "brand": "HP",
+      "product": "HP KM100 Keyboard and Mouse wired",
+      "price_sgd": 15
+    },
+    {
+      "category": "Keyboard + Mouse",
+      "brand": "HP",
+      "product": "HP CS500 Combo wireless",
+      "price_sgd": 25
+    },
+    {
+      "category": "Mouse",
+      "brand": "A4Tech",
+      "product": "A4Tech FB12 Wireless & Bluetooth Mouse",
+      "price_sgd": 18
+    },
+    {
+      "category": "Mouse",
+      "brand": "ASUS",
+      "product": "ASUS TUF GAMING M3 GEN II",
+      "price_sgd": 19
+    },
+    {
+      "category": "Mouse",
+      "brand": "Corsair",
+      "product": "CORSAIR HARPOON RGB PRO",
+      "price_sgd": 26
+    },
+    {
+      "category": "Mouse",
+      "brand": "EVGA",
+      "product": "EVGA X12 GAMING MOUSE White",
+      "price_sgd": 19
+    },
+    {
+      "category": "Mouse",
+      "brand": "Dell",
+      "product": "Dell Wireless Mouse WM126",
+      "price_sgd": 12
+    },
+    {
+      "category": "Mouse",
+      "brand": "Lenovo",
+      "product": "LENOVO Essential Wireless Compact Mouse",
+      "price_sgd": 16
+    },
+    {
+      "category": "Mouse",
+      "brand": "Logitech",
+      "product": "Logitech USB Wired Mouse",
+      "price_sgd": 10
+    },
+    {
+      "category": "Mouse",
+      "brand": "Prolink",
+      "product": "Prolink GM1001 3 Button USB A 1200Dpi, 1.5",
+      "price_sgd": 8.9
+    },
+    {
+      "category": "Mouse",
+      "brand": "Prolink",
+      "product": "Prolink GM1007 3 Button USB A 1200Dpi, 1.5",
+      "price_sgd": 8.9
+    },
+    {
+      "category": "Mouse",
+      "brand": "Prolink",
+      "product": "Prolink PMC2002 3 Button USB A up to 1600D",
+      "price_sgd": 10
+    },
+    {
+      "category": "Mouse",
+      "brand": "Kensington",
+      "product": "Kensington Orbit Trackball with Scroll Ring",
+      "price_sgd": 53
+    },
+    {
+      "category": "Hard Disk Enclosure and Dock",
+      "brand": "Orico",
+      "product": "Orico 2.5\" 2577 Sata USB 3.0 Case",
+      "price_sgd": 10
+    },
+    {
+      "category": "Hard Disk Enclosure and Dock",
+      "brand": "Orico",
+      "product": "Orico 2.5\" 2139C3 type C USB 10Gbp",
+      "price_sgd": 23
+    },
+    {
+      "category": "Hard Disk Enclosure and Dock",
+      "brand": "Orico",
+      "product": "Orico 3.5\" Enclosure Sata USB 3.0",
+      "price_sgd": 29
+    },
+    {
+      "category": "Hard Disk Enclosure and Dock",
+      "brand": "Orico",
+      "product": "Orico USB C Sata hdd/ssd adapter UTS-3C",
+      "price_sgd": 17
+    },
+    {
+      "category": "Hard Disk Enclosure and Dock",
+      "brand": "Orico",
+      "product": "Orico 6518 2.5\"&3.5\" Single Docking",
+      "price_sgd": 29.9
+    },
+    {
+      "category": "Hard Disk Enclosure and Dock",
+      "brand": "Orico",
+      "product": "Orico 6228US3-C 2Bay Dock",
+      "price_sgd": 39
+    },
+    {
+      "category": "Hard Disk Enclosure and Dock",
+      "brand": "Orico",
+      "product": "Orico 6648US3C 1 to 3 HD Clone Dock",
+      "price_sgd": 129
+    },
+    {
+      "category": "Hard Disk Enclosure and Dock",
+      "brand": "Lexar",
+      "product": "Lexar E300 M.2 Nvme 2280",
+      "price_sgd": 17
+    },
+    {
+      "category": "Hard Disk Enclosure and Dock",
+      "brand": "Unitek",
+      "product": "Unitek U-Drive M2 Nvme 2280/60/42/30",
+      "price_sgd": 28
+    },
+    {
+      "category": "IP Camera",
+      "brand": "TP-Link",
+      "product": "TP Link TAPO TC60",
+      "price_sgd": 26
+    },
+    {
+      "category": "IP Camera",
+      "brand": "TP-Link",
+      "product": "TP Link TAPO C111",
+      "price_sgd": 30
+    },
+    {
+      "category": "IP Camera",
+      "brand": "TP-Link",
+      "product": "TP Link TAPO C206",
+      "price_sgd": 38
+    },
+    {
+      "category": "IP Camera",
+      "brand": "TP-Link",
+      "product": "TP Link TAPO TC 71",
+      "price_sgd": 29
+    },
+    {
+      "category": "IP Camera",
+      "brand": "TP-Link",
+      "product": "TP Link TAPO TC 72",
+      "price_sgd": 42
+    },
+    {
+      "category": "IP Camera",
+      "brand": "TP-Link",
+      "product": "TP Link TAPO TC 74",
+      "price_sgd": 48
+    },
+    {
+      "category": "IP Camera",
+      "brand": "TP-Link",
+      "product": "TP Link TAPO TC 80 Wired Free",
+      "price_sgd": 66
+    },
+    {
+      "category": "IP Camera",
+      "brand": "TP-Link",
+      "product": "TP Link TAPO TC 82 Kit WithSolar Power",
+      "price_sgd": 117
+    },
+    {
+      "category": "IP Camera",
+      "brand": "TP-Link",
+      "product": "TP Link TAPO TC 85",
+      "price_sgd": 95
+    },
+    {
+      "category": "IP Camera",
+      "brand": "TP-Link",
+      "product": "TP Link TAPO C520WS",
+      "price_sgd": 66
+    },
+    {
+      "category": "IP Camera",
+      "brand": "TP-Link",
+      "product": "TP Link Tapo C501GW",
+      "price_sgd": 118
+    },
+    {
+      "category": "IP Camera",
+      "brand": "TP-Link",
+      "product": "TP Link TAPO C245D",
+      "price_sgd": 58
+    },
+    {
+      "category": "IP Camera",
+      "brand": "TP-Link",
+      "product": "TP Link TAPO C246D",
+      "price_sgd": 65
+    },
+    {
+      "category": "IP Camera",
+      "brand": "TP-Link",
+      "product": "TP Link TAPO C250 4k",
+      "price_sgd": 62
+    },
+    {
+      "category": "IP Camera",
+      "brand": "TP-Link",
+      "product": "TP Link TAPO C260",
+      "price_sgd": 65
+    },
+    {
+      "category": "IP Camera",
+      "brand": "TP-Link",
+      "product": "TP Link TAPO C610 KIT w/ Solar",
+      "price_sgd": 130
+    },
+    {
+      "category": "IP Camera",
+      "brand": "TP-Link",
+      "product": "TP Link TAPO C610 KIT w/ Solar",
+      "price_sgd": 129
+    },
+    {
+      "category": "IP Camera",
+      "brand": "TP-Link",
+      "product": "TP-Link Tapo C615G Kit Solar 4G",
+      "price_sgd": 129
+    },
+    {
+      "category": "IP Camera",
+      "brand": "TP-Link",
+      "product": "TP-Link Tapo C665G Kit Solar",
+      "price_sgd": 255
+    },
+    {
+      "category": "IP Camera",
+      "brand": "TP-Link",
+      "product": "TP Link Tapo TD21 Video Door Bell",
+      "price_sgd": 66
+    },
+    {
+      "category": "IP Camera",
+      "brand": "TP-Link",
+      "product": "TP Link Tapo D235 Video Door Bell",
+      "price_sgd": 107
+    },
+    {
+      "category": "IP Camera",
+      "brand": "TP-Link",
+      "product": "TP Link VIGI C230i-Mini (2.8mm)",
+      "price_sgd": 95
+    },
+    {
+      "category": "IP Camera",
+      "brand": "TP-Link",
+      "product": "TP Link VIGI C240 (2.8mm)",
+      "price_sgd": 75
+    },
+    {
+      "category": "IP Camera",
+      "brand": "TP-Link",
+      "product": "TP-Link VIGI C430(2.8mm)",
+      "price_sgd": 58
+    },
+    {
+      "category": "IP Camera",
+      "brand": "TP-Link",
+      "product": "TP Link VIGI C440-W",
+      "price_sgd": 68
+    },
+    {
+      "category": "IP Camera",
+      "brand": "TP-Link",
+      "product": "TP Link VIGI C540 W 4mm Outdoor WiFi Cam",
+      "price_sgd": 115
+    },
+    {
+      "category": "IP Camera",
+      "brand": "TP-Link",
+      "product": "TP Link VIGI C540 4G Outdoor WiFi Cam",
+      "price_sgd": 115
+    },
+    {
+      "category": "IP Camera",
+      "brand": "TP-Link",
+      "product": "TP-Link VIGI Solar Panel 60W Indutrial",
+      "price_sgd": 130
+    },
+    {
+      "category": "IP Camera",
+      "brand": "TP-Link",
+      "product": "TP-Link Controller for Solar panel",
+      "price_sgd": 429
+    },
+    {
+      "category": "IP Camera",
+      "brand": "Mercusys",
+      "product": "Mercusys MC200",
+      "price_sgd": 23
+    },
+    {
+      "category": "IP Camera",
+      "brand": "Mercusys",
+      "product": "Mercusys MC210 Pan tilt Cam 2K",
+      "price_sgd": 29
+    },
+    {
+      "category": "IP Camera",
+      "brand": "D-Link",
+      "product": "Dlink DCS6501LH Type C 3MP 2K",
+      "price_sgd": 29.9
+    },
+    {
+      "category": "IP Camera",
+      "brand": "D-Link",
+      "product": "Dlink DCS F4704 4MP Bullet IP cam",
+      "price_sgd": 139
+    },
+    {
+      "category": "IP Camera",
+      "brand": "D-Link",
+      "product": "Dlink DCS F4334 4MP Mini Dome",
+      "price_sgd": 195
+    },
+    {
+      "category": "Memory Card",
+      "brand": "Samsung",
+      "product": "Samsung EVO Plus Micro SD 32gb",
+      "price_sgd": 26
+    },
+    {
+      "category": "Memory Card",
+      "brand": "Samsung",
+      "product": "Samsung EVO Plus Micro SD 16GB",
+      "price_sgd": 16
+    },
+    {
+      "category": "Memory Card",
+      "brand": "SanDisk",
+      "product": "Sandisk Ultra MicroSD 100 Mb/s 64 GB",
+      "price_sgd": 32
+    },
+    {
+      "category": "Memory Card",
+      "brand": "SanDisk",
+      "product": "Sandisk Ultra MicroSD 100MB/s 128GB",
+      "price_sgd": 42
+    },
+    {
+      "category": "Memory Card",
+      "brand": "Samsung",
+      "product": "Samsung Micro SD 16GB",
+      "price_sgd": 13
+    },
+    {
+      "category": "Memory Card",
+      "brand": "Samsung",
+      "product": "Samsung Micro SD 32GB",
+      "price_sgd": 20
+    },
+    {
+      "category": "NVR",
+      "brand": "TP-Link",
+      "product": "VIGI NVR1008H H.265 8 Channel",
+      "price_sgd": 109
+    },
+    {
+      "category": "NVR",
+      "brand": "TP-Link",
+      "product": "VIGI NVR1016H H.265 16 Channel",
+      "price_sgd": 149
+    },
+    {
+      "category": "NVR",
+      "brand": "TP-Link",
+      "product": "VIGI NVR1004H-4P",
+      "price_sgd": 99
+    },
+    {
+      "category": "NVR",
+      "brand": "TP-Link",
+      "product": "VIGI NVR1008H-8MP",
+      "price_sgd": 175
+    },
+    {
+      "category": "NVR",
+      "brand": "TP-Link",
+      "product": "VIGI NVR1108H-W",
+      "price_sgd": 165
+    },
+    {
+      "category": "Webcam",
+      "brand": "Logitech",
+      "product": "Logitech C922 PRO Webcam",
+      "price_sgd": 139
+    },
+    {
+      "category": "Webcam",
+      "brand": "Logitech",
+      "product": "Logitech C925e webcam",
+      "price_sgd": 132
+    },
+    {
+      "category": "Webcam",
+      "brand": "Logitech",
+      "product": "Logitech C930E Webcam",
+      "price_sgd": 143
+    },
+    {
+      "category": "Webcam",
+      "brand": "Logitech",
+      "product": "Logitech Brio 105 Webcam",
+      "price_sgd": 45
+    },
+    {
+      "category": "Webcam",
+      "brand": "Logitech",
+      "product": "Logitech Brio 500 Webcam",
+      "price_sgd": 157
+    },
+    {
+      "category": "Webcam",
+      "brand": "Logitech",
+      "product": "Logitech Brio 505 USB C Webcam",
+      "price_sgd": 155
+    },
+    {
+      "category": "Webcam",
+      "brand": "Logitech",
+      "product": "Logitech Brio 4K Webcam",
+      "price_sgd": 259
+    },
+    {
+      "category": "Webcam",
+      "brand": "Logitech",
+      "product": "Logitech Bcc 950 Business Conference Cam",
+      "price_sgd": 275
+    },
+    {
+      "category": "DVD Writer",
+      "brand": "HP",
+      "product": "HP External USB DVD Reader / Writer",
+      "price_sgd": 18
+    },
+    {
+      "category": "Capture Device",
+      "brand": "Ugreen",
+      "product": "UG CM489 USB Video Capure Card",
+      "price_sgd": 29
     }
   ]
 }

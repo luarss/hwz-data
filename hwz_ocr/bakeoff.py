@@ -12,6 +12,8 @@ from pathlib import Path
 from hwz_ocr.extract_text import extract_layout
 from hwz_ocr.qa import (
     count_numeric_tokens,
+    descriptive_tokens,
+    normalize_text,
     price_only_recall,
     restrict_to_golden_products,
     row_f1,
@@ -42,6 +44,7 @@ class GoldenPage:
     page_number: int
     complete: bool
     rows: list[PriceRow]
+    uncertain_products: list[PriceRow]
 
 
 @dataclass
@@ -74,7 +77,16 @@ def load_golden_pages(vendors: set[str] | None) -> list[GoldenPage]:
                 pdf_path=Path(payload["pdf"]),
                 page_number=payload["page_number"],
                 complete=payload.get("complete", True),
-                rows=[PriceRow.model_validate(row) for row in payload["rows"]],
+                rows=[
+                    PriceRow.model_validate(row)
+                    for row in payload["rows"]
+                    if not row.get("uncertain")
+                ],
+                uncertain_products=[
+                    PriceRow(product=row["product"], variant=row.get("variant"), price_sgd=1)
+                    for row in payload["rows"]
+                    if row.get("uncertain")
+                ],
             )
         )
     return pages
@@ -232,15 +244,32 @@ def evaluate_page(page: GoldenPage, providers: list[str]) -> list[MethodOutcome]
     return outcomes
 
 
+def identity_tokens(row: PriceRow) -> set[str]:
+    return set(normalize_text(f"{row.product} {row.variant or ''}").split())
+
+
+def matches_uncertain(row: PriceRow, uncertain: PriceRow) -> bool:
+    return identity_tokens(uncertain) <= descriptive_tokens(row)
+
+
+def drop_uncertain(page: GoldenPage, rows: list[PriceRow]) -> list[PriceRow]:
+    return [
+        row
+        for row in rows
+        if not any(matches_uncertain(row, uncertain) for uncertain in page.uncertain_products)
+    ]
+
+
 def scored_rows(page: GoldenPage, outcome: MethodOutcome) -> list[PriceRow]:
+    rows = drop_uncertain(page, outcome.rows)
     if page.complete:
-        return outcome.rows
-    return restrict_to_golden_products(outcome.rows, page.rows)
+        return rows
+    return restrict_to_golden_products(rows, page.rows)
 
 
 def format_row(page: GoldenPage, outcome: MethodOutcome) -> str:
     precision, recall, f1 = row_f1(scored_rows(page, outcome), page.rows)
-    price_recall = price_only_recall(outcome.rows, page.rows)
+    price_recall = price_only_recall(drop_uncertain(page, outcome.rows), page.rows)
     note = outcome.error or ("" if page.complete else "partial golden")
     cells = [
         f"{page.vendor} p{page.page_number}",

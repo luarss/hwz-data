@@ -1,9 +1,33 @@
 {
   "pdf": "downloads/2026-09/infinity_1DhfsitDgo6sop0tBc_qadk54ZO0QDl_G.pdf",
   "page_number": 2,
-  "complete": false,
-  "notes": "Leftmost column only (PCI Express VGA cards, Asus/MSI/Gigabyte/Palit/Sapphire/Zotac). Inline alternate prices like '(White=$779)' are labelled as extra variant rows.",
+  "complete": true,
+  "notes": "Full page: four offer banners at the top plus all four columns (VGA cards, casings/ROG peripherals/Leadtek, PSUs/SFX PSUs/mouse/keyboard/headset, monitors). Inline alternate prices like '(White=$779)', '(W $89)', '(Wood $125)' are labelled as extra variant rows. Paired 'a/b' prices ('119 /149', '185/199', '309/349', '169/189', '149/165', '249/259', '199/209') are split positionally onto the matching name/size/colour pair as variants. Trailing '*' markers on prices (169*, 119*, 949*, 149*, 189*, 239*, 279*) are dropped. 'Asus ROG Strix Go Core MoonLight White 159' is listed twice (ROG Products and Gaming Headset); kept once under Headset. Drafted from the pdfplumber text layer and verified line by line against a 300dpi render. No uncertain cells.",
   "rows": [
+    {
+      "category": "Monitor Offer",
+      "brand": "Philips",
+      "product": "Philips 24B2N2200G IPS/HDMI/144HZ",
+      "price_sgd": 139
+    },
+    {
+      "category": "Monitor Offer",
+      "brand": "Philips",
+      "product": "Philips 27\" 27E1N1200A VGA/HDMI/DP",
+      "price_sgd": 159
+    },
+    {
+      "category": "Graphics Card Offer",
+      "brand": "Gigabyte",
+      "product": "Gigabyte RX 9070XT Gaming OC 16GB PCI-E Gen 4.0",
+      "price_sgd": 1265
+    },
+    {
+      "category": "Graphics Card Offer",
+      "brand": "Asus",
+      "product": "Asus TUF RTX5070 OC 12GB",
+      "price_sgd": 1529
+    },
     {
       "category": "Graphics Card",
       "brand": "Asus",
@@ -625,6 +649,1653 @@
       "product": "Zotac RTX5080 Solid Core OC 16GB",
       "warranty": "3+2 Years",
       "price_sgd": 2699
+    },
+    {
+      "category": "Casing",
+      "brand": "Cooler Master",
+      "product": "CM NR200/NR200P w/TG/U3 (ITX)",
+      "variant": "NR200",
+      "price_sgd": 119
+    },
+    {
+      "category": "Casing",
+      "brand": "Cooler Master",
+      "product": "CM NR200/NR200P w/TG/U3 (ITX)",
+      "variant": "NR200P",
+      "price_sgd": 149
+    },
+    {
+      "category": "Casing",
+      "brand": "Cooler Master",
+      "product": "CM NR200P MAX 850W/280MM AIO/RISER 4.0",
+      "price_sgd": 499
+    },
+    {
+      "category": "Casing",
+      "brand": "Cooler Master",
+      "product": "CM Elite 350 w/TG/Fan x4 (mATX)",
+      "price_sgd": 69
+    },
+    {
+      "category": "Casing",
+      "brand": "Cooler Master",
+      "product": "CM Elite 301 w/TG/U3/Fan x3 (mATX) Black/White",
+      "price_sgd": 69
+    },
+    {
+      "category": "Casing",
+      "brand": "Cooler Master",
+      "product": "CM TD300 Mesh w/TG/U3/ARGB Fan x2 (MATX)(Black)",
+      "price_sgd": 109
+    },
+    {
+      "category": "Casing",
+      "brand": "Cooler Master",
+      "product": "CM TD300 Mesh w/TG/U3/ARGB Fan x2 (MATX) (White)",
+      "price_sgd": 119
+    },
+    {
+      "category": "Casing",
+      "brand": "Cooler Master",
+      "product": "CM Masterbox 600 w/TG/U3.2/ARGB Fan x4 (ATX)(B/W)",
+      "price_sgd": 159
+    },
+    {
+      "category": "Casing",
+      "brand": "Cooler Master",
+      "product": "CM TD500 Mesh w/TG/U3/ARGB Fan x3/Fan x1 (White)",
+      "price_sgd": 149
+    },
+    {
+      "category": "Casing",
+      "brand": "Cooler Master",
+      "product": "CM Elite 502 w/TG/ARGB Fan x3(ATX) (B/W)",
+      "price_sgd": 89
+    },
+    {
+      "category": "Casing",
+      "brand": "Cooler Master",
+      "product": "CM MB320L ARGB TG/(mATX)",
+      "price_sgd": 89
+    },
+    {
+      "category": "Casing",
+      "brand": "Cooler Master",
+      "product": "CM MB511 ARGB w/TG/ARGB Fan x3",
+      "price_sgd": 129
+    },
+    {
+      "category": "Casing",
+      "brand": "Cooler Master",
+      "product": "CM MB520 ARGB w/TG/U3/RGB Fan x4",
+      "price_sgd": 119
+    },
+    {
+      "category": "Casing",
+      "brand": "Cooler Master",
+      "product": "CM MB530P ARGB w/TG/U3/Fan x4",
+      "price_sgd": 165
+    },
+    {
+      "category": "Casing",
+      "brand": "Cooler Master",
+      "product": "CM Mastercase H500M w/TG/U3/ARGB Fan x2",
+      "price_sgd": 279
+    },
+    {
+      "category": "Casing",
+      "brand": "Cooler Master",
+      "product": "CM Cosmos C700M ARGB Tempered Glass",
+      "price_sgd": 589
+    },
+    {
+      "category": "Casing",
+      "brand": "Phanteks",
+      "product": "Phanteks Enthoo Pro 2 Server Edition (ATX) (B)",
+      "price_sgd": 235
+    },
+    {
+      "category": "Casing",
+      "brand": "Phanteks",
+      "product": "Phanteks XT M3 TG (MATX) (B/W)",
+      "price_sgd": 79
+    },
+    {
+      "category": "Casing",
+      "brand": "Tecware",
+      "product": "Tecware Fusion Air M2 High Airflow SFF",
+      "price_sgd": 45
+    },
+    {
+      "category": "Casing",
+      "brand": "Tecware",
+      "product": "Tecware VX Trinity M ARGB Omni Link Fan x6 (ATX)",
+      "price_sgd": 79
+    },
+    {
+      "category": "Casing",
+      "brand": "Tecware",
+      "product": "Tecware VX Trinity M ARGB Omni Link Fan x6 (ATX)",
+      "variant": "White",
+      "price_sgd": 89
+    },
+    {
+      "category": "Casing",
+      "brand": "Tecware",
+      "product": "Tecware Forge M2 TG ARGB /U3/Fan x3 (M-ATX) (B/W)",
+      "price_sgd": 65
+    },
+    {
+      "category": "Casing",
+      "brand": "Tecware",
+      "product": "Tecware Fusion 2 Air Fan x3 (M-ATX)(B)",
+      "price_sgd": 69
+    },
+    {
+      "category": "Casing",
+      "brand": "Tecware",
+      "product": "Tecware Nexus Air M TG ARGB (M-ATX)(B/W)",
+      "price_sgd": 79
+    },
+    {
+      "category": "Casing",
+      "brand": "Tecware",
+      "product": "Tecware Infinity M2 ARGB (M-ATX) (B/W)",
+      "price_sgd": 69
+    },
+    {
+      "category": "Casing",
+      "brand": "Tecware",
+      "product": "Tecware Nexus Air Steel/Air TG (ATX)",
+      "price_sgd": 79
+    },
+    {
+      "category": "Casing",
+      "brand": "Tecware",
+      "product": "Tecware Neo OMNI ARGB Fan x4 ATX (B)",
+      "price_sgd": 89
+    },
+    {
+      "category": "Casing",
+      "brand": "Tecware",
+      "product": "Tecware Forge S TG ARGB Fan x4 (B/W)(ATX)",
+      "price_sgd": 99
+    },
+    {
+      "category": "Casing",
+      "brand": "Tecware",
+      "product": "Tecware Timber TG Fan x4 (B/W)(ATX)",
+      "price_sgd": 89
+    },
+    {
+      "category": "Casing",
+      "brand": "Tecware",
+      "product": "Tecware Timber MATX Fan x4 (B/W)",
+      "price_sgd": 65
+    },
+    {
+      "category": "Casing",
+      "brand": "NZXT",
+      "product": "NZXT H5 Flow RGB w/TG/U3/USB-C Fan x4 (ATX) (B/W)",
+      "price_sgd": 129
+    },
+    {
+      "category": "Casing",
+      "brand": "NZXT",
+      "product": "NZXT H510 Elite w/TG/U3/USB-C Fan x3 (ATX)",
+      "price_sgd": 255
+    },
+    {
+      "category": "Casing",
+      "brand": "Be Quiet!",
+      "product": "Be Quiet! Pure Base 500FX w/TG/U3/Fan x4 (ATX)",
+      "price_sgd": 179
+    },
+    {
+      "category": "Casing",
+      "brand": "Be Quiet!",
+      "product": "Be Quiet! Pure Base 500DX Black / White",
+      "price_sgd": 169
+    },
+    {
+      "category": "Casing",
+      "brand": "Be Quiet!",
+      "product": "Be Quiet! Dark Base 900 w/U3/Fan x3 (ATX)",
+      "price_sgd": 319
+    },
+    {
+      "category": "Casing",
+      "brand": "Asus",
+      "product": "Asus Prime AP201 MESH TG(MATX)",
+      "variant": "Black",
+      "price_sgd": 129
+    },
+    {
+      "category": "Casing",
+      "brand": "Asus",
+      "product": "Asus Prime AP201 MESH TG(MATX)",
+      "variant": "White",
+      "price_sgd": 139
+    },
+    {
+      "category": "Casing",
+      "brand": "Asus",
+      "product": "Asus TUF GT301 ARGB (ATX)",
+      "price_sgd": 79
+    },
+    {
+      "category": "Casing",
+      "brand": "Asus",
+      "product": "Asus TUF Gaming GT502 Dual Chamber (ATX) (B)",
+      "price_sgd": 239
+    },
+    {
+      "category": "Casing",
+      "brand": "Asus",
+      "product": "Asus TUF Gaming GT502 Dual Chamber (ATX) (W)",
+      "price_sgd": 259
+    },
+    {
+      "category": "Casing",
+      "brand": "Asus",
+      "product": "Asus A21 TG MATX (B/W)",
+      "price_sgd": 99
+    },
+    {
+      "category": "Casing",
+      "brand": "Corsair",
+      "product": "Corsair 5000D Airflow TG Mid Tower (B/W)",
+      "price_sgd": 209
+    },
+    {
+      "category": "Casing",
+      "brand": "Corsair",
+      "product": "Corsair 4000D TG Mid Tower (B/W)",
+      "price_sgd": 139
+    },
+    {
+      "category": "Casing",
+      "brand": "Corsair",
+      "product": "Corsair Frame 4000D RS Mid-Tower (B/W)",
+      "price_sgd": 179
+    },
+    {
+      "category": "Casing",
+      "brand": "Corsair",
+      "product": "Corsair Frame 4000D RS ARGB Mid-Tower (B)",
+      "price_sgd": 189
+    },
+    {
+      "category": "Casing",
+      "brand": "Darkflash",
+      "product": "Darkflash DS900M w/6 FANS MATX",
+      "price_sgd": 69
+    },
+    {
+      "category": "Casing",
+      "brand": "Darkflash",
+      "product": "Darkflash DS900WS Type-C ATX",
+      "price_sgd": 88
+    },
+    {
+      "category": "Casing",
+      "brand": "Deepcool",
+      "product": "Deepcool CH160 ITX",
+      "price_sgd": 89
+    },
+    {
+      "category": "Casing",
+      "brand": "Deepcool",
+      "product": "Deepcool CH160 ITX",
+      "variant": "White",
+      "price_sgd": 99
+    },
+    {
+      "category": "Casing",
+      "brand": "Deepcool",
+      "product": "Deepcool CG530 4F ATX (B/W)",
+      "price_sgd": 109
+    },
+    {
+      "category": "Casing",
+      "brand": "Fractal Design",
+      "product": "Fractal Design Define 7 Compact /USB-C/Fan x2 (ATX)",
+      "price_sgd": 239
+    },
+    {
+      "category": "Casing",
+      "brand": "Fractal Design",
+      "product": "Fractal Design North Charcoal Black TG Dark Tint",
+      "price_sgd": 225
+    },
+    {
+      "category": "Casing",
+      "brand": "In Win",
+      "product": "IN-Win CE685 w/U3/300W PSU/ Fan x 1 (mATX)",
+      "price_sgd": 149
+    },
+    {
+      "category": "Casing",
+      "brand": "In Win",
+      "product": "IN-Win Chopin MAX Aluminium w/200W PSU (ITX)",
+      "price_sgd": 169
+    },
+    {
+      "category": "Casing",
+      "brand": "Lian Li",
+      "product": "Lian-Li B4 MATX (B)",
+      "price_sgd": 125
+    },
+    {
+      "category": "Casing",
+      "brand": "Lian Li",
+      "product": "Lian-Li B4 MATX Wood Black/White",
+      "price_sgd": 139
+    },
+    {
+      "category": "Casing",
+      "brand": "Lian Li",
+      "product": "Lian-Li O11D Mini V2 Flow w/5 Fans ATX (B/W)",
+      "price_sgd": 159
+    },
+    {
+      "category": "Casing",
+      "brand": "Lian Li",
+      "product": "Lian-Li Dan A3 Black/white MATX",
+      "price_sgd": 115
+    },
+    {
+      "category": "Casing",
+      "brand": "Lian Li",
+      "product": "Lian-Li Dan A3 Black/white MATX",
+      "variant": "Wood",
+      "price_sgd": 125
+    },
+    {
+      "category": "Casing",
+      "brand": "Lian Li",
+      "product": "Lian-Li LanCool 207 Black/White",
+      "price_sgd": 119
+    },
+    {
+      "category": "Casing",
+      "brand": "Lian Li",
+      "product": "Lian-Li PC-O11DX Dynamic USB Type C /No Fan(B)",
+      "price_sgd": 199
+    },
+    {
+      "category": "Casing",
+      "brand": "Lian Li",
+      "product": "Lian-Li PC-O11DEXL-X EVO XL w/TG/No Fan",
+      "price_sgd": 319
+    },
+    {
+      "category": "Casing",
+      "brand": "Lian Li",
+      "product": "Lian-Li PC-O11DEXL-X EVO XL w/TG/No Fan",
+      "variant": "White",
+      "price_sgd": 329
+    },
+    {
+      "category": "Casing",
+      "brand": "Lian Li",
+      "product": "Lian-Li PC-O11 Air Mini TG ATX",
+      "variant": "Black",
+      "price_sgd": 149
+    },
+    {
+      "category": "Casing",
+      "brand": "Lian Li",
+      "product": "Lian-Li PC-O11 Air Mini TG ATX",
+      "variant": "White",
+      "price_sgd": 165
+    },
+    {
+      "category": "Casing",
+      "brand": "Lian Li",
+      "product": "Lian-Li PC-O11 Dynamic EVO RGB",
+      "variant": "Black",
+      "price_sgd": 249
+    },
+    {
+      "category": "Casing",
+      "brand": "Lian Li",
+      "product": "Lian-Li PC-O11 Dynamic EVO RGB",
+      "variant": "White",
+      "price_sgd": 259
+    },
+    {
+      "category": "Casing",
+      "brand": "Lian Li",
+      "product": "Lian-Li PC-O11 Dynamic Mini Black",
+      "price_sgd": 169
+    },
+    {
+      "category": "Casing",
+      "brand": "Lian Li",
+      "product": "Lian-Li O11 Vision ATX Black",
+      "price_sgd": 159
+    },
+    {
+      "category": "Casing",
+      "brand": "Lian Li",
+      "product": "Lian-Li Vision Compact Black /White(ATX)",
+      "price_sgd": 175
+    },
+    {
+      "category": "Casing",
+      "brand": "Lian Li",
+      "product": "Lian-Li O11 Vision-M (B/W)",
+      "price_sgd": 129
+    },
+    {
+      "category": "Casing",
+      "brand": "Thermaltake",
+      "product": "THERMALTAKE TR100 BLACK(ITX)",
+      "price_sgd": 159
+    },
+    {
+      "category": "Casing",
+      "brand": "Zalman",
+      "product": "Zalman I4 w/6 Fans (ATX)",
+      "price_sgd": 89
+    },
+    {
+      "category": "Peripherals",
+      "brand": "Asus",
+      "product": "Asus ROG Claymore Core Mechanical Gaming",
+      "price_sgd": 188
+    },
+    {
+      "category": "Peripherals",
+      "brand": "Asus",
+      "product": "Asus ROG Stix Flare / Scope Mechanical Gaming",
+      "variant": "Flare",
+      "price_sgd": 199
+    },
+    {
+      "category": "Peripherals",
+      "brand": "Asus",
+      "product": "Asus ROG Stix Flare / Scope Mechanical Gaming",
+      "variant": "Scope",
+      "price_sgd": 209
+    },
+    {
+      "category": "Peripherals",
+      "brand": "Asus",
+      "product": "Asus ROG Strix Impact II Moonlight White",
+      "price_sgd": 79
+    },
+    {
+      "category": "Peripherals",
+      "brand": "Asus",
+      "product": "Asus ROG Strix Falchion",
+      "price_sgd": 279
+    },
+    {
+      "category": "Peripherals",
+      "brand": "Asus",
+      "product": "Asus ROG Strix Scope PBT",
+      "price_sgd": 199
+    },
+    {
+      "category": "Peripherals",
+      "brand": "Asus",
+      "product": "Asus ROG Chakram X Origin Wireless",
+      "price_sgd": 259
+    },
+    {
+      "category": "Peripherals",
+      "brand": "Asus",
+      "product": "Asus ROG Harpe Ace AIM LAB Edition",
+      "price_sgd": 169
+    },
+    {
+      "category": "Peripherals",
+      "brand": "Asus",
+      "product": "Asus ROG Gladius III Wireless Aimpoint Gaming (B/W)",
+      "price_sgd": 189
+    },
+    {
+      "category": "Peripherals",
+      "brand": "Asus",
+      "product": "Asus ROG Strix Scope NX TKL Moonlight White",
+      "price_sgd": 259
+    },
+    {
+      "category": "Peripherals",
+      "brand": "Asus",
+      "product": "Asus ROG Strix Scope NX TKL",
+      "price_sgd": 199
+    },
+    {
+      "category": "Peripherals",
+      "brand": "Asus",
+      "product": "Asus ROG Strix Falchion NX",
+      "price_sgd": 279
+    },
+    {
+      "category": "Graphics Card",
+      "brand": "Leadtek",
+      "product": "Leadtek Quadro A400 4GB GDDR6",
+      "warranty": "3 Years",
+      "price_sgd": 389
+    },
+    {
+      "category": "Graphics Card",
+      "brand": "Leadtek",
+      "product": "Leadtek Quadro A1000 8GB GDDR6",
+      "warranty": "3 Years",
+      "price_sgd": 888
+    },
+    {
+      "category": "Graphics Card",
+      "brand": "Leadtek",
+      "product": "Leadtek BlackWell RTX PRO 2000 16GB GDDR7 LP",
+      "warranty": "3 Years",
+      "price_sgd": 1999
+    },
+    {
+      "category": "Graphics Card",
+      "brand": "Leadtek",
+      "product": "Leadtek BlackWell RTX PRO 4000 16GB GDDR7 SFF",
+      "warranty": "3 Years",
+      "price_sgd": 4199
+    },
+    {
+      "category": "Graphics Card",
+      "brand": "Leadtek",
+      "product": "Leadtek BlackWell RTX PRO 4500 32GB GDDR7",
+      "warranty": "3 Years",
+      "price_sgd": 6499
+    },
+    {
+      "category": "Graphics Card",
+      "brand": "Leadtek",
+      "product": "Leadtek BlackWell RTX PRO 5000 48GB GDDR7",
+      "warranty": "3 Years",
+      "price_sgd": 12249
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Asus",
+      "product": "Asus Prime AP750G 850W 80+Gold ATX3.0(8Yrs)",
+      "price_sgd": 169
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Asus",
+      "product": "Asus Prime AP850G 850W 80+Gold ATX3.0(8Yrs)",
+      "price_sgd": 199
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Asus",
+      "product": "Asus TUF Gaming 750W 80+Gold PCIE 5.0 ATX3.0(10Yrs)",
+      "price_sgd": 199
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Asus",
+      "product": "Asus TUF Gaming 850W 80+Gold PCIE 5.0 ATX3.0(10Yrs)",
+      "price_sgd": 219
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Asus",
+      "product": "Asus TUF Gaming 1000W 80+Gold PCIE 5.0 ATX3.0(10Yrs)",
+      "price_sgd": 299
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Asus",
+      "product": "Asus TUF Gaming 1200W 80+Gold PCIE 5.0 ATX3.0(10Yrs)",
+      "price_sgd": 379
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Asus",
+      "product": "Asus ROG Strix 750W 80+Gold V2(10Yrs)",
+      "price_sgd": 169
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Asus",
+      "product": "Asus ROG Strix 1000W 80+Gold V2(10Yrs)",
+      "price_sgd": 235
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Asus",
+      "product": "Asus ROG Thor 1000W 80+Platinum (10Yrs)",
+      "price_sgd": 579
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Asus",
+      "product": "Asus ROG Thor 1200W 80+Platinum III ATX3.1(10Yrs)",
+      "price_sgd": 699
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Asus",
+      "product": "Asus ROG Strix 750W Aura 80+Gold ATX3.0 (10Yr)",
+      "price_sgd": 329
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Asus",
+      "product": "Asus ROG Strix 850W Aura 80+Gold ATX3.0 (10Yr)",
+      "price_sgd": 349
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Cooler Master",
+      "product": "CM V750W Gold V2 Black Edition Full Modular (10Yrs)",
+      "price_sgd": 199
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Cooler Master",
+      "product": "CM Elite Gold 850W ATX3.1/PCIE5.1(5Yrs)",
+      "price_sgd": 139
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Cooler Master",
+      "product": "CM MWE Gold V3 850W ATX3.1/PCIE5.0 Full Modular (10Yrs)",
+      "price_sgd": 139
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Cooler Master",
+      "product": "CM Elite Gold 1200W F/M ATX3.1/PCIE5.0 (5Yr)",
+      "price_sgd": 199
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Deepcool",
+      "product": "Deepcool PF700X 700W 80+ Silver (3Yr)",
+      "price_sgd": 79
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Corsair",
+      "product": "Corsair RM750E 80+ Platinum Modular ATX3.10/PCIE5.1 (7yrs)",
+      "price_sgd": 169
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Corsair",
+      "product": "Corsair RM850E 80+ Gold Modular ATX3.10/PCIE5.1 (7yrs)",
+      "price_sgd": 189
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Corsair",
+      "product": "Corsair RM1000E 80+ Platinum Modular ATX3.1/PCIE5.1 (7Yrs)",
+      "price_sgd": 299
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Corsair",
+      "product": "Corsair Shift RM850X 80+Gold Modular ATX3.1/PCIE5.1 (10Yrs)",
+      "price_sgd": 239
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Corsair",
+      "product": "Corsair Shift RM1200X 80+Gold Modular ATX3.1/PCIE5.1 (10Yrs)",
+      "price_sgd": 319
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Corsair",
+      "product": "Corsair HX850 80+ Platinum Modular (10Yrs)",
+      "price_sgd": 269
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Corsair",
+      "product": "Corsair HX1000 80+ Platinum Modular (10Yrs)",
+      "price_sgd": 339
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Corsair",
+      "product": "Corsair HX1200 80+ Platinum Modular (10Yrs)",
+      "price_sgd": 365
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Corsair",
+      "product": "Corsair HX750i 80+ Platinum Modular (10Yrs)",
+      "price_sgd": 279
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Corsair",
+      "product": "Corsair HX850i 80+ Platinum Modular (10Yrs)",
+      "price_sgd": 299
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Corsair",
+      "product": "Corsair HX1000i 80+ Platinum Modular (10Yrs)",
+      "price_sgd": 369
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Corsair",
+      "product": "Corsair HX1500i 80+ Platinum Modular (10Yrs)",
+      "price_sgd": 589
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Corsair",
+      "product": "Corsair AX1200i 80+ Platinum Digital (10Yrs)",
+      "price_sgd": 539
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Corsair",
+      "product": "Corsair AX1600i 80+ Titanium Digital (10Yrs)",
+      "price_sgd": 689
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Darkflash",
+      "product": "DarkFlash DG 1050W 80+Gold ATX3.1 F/M (5Yr)",
+      "price_sgd": 142
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Darkflash",
+      "product": "DarkFlash DG 1250W 80+Gold ATX3.1 F/M (5Yr)",
+      "price_sgd": 168
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Gigabyte",
+      "product": "Gigabyte UD 1000W 80+Gold w/PCIE Gen5 F/M",
+      "price_sgd": 269
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Lian Li",
+      "product": "Lian Li 1200W EG1200G Edge 80+Gold F/M (10Yr)",
+      "price_sgd": 249
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Lian Li",
+      "product": "Lian Li 1200W SX1200P 80+Platinum F/M (10Yr)",
+      "price_sgd": 249
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Lian Li",
+      "product": "Lian Li 1200W SX1200P 80+Platinum F/M (10Yr)",
+      "variant": "White",
+      "price_sgd": 255
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Seasonic",
+      "product": "Seasonic Focus GX-650/750w 80+ Gold Fully Modular",
+      "variant": "650W",
+      "price_sgd": 185
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Seasonic",
+      "product": "Seasonic Focus GX-650/750w 80+ Gold Fully Modular",
+      "variant": "750W",
+      "price_sgd": 199
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Seasonic",
+      "product": "Seasonic Focus GX-850 V4 80+ Gold F/M ATX3.0 (10Yr)",
+      "price_sgd": 209
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Seasonic",
+      "product": "Seasonic Focus GX-1000 V4 80+ Gold F/M ATX3.0 (10Yrs)",
+      "price_sgd": 275
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Seasonic",
+      "product": "Seasonic Focus GX-850 V4 80+ Gold F/M ATX3 (10Yrs) (W)",
+      "price_sgd": 219
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Seasonic",
+      "product": "Seasonic Focus GX-1000 V4 80+ Gold F/M ATX3.0 (10Yrs) (W)",
+      "price_sgd": 249
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Seasonic",
+      "product": "Seasonic Prime 850W 80+ Gold Full Modular (10Yrs)",
+      "price_sgd": 285
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Seasonic",
+      "product": "Seasonic Prime 1000W 80+ Gold Full Modular (10Yrs)",
+      "price_sgd": 335
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Seasonic",
+      "product": "Seasonic Prime 650W 80+ Titanium F/Modular (12Yrs)",
+      "price_sgd": 299
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Seasonic",
+      "product": "Seasonic Prime 750W 80+ Titanium F/Modular (12Yrs)",
+      "price_sgd": 339
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Seasonic",
+      "product": "Seasonic Prime 850W 80+ Titanium F/Modular (12Yrs)",
+      "price_sgd": 389
+    },
+    {
+      "category": "Power Supply",
+      "brand": "SilverStone",
+      "product": "SilverStone Attis 650W 80+ Bronze ATX3.1 (3Yrs)",
+      "price_sgd": 79
+    },
+    {
+      "category": "Power Supply",
+      "brand": "SilverStone",
+      "product": "SilverStone Triton 850RZ 850W 80+Gold ATX3.1",
+      "price_sgd": 129
+    },
+    {
+      "category": "Power Supply",
+      "brand": "SilverStone",
+      "product": "SilverStone Triton 1000RZ 1000W 80+Gold ATX3.1",
+      "price_sgd": 169
+    },
+    {
+      "category": "Power Supply",
+      "brand": "SilverStone",
+      "product": "SilverStone HELA 1200RZ Axis 1200W 80+Plat ATX3.1",
+      "price_sgd": 248
+    },
+    {
+      "category": "Power Supply",
+      "brand": "SilverStone",
+      "product": "SilverStone HELA 1300R 1300W 80+Platinum ATX3.1",
+      "price_sgd": 279
+    },
+    {
+      "category": "Power Supply",
+      "brand": "SilverStone",
+      "product": "SilverStone DA750R 750W 80+Gold ATX3.1/PCIE5.0 F/M(B)",
+      "price_sgd": 119
+    },
+    {
+      "category": "Power Supply",
+      "brand": "SilverStone",
+      "product": "SilverStone DA750R 750W 80+Gold ATX3.1/PCIE5.0 F/M(W)",
+      "price_sgd": 129
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Thermaltake",
+      "product": "Thermaltake Toughpower GT1000W 80+Gold F/M (7Yr)",
+      "price_sgd": 169
+    },
+    {
+      "category": "SFX Power Supply",
+      "brand": "Asus",
+      "product": "Asus ROG LOKI 750W/850W Platinum SFX-L",
+      "variant": "750W",
+      "price_sgd": 309
+    },
+    {
+      "category": "SFX Power Supply",
+      "brand": "Asus",
+      "product": "Asus ROG LOKI 750W/850W Platinum SFX-L",
+      "variant": "850W",
+      "price_sgd": 349
+    },
+    {
+      "category": "SFX Power Supply",
+      "brand": "Asus",
+      "product": "Asus ROG LOKI 1000W Platinum SFX-L ATX3.0",
+      "price_sgd": 409
+    },
+    {
+      "category": "SFX Power Supply",
+      "brand": "SilverStone",
+      "product": "SilverStone Extreme 850R Platinum SFX ATX3.0 F/M (5Yrs)",
+      "price_sgd": 339
+    },
+    {
+      "category": "SFX Power Supply",
+      "brand": "Lian Li",
+      "product": "Lian Li SP750 V2 750W/850W 80+Gold SFX F/M (5Yrs) (B/W)",
+      "variant": "750W",
+      "price_sgd": 169
+    },
+    {
+      "category": "SFX Power Supply",
+      "brand": "Lian Li",
+      "product": "Lian Li SP750 V2 750W/850W 80+Gold SFX F/M (5Yrs) (B/W)",
+      "variant": "850W",
+      "price_sgd": 189
+    },
+    {
+      "category": "SFX Power Supply",
+      "brand": "FSP",
+      "product": "FSP Dagger Pro 850W 80+Gold SFX ATX3.0 F/M (10Yr)",
+      "price_sgd": 219
+    },
+    {
+      "category": "SFX Power Supply",
+      "brand": "Seasonic",
+      "product": "Seasonic Focus Gold SGX 650W 80+ Gold (10Yrs)",
+      "price_sgd": 199
+    },
+    {
+      "category": "SFX Power Supply",
+      "brand": "Corsair",
+      "product": "Corsair SF750 750W 80+ Platinum SFX ATX3.0 (7Yrs)",
+      "price_sgd": 249
+    },
+    {
+      "category": "SFX Power Supply",
+      "brand": "Corsair",
+      "product": "Corsair SF850 850W 80+ Platinum SFX ATX3.0 (7Yrs)",
+      "price_sgd": 269
+    },
+    {
+      "category": "SFX Power Supply",
+      "brand": "Corsair",
+      "product": "Corsair SF1000 1000W 80+ Platinum SFX ATX3.0 (7Yrs)",
+      "price_sgd": 349
+    },
+    {
+      "category": "SFX Power Supply",
+      "brand": "Cooler Master",
+      "product": "CM V750 SFX GOLD F/M ATX3.1 (10Yrs)",
+      "price_sgd": 185
+    },
+    {
+      "category": "SFX Power Supply",
+      "brand": "Cooler Master",
+      "product": "CM V850 SFX GOLD F/M ATX3.1 (10Yrs) (B/W)",
+      "price_sgd": 219
+    },
+    {
+      "category": "SFX Power Supply",
+      "brand": "In Win",
+      "product": "IN WIN CS 700W 80+Gold (5Yr)",
+      "price_sgd": 169
+    },
+    {
+      "category": "Mouse",
+      "brand": "Logitech",
+      "product": "Logitech G502 X Gaming Mouse (B/W)",
+      "price_sgd": 105
+    },
+    {
+      "category": "Mouse",
+      "brand": "Logitech",
+      "product": "Logitech G502 X Plus Gaming Mouse (B/W)",
+      "price_sgd": 249
+    },
+    {
+      "category": "Mouse",
+      "brand": "Logitech",
+      "product": "Logitech G Pro Wireless Hero Gaming Mouse",
+      "price_sgd": 138
+    },
+    {
+      "category": "Mouse",
+      "brand": "Logitech",
+      "product": "Logitech G502 Lightspeed Wireless Gaming Mouse",
+      "price_sgd": 168
+    },
+    {
+      "category": "Mouse",
+      "brand": "Logitech",
+      "product": "Logitech MX Master 3 wireless Mouse",
+      "price_sgd": 149
+    },
+    {
+      "category": "Mouse",
+      "brand": "Logitech",
+      "product": "Logitech MX Anywhere 3 Mouse (Black/Rose/PaleGrey)",
+      "price_sgd": 119
+    },
+    {
+      "category": "Keyboard",
+      "brand": "Asus",
+      "product": "Asus ROG Claymore II Wireless Mechanical (Red)",
+      "price_sgd": 429
+    },
+    {
+      "category": "Keyboard",
+      "brand": "Asus",
+      "product": "Asus ROG Strix Flare II Animate NX Red/Blue",
+      "price_sgd": 379
+    },
+    {
+      "category": "Keyboard",
+      "brand": "Asus",
+      "product": "Asus ROG Strix Scope Wireless Deluxe NX Red/Blue",
+      "price_sgd": 269
+    },
+    {
+      "category": "Keyboard",
+      "brand": "Asus",
+      "product": "Asus ROG Strix Falchion NX Red/Blue",
+      "price_sgd": 249
+    },
+    {
+      "category": "Keyboard",
+      "brand": "Asus",
+      "product": "Asus ROG Strix Scope TKL Deluxe RGB RD/SV (Red/Silver)",
+      "price_sgd": 199
+    },
+    {
+      "category": "Keyboard",
+      "brand": "Asus",
+      "product": "Asus ROG Strix Scope RX RGB Gaming",
+      "price_sgd": 169
+    },
+    {
+      "category": "Keyboard",
+      "brand": "Asus",
+      "product": "Asus TUF Gaming K3 RGB Mechanical (Red)",
+      "price_sgd": 119
+    },
+    {
+      "category": "Keyboard",
+      "brand": "Tecware",
+      "product": "Tecware Phantom 104 Mechanical RGB (BL/BN/R)",
+      "price_sgd": 79
+    },
+    {
+      "category": "Headset",
+      "brand": "Asus",
+      "product": "Asus TUF Gaming H3 (Sliver/Red/Gun Metal)",
+      "price_sgd": 69
+    },
+    {
+      "category": "Headset",
+      "brand": "Asus",
+      "product": "Asus ROG Strix Go Core MoonLight White",
+      "price_sgd": 159
+    },
+    {
+      "category": "Headset",
+      "brand": "Asus",
+      "product": "Asus ROG Strix Go USB-C",
+      "price_sgd": 179
+    },
+    {
+      "category": "Headset",
+      "brand": "Galax",
+      "product": "Galax Sonor-01 RGB Gaming headset",
+      "price_sgd": 49
+    },
+    {
+      "category": "Headset",
+      "brand": "Galax",
+      "product": "Galax Sonor-03 RGB Gaming headset",
+      "price_sgd": 55
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 15.6” E1659FWU Portable USB LED",
+      "price_sgd": 149
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 15.6” 16T20 60Hz Portable USB LED",
+      "price_sgd": 159
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 15.6” 16G3 144hz Portable USB-C LED",
+      "price_sgd": 299
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 23.8\" 24B36H IPS /VGA/HDMI/100HZ",
+      "price_sgd": 99
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 23.8” 24G4 Fast IPS 180Hz/1ms/Ht Adj",
+      "price_sgd": 179
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 23.6\" C24G2 Curved/165Hz/1ms/HDMI/DP",
+      "price_sgd": 199
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 24.5\" 25G3Z FHD/FAST IPS/280Hz/HDMI/DP",
+      "price_sgd": 299
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 24.5\" 25G4S FHD/FAST IPS/310HZ",
+      "price_sgd": 279
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 23.8\" Q24G4E QHD/FAST IPS/180HZ",
+      "price_sgd": 239
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 24.5\" AG254FG G-SYNC/360Hz/1MS/HDMI/DP",
+      "price_sgd": 629
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 27\" 27G4 Fast IPS 180Hz /Pivot/1MS/HDMI/DP",
+      "price_sgd": 209
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 27\" 27B36H IPS/100HZ/Low Blue",
+      "price_sgd": 149
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 27\" 27G11ZE2 FHD/FAST IPS/240HZ",
+      "price_sgd": 199
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 27\" Q27B36 QHD/IPS/100HZ/1MS",
+      "price_sgd": 199
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 27\" Q27B2S2 IPS/QHD/Low Blue/100HZ",
+      "price_sgd": 229
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 27\" 27G4 FHD/Pivot/G-SYNC/180Hz/1ms",
+      "price_sgd": 219
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 27\" 27G2SP IPS/G-SYNC/165Hz/Pivot/1ms",
+      "price_sgd": 289
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 27\" CQ27G4 Curved/QHD/180Hz/0.5ms",
+      "price_sgd": 299
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 27\" Q27G4/ QHD/180Hz/Pivot/1ms",
+      "price_sgd": 279
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 27\" Q27G4/WS QHD/IPS/200Hz White",
+      "price_sgd": 299
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 27\" Q27G4S QHD/IPS/300Hz",
+      "price_sgd": 349
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 27\" Q27P2C QHD/USB-C KVM/Pivot/HT Adj",
+      "price_sgd": 399
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 27\" AG275QXW QHD/180Hz/1ms",
+      "price_sgd": 399
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 27\" Q27G4XY QHD/Pivot/180Hz/GOOGLE SMART",
+      "price_sgd": 359
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 27\" Q27G3XMN QHD/Pivot/180Hz/1MS",
+      "price_sgd": 449
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 27\" AG274FZ HT Adj/Pivot/260Hz/0.5ms",
+      "price_sgd": 699
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 32\" Q32P2C QHD/USB-C KVM/Pivot/HT Adj",
+      "price_sgd": 499
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 31.5' Q32G3S IPS/QHD/HT ADJ/165Hz",
+      "price_sgd": 459
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 31.5\" CQ32G4 CURVED QHD/180Hz/HDMI/DP",
+      "price_sgd": 359
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 34' CU34G2XP Curved/VA/WQHD/180Hz",
+      "price_sgd": 459
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 34\" CU34G4 WQHD/CURVED/180Hz",
+      "price_sgd": 459
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 34\" U34P2C WQHD IPS USB-C Spk/HT Adj/Pivot",
+      "price_sgd": 659
+    },
+    {
+      "category": "Monitor",
+      "brand": "AOC",
+      "product": "AOC 26.5\" AG276QZD QHD/OLED/240HZ/Pivot",
+      "price_sgd": 969
+    },
+    {
+      "category": "Monitor",
+      "brand": "Asus",
+      "product": "Asus 24\" VY249HGR FHD IPS 1MS 120HZ",
+      "price_sgd": 129
+    },
+    {
+      "category": "Monitor",
+      "brand": "Asus",
+      "product": "Asus 24.5\" VA259HGA FHD IPS 120HZ/1MS/SPK",
+      "price_sgd": 139
+    },
+    {
+      "category": "Monitor",
+      "brand": "Asus",
+      "product": "Asus 27\" VA27EHF FHD IPS 1MS 100HZ",
+      "price_sgd": 189
+    },
+    {
+      "category": "Monitor",
+      "brand": "Asus",
+      "product": "Asus 27” VG279Q3A FHD/1ms/180Hz/IPS",
+      "price_sgd": 279
+    },
+    {
+      "category": "Monitor",
+      "brand": "Asus",
+      "product": "Asus 27” XG27ACS QHD/1ms/185Hz/IPS/G-SYNC",
+      "price_sgd": 499
+    },
+    {
+      "category": "Monitor",
+      "brand": "Asus",
+      "product": "Asus 27” XG27ACG QHD F-IPS/180HZ/1ms/USB-C",
+      "price_sgd": 519
+    },
+    {
+      "category": "Monitor",
+      "brand": "Asus",
+      "product": "Asus 27” XG27UCS 4k UHD/1ms/160Hz",
+      "price_sgd": 649
+    },
+    {
+      "category": "Monitor",
+      "brand": "Asus",
+      "product": "Asus 27” XG27UCG 4K UHD FHD 320HZ/1ms/160Hz",
+      "price_sgd": 669
+    },
+    {
+      "category": "Monitor",
+      "brand": "Asus",
+      "product": "Asus 27\" XG279Q WQHD IPS OC 170Hz/1ms",
+      "price_sgd": 949
+    },
+    {
+      "category": "Monitor",
+      "brand": "Asus",
+      "product": "Asus 27\" PA27JCV PROART 5K/IPS/5ms/USB-C",
+      "price_sgd": 1099
+    },
+    {
+      "category": "Monitor",
+      "brand": "Asus",
+      "product": "Asus 27\" PG27UCDM 4K QD-OLED 240Hz/0.03MS",
+      "price_sgd": 1679
+    },
+    {
+      "category": "Monitor",
+      "brand": "Asus",
+      "product": "Asus 27\" PG27AQWP-G WOLED QHD 540/720HZ",
+      "price_sgd": 2599
+    },
+    {
+      "category": "Monitor",
+      "brand": "Asus",
+      "product": "Asus 31.5\" VP32AQ WQHD HDR/IPS/5MS/75HZ",
+      "price_sgd": 359
+    },
+    {
+      "category": "Monitor",
+      "brand": "Asus",
+      "product": "Asus 32\" PA329CRV PROART 4K UHD/5MS/USBC",
+      "price_sgd": 1149
+    },
+    {
+      "category": "Monitor",
+      "brand": "Asus",
+      "product": "Asus 31.5\" PG32UCDM3 OLED 4K 240Hz/0.03MS",
+      "price_sgd": 2199
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 21.5” 22E1N1200A IPS/FHD/100HZ/SPK",
+      "price_sgd": 112
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 23.8” 241V8B IPS FHD 100HZ V/HDMI",
+      "price_sgd": 119
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 23.8” 24E1N1100D IPS/FHD V/DVI-D/HDMI",
+      "price_sgd": 119
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 23.8” 243V7QJAB IPS V/D/HDMI/Spk",
+      "price_sgd": 125
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 23.8” 24E1N2100AW IPS /SPK",
+      "price_sgd": 129
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 23.8” 24B2N2200G IPS FHD 144HZ /SPK",
+      "price_sgd": 139
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 23.8\" 242B9T 10 Points TouchScreen",
+      "price_sgd": 299
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 23.8\" 242S1AE IPS/75HZ",
+      "price_sgd": 169
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 23.8\" 24E1N3300A FHD IPS USB-C 3.2",
+      "price_sgd": 189
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 23.8\" 243S9A FHD IPS USB-C 3.2",
+      "price_sgd": 159
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 27” 27E1N1200A IPS/4ms/100Hz",
+      "price_sgd": 159
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 27” 272E2FA IPS 1MS AMD FreeSync",
+      "price_sgd": 189
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 27” 27E2N1500 QHD/2K/IPS/120HZ",
+      "price_sgd": 199
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 27” 27E1N2600AE QHD/2K/IPS/120HZ/SPK",
+      "price_sgd": 289
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 27\" 27E1N1900AE UHD/4K/IPS/SPK",
+      "price_sgd": 339
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 27” 279P1 4K UHD IPS/4MS/USB-C",
+      "price_sgd": 399
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 27\" 27E1N5800E IPS/Swivel/Pivot",
+      "price_sgd": 359
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 27\" 276B1 IPS/QHD/Pivot/Type C",
+      "price_sgd": 369
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 27\" 27M2C5500W QHD 240HZ/0.5MS",
+      "price_sgd": 499
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 27\" 272E1GAEZ 165Hz",
+      "price_sgd": 299
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 27” 27M2C5500W Evnia QHD/2K/240Hz",
+      "price_sgd": 629
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 31.5” 32E1N3100LA FHD/75HZ/SPK",
+      "price_sgd": 269
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 31.5” 32E1N5800LA 4K UHD/4MS/SPK",
+      "price_sgd": 369
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 32\" 32M2N8900 QD OLED 4K UHD 240HZ",
+      "price_sgd": 1469
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 31.5\" 329P1RN 4K UHD USB-C",
+      "price_sgd": 499
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 31.5\" 32B1U3900 UHD/4K/IPS/SPK/USB-C",
+      "price_sgd": 459
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 34\" 346B1C Curved WQHD/100HZ/USB-C",
+      "price_sgd": 569
+    },
+    {
+      "category": "Monitor",
+      "brand": "Philips",
+      "product": "Philips 34\" 34B1U5600CH WQHD/120HZ/WEBCAM",
+      "price_sgd": 599
+    },
+    {
+      "category": "Monitor",
+      "brand": "MSI",
+      "product": "MSI Pro MP243W FHD/75HZ/5ms",
+      "price_sgd": 169
+    },
+    {
+      "category": "Monitor",
+      "brand": "MSI",
+      "product": "MSI Pro MP241X FHD/75HZ/Flat/Anti Flicker",
+      "price_sgd": 149
+    },
+    {
+      "category": "Monitor",
+      "brand": "MSI",
+      "product": "MSI Pro MP273W FHD/75HZ/Flat/Anti Flicker/SPK",
+      "price_sgd": 189
+    },
+    {
+      "category": "Monitor",
+      "brand": "MSI",
+      "product": "MSI Pro MP242P IPS FHD/75Hz/Pivot",
+      "price_sgd": 229
+    },
+    {
+      "category": "Monitor",
+      "brand": "MSI",
+      "product": "MSI Optix MAG271C 144Hz/Curved/1ms",
+      "price_sgd": 429
+    },
+    {
+      "category": "Monitor",
+      "brand": "MSI",
+      "product": "MSI Optix G24C4 144Hz/Curved/1ms",
+      "price_sgd": 239
+    },
+    {
+      "category": "Monitor",
+      "brand": "MSI",
+      "product": "MSI Optix G273 27\" FHD 165Hz/G-Sync /1ms* Flat",
+      "price_sgd": 335
+    },
+    {
+      "category": "Monitor",
+      "brand": "MSI",
+      "product": "MSI Optix G27CQ4 165Hz/Curved/1ms*",
+      "price_sgd": 389
+    },
+    {
+      "category": "Monitor",
+      "brand": "MSI",
+      "product": "MSI Optix G271 144Hz/1ms/IPS*",
+      "price_sgd": 369
+    },
+    {
+      "category": "Monitor",
+      "brand": "MSI",
+      "product": "MSI Optix G241 144Hz/1ms*",
+      "price_sgd": 279
+    },
+    {
+      "category": "Monitor",
+      "brand": "MSI",
+      "product": "MSI Optix MAG322CQR 165Hz/1ms",
+      "price_sgd": 649
+    },
+    {
+      "category": "Monitor",
+      "brand": "MSI",
+      "product": "MSI OPTIX MAG251RX 240HZ/1MS FHD G-Sync",
+      "price_sgd": 479
+    },
+    {
+      "category": "Monitor",
+      "brand": "MSI",
+      "product": "MSI OPTIX C32CQ4 31.5\" WQHD Curved FHD 165Hz",
+      "price_sgd": 509
+    },
+    {
+      "category": "Monitor",
+      "brand": "MSI",
+      "product": "MSI OPTIX MAG342CQRV 34\" UWQHD 100Hz",
+      "price_sgd": 799
     }
   ]
 }
