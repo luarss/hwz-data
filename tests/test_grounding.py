@@ -92,3 +92,65 @@ def test_card_layout_price_from_other_card_is_not_grounded():
 def test_layout_without_prices_has_no_priced_blocks():
     assert not SourceLayout("Terms and conditions apply").has_prices
     assert SourceLayout(LIST_LAYOUT).has_prices
+
+
+SLASH_LAYOUT = "\n".join(
+    [
+        "   Lian-Li PC-O11 Air Mini TG ATX (B/W)        149/165   Corsair SF850 850W  269",
+        "   Seasonic Focus GX-650/750w 80+ Gold Fully Modular 185/199 Asus ROG Thor  399",
+    ]
+)
+
+TALL_CARD_LAYOUT = "\n".join(
+    [
+        "   AMD Simple Value PC              Office Desktop",
+        "     ASRock B450M-HDV R4.0            Gigabyte H510M H",
+        "     AMD Ryzen 3 3200G                Intel I5-10400",
+        "     Crucial 8GB DDR4-3200            Crucial 8GB DDR4-3200",
+        "     256GB NVMe M.2 SSD               256GB NVMe M.2 SSD",
+        "     ROKU M-Atx TG Case               Silverstone PS16B",
+        "          $328                             $468",
+    ]
+)
+
+WRAPPED_INLINE_LAYOUT = "\n".join(
+    [
+        "   Asus NUC Mini Desktop          Zotac RTX3050 6GB GDDR6",
+        "                                  ",
+        "                                  Lowprofile GPU @ $275",
+    ]
+)
+
+
+def test_slash_price_cell_grounds_each_variant():
+    rows = [
+        row("Lian-Li PC-O11 Air Mini TG ATX", 149, variant="Black"),
+        row("Lian-Li PC-O11 Air Mini TG ATX", 165, variant="White"),
+        row("Seasonic Focus GX-650/750w 80+ Gold Fully Modular", 185, variant="650W"),
+        row("Seasonic Focus GX-650/750w 80+ Gold Fully Modular", 199, variant="750W"),
+    ]
+    assert ungrounded_rows(rows, SLASH_LAYOUT) == []
+
+
+def test_slash_price_cell_does_not_ground_other_prices():
+    wrong = row("Lian-Li PC-O11 Air Mini TG ATX", 269, variant="Black")
+    assert ungrounded_rows([wrong], SLASH_LAYOUT) == [wrong]
+
+
+def test_tall_card_price_grounds_under_its_column():
+    rows = [row("AMD Simple Value PC", 328), row("Office Desktop", 468)]
+    assert ungrounded_rows(rows, TALL_CARD_LAYOUT) == []
+
+
+def test_tall_card_price_from_other_column_is_not_grounded():
+    swapped = row("AMD Simple Value PC", 468)
+    assert ungrounded_rows([swapped], TALL_CARD_LAYOUT) == [swapped]
+
+
+def test_inline_price_on_wrapped_line_below_grounds():
+    assert ungrounded_rows([row("Zotac RTX3050 6GB GDDR6", 275)], WRAPPED_INLINE_LAYOUT) == []
+
+
+def test_inline_price_in_other_column_is_not_grounded():
+    stolen = row("Asus NUC Mini Desktop", 275)
+    assert ungrounded_rows([stolen], WRAPPED_INLINE_LAYOUT) == [stolen]
