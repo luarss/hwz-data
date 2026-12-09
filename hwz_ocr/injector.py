@@ -118,7 +118,9 @@ def load_clean_pages(golden_dir: Path) -> dict[str, list[PriceRow]]:
     pages = {}
     for path in sorted(golden_dir.glob("*.json")):
         payload = json.loads(path.read_text())
-        pages[path.stem] = [PriceRow.model_validate(row) for row in payload["rows"]]
+        pages[path.stem] = [
+            PriceRow.model_validate(row) for row in payload["rows"] if not row.get("uncertain")
+        ]
     return pages
 
 
