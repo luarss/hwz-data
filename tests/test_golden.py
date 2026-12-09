@@ -97,3 +97,13 @@ def test_uncertain_rows_only_mask_the_same_variant():
     page = GoldenPage("tradepac", Path("x.pdf"), 8, True, [certain], [uncertain])
     predicted = [certain, uncertain.model_copy(update={"price_sgd": 35})]
     assert drop_uncertain(page, predicted) == [certain]
+
+
+def test_uncertain_rows_match_when_colour_moves_to_variant():
+    from hwz_ocr.bakeoff import GoldenPage, drop_uncertain
+
+    uncertain = PriceRow(product="GeForce RTX5070Ti 16GB OC TRIPLE FAN White GDDR7", price_sgd=1)
+    black = PriceRow(product="GeForce RTX5070Ti 16GB OC TRIPLE FAN GDDR7", price_sgd=1799)
+    page = GoldenPage("dynacore", Path("x.pdf"), 1, True, [black], [uncertain])
+    white = black.model_copy(update={"variant": "White", "price_sgd": 1799})
+    assert drop_uncertain(page, [black, white]) == [black]

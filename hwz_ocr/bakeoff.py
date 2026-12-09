@@ -12,9 +12,9 @@ from pathlib import Path
 from hwz_ocr.extract_text import extract_layout
 from hwz_ocr.qa import (
     count_numeric_tokens,
+    descriptive_tokens,
     normalize_text,
     price_only_recall,
-    products_match,
     restrict_to_golden_products,
     row_f1,
 )
@@ -244,9 +244,12 @@ def evaluate_page(page: GoldenPage, providers: list[str]) -> list[MethodOutcome]
     return outcomes
 
 
+def identity_tokens(row: PriceRow) -> set[str]:
+    return set(normalize_text(f"{row.product} {row.variant or ''}").split())
+
+
 def matches_uncertain(row: PriceRow, uncertain: PriceRow) -> bool:
-    same_variant = normalize_text(row.variant) == normalize_text(uncertain.variant)
-    return same_variant and products_match(row, uncertain)
+    return identity_tokens(uncertain) <= descriptive_tokens(row)
 
 
 def drop_uncertain(page: GoldenPage, rows: list[PriceRow]) -> list[PriceRow]:
@@ -266,7 +269,7 @@ def scored_rows(page: GoldenPage, outcome: MethodOutcome) -> list[PriceRow]:
 
 def format_row(page: GoldenPage, outcome: MethodOutcome) -> str:
     precision, recall, f1 = row_f1(scored_rows(page, outcome), page.rows)
-    price_recall = price_only_recall(outcome.rows, page.rows)
+    price_recall = price_only_recall(drop_uncertain(page, outcome.rows), page.rows)
     note = outcome.error or ("" if page.complete else "partial golden")
     cells = [
         f"{page.vendor} p{page.page_number}",
