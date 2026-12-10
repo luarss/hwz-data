@@ -9,7 +9,7 @@ from pydantic import ValidationError
 from hwz_ocr.chunking import chunk_dense_layout, chunk_matrix_layout
 from hwz_ocr.llm.prompts import STRICT_JSON_SUFFIX, build_prompt
 from hwz_ocr.llm.router import Router, RouterExhausted
-from hwz_ocr.qa import count_numeric_tokens
+from hwz_ocr.qa import count_numeric_tokens, row_identity
 from hwz_ocr.schema import (
     MATRIX_VENDORS,
     ExtractionMethod,
@@ -228,8 +228,20 @@ def run_chunked_attempts(router: Router, request: PageRequest) -> PageResult:
         merged.raw_response = "\n".join(responses)
         if chunk_result.status == PageStatus.QUARANTINED:
             return quarantine(merged, chunk_result.quarantine_reason or "chunk_failed")
-        merged.rows.extend(chunk_result.rows)
+        merged.rows.extend(drop_repeated_rows(chunk_result.rows))
     return merged
+
+
+def drop_repeated_rows(rows: list) -> list:
+    """Keep the first copy of each row a looping model repeated within one chunk."""
+    seen = set()
+    kept = []
+    for row in rows:
+        identity = row_identity(row)
+        if identity not in seen:
+            seen.add(identity)
+            kept.append(row)
+    return kept
 
 
 def log_dropped_rows(result: PageResult, invalid_count: int) -> None:
