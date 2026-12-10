@@ -32,6 +32,8 @@ MIN_TOKEN_FRACTION = 0.6
 MIN_COMPACT_TOKEN_LENGTH = 3
 PARTIAL_TOKEN_WEIGHT = 0.9
 FULL_MATCH = 1.0
+STACKED_CARD_LINES = 14
+PRICE_ONLY_WORDS = frozenset({"srp", "s"})
 
 
 def tokenize(text: str | None) -> list[str]:
@@ -300,6 +302,7 @@ class SourceLayout:
             if self.nearby_prices[index] or index in self.consumer
         ]
         self.candidate_cache: dict[tuple[str, str | None], list[int]] = {}
+        self.stacked_cards = self.build_stacked_cards()
 
     @property
     def has_prices(self) -> bool:
@@ -414,11 +417,67 @@ class SourceLayout:
         head = self.consumer.get(index, index)
         return {head} | self.prefix_members.get(head, set())
 
+    def is_price_only(self, block: Block) -> bool:
+        words = set(tokenize(re.sub(r"[\d.,$]+", " ", block.text)))
+        return words <= PRICE_ONLY_WORDS
+
+    def price_only_units(self) -> list[tuple[int, float, set[float]]]:
+        """Lines (or line segments) that hold nothing but prices: (line, center, prices)."""
+        units = []
+        for index, block in enumerate(self.blocks):
+            if self.nearby_prices[index] and self.is_price_only(block):
+                units.append((block.line, (block.start + block.end) / 2, self.nearby_prices[index]))
+        for line, numbers in self.loose_by_line.items():
+            on_line = [self.blocks[index] for index in self.line_indices.get(line, [])]
+            for number in numbers:
+                if not any(block.covers(number.center) for block in on_line):
+                    units.append((line, number.center, {number.value}))
+        return units
+
+    def build_stacked_cards(self) -> list[tuple[MatchText, set[float]]]:
+        """Cards whose name sits on the lines above a price-only line.
+
+        The text above a price-only line, in the same column and down to the previous
+        price-only line there, is that card's name.
+        """
+        units = self.price_only_units()
+        cards = []
+        for line, center, prices in units:
+            row_centers = [c for other, c, _ in units if abs(other - line) <= 1 and c != center]
+            below = [c for c in row_centers if c < center]
+            above_centers = [c for c in row_centers if c > center]
+            low = (max(below) + center) / 2 if below else float("-inf")
+            high = (min(above_centers) + center) / 2 if above_centers else float("inf")
+            closed_above = {other for other, c, _ in units if low <= c < high}
+            parts: list[str] = []
+            for above in range(line - 1, line - STACKED_CARD_LINES - 1, -1):
+                if above in closed_above:
+                    break
+                column = [
+                    self.blocks[index]
+                    for index in self.line_indices.get(above, [])
+                    if self.blocks[index].covers(center)
+                    or low <= (self.blocks[index].start + self.blocks[index].end) / 2 < high
+                ]
+                parts = [block.text for block in column] + parts
+            if parts:
+                cards.append((MatchText.of(parts), prices))
+        return cards
+
+    def stacked_grounded(self, row: PriceRow) -> bool:
+        wanted = tokenize(row.product)
+        if not wanted:
+            return False
+        return any(
+            row.price_sgd in prices and card.score(wanted) >= FULL_MATCH
+            for card, prices in self.stacked_cards
+        )
+
     def is_grounded(self, row: PriceRow) -> bool:
         return any(
             row.price_sgd in self.nearby_prices[index]
             for index in self.candidates(row.product, row.variant)
-        )
+        ) or self.stacked_grounded(row)
 
 
 def ungrounded_rows(rows: list[PriceRow], layout_text: str) -> list[PriceRow]:
