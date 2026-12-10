@@ -14,7 +14,10 @@ on:
         default: ''
 
 concurrency:
-  group: hwz-commits
+  # Measurements get their own queue so they do not wait behind OCR runs. They
+  # commit only their own report: data/quota.json is owned by the hwz-commits
+  # group, and sync-with-master.sh would overwrite concurrent OCR updates to it.
+  group: hwz-measure
   cancel-in-progress: false
 
 permissions:
@@ -69,7 +72,7 @@ jobs:
         uses: stefanzweifel/git-auto-commit-action@4a55954c782fc1ea30b9056cd3e7a2b40ca8887d # v7.2.0
         with:
           commit_message: "chore(bakeoff): score providers ${{ env.NOW }}"
-          file_pattern: "data/bakeoff.md data/quota.json"
+          file_pattern: "data/bakeoff.md"
           commit_options: "--no-verify"
           commit_user_name: "luarss"
           commit_user_email: "39641663+luarss@users.noreply.github.com"
