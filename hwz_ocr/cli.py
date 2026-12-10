@@ -408,6 +408,13 @@ def run_audit(arguments: argparse.Namespace) -> int:
     return 0
 
 
+def run_replay(arguments: argparse.Namespace) -> int:
+    from hwz_ocr import replay
+
+    print(replay.format_replay(replay.replay(arguments.data_dir, arguments.vendor)))
+    return 0
+
+
 def scanned_page_evidence(golden_dir: Path) -> dict[str, injector.PageEvidence]:
     from hwz_ocr.llm.router import Router
     from hwz_ocr.verify import SCANNED_VENDORS, CachingReader, router_reader
@@ -466,6 +473,9 @@ def build_parser() -> argparse.ArgumentParser:
     audit_parser = commands.add_parser("audit")
     audit_parser.add_argument("--vendor")
     audit_parser.set_defaults(handler=run_audit)
+    replay_parser = commands.add_parser("replay")
+    replay_parser.add_argument("--vendor")
+    replay_parser.set_defaults(handler=run_replay)
     hack_rate = commands.add_parser("hack-rate")
     hack_rate.add_argument("--golden-dir", type=Path, default=GOLDEN_DIR)
     hack_rate.add_argument("--seed", type=int, default=injector.DEFAULT_SEED)
