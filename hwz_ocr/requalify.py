@@ -11,7 +11,12 @@ from hwz_ocr.output import (
     write_page_rows,
     write_quarantine,
 )
-from hwz_ocr.qa import check_page, count_numeric_tokens, without_ungrounded_rows
+from hwz_ocr.qa import (
+    check_page,
+    count_numeric_tokens,
+    only_salvageable_failures,
+    without_ungrounded_rows,
+)
 from hwz_ocr.schema import (
     INTERMEDIATE_DIR,
     QUARANTINE_DIR,
@@ -70,7 +75,7 @@ def requalified_result(result: PageResult, layout_text: str) -> tuple[PageResult
     )
     report = check_page(candidate, layout_text, None)
     failures = [check.name for check in report.checks if not check.passed]
-    if failures:
+    if failures and not only_salvageable_failures(report):
         return candidate, failures
     filtered = without_ungrounded_rows(candidate, layout_text)
     if len(filtered.rows) == len(candidate.rows):

@@ -197,13 +197,13 @@ def apply_qa(result: PageResult, source: PageSource) -> PageResult:
     except ImportError:
         return result
     report = check_page(result, source.layout_text, source.image_png)
-    if report.passed:
-        from hwz_ocr.qa import without_ungrounded_rows
+    from hwz_ocr.qa import only_salvageable_failures, without_ungrounded_rows
 
+    if report.passed or only_salvageable_failures(report):
         filtered = without_ungrounded_rows(result, source.layout_text)
         if len(filtered.rows) != len(result.rows):
             report = check_page(filtered, source.layout_text, source.image_png)
-        if report.passed:
+        if report.passed and filtered.rows:
             return verify_against_image(filtered, source.image_png)
     return result.model_copy(
         update={

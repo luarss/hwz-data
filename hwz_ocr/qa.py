@@ -319,6 +319,15 @@ def without_ungrounded_rows(result: PageResult, layout_text: str | None) -> Page
     )
 
 
+SALVAGEABLE_CHECKS = frozenset({"rows_grounded"})
+
+
+def only_salvageable_failures(report: QaReport) -> bool:
+    """True when every failed check is one that dropping ungrounded rows may fix."""
+    failed = {check.name for check in report.checks if not check.passed}
+    return bool(failed) and failed <= SALVAGEABLE_CHECKS
+
+
 def check_page(result: PageResult, layout_text: str | None, image_png: bytes | None) -> QaReport:
     cover = is_cover_page(layout_text)
     checks = [
