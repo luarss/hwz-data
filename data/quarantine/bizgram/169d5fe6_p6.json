@@ -1,0 +1,2498 @@
+{
+  "sha256": "169d5fe62e80ea8dc2c3a13f4cd3f00fe0aa913925f4dff1a62fe7d4a556f8b3",
+  "vendor": "bizgram",
+  "page_number": 6,
+  "method": "text_layer_llm",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "rows": [
+    {
+      "category": null,
+      "brand": "LIAN LI",
+      "product": "LIAN LI GALAHAD II LCD AIO 360",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 300.0
+    },
+    {
+      "category": null,
+      "brand": "LIAN LI",
+      "product": "LIAN LI GALAHAD II LCD AIO 360 SL INF",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 354.0
+    },
+    {
+      "category": null,
+      "brand": "LIAN LI",
+      "product": "LIAN LI GALAHAD II TRINITY AIO 240",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 159.0
+    },
+    {
+      "category": null,
+      "brand": "LIAN LI",
+      "product": "LIAN LI GALAHAD II TRINITY AIO 240 SL INF",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 208.0
+    },
+    {
+      "category": null,
+      "brand": "LIAN LI",
+      "product": "LIAN LI GALAHAD II TRINITY AIO 360",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 192.0
+    },
+    {
+      "category": null,
+      "brand": "LIAN LI",
+      "product": "LIAN LI GALAHAD II TRINITY AIO 360 SL-INF",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 244.0
+    },
+    {
+      "category": null,
+      "brand": "LIAN LI",
+      "product": "LIAN LI GALAHAD II TRINITY PERFORMANCE 360",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 219.0
+    },
+    {
+      "category": null,
+      "brand": "CORSAIR",
+      "product": "CORSAIR H100i ELITE CAPELLIX XT 240MM",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 216.0
+    },
+    {
+      "category": null,
+      "brand": "CORSAIR",
+      "product": "CORSAIR ICUE H115i ELITE CAPELLIX XT 280MM",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 229.0
+    },
+    {
+      "category": null,
+      "brand": "CORSAIR",
+      "product": "CORSAIR ICUE H150i ELITE CAPELLIX XT 360MM",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 247.0
+    },
+    {
+      "category": null,
+      "brand": "CORSAIR",
+      "product": "CORSAIR H55 RGB 120MM LIQUID COOLER",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 85.0
+    },
+    {
+      "category": null,
+      "brand": "CORSAIR",
+      "product": "CORSAIR H100 RGB 240MM LIQUID COOLER",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 124.0
+    },
+    {
+      "category": null,
+      "brand": "CORSAIR",
+      "product": "CORSAIR H150 RGB 360MM LIQUID COOLER",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 158.0
+    },
+    {
+      "category": null,
+      "brand": "CORSAIR",
+      "product": "CORSAIR iCUE H100i ELITE LCD XT",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 335.0
+    },
+    {
+      "category": null,
+      "brand": "CORSAIR",
+      "product": "CORSAIR iCUE H150i ELITE LCD XT - IPS LCD",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 362.0
+    },
+    {
+      "category": null,
+      "brand": "NZXT",
+      "product": "NZXT KRAKEN X53 RGB",
+      "variant": "LGA1700/AM5",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 185.0
+    },
+    {
+      "category": null,
+      "brand": "NZXT",
+      "product": "NZXT KRAKEN Z63",
+      "variant": "LGA1700/AM5",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 281.0
+    },
+    {
+      "category": null,
+      "brand": "NZXT",
+      "product": "NZXT KRAKEN 240",
+      "variant": "LCD, BLACK",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 189.0
+    },
+    {
+      "category": null,
+      "brand": "NZXT",
+      "product": "NZXT KRAKEN 240 RGB",
+      "variant": "LCD, BLACK",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 216.0
+    },
+    {
+      "category": null,
+      "brand": "NZXT",
+      "product": "NZXT KRAKEN 240 RGB",
+      "variant": "LCD, WHITE",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 216.0
+    },
+    {
+      "category": null,
+      "brand": "NZXT",
+      "product": "NZXT KRAKEN 280",
+      "variant": "LCD, BLACK",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 184.0
+    },
+    {
+      "category": null,
+      "brand": "NZXT",
+      "product": "NZXT KRAKEN 280 RGB",
+      "variant": "LCD, BLACK",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 243.0
+    },
+    {
+      "category": null,
+      "brand": "NZXT",
+      "product": "NZXT KRAKEN 280 RGB",
+      "variant": "LCD, WHITE",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 243.0
+    },
+    {
+      "category": null,
+      "brand": "NZXT",
+      "product": "NZXT KRAKEN 360",
+      "variant": "LCD, BLACK",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 243.0
+    },
+    {
+      "category": null,
+      "brand": "NZXT",
+      "product": "NZXT KRAKEN 360 RGB",
+      "variant": "LCD, BLACK",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 283.0
+    },
+    {
+      "category": null,
+      "brand": "NZXT",
+      "product": "NZXT KRAKEN ELITE 240 RGB",
+      "variant": "LCD, BLACK",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 222.0
+    },
+    {
+      "category": null,
+      "brand": "NZXT",
+      "product": "NZXT KRAKEN ELITE 280 RGB",
+      "variant": "LCD, BLACK",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 279.0
+    },
+    {
+      "category": null,
+      "brand": "NZXT",
+      "product": "NZXT KRAKEN ELITE 280 RGB",
+      "variant": "LCD, WHITE",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 279.0
+    },
+    {
+      "category": null,
+      "brand": "NZXT",
+      "product": "NZXT KRAKEN ELITE RGB 360",
+      "variant": "BLACK",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 306.0
+    },
+    {
+      "category": null,
+      "brand": "NZXT",
+      "product": "NZXT KRAKEN 360 RGB",
+      "variant": "LCD, WHITE",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 306.0
+    },
+    {
+      "category": null,
+      "brand": "NZXT",
+      "product": "NZXT KRAKEN ELITE 240 RGB",
+      "variant": "LCD, WHITE",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 245.0
+    },
+    {
+      "category": null,
+      "brand": "NZXT",
+      "product": "NZXT KRAKEN ELITE 360 RGB",
+      "variant": "WHITE",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 385.0
+    },
+    {
+      "category": null,
+      "brand": "NZXT",
+      "product": "NZXT KRAKEN ELITE 360 RGB",
+      "variant": "BLACK",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 385.0
+    },
+    {
+      "category": null,
+      "brand": "DARKFLASH",
+      "product": "DARKFLASH DC360 ARGB AIO 360 BLACK",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 87.0
+    },
+    {
+      "category": null,
+      "brand": "DARKFLASH",
+      "product": "DARKFLASH DC240 ARGB AIO 240 BLACK",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 69.0
+    },
+    {
+      "category": null,
+      "brand": "ARCTIC",
+      "product": "ARCTIC LIQUID FREEZER II 240MM ARGB BLACK",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 109.0
+    },
+    {
+      "category": null,
+      "brand": "ARCTIC",
+      "product": "ARCTIC LIQUID FREEZER II 280MM ARGB BLACK",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 119.0
+    },
+    {
+      "category": null,
+      "brand": "ARCTIC",
+      "product": "ARCTIC LIQUID FREEZER III-240",
+      "variant": "BLACK",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 112.0
+    },
+    {
+      "category": null,
+      "brand": "ARCTIC",
+      "product": "ARCTIC LIQUID FREEZER III-360",
+      "variant": "BLACK",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 140.0
+    },
+    {
+      "category": null,
+      "brand": "ARCTIC",
+      "product": "ARCTIC LIQUID FREEZER III-420",
+      "variant": "BLACK",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 150.0
+    },
+    {
+      "category": null,
+      "brand": "ARCTIC",
+      "product": "ARCTIC LIQUID FREEZER III-240 ARGB",
+      "variant": "BLACK",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 131.0
+    },
+    {
+      "category": null,
+      "brand": "ARCTIC",
+      "product": "ARCTIC LIQUID FREEZER III-360 ARGB",
+      "variant": "BLACK",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 150.0
+    },
+    {
+      "category": null,
+      "brand": "ARCTIC",
+      "product": "ARCTIC LIQUID FREEZER III-420 ARGB",
+      "variant": "BLACK",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 159.0
+    },
+    {
+      "category": null,
+      "brand": "ARCTIC",
+      "product": "ARCTIC LIQUID FREEZER III-240 ARGB",
+      "variant": "WHITE",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 136.0
+    },
+    {
+      "category": null,
+      "brand": "ARCTIC",
+      "product": "ARCTIC LIQUID FREEZER III-360 ARGB",
+      "variant": "WHITE",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 165.0
+    },
+    {
+      "category": null,
+      "brand": "ARCTIC",
+      "product": "ARCTIC LIQUID FREEZER III-420 ARGB",
+      "variant": "WHITE",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 208.0
+    },
+    {
+      "category": null,
+      "brand": "TECWARE",
+      "product": "TECWARE ECLIPSE 140 ARGB LCD AIO BLACK",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 148.0
+    },
+    {
+      "category": null,
+      "brand": "TECWARE",
+      "product": "TECWARE ECLIPSE 240 ARGB LCD AIO WHITE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 148.0
+    },
+    {
+      "category": null,
+      "brand": "TECWARE",
+      "product": "TECWARE MIRAGE 120 BLACK ARGB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 48.0
+    },
+    {
+      "category": null,
+      "brand": "TECWARE",
+      "product": "TECWARE MIRAGE 120 WHITE ARGB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 48.0
+    },
+    {
+      "category": null,
+      "brand": "TECWARE",
+      "product": "TECWARE MIRAGE 240 BLACK ARGB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 81.0
+    },
+    {
+      "category": null,
+      "brand": "TECWARE",
+      "product": "TECWARE MIRAGE 360 BLACK ARGB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 89.0
+    },
+    {
+      "category": null,
+      "brand": "TECWARE",
+      "product": "TECWARE MIRAGE 360 WHITE ARGB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 85.0
+    },
+    {
+      "category": null,
+      "brand": "BE QUIET!",
+      "product": "BE QUIET! SILENT LOOP 2 240 ARGB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 181.0
+    },
+    {
+      "category": null,
+      "brand": "BE QUIET!",
+      "product": "BE QUIET! SILENT LOOP 2 280 ARGB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 196.0
+    },
+    {
+      "category": null,
+      "brand": "BE QUIET!",
+      "product": "BE QUIET! SILENT LOOP 2 360 ARGB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 222.0
+    },
+    {
+      "category": null,
+      "brand": "BE QUIET!",
+      "product": "BE QUIET! PURE LOOP 160",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 139.0
+    },
+    {
+      "category": null,
+      "brand": "BE QUIET!",
+      "product": "BE QUIET! PURE LOOP 2 FX 360",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 177.0
+    },
+    {
+      "category": null,
+      "brand": "BE QUIET!",
+      "product": "BE QUIET! PURE LOOP 2 FX 280MM",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 158.0
+    },
+    {
+      "category": null,
+      "brand": "BE QUIET!",
+      "product": "BE QUIET! PURE LOOP 2 FX 240",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 141.0
+    },
+    {
+      "category": null,
+      "brand": "THERMALRIGHT",
+      "product": "THERMALRIGHT AXP-90 X53",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 43.0
+    },
+    {
+      "category": null,
+      "brand": "THERMALRIGHT",
+      "product": "THERMALRIGHT AXP-120 X67",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 53.0
+    },
+    {
+      "category": null,
+      "brand": "THERMALRIGHT",
+      "product": "THERMALRIGHT ASSASSIN X 120 REFINED SE V2",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 19.0
+    },
+    {
+      "category": null,
+      "brand": "THERMALRIGHT",
+      "product": "THERMALRIGHT ASSASSIN X 120 REFINED SE ARGB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 27.0
+    },
+    {
+      "category": null,
+      "brand": "ARCTIC",
+      "product": "ARCTIC FREEZER 34",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 45.0
+    },
+    {
+      "category": null,
+      "brand": "ARCTIC",
+      "product": "ARCTIC FREEZER A35",
+      "variant": "BASE MODEL",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.0
+    },
+    {
+      "category": null,
+      "brand": "ARCTIC",
+      "product": "ARCTIC FREEZER A35 ARGB",
+      "variant": "AM4/AM5",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 60.0
+    },
+    {
+      "category": null,
+      "brand": "ARCTIC",
+      "product": "ARCTIC FREEZER I35",
+      "variant": "BASE MODEL",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.0
+    },
+    {
+      "category": null,
+      "brand": "ARCTIC",
+      "product": "ARCTIC FREEZER I35 ARGB",
+      "variant": "LGA1700/1200",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 57.0
+    },
+    {
+      "category": null,
+      "brand": "ARCTIC",
+      "product": "ARCTIC FREEZER 36",
+      "variant": "Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 44.0
+    },
+    {
+      "category": null,
+      "brand": "ARCTIC",
+      "product": "ARCTIC FREEZER 36 ARGB",
+      "variant": "Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 47.0
+    },
+    {
+      "category": null,
+      "brand": "BE QUIET!",
+      "product": "BE QUIET! DARK ROCK PRO 4 TR4",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 83.0
+    },
+    {
+      "category": null,
+      "brand": "BE QUIET!",
+      "product": "BE QUIET! DARK ROCK PRO 4",
+      "variant": "LGA1700/AM5",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 83.0
+    },
+    {
+      "category": null,
+      "brand": "DEEPCOOL",
+      "product": "DEEPCOOL AK400 WHITE COOLER",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 48.0
+    },
+    {
+      "category": null,
+      "brand": "DEEPCOOL",
+      "product": "DEEPCOOL AK400",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 48.0
+    },
+    {
+      "category": null,
+      "brand": "DEEPCOOL",
+      "product": "DEEPCOOL AK400 DIGITAL WHITE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 56.0
+    },
+    {
+      "category": null,
+      "brand": "DEEPCOOL",
+      "product": "DEEPCOOL AK400 DIGITAL",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 54.0
+    },
+    {
+      "category": null,
+      "brand": "DEEPCOOL",
+      "product": "DEEPCOOL AK400 PINK LIMITED EDITION",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.0
+    },
+    {
+      "category": null,
+      "brand": "DEEPCOOL",
+      "product": "DEEPCOOL AK500 DIGITAL",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 92.0
+    },
+    {
+      "category": null,
+      "brand": "DEEPCOOL",
+      "product": "DEEPCOOL AK620 ZERO DARK EDITION",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 99.0
+    },
+    {
+      "category": null,
+      "brand": "DEEPCOOL",
+      "product": "DEEPCOOL AK620 WHITE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 103.0
+    },
+    {
+      "category": null,
+      "brand": "DEEPCOOL",
+      "product": "DEEPCOOL AK620 DIGITAL WHITE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 102.0
+    },
+    {
+      "category": null,
+      "brand": "DEEPCOOL",
+      "product": "DEEPCOOL AK620 ZERO DARK ZORIA",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 99.0
+    },
+    {
+      "category": null,
+      "brand": "DEEPCOOL",
+      "product": "DEEPCOOL CPU COOLER GAMMAXX GT RGB BLACK",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 40.0
+    },
+    {
+      "category": null,
+      "brand": "ID-COOLING",
+      "product": "ID COOLING SE 226 XT BLACK",
+      "variant": "LGA 1700 COMPATIBLE",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.0
+    },
+    {
+      "category": null,
+      "brand": "ID-COOLING",
+      "product": "ID COOLING SE 226 XT ARGB SNOW",
+      "variant": "LGA1700/AM5",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 38.0
+    },
+    {
+      "category": null,
+      "brand": "ID-COOLING",
+      "product": "ID COOLING SE 216 XT ARGB",
+      "variant": "LGA 1700 COMPATIBLE",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 62.0
+    },
+    {
+      "category": null,
+      "brand": "ID-COOLING",
+      "product": "ID COOLING SE 214 XT ARGB WHITE",
+      "variant": "LGA 1700 COMPATIBLE",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 23.0
+    },
+    {
+      "category": null,
+      "brand": "ID-COOLING",
+      "product": "ID COOLING SE 214 XT ARGB BLACK",
+      "variant": "LGA 1700 COMPATIBLE",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 23.0
+    },
+    {
+      "category": null,
+      "brand": "ID-COOLING",
+      "product": "ID COOLING SE 207 XT SLIM 220W",
+      "variant": "AM5/LGA1700",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 54.0
+    },
+    {
+      "category": null,
+      "brand": "ID-COOLING",
+      "product": "ID COOLING SE 207 XT ADVANCED BLACK 280W",
+      "variant": "AM5/LGA1700",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 81.0
+    },
+    {
+      "category": null,
+      "brand": "ID-COOLING",
+      "product": "ID COOLING IS-60 EVO ARGB AIR COOLER",
+      "variant": "LGA 1700 COMPATIBLE",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 60.0
+    },
+    {
+      "category": null,
+      "brand": "ID-COOLING",
+      "product": "ID COOLING IS-50X AIR COOLER",
+      "variant": "LGA 1700 COMPATIBLE",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 34.0
+    },
+    {
+      "category": null,
+      "brand": "ID-COOLING",
+      "product": "ID COOLING IS-47K AIR COOLER",
+      "variant": "LGA 1700 COMPATIBLE",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 49.0
+    },
+    {
+      "category": null,
+      "brand": "ID-COOLING",
+      "product": "ID COOLING IS-40X V2",
+      "variant": "LGA 1700 COMPATIBLE",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 27.0
+    },
+    {
+      "category": null,
+      "brand": "ID-COOLING",
+      "product": "ID COOLING SE 224 XTS ARGB WHITE 220W",
+      "variant": "AM5/LGA1700",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 38.0
+    },
+    {
+      "category": null,
+      "brand": "ID-COOLING",
+      "product": "ID COOLING SE 224 XTS ARGB 220W",
+      "variant": "AM5/LGA1700",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 38.0
+    },
+    {
+      "category": null,
+      "brand": "ID-COOLING",
+      "product": "ID COOLING SE 207 XT SLIM SNOW",
+      "variant": "AM5/LGA1700",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 54.0
+    },
+    {
+      "category": null,
+      "brand": "ID-COOLING",
+      "product": "ID COOLING SE 206 XT BLACK",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 54.0
+    },
+    {
+      "category": null,
+      "brand": "ID-COOLING",
+      "product": "ID COOLING IS-55 BLACK",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 38.0
+    },
+    {
+      "category": null,
+      "brand": "ID-COOLING",
+      "product": "ID COOLING IS-55 WHITE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 38.0
+    },
+    {
+      "category": null,
+      "brand": "ID-COOLING",
+      "product": "ID COOLING IS-55 ARGB BLACK",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 49.0
+    },
+    {
+      "category": null,
+      "brand": "ID-COOLING",
+      "product": "ID COOLING IS-55 ARGB WHITE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.0
+    },
+    {
+      "category": null,
+      "brand": "ID-COOLING",
+      "product": "ID COOLING SE-914 XT BLACK V2",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 21.0
+    },
+    {
+      "category": null,
+      "brand": "ID-COOLING",
+      "product": "ID COOLING SE-914 XT ARGB V2 AIR COOLER",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 36.0
+    },
+    {
+      "category": null,
+      "brand": "NZXT",
+      "product": "NZXT T120 BLACK/WHITE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 38.0
+    },
+    {
+      "category": null,
+      "brand": "SCYTHE",
+      "product": "SCYTHE MUGEN 6",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 68.0
+    },
+    {
+      "category": null,
+      "brand": "CORSAIR",
+      "product": "CORSAIR QL140MM BLACK 2FANS",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 118.0
+    },
+    {
+      "category": null,
+      "brand": "CORSAIR",
+      "product": "CORSAIR LL120 RGB 120MM DUAL SINGLE PACK",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 46.0
+    },
+    {
+      "category": null,
+      "brand": "CORSAIR",
+      "product": "CORSAIR LL120 RGB 120MM RGB LED PWM 3 FAN",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 145.0
+    },
+    {
+      "category": null,
+      "brand": "CORSAIR",
+      "product": "CORSAIR LL120 RGB 120MM DUAL LIGHT",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 46.0
+    },
+    {
+      "category": null,
+      "brand": "CORSAIR",
+      "product": "CORSAIR LL120 RGB 120MM DUAL LIGHT LOOP WHITE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 145.0
+    },
+    {
+      "category": null,
+      "brand": "CORSAIR",
+      "product": "CORSAIR LL140 RGB 140MM DUAL LIGHT",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 51.0
+    },
+    {
+      "category": null,
+      "brand": "CORSAIR",
+      "product": "CORSAIR LL140 RGB 140MM 2 FAN",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 110.0
+    },
+    {
+      "category": null,
+      "brand": "MERCUSYS",
+      "product": "MERCUSYS HALO H80X(3-PACK) AX3000",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 220.0
+    },
+    {
+      "category": null,
+      "brand": "MERCUSYS",
+      "product": "MERCUSYS HALO H80X(2-PACK) AX3000",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 157.0
+    },
+    {
+      "category": null,
+      "brand": "MERCUSYS",
+      "product": "MERCUSYS HALO H70X(3-PACK) AX1800",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 190.0
+    },
+    {
+      "category": null,
+      "brand": "MERCUSYS",
+      "product": "MERCUSYS HALO H70X(2-PACK) AX1800",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 125.0
+    },
+    {
+      "category": null,
+      "brand": "MERCUSYS",
+      "product": "MERCUSYS HALO H50G(3-PACK) AC1900",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 157.0
+    },
+    {
+      "category": null,
+      "brand": "MERCUSYS",
+      "product": "MERCUSYS HALO H50G(2-PACK) AC1900",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 129.0
+    },
+    {
+      "category": null,
+      "brand": "MERCUSYS",
+      "product": "MERCUSYS HALO S12(2-PACK) AC1200 WH",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 80.0
+    },
+    {
+      "category": null,
+      "brand": "MERCUSYS",
+      "product": "MERCUSYS MR90X AX6000 DUAL-BAND",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 134.0
+    },
+    {
+      "category": null,
+      "brand": "MERCUSYS",
+      "product": "MERCUSYS MR50X AX3000 DUAL-BAND",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 192.0
+    },
+    {
+      "category": null,
+      "brand": "MERCUSYS",
+      "product": "MERCUSYS MR70X AX1800 DUAL-BAND",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 68.0
+    },
+    {
+      "category": null,
+      "brand": "MERCUSYS",
+      "product": "MERCUSYS MR50G AC1900 DUAL-BAND",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 55.0
+    },
+    {
+      "category": null,
+      "brand": "MERCUSYS",
+      "product": "MERCUSYS MR30G AC1200 DUAL-BAND",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 47.0
+    },
+    {
+      "category": null,
+      "brand": "MERCUSYS",
+      "product": "MERCUSYS AC12G AC1200 DUAL-BAND",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 47.0
+    },
+    {
+      "category": null,
+      "brand": "MERCUSYS",
+      "product": "MERCUSYS AC10 AC1200 DUAL-BAND",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 32.0
+    },
+    {
+      "category": null,
+      "brand": "MERCUSYS",
+      "product": "MERCUSYS MW306R N300 MULTI-MODE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 20.0
+    },
+    {
+      "category": null,
+      "brand": "MERCUSYS",
+      "product": "MERCUSYS ME70X AX1800 WI-FI RANGE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 68.0
+    },
+    {
+      "category": null,
+      "brand": "MERCUSYS",
+      "product": "MERCUSYS ME50G AC1900 WI-FI RANGE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 44.0
+    },
+    {
+      "category": null,
+      "brand": "MERCUSYS",
+      "product": "MERCUSYS ME30 AC1200 WI-FI RANGE EX",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 27.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS PCE-AC58BT AC2100 PCIE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 40.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS PCE-AX3000 PCI-E WIFI WITH BLUETOOTH",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 88.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS PCE-AX58BT AX3000 DUAL BAND PCI E WIFI",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 132.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS USB-AX56 AX1800 USB WIFI",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 256.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS RT-AC2600 DUAL BAND",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 299.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS CTB-ZENWIFI(BLACK 2-PK) AC3000",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 410.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS BRT-AC828 AC2600 DUAL-WAN VPN",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 147.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS BLUECAVE DUAL BAND ROUTER",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 172.0
+    },
+    {
+      "category": null,
+      "brand": "TP-LINK",
+      "product": "TP LINK ARCHER MR600",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 173.0
+    },
+    {
+      "category": null,
+      "brand": "TP-LINK",
+      "product": "TP LINK ARCHER MR400",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 146.0
+    },
+    {
+      "category": null,
+      "brand": "TP-LINK",
+      "product": "TP-LINK TL-MR100",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 94.0
+    },
+    {
+      "category": null,
+      "brand": "TP-LINK",
+      "product": "TP-LINK TL-MR6400",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 118.0
+    },
+    {
+      "category": null,
+      "brand": "TP-LINK",
+      "product": "TP-LINK ARCHER MR200",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 129.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS RT-AX56U AX1800 DUAL BAND WIFI 6",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 220.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS RT-AX58U AX3000 DUAL BAND WIFI 6",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 325.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS RT-AX82U AX5400 DUAL BAND WIFI 6",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 225.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS TUF-AX4200 DUAL BAND WIFI 6",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 325.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS TUF-AX5400 DUAL BAND WIFI 6",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 338.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS TUF-AX6000 DUAL BAND WIFI 6",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 193.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS RT-AX57 AX3000 ROUTER",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 635.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS GT-AX11000 2.5G TRI BAND ROUTER",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 695.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS GT-AX11000 PRO 2.5G TRI BAND ROUTER",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 365.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS RT-AX92U (1-PK) AX6100 WIFI6",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 640.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS RT-AX92U (2-PK) AX6100 WIFI6",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 640.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS GT-AX6000 WIFI6 ROUTER",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 302.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS XD4 (BLACK 2 PK) AX1800",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 263.0
+    },
+    {
+      "category": null,
+      "brand": "TP-LINK",
+      "product": "TP LINK AX3000 WIFI RE705X",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 108.0
+    },
+    {
+      "category": null,
+      "brand": "TP-LINK",
+      "product": "TP AC2600 WALL PLUG WIFI RE650",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 82.0
+    },
+    {
+      "category": null,
+      "brand": "TP-LINK",
+      "product": "TP AC1900 WALL PLUG WIFI RE550",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 82.0
+    },
+    {
+      "category": null,
+      "brand": "TP-LINK",
+      "product": "TP AC1750 WALL PLUG WIFI RE450",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 65.0
+    },
+    {
+      "category": null,
+      "brand": "TP-LINK",
+      "product": "TP AC1200 WALL PLUG RE305",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 53.0
+    },
+    {
+      "category": null,
+      "brand": "TP-LINK",
+      "product": "TP LINK AC1200 WI-FI RANGE EXTENDER RE300",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 45.0
+    },
+    {
+      "category": null,
+      "brand": "TP-LINK",
+      "product": "TP 300MBPS WIFI TL-WA860RE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 10.0
+    },
+    {
+      "category": null,
+      "brand": "TP-LINK",
+      "product": "TP 300MBPS TL-WA850RE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 28.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS XT8 ZENWIFI (BLACK 2-PK) AX6000",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 539.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS XT12 (1-PK) ZENWIFI AX11000 TRI BAND",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 499.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS XT12 (2-PK) ZENWIFI AX11000 TRI BAND",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 999.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS GT6 ROG MESH ROUTER AX11000",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 559.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS 4G-AX56 AX1800 DUAL-BAND LTE WI-FI",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 310.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS USB AX55 NANO WIFI 6 USB ADAPTER",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 79.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS XG-C100C RJ-45 FOR 1 X 10GBPS MBPS",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 172.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ASW205T SPORT 2.5GBE SWITCH",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 69.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS XG-U2008 ASUS 10 PORT UNMANAGED SWITCH",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 125.0
+    },
+    {
+      "category": null,
+      "brand": "TP-LINK",
+      "product": "TP-LINK TL-SG105PE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 70.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "DGS-1016S 16-PORT / GIGABIT DGS-1016D",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 140.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "DGS-1024C 24-PORT GIGABIT DGS-1024D",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 190.0
+    },
+    {
+      "category": null,
+      "brand": "TP-LINK",
+      "product": "TP-LINK TL-SG1005P",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 62.0
+    },
+    {
+      "category": null,
+      "brand": "JD-LINK",
+      "product": "JD-LINK DES F1005P-E 250M 4-PORT",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 58.0
+    },
+    {
+      "category": null,
+      "brand": "TP-LINK",
+      "product": "TP-LINK TL-SF1006P",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 56.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "D-LINK DGS-F1005P-E 250M 4-PORT GI",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 74.0
+    },
+    {
+      "category": null,
+      "brand": "TP-LINK",
+      "product": "TP-LINK TL-SF1009P",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 69.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "D-LINK DGS-F1018P-E 250M 16-PORT G",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 322.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "D LINK DGS-F1026P-E 250M 24-PORT G",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 395.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "D LINK DGS-F1100-10PS-E 250M 8-PORT",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 218.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "D-LINK DGS-F1210-26PS-E 250M 24-PORT",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 555.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "D LINK DGS-1100 05V2 5-PORT GIGAB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 40.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "D LINK DGS 1100-08PV2 8-PORT UTP",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 125.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "D-LINK DGS 1100 08V2 8/100/1000",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 160.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "D LINK DGS 1100-10MPV2 DGS-1100-10",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 264.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "D LINK DGS 1100-16V2 16-PORT UTP",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 160.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "D LINK DGS-1100-24PV2 12-PORT UTP",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 418.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "D-LINK DGS-1210-10 8-PORT GIGABIT",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 168.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "D-LINK DGS-1210-10MP 8-PORT S. 10/100",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 155.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "D-LINK DGS-1210-10P 8-PORT UTP 80",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 260.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "D LINK DGS-1210-20 20-PORT UTP",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 225.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "D-LINK DGS-1210-26 24-PORT UTP 10",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 298.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "D-LINK DGS-1210-28 28-PORT GIGABIT",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 308.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "D-LINK DGS-1210-28P DGS-1210-28P",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 605.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "D-LINK DGS-1210-52 48-PORT UTP 10",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 838.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "D LINK NUCLIAS CONNECT DAP-X2810",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 255.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "DAP-2682 AC2600 WAVE 2 DUAL BAND",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 165.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "DAP-X1810F AX1800 WIRELESS ACCESSPOINT",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 103.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "DNH 100 NUCLIAS CONNECT HUB 100AP",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 232.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "DWL 2600AP 300MBPS UNIFIED POE AC",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 98.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "DHO DVI WIRELESS DISPLAY ADAPTOR WIDI",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 28.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "DUNK DPE 101GS GIGABIT SPLITTER",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 24.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "DUNK DPE-301GI/E 1-PORT GIGABIT 80",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 58.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "DUNK DSR-250N 8-PORT GIGABIT LAN",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 350.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "DUNK DMC-300SC/E 10/100BASE-TX (UT",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 116.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "D LINK WIRELESS POWERLINE DHP-W310AV",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 54.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "DHP-100AV AV500 POWERLINE ADAPTER START",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 48.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "DHP W312AV WIRELESS AC600 EXTENDER",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 68.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "DUNK DUB-H7 7PORT USB2.0 HUB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 68.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "D-LINK DCS-810L WIRELESS N NETWORK CAM",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 48.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "DECO X50(3-PACK)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 313.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "DECO X95(2-PACK)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 582.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "DECO X90(1-PACK)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 284.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "DECO X90(2-PACK)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 550.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "DECO X80-5G(1-PACK)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 824.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "DECO X75(1-PACK)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 225.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "DECO X75(2-PACK)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 420.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "DECO X75(3-PACK)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 590.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "DECO X68(3-PACK)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 495.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "DECO X68(2-PACK)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 356.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "DECO X60(3-PACK)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 504.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "DECO X60(2-PACK)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 365.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "DECO X60(1-PACK)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 200.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "DECO X50(1-PACK)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 159.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "DECO X50(2-PACK)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 285.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "DECO X50 4G(1-PACK)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 260.0
+    },
+    {
+      "category": null,
+      "brand": "TP-LINK",
+      "product": "TP AV1300 GIGA TL-WPA8631P KIT",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 124.0
+    },
+    {
+      "category": null,
+      "brand": "TP-LINK",
+      "product": "TP LINK AV1300 TL-WPA8631P",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 87.0
+    },
+    {
+      "category": null,
+      "brand": "TP-LINK",
+      "product": "TP AV1300 TL-WPA8630P KIT",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 104.0
+    },
+    {
+      "category": null,
+      "brand": "TP-LINK",
+      "product": "TP AV1300 3-PORT TL-WPA8130P",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 79.0
+    },
+    {
+      "category": null,
+      "brand": "TP-LINK",
+      "product": "TP AV1000 AC750 TL WPA7510 KIT",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 62.0
+    },
+    {
+      "category": null,
+      "brand": "TP-LINK",
+      "product": "TP AV1000 TL-WPA7517 KIT",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 76.0
+    },
+    {
+      "category": null,
+      "brand": "TP-LINK",
+      "product": "TP AV600 300MBPS TL-WPA4220KIT",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 70.0
+    },
+    {
+      "category": null,
+      "brand": "TP-LINK",
+      "product": "TP AV600 RANGE EXT TL WPA4220",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 57.0
+    },
+    {
+      "category": null,
+      "brand": "TP-LINK",
+      "product": "TP AV2000 PASS TH TL-PA9020P KIT",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 98.0
+    },
+    {
+      "category": null,
+      "brand": "TP-LINK",
+      "product": "TP AV1000 STARTER PLUG P100P KIT",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 64.0
+    },
+    {
+      "category": null,
+      "brand": "TP-LINK",
+      "product": "TP LINK AV1000 TL-PA7017 KIT",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 62.0
+    },
+    {
+      "category": null,
+      "brand": "LOGITECH",
+      "product": "LOGITECH HD WEBCAM C270",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 26.0
+    },
+    {
+      "category": null,
+      "brand": "LOGITECH",
+      "product": "LOGITECH HD WEBCAM C310",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 42.0
+    },
+    {
+      "category": null,
+      "brand": "LOGITECH",
+      "product": "LOGITECH HD WEBCAM C920",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 60.0
+    },
+    {
+      "category": null,
+      "brand": "LOGITECH",
+      "product": "LOGITECH PRO STREAM WEBCAM C922",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 122.0
+    },
+    {
+      "category": null,
+      "brand": "LOGITECH",
+      "product": "LOGITECH Brio 300 FHD WEBCAM",
+      "variant": "OFF-WHITE",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 98.0
+    },
+    {
+      "category": null,
+      "brand": "LOGITECH",
+      "product": "LOGITECH BRIO 300 FHD WEBCAM",
+      "variant": "WHITE",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 98.0
+    },
+    {
+      "category": null,
+      "brand": "LOGITECH",
+      "product": "LOGITECH BRIO 300 FHD WEBCAM",
+      "variant": "ROSE",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 98.0
+    },
+    {
+      "category": null,
+      "brand": "LOGITECH",
+      "product": "LOGITECH BRIO 300 FHD WEBCAM",
+      "variant": "GRAPHITE",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 98.0
+    },
+    {
+      "category": null,
+      "brand": "LOGITECH",
+      "product": "LOGITECH BRIO 500 FHD WEBCAM",
+      "variant": "WHITE",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 195.0
+    },
+    {
+      "category": null,
+      "brand": "LOGITECH",
+      "product": "LOGITECH BRIO 500 FHD WEBCAM",
+      "variant": "ROSE",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 195.0
+    },
+    {
+      "category": null,
+      "brand": "LOGITECH",
+      "product": "LOGITECH BRIO 500 FHD WEBCAM",
+      "variant": "GRAPHITE",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 195.0
+    },
+    {
+      "category": null,
+      "brand": "LOGITECH",
+      "product": "LOGITECH BRIO 4K PRO WEBCAM",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 265.0
+    },
+    {
+      "category": null,
+      "brand": "LOGITECH",
+      "product": "LOGITECH CONFERENCE FOR BUSINESS CAM",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 285.0
+    },
+    {
+      "category": null,
+      "brand": "LOGITECH",
+      "product": "LOGITECH STREAMING WEBCAM OFF-WHITE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 165.0
+    },
+    {
+      "category": null,
+      "brand": "LOGITECH",
+      "product": "LOGITECH STREAMING WEBCAM GRAPHITE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 165.0
+    },
+    {
+      "category": null,
+      "brand": "RAZER",
+      "product": "RAZER KIYO CAMERA W/ILLUMINATION",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 150.0
+    },
+    {
+      "category": null,
+      "brand": "RAZER",
+      "product": "RAZER KIYO PRO USB HIGH PERFORMANCE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS WEBCAM C3 FHD",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 48.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG EYE 1080P WEBCAM",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 125.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG EYES 1080P 60FPS AI-NOISE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 98.0
+    },
+    {
+      "category": null,
+      "brand": "TP-LINK",
+      "product": "TP-LINK M7650",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 213.0
+    },
+    {
+      "category": null,
+      "brand": "TP-LINK",
+      "product": "TP-LINK M7450",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 191.0
+    },
+    {
+      "category": null,
+      "brand": "TP-LINK",
+      "product": "TP-LINK M7350",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 101.0
+    },
+    {
+      "category": null,
+      "brand": "TP-LINK",
+      "product": "TP-LINK M7200",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 62.0
+    },
+    {
+      "category": null,
+      "brand": "FUJITSU",
+      "product": "FUJITSU IX1300 BLACK ADF SCANNER",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 498.0
+    },
+    {
+      "category": null,
+      "brand": "MOTOROLA",
+      "product": "MOTOROLA L5220B SCANNER",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 120.0
+    },
+    {
+      "category": null,
+      "brand": "MOTOROLA",
+      "product": "MOTOROLA LS2208 SCANNER",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 99.0
+    },
+    {
+      "category": null,
+      "brand": "BROTHER",
+      "product": "BROTHER DRUM DR-2255 DRUM UNIT",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 98.0
+    },
+    {
+      "category": null,
+      "brand": "BROTHER",
+      "product": "BROTHER HL 1110 MONO LASER PRINTER",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 96.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "DECO X20(3-PACK)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 291.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "DECO X20(1-PACK)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 132.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "DECO X20 4G(1-PACK)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 226.0
+    },
+    {
+      "category": null,
+      "brand": "D-LINK",
+      "product": "DECO VOICE X20(2-PACK)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 178.0
+    }
+  ],
+  "numeric_tokens_in_source": 0,
+  "status": "quarantined",
+  "quarantine_reason": "requalify: fails current gates (rows_grounded+prices_covered)",
+  "raw_response": null
+}

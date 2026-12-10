@@ -1,0 +1,338 @@
+{
+  "sha256": "e6f93c4b55476c5c0e87db9e0c09bae69d6d4f0a935f3d3148d9422faf954d66",
+  "vendor": "dynacore",
+  "page_number": 10,
+  "method": "text_layer_llm",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "rows": [
+    {
+      "category": "Asus NUC & MiniPc",
+      "brand": "GMKtec",
+      "product": "GMKtec NUCBOX K12 / K7 PLUS/ M3 Pro FULL SET",
+      "variant": "R7",
+      "bundle_cpu": null,
+      "warranty": "3Years",
+      "price_sgd": 1409.0
+    },
+    {
+      "category": "Asus NUC & MiniPc",
+      "brand": "GMKtec",
+      "product": "GMKtec NUCBOX K12 / K7 PLUS/ M3 Pro FULL SET",
+      "variant": "i7",
+      "bundle_cpu": null,
+      "warranty": "3Years",
+      "price_sgd": 1088.0
+    },
+    {
+      "category": "Asus NUC & MiniPc",
+      "brand": "GMKtec",
+      "product": "GMKtec NUCBOX K12 / K7 PLUS/ M3 Pro FULL SET",
+      "variant": "i5",
+      "bundle_cpu": null,
+      "warranty": "3Years",
+      "price_sgd": 849.0
+    },
+    {
+      "category": "Asus NUC & MiniPc",
+      "brand": "GMKtec",
+      "product": "GMKtec NUCBOX EVO-X2 FULL SET",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": "3Years",
+      "price_sgd": 5199.0
+    },
+    {
+      "category": "Asus NUC & MiniPc",
+      "brand": "GMKtec",
+      "product": "GMKtec NUCBOX G11 / K17 / K13 FULL SET",
+      "variant": "R2514",
+      "bundle_cpu": null,
+      "warranty": "3Years",
+      "price_sgd": 649.0
+    },
+    {
+      "category": "Asus NUC & MiniPc",
+      "brand": "GMKtec",
+      "product": "GMKtec NUCBOX G11 / K17 / K13 FULL SET",
+      "variant": "U5",
+      "bundle_cpu": null,
+      "warranty": "3Years",
+      "price_sgd": 1159.0
+    },
+    {
+      "category": "Asus NUC & MiniPc",
+      "brand": "GMKtec",
+      "product": "GMKtec NUCBOX G11 / K17 / K13 FULL SET",
+      "variant": "U7",
+      "bundle_cpu": null,
+      "warranty": "3Years",
+      "price_sgd": 1319.0
+    },
+    {
+      "category": "Asus NUC & MiniPc",
+      "brand": "ASUS",
+      "product": "ASUS ROG NUC 15 2025/ NUC 16 2026 FULL SET",
+      "variant": "2TB U9",
+      "bundle_cpu": null,
+      "warranty": "3Years",
+      "price_sgd": 4699.0
+    },
+    {
+      "category": "Asus NUC & MiniPc",
+      "brand": "ASUS",
+      "product": "ASUS ROG NUC 15 2025/ NUC 16 2026 FULL SET",
+      "variant": "U9",
+      "bundle_cpu": null,
+      "warranty": "3Years",
+      "price_sgd": 4999.0
+    },
+    {
+      "category": "Asus NUC & MiniPc",
+      "brand": "ASUS",
+      "product": "ASUS ROG NUC 15 2025/ NUC 16 2026 FULL SET",
+      "variant": "U9",
+      "bundle_cpu": null,
+      "warranty": "3Years",
+      "price_sgd": 5999.0
+    },
+    {
+      "category": "Asus NUC & MiniPc",
+      "brand": "ASUS",
+      "product": "ASUS ROG NUC 16 RNUC15JNK9X489A0 FULL SET",
+      "variant": "ULTRA 9-275HX/RTX5070-8GB/32GB(16Gx2)/1TB/WIN11H/WIFI7-90AS00I1-M002T0",
+      "bundle_cpu": null,
+      "warranty": "3Yrs",
+      "price_sgd": 3999.0
+    },
+    {
+      "category": "Asus NUC & MiniPc",
+      "brand": "NVIDIA",
+      "product": "NVIDIA DGX SPARK AI SUPERCOMPUTER MiniPC FULL SET",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": "1Year",
+      "price_sgd": 8299.0
+    },
+    {
+      "category": "Asus NUC & MiniPc",
+      "brand": "ASUS",
+      "product": "ASUS NUC 16 RNUC16WCKC7074C3/C5074C0/C3073C3 Dual Lan FULL SET",
+      "variant": "C7",
+      "bundle_cpu": null,
+      "warranty": "3Years",
+      "price_sgd": 2049.0
+    },
+    {
+      "category": "Asus NUC & MiniPc",
+      "brand": "ASUS",
+      "product": "ASUS NUC 16 RNUC16WCKC7074C3/C5074C0/C3073C3 Dual Lan FULL SET",
+      "variant": "C5",
+      "bundle_cpu": null,
+      "warranty": "3Years",
+      "price_sgd": 1949.0
+    },
+    {
+      "category": "Asus NUC & MiniPc",
+      "brand": "ASUS",
+      "product": "ASUS NUC 16 RNUC16WCKC7074C3/C5074C0/C3073C3 Dual Lan FULL SET",
+      "variant": "C3",
+      "bundle_cpu": null,
+      "warranty": "3Years",
+      "price_sgd": 1599.0
+    },
+    {
+      "category": "Asus NUC & MiniPc",
+      "brand": "GIGABYTE",
+      "product": "GIGABYTE AI TOP ATOM YOUR PERSONAL AI SUPERCOMPUTER FULL SET",
+      "variant": "4TB-128GB",
+      "bundle_cpu": null,
+      "warranty": "1Year",
+      "price_sgd": 7888.0
+    },
+    {
+      "category": "Asus NUC & MiniPc",
+      "brand": "ASUS",
+      "product": "ASUS NUC 16 PRO RNUC16GDKX9/X7/U7/U5 FULL SET Dual Lan FULL SET",
+      "variant": "X9",
+      "bundle_cpu": null,
+      "warranty": "3Years",
+      "price_sgd": 3299.0
+    },
+    {
+      "category": "Asus NUC & MiniPc",
+      "brand": "ASUS",
+      "product": "ASUS NUC 16 PRO RNUC16GDKX9/X7/U7/U5 FULL SET Dual Lan FULL SET",
+      "variant": "X7",
+      "bundle_cpu": null,
+      "warranty": "3Years",
+      "price_sgd": 3199.0
+    },
+    {
+      "category": "Asus NUC & MiniPc",
+      "brand": "ASUS",
+      "product": "ASUS NUC 16 PRO RNUC16GDKX9/X7/U7/U5 FULL SET Dual Lan FULL SET",
+      "variant": "U7",
+      "bundle_cpu": null,
+      "warranty": "3Years",
+      "price_sgd": 2099.0
+    },
+    {
+      "category": "Asus NUC & MiniPc",
+      "brand": "ASUS",
+      "product": "ASUS NUC 16 PRO RNUC16GDKX9/X7/U7/U5 FULL SET Dual Lan FULL SET",
+      "variant": "U5",
+      "bundle_cpu": null,
+      "warranty": "3Years",
+      "price_sgd": 1899.0
+    },
+    {
+      "category": "Asus NUC & MiniPc",
+      "brand": "ASUS",
+      "product": "ASUS ASCENT GX10 AI SUPERCOMPUTER FULL SET",
+      "variant": "1TB",
+      "bundle_cpu": null,
+      "warranty": "1Year",
+      "price_sgd": 6899.0
+    },
+    {
+      "category": "Asus NUC & MiniPc",
+      "brand": "ASUS",
+      "product": "ASUS ASCENT GX10 AI SUPERCOMPUTER FULL SET",
+      "variant": "2TB",
+      "bundle_cpu": null,
+      "warranty": "1Year",
+      "price_sgd": 7799.0
+    },
+    {
+      "category": "Asus NUC & MiniPc",
+      "brand": "ASUS",
+      "product": "ASUS ASCENT GX10 AI SUPERCOMPUTER FULL SET",
+      "variant": "4TB",
+      "bundle_cpu": null,
+      "warranty": "1Year",
+      "price_sgd": 10899.0
+    },
+    {
+      "category": "Asus NUC & MiniPc",
+      "brand": "ASUS",
+      "product": "ASUS NUC 15 Pro Slim / 16 PRO TALL /15 PRO +Slim BAREBONE",
+      "variant": "U5",
+      "bundle_cpu": null,
+      "warranty": "3Years",
+      "price_sgd": 689.0
+    },
+    {
+      "category": "Asus NUC & MiniPc",
+      "brand": "ASUS",
+      "product": "ASUS NUC 15 Pro Slim / 16 PRO TALL /15 PRO +Slim BAREBONE",
+      "variant": "U7",
+      "bundle_cpu": null,
+      "warranty": "3Years",
+      "price_sgd": 849.0
+    },
+    {
+      "category": "Asus NUC & MiniPc",
+      "brand": "ASUS",
+      "product": "ASUS NUC 15 Pro Slim / 16 PRO TALL /15 PRO +Slim BAREBONE",
+      "variant": "U5",
+      "bundle_cpu": null,
+      "warranty": "3Years",
+      "price_sgd": 759.0
+    },
+    {
+      "category": "Asus NUC & MiniPc",
+      "brand": "ASUS",
+      "product": "ASUS NUC 15 Pro Slim / 16 PRO TALL /15 PRO +Slim BAREBONE",
+      "variant": "U7",
+      "bundle_cpu": null,
+      "warranty": "3Years",
+      "price_sgd": 969.0
+    },
+    {
+      "category": "Asus NUC & MiniPc",
+      "brand": "ASUS",
+      "product": "ASUS NUC 15 Pro Slim / 16 PRO TALL /15 PRO +Slim BAREBONE",
+      "variant": "U9",
+      "bundle_cpu": null,
+      "warranty": "3Years",
+      "price_sgd": 1185.0
+    },
+    {
+      "category": "Asus NUC & MiniPc",
+      "brand": "GEEKOM",
+      "product": "GEEKOM MINI PC GMIT131913900HK / GMIT15U9285H FULL SET",
+      "variant": "i9",
+      "bundle_cpu": null,
+      "warranty": "3Years",
+      "price_sgd": 1288.0
+    },
+    {
+      "category": "Asus NUC & MiniPc",
+      "brand": "GEEKOM",
+      "product": "GEEKOM MINI PC GMIT131913900HK / GMIT15U9285H FULL SET",
+      "variant": "U9",
+      "bundle_cpu": null,
+      "warranty": "3Years",
+      "price_sgd": 2020.0
+    },
+    {
+      "category": "Asus NUC & MiniPc",
+      "brand": "ASUS",
+      "product": "ASUS NUC 15 PRO+ SLIM RNUC15CRSU9084C3 MINIPC FULL SET SILVER",
+      "variant": "ULTRA 9 285H 16CORE /32GB RAM (16X2)/1TB SSD/WIN11-PRO/WIFI7",
+      "bundle_cpu": null,
+      "warranty": "3yrs",
+      "price_sgd": 3199.0
+    },
+    {
+      "category": "Asus NUC & MiniPc",
+      "brand": "GEEKOM",
+      "product": "GEEKOM MINI PC GMAi9MAX/MEGA FULL SET",
+      "variant": "Ai 9",
+      "bundle_cpu": null,
+      "warranty": "3Years",
+      "price_sgd": 2218.0
+    },
+    {
+      "category": "Asus NUC & MiniPc",
+      "brand": "GEEKOM",
+      "product": "GEEKOM MINI PC GMAi9MAX/MEGA FULL SET",
+      "variant": "Ai 9 MEGA",
+      "bundle_cpu": null,
+      "warranty": "3Years",
+      "price_sgd": 5728.0
+    },
+    {
+      "category": "Asus NUC & MiniPc",
+      "brand": "ASUS",
+      "product": "ASUS Expert Center PN55 Dual Lan FULL SET",
+      "variant": "Ai 5",
+      "bundle_cpu": null,
+      "warranty": "3Years",
+      "price_sgd": 2099.0
+    },
+    {
+      "category": "Asus NUC & MiniPc",
+      "brand": "ASUS",
+      "product": "ASUS Expert Center PN55 Dual Lan FULL SET",
+      "variant": "Ai 7",
+      "bundle_cpu": null,
+      "warranty": "3Years",
+      "price_sgd": 2599.0
+    },
+    {
+      "category": "Asus NUC & MiniPc",
+      "brand": "ASUS",
+      "product": "ASUS Expert Center PN55 Dual Lan FULL SET",
+      "variant": "Ai 9",
+      "bundle_cpu": null,
+      "warranty": "3Years",
+      "price_sgd": 2799.0
+    }
+  ],
+  "numeric_tokens_in_source": 0,
+  "status": "quarantined",
+  "quarantine_reason": "requalify: fails current gates (rows_grounded)",
+  "raw_response": null
+}

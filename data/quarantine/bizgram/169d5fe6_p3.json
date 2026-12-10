@@ -1,0 +1,1922 @@
+{
+  "sha256": "169d5fe62e80ea8dc2c3a13f4cd3f00fe0aa913925f4dff1a62fe7d4a556f8b3",
+  "vendor": "bizgram",
+  "page_number": 3,
+  "method": "text_layer_llm",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "rows": [
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS PRO ART RTX4060 8GB OC",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 518.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS DUAL RTX4060 O8GB TWIN FAN",
+      "variant": "GDDR6",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 452.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG STRIX RTX4060 GAMING OC",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 582.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS DUAL RTX 4070 SUPER 12G OC",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 877.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG STRIX RTX 4070 SUPER 12G OC",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1072.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS TUF RTX 4070 SUPER 12G OC",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 902.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS RTX4070Ti TUF GAMING OC 12GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1116.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS RTX4070Ti ROG STRIX GAMING OC 12GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1353.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS TUF-RTX 4070Ti O16GB SUPER",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 128.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG STRIX RTX 4070Ti O16GB SUPER",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 123.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS RTX4080 TUF GAMING OC 16GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 124.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG STRIX RTX4080 GAMING OC 16GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 119.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS RTX4080 ROG STRIX GAMING OC 16GB",
+      "variant": "WHITE",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 176.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG STRIX RTX 4080 SUPER 16GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 119.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS TUF RTX 4080 OC SUPER OC 16GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 136.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS RTX4090 ROG STRIX GAMING OC 24GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 112.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS RTX4090 ROG STRIX GAMING OC 24GB",
+      "variant": "WHITE",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 112.0
+    },
+    {
+      "category": null,
+      "brand": "GALAXY",
+      "product": "GALAX RTX 4060X I-Click OC 8GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 185.0
+    },
+    {
+      "category": null,
+      "brand": "GALAXY",
+      "product": "GALAX RTX 4060 EX White I-Click OC",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 112.0
+    },
+    {
+      "category": null,
+      "brand": "GALAXY",
+      "product": "GALAX RTX4070Ti ST (I-CLICK OC) 12GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 94.0
+    },
+    {
+      "category": null,
+      "brand": "GALAXY",
+      "product": "GALAX RTX4080 SG (I-CLICK OC) 16GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 441.0
+    },
+    {
+      "category": null,
+      "brand": "GALAXY",
+      "product": "GALAX RTX4090 SG (I-CLICK OC) 24GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 152.0
+    },
+    {
+      "category": null,
+      "brand": "MSI",
+      "product": "MSI RTX 4060 GAMING X 8G",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 152.0
+    },
+    {
+      "category": null,
+      "brand": "MSI",
+      "product": "MSI RTX 4060 VENTUS 2X WHITE 8G OC",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 114.0
+    },
+    {
+      "category": null,
+      "brand": "MSI",
+      "product": "MSI RTX 4060 VENTUS 2X BLACK 8G OC",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 119.0
+    },
+    {
+      "category": null,
+      "brand": "MSI",
+      "product": "MSI 4070 SUPER 12G GAMING X SLIM WHITE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 94.0
+    },
+    {
+      "category": null,
+      "brand": "MSI",
+      "product": "MSI 4070 SUPER 12G VENTUS 3X OC",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 111.0
+    },
+    {
+      "category": null,
+      "brand": "MSI",
+      "product": "MSI 4070 SUPER 12G VENTUS 2X OC",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 81.0
+    },
+    {
+      "category": null,
+      "brand": "MSI",
+      "product": "MSI RTX 4070 TI VENTUS 3X 12GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 121.0
+    },
+    {
+      "category": null,
+      "brand": "MSI",
+      "product": "MSI RTX4070TI GAMING X TRIO 12GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 151.0
+    },
+    {
+      "category": null,
+      "brand": "MSI",
+      "product": "MSI RTX 4070TI GAMING X TRIO 12GB",
+      "variant": "WHITE",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 136.0
+    },
+    {
+      "category": null,
+      "brand": "MSI",
+      "product": "MSI RTX 4070 TI SUPRIM X 12GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 128.0
+    },
+    {
+      "category": null,
+      "brand": "MSI",
+      "product": "MSI RTX 4070 Ti SUPER 16G GAMING SLIM",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 121.0
+    },
+    {
+      "category": null,
+      "brand": "MSI",
+      "product": "MSI RTX 4070 Ti SUPER 16G VENTUS 3X OC",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 121.0
+    },
+    {
+      "category": null,
+      "brand": "MSI",
+      "product": "MSI RTX 4070 Ti SUPER 16G VENTUS 2X OC",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 97.0
+    },
+    {
+      "category": null,
+      "brand": "MSI",
+      "product": "MSI RTX 4080 VENTUS 3X OC 16GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 81.0
+    },
+    {
+      "category": null,
+      "brand": "MSI",
+      "product": "MSI RTX-4080 GAMING X TRIO 16GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 80.0
+    },
+    {
+      "category": null,
+      "brand": "MSI",
+      "product": "MSI RTX 4080 SUPRIM X 16GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1285.0
+    },
+    {
+      "category": null,
+      "brand": "MSI",
+      "product": "MSI RTX 4080 SUPER 16G VENTUS 3X",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 615.0
+    },
+    {
+      "category": null,
+      "brand": "MSI",
+      "product": "MSI RTX 4090 GAMING X TRIO 24GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 529.0
+    },
+    {
+      "category": null,
+      "brand": "MSI",
+      "product": "MSI RTX4090 SUPRIM X 24GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 615.0
+    },
+    {
+      "category": null,
+      "brand": "MSI",
+      "product": "MSI RTX4090 SUPRIM Liquid X 24GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 140.0
+    },
+    {
+      "category": null,
+      "brand": "GIGABYTE",
+      "product": "GIGABYTE RTX4070 GAMING OC 12GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 121.0
+    },
+    {
+      "category": null,
+      "brand": "GIGABYTE",
+      "product": "GIGABYTE RTX4070 AERO OC 12GB",
+      "variant": "WHITE",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 272.0
+    },
+    {
+      "category": null,
+      "brand": "GIGABYTE",
+      "product": "GIGABYTE RTX4070 SUPER EAGLE OC 12GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 288.0
+    },
+    {
+      "category": null,
+      "brand": "GIGABYTE",
+      "product": "GIGABYTE RTX4070 SUPER GAMING OC WHITE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 288.0
+    },
+    {
+      "category": null,
+      "brand": "GIGABYTE",
+      "product": "GIGABYTE RTX4070 SUPER AERO OC 12GB",
+      "variant": "WHITE",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 347.0
+    },
+    {
+      "category": null,
+      "brand": "GIGABYTE",
+      "product": "GIGABYTE RTX4070TI EAGLE OC 12GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 161.0
+    },
+    {
+      "category": null,
+      "brand": "GIGABYTE",
+      "product": "GIGABYTE RTX4070TI GAMING OC 12GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 438.0
+    },
+    {
+      "category": null,
+      "brand": "GIGABYTE",
+      "product": "GIGABYTE RTX4070TI AERO OC 12GB",
+      "variant": "WHITE",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 418.0
+    },
+    {
+      "category": null,
+      "brand": "GIGABYTE",
+      "product": "GIGABYTE RTX4070TI SUPER EAGLE OC 12GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 240.0
+    },
+    {
+      "category": null,
+      "brand": "GIGABYTE",
+      "product": "GIGABYTE RTX4070TI SUPER GAMING OC 12GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 240.0
+    },
+    {
+      "category": null,
+      "brand": "GIGABYTE",
+      "product": "GIGABYTE RTX4070TI SUPER AERO OC 12GB",
+      "variant": "WHITE",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 115.0
+    },
+    {
+      "category": null,
+      "brand": "GIGABYTE",
+      "product": "GIGABYTE RTX4080 EAGLE 16GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 186.0
+    },
+    {
+      "category": null,
+      "brand": "GIGABYTE",
+      "product": "GIGABYTE RTX4080 SUPER AORUS MASTER 16GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 910.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG HYPERION GR701 EATX CASE WITH TG",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 525.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG STRIX HELIOS WHITE ATX CASE WITH TG",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 485.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG STRIX HELIOS ATX CASE WITH TG",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 311.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS TUF GAMING GT502 DUAL-CHAMBER CASE TG WHITE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 291.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS TUF GAMING GT502 DUAL-CHAMBER CASE TG BLK",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 271.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS TUF GAMING GT501 ARGB ATX CASE WITH TG",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 197.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS TUF GAMING GT301 ARGB ATX CASE WITH TG",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 351.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG Z11 ARGB M-ITX CASE WITH TG",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 296.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS PRIME AP201 MESH MATX CASE WITH TG WHITE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 261.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS PRIME AP201 MESH MATX CASE WITH TG",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 255.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS PRIME AP201 MESH MATX CASE WHITE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 193.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS PRIME AP201 MESH MATX CASE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 174.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM MASTERBOX CM694 ATX CASE WITH TG",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 128.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM MASTERBOX TD500 V2 MESH ARGB ATX CASE - WHITE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 107.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM MASTERBOX TD500 V2 MESH ARGB ATX CASE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 272.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM MASTERBOX Q300L MESH ARGB M-ATX CASE WHITE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 245.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM MASTERBOX Q300L MESH ARGB M-ATX CASE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 219.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM MASTERBOX NR600P ATX CASE WITH HOT SWAP BAYS",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 192.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM MASTERBOX NR600P ATX CASE WITH ODD",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 183.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM MASTERBOX NR400 M-ATX CASE WITH TG",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 186.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM MASTERBOX NR200P MAX WITH 850W PSU & 280MM AIO",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 222.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM MASTERBOX NR200P SFF M-ITX CASE WITH TG PURPLE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 192.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM MASTERBOX NR200P SFF M-ITX CASE WITH TG ORANGE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 218.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM MASTERBOX NR200P SFF M-ITX CASE WITH TG",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 182.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM MASTERBOX NR200P SFF M-ITX CASE WITH TG WHITE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 172.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM MASTERBOX NR200 SFF M-ITX CASE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 209.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM MASTERBOX NR200 SFF M-ITX CASE WHITE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 192.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM MASTERBOX MB600L V2 ATX CASE WITH ODD",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 325.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM MASTERBOX 501L ARGB ATX CASE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 297.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM MASTERBOX MB530 ARGB ATX CASE WITH TG",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 193.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM MASTERBOX 520 MESH ATX CASE SAMURAI EDITION",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 141.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM MASTERBOX 520 MESH ARGB ATX CASE WITH TG WHITE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 139.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM MASTERBOX 520 MESH ARGB ATX CASE WITH TG",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 115.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM MASTERBOX MB320 ARGB ATX CASE WITH TG",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 170.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM CMP520 MESH ARGB ARCH ATX CASE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 198.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM CMP120 MESH ARGB M-ATX CASE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 261.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM FIREFY 501L ATX CASE WITH ODD",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 195.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM COSMOS C700M INFINITY TOWER LIMITED EDITION",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 242.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM COSMOS C700M ARGB TOWER WITH TG WHITE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 326.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM COSMOS C700M ARGB TOWER WITH GLASS",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 655.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM HAF700 EVO ARGB TOWER WITH TG",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 218.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM HAF700 ARGB TOWER WITH TG",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 281.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM SILENCIO S400 M-ATX CASE WITH TG / SIDE AIR BLADER",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 327.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM MASTERFRAME 700 OPEN-AIR FRAME",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 91.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM MASTERCASE H500M ARGB CASE WITH 4-TG",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 103.0
+    },
+    {
+      "category": null,
+      "brand": "DEEPCOOL",
+      "product": "DEEPCOOL MORPHEUS",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 910.0
+    },
+    {
+      "category": null,
+      "brand": "DEEPCOOL",
+      "product": "DEEPCOOL MACUBE 310P ATX BLACK (W/O IL)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 525.0
+    },
+    {
+      "category": null,
+      "brand": "DEEPCOOL",
+      "product": "DEEPCOOL CH560 ATX BLACK / WHITE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 485.0
+    },
+    {
+      "category": null,
+      "brand": "DEEPCOOL",
+      "product": "DEEPCOOL CH560 4P ATX BLACK / WHITE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 319.0
+    },
+    {
+      "category": null,
+      "brand": "DEEPCOOL",
+      "product": "DEEPCOOL MACUBE 110, MATX PINK/GREEN",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 291.0
+    },
+    {
+      "category": null,
+      "brand": "DEEPCOOL",
+      "product": "DEEPCOOL MACUBE 110, MATX BLACK",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 271.0
+    },
+    {
+      "category": null,
+      "brand": "DEEPCOOL",
+      "product": "DEEPCOOL CH160 TG BK BLACK / WHITE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 197.0
+    },
+    {
+      "category": null,
+      "brand": "DEEPCOOL",
+      "product": "DEEPCOOL CH170 MESH DIGITAL (VERTICAL ITX) WHITE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 351.0
+    },
+    {
+      "category": null,
+      "brand": "DEEPCOOL",
+      "product": "DEEPCOOL CH170 MESH DIGITAL (VERTICAL ITX) BLACK",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 296.0
+    },
+    {
+      "category": null,
+      "brand": "HYTE",
+      "product": "HYTE Y70 TOUCH BLACK",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 261.0
+    },
+    {
+      "category": null,
+      "brand": "HYTE",
+      "product": "HYTE Y70 TOUCH SNOW WHITE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 255.0
+    },
+    {
+      "category": null,
+      "brand": "HYTE",
+      "product": "HYTE Y40 BLACK",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 193.0
+    },
+    {
+      "category": null,
+      "brand": "HYTE",
+      "product": "HYTE Y40 SNOW WHITE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 174.0
+    },
+    {
+      "category": null,
+      "brand": "HYTE",
+      "product": "HYTE Y60 ALL WHITE SNOW",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 128.0
+    },
+    {
+      "category": null,
+      "brand": "HYTE",
+      "product": "HYTE Y60 ALL BLACK",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 107.0
+    },
+    {
+      "category": null,
+      "brand": "JONSBO",
+      "product": "JONSBO D41 MESH SC BLACK / WHITE LCD, ATX, TYPE C",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 272.0
+    },
+    {
+      "category": null,
+      "brand": "JONSBO",
+      "product": "JONSBO D31 MESH SC BLACK / WHITE LCD, MATX, TYPE C",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 245.0
+    },
+    {
+      "category": null,
+      "brand": "JONSBO",
+      "product": "JONSBO D41 MESH BLACK / WHITE ATX, TYPE C",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 219.0
+    },
+    {
+      "category": null,
+      "brand": "JONSBO",
+      "product": "JONSBO D31 STD BLACK MATX, TYPE C",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 192.0
+    },
+    {
+      "category": null,
+      "brand": "JONSBO",
+      "product": "JONSBO D41 MESH SC WINDOW / BLACK ATX, TYPE C",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 183.0
+    },
+    {
+      "category": null,
+      "brand": "JONSBO",
+      "product": "JONSBO D38- BLACK/WHITE (LCD SCREEN FOR DIY/IM)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 386.0
+    },
+    {
+      "category": null,
+      "brand": "JONSBO",
+      "product": "JONSBO D31 MESH WHITE / BLACK MATX, TYPE C",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 222.0
+    },
+    {
+      "category": null,
+      "brand": "JONSBO",
+      "product": "JONSBO D31 WHITE / BLACK MATX",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 192.0
+    },
+    {
+      "category": null,
+      "brand": "KINGPIN",
+      "product": "KINGWIN KW16GB BLACK/WHITE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 218.0
+    },
+    {
+      "category": null,
+      "brand": "MONTECH",
+      "product": "MONTECH KING 95 PRO BLACK/WHITE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 182.0
+    },
+    {
+      "category": null,
+      "brand": "MONTECH",
+      "product": "MONTECH KING 95 PRO WHITE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 172.0
+    },
+    {
+      "category": null,
+      "brand": "MONTECH",
+      "product": "MONTECH KING 95 PRO BLACK",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 209.0
+    },
+    {
+      "category": null,
+      "brand": "MONTECH",
+      "product": "MONTECH KING 95 BLACK",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 192.0
+    },
+    {
+      "category": null,
+      "brand": "MONTECH",
+      "product": "MONTECH AIR 100 MAX BLACK",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 325.0
+    },
+    {
+      "category": null,
+      "brand": "MONTECH",
+      "product": "MONTECH AIR 100 MAX WHITE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 297.0
+    },
+    {
+      "category": null,
+      "brand": "MONTECH",
+      "product": "MONTECH AIR 100 ARGB MATX (BLACK/WHITE)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 192.0
+    },
+    {
+      "category": null,
+      "brand": "MONTECH",
+      "product": "MONTECH SKY TWO BLACK/WHITE 4ARGB FANS",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 141.0
+    },
+    {
+      "category": null,
+      "brand": "MONTECH",
+      "product": "MONTECH XR BLACK",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 139.0
+    },
+    {
+      "category": null,
+      "brand": "MONTECH",
+      "product": "MONTECH XR WHITE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 115.0
+    },
+    {
+      "category": null,
+      "brand": "NZXT",
+      "product": "NZXT H500 BLACK",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 170.0
+    },
+    {
+      "category": null,
+      "brand": "NZXT",
+      "product": "NZXT H5 FLOW RGB - BLACK",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 198.0
+    },
+    {
+      "category": null,
+      "brand": "NZXT",
+      "product": "NZXT H5 FLOW BLACK/WHITE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 261.0
+    },
+    {
+      "category": null,
+      "brand": "NZXT",
+      "product": "NZXT H5 FLOW WHITE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 195.0
+    },
+    {
+      "category": null,
+      "brand": "NZXT",
+      "product": "NZXT H6 FLOW",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 242.0
+    },
+    {
+      "category": null,
+      "brand": "NZXT",
+      "product": "NZXT H6 FLOW RGB - BLACK",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 326.0
+    },
+    {
+      "category": null,
+      "brand": "NZXT",
+      "product": "NZXT H7 FLOW WHITE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 655.0
+    },
+    {
+      "category": null,
+      "brand": "NZXT",
+      "product": "NZXT H7 FLOW - BLACK",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 218.0
+    },
+    {
+      "category": null,
+      "brand": "NZXT",
+      "product": "NZXT H7 WHITE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 281.0
+    },
+    {
+      "category": null,
+      "brand": "NZXT",
+      "product": "NZXT H7 BLACK",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 327.0
+    },
+    {
+      "category": null,
+      "brand": "NZXT",
+      "product": "NZXT H7 ELITE - BLACK",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 91.0
+    },
+    {
+      "category": null,
+      "brand": "NZXT",
+      "product": "NZXT H7 ELITE WHITE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 103.0
+    },
+    {
+      "category": null,
+      "brand": "NZXT",
+      "product": "NZXT H7 FLOW - WHITE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 157.0
+    },
+    {
+      "category": null,
+      "brand": "NZXT",
+      "product": "NZXT H7 FLOW BLACK",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 550.0
+    },
+    {
+      "category": null,
+      "brand": "NZXT",
+      "product": "NZXT H9 FLOW WHITE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 151.0
+    },
+    {
+      "category": null,
+      "brand": "NZXT",
+      "product": "NZXT H9 ELITE BLACK",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 151.0
+    },
+    {
+      "category": null,
+      "brand": "NZXT",
+      "product": "NZXT H9 FLOW BLACK",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 178.0
+    },
+    {
+      "category": null,
+      "brand": "NZXT",
+      "product": "NZXT H9 ELITE WHITE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 178.0
+    },
+    {
+      "category": null,
+      "brand": "NZXT",
+      "product": "NZXT H9 FLOW BLACK",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 97.0
+    },
+    {
+      "category": null,
+      "brand": "NZXT",
+      "product": "NZXT H9 ELITE WHITE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 110.0
+    },
+    {
+      "category": null,
+      "brand": "NZXT",
+      "product": "NZXT NCGTHS J 50M MED POWER CHASSIS (ROG EDITION)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 131.0
+    },
+    {
+      "category": null,
+      "brand": "TECWARE",
+      "product": "TECWARE POLAR M125W PSU",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 60.0
+    },
+    {
+      "category": null,
+      "brand": "TECWARE",
+      "product": "TECWARE ARC ARGB II - OMNI LINK (BLACK)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 51.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG THOR 1600 80+ TITANIUM PSU (10Y)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 910.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG THOR 1200 80+ PLATINUM II OLED PSU (10Y)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 525.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG THOR 1000W 80+ PLATINUM II OLED PSU (10Y)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 485.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG-STRIX-1000G GOLD FULL MODULAR PSU (10Y)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 311.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG-STRIX 850-WIFI-GOLD-MODULAR PSU",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 291.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG-STRIX 850W GOLD FULL MODULAR PSU (10Y)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 271.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG-STRIX-750W GOLD FULL MODULAR PSU (10Y)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 197.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG LOKI SFXL 1000 PLATINUM MODULAR",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 351.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG LOKI SFXL 850 PLATINUM MODULAR PSU 3.0",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 296.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG LOKI SFXL 750 PLATINUM MODULAR PSU 3.0",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 261.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS TUF GAMING 1000 GOLD FULL MODULAR PSU (10Y)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 255.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS TUF GAMING 850 GOLD FULL MODULAR PSU (10Y)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 193.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS TUF GAMING 750 GOLD FULL MODULAR PSU (10Y)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 174.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS TUF GAMING 750W BRONZE PSU (6Y)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 128.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS TUF-GAMING-650B BRONZE PSU (6Y)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 107.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM XG PLUS PLATINUM 850 FULL MODULAR ARGB PSU",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 272.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM XG PLUS PLATINUM 750 FULL MODULAR ARGB PSU",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 245.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM XG PLATINUM 850 FULL MODULAR PSU (10Y)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 219.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM XG PLATINUM 650 FULL MODULAR PSU (10Y)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 192.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM V SFX-L 1000W 80+ FULL MODULAR PSU (10Y)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 183.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM V PLATINUM 1300 FULL MODULAR PSU (10Y)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 386.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM V PLATINUM 1100 FULL MODULAR PSU (10Y)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 222.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM V PLATINUM 850 FULL MODULAR PSU (10Y)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 192.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM V GOLD V2 850 FULL MODULAR PSU (10Y)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 218.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM V GOLD V2 750 FULL MODULAR PSU (10Y)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 182.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM V GOLD V2 550 FULL MODULAR PSU (10Y)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 172.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM V GOLD V2 750 FULL MODULAR WHITE PSU (10Y)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 209.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM V GOLD V2 650 FULL MODULAR WHITE PSU (10Y)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 192.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM MWE GOLD V2 1250W FULL MODULAR ATX3 PSU",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 325.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM MWE GOLD V2 1050W FULL MODULAR ATX3 PSU",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 297.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM MWE GOLD V2 850W FULL MODULAR PSU (5Y)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 193.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM MWE GOLD V2 750W FULL MODULAR PSU (5Y)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 141.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM MWE GOLD V2 650W FULL MODULAR PSU (5Y)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 139.0
+    },
+    {
+      "category": null,
+      "brand": "CM",
+      "product": "CM G800 GOLD NON MODULAR PSU (5Y)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 115.0
+    },
+    {
+      "category": null,
+      "brand": "CORSAIR",
+      "product": "CORSAIR RM650X NEW 80+ GOLD(10 YRS)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 170.0
+    },
+    {
+      "category": null,
+      "brand": "CORSAIR",
+      "product": "CORSAIR RM850X 850W 80+ GOLD (10 YRS)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 198.0
+    },
+    {
+      "category": null,
+      "brand": "CORSAIR",
+      "product": "CORSAIR RM1000X 1000W 80+ GOLD (10 YRS)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 261.0
+    },
+    {
+      "category": null,
+      "brand": "CORSAIR",
+      "product": "CORSAIR HX 750 750W 80+ PLATINUM (10 YRS)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 195.0
+    },
+    {
+      "category": null,
+      "brand": "CORSAIR",
+      "product": "CORSAIR HX850 850W 80+ PLATINUM (10 YRS)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 242.0
+    },
+    {
+      "category": null,
+      "brand": "CORSAIR",
+      "product": "CORSAIR HX 1200 1200W 80+ PLATINUM ( 10YRS )",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 326.0
+    },
+    {
+      "category": null,
+      "brand": "CORSAIR",
+      "product": "CORSAIR AX 1600I XTI+ TITANIUM (10 YRS)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 655.0
+    },
+    {
+      "category": null,
+      "brand": "CORSAIR",
+      "product": "CORSAIR RMX SHIFT SERIES - RM850X 80+ GOLD",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 218.0
+    },
+    {
+      "category": null,
+      "brand": "CORSAIR",
+      "product": "CORSAIR RMX SHIFT SERIES - RM1000X 80+ GOLD",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 281.0
+    },
+    {
+      "category": null,
+      "brand": "CORSAIR",
+      "product": "CORSAIR RMX SHIFT SERIES - RM1200X 80+ GOLD",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 327.0
+    },
+    {
+      "category": null,
+      "brand": "CORSAIR",
+      "product": "CORSAIR CV500 500W 80 PLUS BRONZE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 91.0
+    },
+    {
+      "category": null,
+      "brand": "CORSAIR",
+      "product": "CORSAIR CV750 650W 80 PLUS BRONZE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 104.0
+    },
+    {
+      "category": null,
+      "brand": "CORSAIR",
+      "product": "CORSAIR HX 1000I 1000W 80+ PLATINUM ( 10 YRS)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 157.0
+    },
+    {
+      "category": null,
+      "brand": "CORSAIR",
+      "product": "CORSAIR HX 1500I SNOW 80+ PLATINUM ( 10 YRS)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 550.0
+    },
+    {
+      "category": null,
+      "brand": "LIAN LI",
+      "product": "LIAN LI SP750 80+ GOLD FULL MOD- 5YRS",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 153.0
+    },
+    {
+      "category": null,
+      "brand": "LIAN LI",
+      "product": "LIAN LI SP850 80+ FULLY MOD - 5YRS",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 151.0
+    },
+    {
+      "category": null,
+      "brand": "LIAN LI",
+      "product": "LIAN LI SP850 80+ FULLY MOD PCI-E 5.0 READY - 5YRS",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 178.0
+    },
+    {
+      "category": null,
+      "brand": "LIAN LI",
+      "product": "LIAN LI SP850 80+ FULLY MOD PCI-E 5.0 READY - 5YRS",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 178.0
+    },
+    {
+      "category": null,
+      "brand": "ADATA",
+      "product": "ADATA XPG PYLON 650W 80+ BRONZE 5YRS",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 97.0
+    },
+    {
+      "category": null,
+      "brand": "ADATA",
+      "product": "ADATA XPG PYLON NEW 80+ BRONZE 5YRS",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 110.0
+    },
+    {
+      "category": null,
+      "brand": "ADATA",
+      "product": "ADATA XPG CORE REACTOR 750W 80+ GOLD FULLY M",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 111.0
+    }
+  ],
+  "numeric_tokens_in_source": 0,
+  "status": "quarantined",
+  "quarantine_reason": "requalify: fails current gates (rows_grounded+prices_covered)",
+  "raw_response": null
+}

@@ -1,0 +1,176 @@
+{
+  "sha256": "233cb123bb83362c28ccab495c40af35f7aeacd3332d3e31693e1d9a6d046c85",
+  "vendor": "techdeals",
+  "page_number": 4,
+  "method": "text_layer_llm",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "rows": [
+    {
+      "category": null,
+      "brand": null,
+      "product": "AMD Simple Value PC",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 328.0
+    },
+    {
+      "category": null,
+      "brand": null,
+      "product": "Office Desktop",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 468.0
+    },
+    {
+      "category": null,
+      "brand": null,
+      "product": "Simple Gaming PC",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 768.0
+    },
+    {
+      "category": null,
+      "brand": null,
+      "product": "Windows 11 home 64-bit",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 165.0
+    },
+    {
+      "category": null,
+      "brand": null,
+      "product": "Windows 11 Pro 64-bit",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 209.0
+    },
+    {
+      "category": null,
+      "brand": "HP",
+      "product": "HP USB Keyboard & Mouse",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 14.0
+    },
+    {
+      "category": null,
+      "brand": "HP",
+      "product": "HP Wireless Keyboard & Mouse",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 24.0
+    },
+    {
+      "category": null,
+      "brand": null,
+      "product": "Ryzen AM5 Gaming PC",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2220.0
+    },
+    {
+      "category": null,
+      "brand": null,
+      "product": "Video Editing PC",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2018.0
+    },
+    {
+      "category": null,
+      "brand": null,
+      "product": "Ryzen RGB Gaming PC",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1118.0
+    },
+    {
+      "category": null,
+      "brand": null,
+      "product": "Ms Office 2021 Home & Student",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 198.0
+    },
+    {
+      "category": null,
+      "brand": null,
+      "product": "Ms Office 2021 Home & Business",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 299.0
+    },
+    {
+      "category": null,
+      "brand": "Asus",
+      "product": "Asus NUC Mini Desktop",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 948.0
+    },
+    {
+      "category": null,
+      "brand": null,
+      "product": "Microsoft Windows 11 Pro 64-Bit OEM",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 50.0
+    },
+    {
+      "category": null,
+      "brand": "Logitech",
+      "product": "Logitech MK270r Wireless Kbd+Mouse Combo",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 17.0
+    },
+    {
+      "category": null,
+      "brand": "Zotac",
+      "product": "Zotac RTX3050 6GB GDDR6 Lowprofile GPU",
+      "variant": "Lowprofile",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 275.0
+    },
+    {
+      "category": null,
+      "brand": "Philips",
+      "product": "Philips 241V8 23.8\" FHD 75Hz IPS Monitor",
+      "variant": "23.8\"",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 125.0
+    },
+    {
+      "category": null,
+      "brand": "Philips",
+      "product": "Philips 272V8A 27\" V-Line IPS 75Hz Monitor",
+      "variant": "27\"",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 159.0
+    }
+  ],
+  "numeric_tokens_in_source": 0,
+  "status": "quarantined",
+  "quarantine_reason": "requalify: fails current gates (rows_grounded)",
+  "raw_response": null
+}

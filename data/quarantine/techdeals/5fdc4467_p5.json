@@ -1,0 +1,194 @@
+{
+  "sha256": "5fdc4467d24f53ce874a1a1f970d93b536a94d0aa0b434e5e08ceaef1e60418d",
+  "vendor": "techdeals",
+  "page_number": 5,
+  "method": "text_layer_llm",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "rows": [
+    {
+      "category": "LOGITECH WEBCAM",
+      "brand": "Logitech",
+      "product": "BRIO 4K Ultra HD",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 218.0
+    },
+    {
+      "category": "NZXT PC CASE",
+      "brand": "NZXT",
+      "product": "H5 FLOW RGB ATX CASE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 269.0
+    },
+    {
+      "category": "ID-COOLING CPU COOLER",
+      "brand": "ID-Cooling",
+      "product": "FX Series AIO w/LCD FX240",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 79.0
+    },
+    {
+      "category": "ID-COOLING CPU COOLER",
+      "brand": "ID-Cooling",
+      "product": "FX Series AIO w/LCD FX240",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 99.0
+    },
+    {
+      "category": "ID-COOLING CPU COOLER",
+      "brand": "ID-Cooling",
+      "product": "FX Series AIO w/LCD FX360",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 99.0
+    },
+    {
+      "category": "ID-COOLING CPU COOLER",
+      "brand": "ID-Cooling",
+      "product": "FX Series AIO w/LCD FX360",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 119.0
+    },
+    {
+      "category": "KINGSTON MICROSD",
+      "brand": "Kingston",
+      "product": "Canvas Go Plus A2 170M",
+      "variant": "64GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 25.0
+    },
+    {
+      "category": "KINGSTON MICROSD",
+      "brand": "Kingston",
+      "product": "Canvas Go Plus A2 170M",
+      "variant": "64GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 29.0
+    },
+    {
+      "category": "ZOTAC GRAPHIC CARD",
+      "brand": "Zotac",
+      "product": "RTX 5070 Ti SOLID CORE OC",
+      "variant": "16GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1498.0
+    },
+    {
+      "category": "ZOTAC GRAPHIC CARD",
+      "brand": "Zotac",
+      "product": "RTX 5080 SOLID CORE OC",
+      "variant": "16GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1929.0
+    },
+    {
+      "category": "APC BATTERY BACKUP",
+      "brand": "APC",
+      "product": "1200VA / 650W UPS",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 199.0
+    },
+    {
+      "category": "APC BATTERY BACKUP",
+      "brand": "APC",
+      "product": "1200VA / 650W UPS",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 229.0
+    },
+    {
+      "category": "TP-LINK WiFi ADAPTER",
+      "brand": "TP-Link",
+      "product": "Archer TX3000E PCIe",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 49.0
+    },
+    {
+      "category": "TP-LINK WiFi ADAPTER",
+      "brand": "TP-Link",
+      "product": "Archer TX3000E PCIe",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 92.0
+    },
+    {
+      "category": "LOGITECH SPEAKER",
+      "brand": "Logitech",
+      "product": "Z407 BT w/Subwoofer & WL Control",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 108.0
+    },
+    {
+      "category": "LOGITECH SPEAKER",
+      "brand": "Logitech",
+      "product": "Z407 BT w/Subwoofer & WL Control",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 164.0
+    },
+    {
+      "category": "SANDISK PEN DRIVE",
+      "brand": "SanDisk",
+      "product": "ULTRA LUXE SDCZ74",
+      "variant": "128GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 33.0
+    },
+    {
+      "category": "SANDISK PEN DRIVE",
+      "brand": "SanDisk",
+      "product": "ULTRA LUXE SDCZ74",
+      "variant": "128GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 29.9
+    },
+    {
+      "category": "SANDISK PEN DRIVE",
+      "brand": "SanDisk",
+      "product": "ULTRA LUXE SDCZ74",
+      "variant": "256GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 60.0
+    },
+    {
+      "category": "SANDISK PEN DRIVE",
+      "brand": "SanDisk",
+      "product": "ULTRA LUXE SDCZ74",
+      "variant": "256GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 54.8
+    }
+  ],
+  "numeric_tokens_in_source": 0,
+  "status": "quarantined",
+  "quarantine_reason": "requalify: fails current gates (rows_grounded+prices_covered)",
+  "raw_response": null
+}

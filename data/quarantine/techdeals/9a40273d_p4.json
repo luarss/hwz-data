@@ -1,0 +1,941 @@
+{
+  "sha256": "9a40273dcea8ec8052fe25fc0a865b2f4d8a4aac53fee8f51be8bdbcacbbb708",
+  "vendor": "techdeals",
+  "page_number": 4,
+  "method": "text_layer_llm",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "rows": [
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "microSDHC Class 4",
+      "variant": "32GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 16.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "Ultra C10",
+      "variant": "16GB 80M",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 15.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "Ultra A1",
+      "variant": "32GB 120M",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 20.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "EXTREME A2",
+      "variant": "32GB 100M",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 26.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "EXT.PRO U3 A2 V3 200M",
+      "variant": "32GB 100M",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 34.9
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "HIGH ENDURANCE",
+      "variant": "32GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 16.5
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "HIGH ENDURANCE",
+      "variant": "64GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.9
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "HIGH ENDURANCE",
+      "variant": "32GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 28.5
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "HIGH ENDURANCE",
+      "variant": "64GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 22.3
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "HIGH ENDURANCE",
+      "variant": "128GB 140M",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 32.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "HIGH ENDURANCE",
+      "variant": "128GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 52.9
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "HIGH ENDURANCE",
+      "variant": "64GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 31.5
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "Nintendo®-Licensed",
+      "variant": "128GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 29.7
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "Nintendo®-Licensed",
+      "variant": "256GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 62.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "Nintendo®-Licensed",
+      "variant": "256GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 79.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "Nintendo®-Licensed",
+      "variant": "128GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 47.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "For Nintendo Switch™",
+      "variant": "256GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 56.4
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "For Nintendo Switch™",
+      "variant": "512GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 145.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "For Nintendo Switch™",
+      "variant": "512GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 172.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "For Nintendo Switch™",
+      "variant": "512GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 205.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "For Nintendo Switch™",
+      "variant": "256GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 93.5
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "For Nintendo Switch™",
+      "variant": "128GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 35.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "For Nintendo Switch™",
+      "variant": "1TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 249.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "For Nintendo Switch™",
+      "variant": "1TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 339.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "For Nintendo Switch™",
+      "variant": "1TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 388.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "For Nintendo Switch™",
+      "variant": "512GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 182.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "ULTRA GO",
+      "variant": "32GB 120M",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 19.7
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "SECURITY CAM CARD",
+      "variant": "64GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 35.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "DASH CAM CARD",
+      "variant": "64GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 35.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "ULTRA GO",
+      "variant": "64GB 140M",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 25.3
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "ULTRA GO",
+      "variant": "128GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 32.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "Canvas Go! Plus A2",
+      "variant": "128GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 38.7
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "Canvas Go! Plus A2",
+      "variant": "128GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 55.5
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "Canvas Go! Plus A2",
+      "variant": "128GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 52.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "Canvas Go! Plus A2",
+      "variant": "128GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 52.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "Canvas Select Plus A1",
+      "variant": "128GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 42.9
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "Canvas Select Plus A1",
+      "variant": "256GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 64.5
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "Canvas Select Plus A1",
+      "variant": "256GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 77.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "Canvas Select Plus A1",
+      "variant": "256GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 88.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "Canvas Select Plus A1",
+      "variant": "512GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 155.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "Canvas Select Plus A1",
+      "variant": "512GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 165.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "Canvas Select Plus A1",
+      "variant": "512GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 207.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "Canvas Select Plus A1",
+      "variant": "512GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 193.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "Canvas Select Plus A1",
+      "variant": "512GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 193.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "Canvas Select Plus A1",
+      "variant": "256GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 49.9
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "BLUE PLUS microSDXC",
+      "variant": "64GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 29.9
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "PLAY microSDXC",
+      "variant": "64GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 19.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "Professional SILVER PLUS",
+      "variant": "128GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 42.9
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "Professional SILVER PLUS",
+      "variant": "128GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 50.9
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "Professional SILVER PLUS",
+      "variant": "256GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 79.9
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "Professional SILVER PLUS",
+      "variant": "128GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 44.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "Professional SILVER PLUS",
+      "variant": "64GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 42.5
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "Professional SILVER PLUS",
+      "variant": "128GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 35.5
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "Professional SILVER PLUS",
+      "variant": "128GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 49.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "Professional SILVER PLUS",
+      "variant": "512GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 129.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "Professional SILVER PLUS",
+      "variant": "256GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 80.9
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "EXT.PRO V30,U3,200M",
+      "variant": "32GB 100M",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 29.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "EXTREME PRO V60",
+      "variant": "64GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 35.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "EXTREME V30,U3,180M",
+      "variant": "64GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 35.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "EXTREME PRO V90",
+      "variant": "64GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 139.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "Professional 1066x SILVER",
+      "variant": "32GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 17.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "Professional 1066x SILVER",
+      "variant": "32GB 100M",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 23.8
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "Professional 1066x SILVER",
+      "variant": "128GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 175.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "Professional 1066x SILVER",
+      "variant": "128GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 319.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "Professional 1066x SILVER",
+      "variant": "1TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 239.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "Professional 1066x SILVER",
+      "variant": "256GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 88.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "Professional 1066x SILVER",
+      "variant": "256GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 95.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "Professional 1066x SILVER",
+      "variant": "1TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 355.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "Professional 1066x SILVER",
+      "variant": "512GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 535.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "Professional 1066x SILVER",
+      "variant": "1TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 269.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "ULTRA GO",
+      "variant": "128GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 34.8
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "ULTRA GO",
+      "variant": "128GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 48.8
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "ULTRA GO",
+      "variant": "128GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 59.9
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "CANVAS REACT PLUS SD",
+      "variant": "64GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 78.5
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "CANVAS REACT PLUS SD",
+      "variant": "256GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 93.5
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "CANVAS REACT PLUS SD",
+      "variant": "256GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 108.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "CANVAS REACT PLUS SD",
+      "variant": "256GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 117.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "CANVAS REACT PLUS SD",
+      "variant": "32GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 69.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "CANVAS REACT PLUS SD",
+      "variant": "256GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 188.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "CANVAS REACT PLUS V60",
+      "variant": "512GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 209.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "CANVAS REACT PLUS V60",
+      "variant": "512GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 279.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "CANVAS REACT PLUS V60",
+      "variant": "256GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 199.0
+    },
+    {
+      "category": "microSDHC / microSDXC",
+      "brand": null,
+      "product": "CANVAS REACT PLUS V60",
+      "variant": "1TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 399.0
+    },
+    {
+      "category": "EXTERNAL HDD",
+      "brand": null,
+      "product": "MY PASSPORT USB3.0",
+      "variant": "1TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 152.0
+    },
+    {
+      "category": "EXTERNAL HDD",
+      "brand": null,
+      "product": "MY PASSPORT USB3.0",
+      "variant": "6TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 388.0
+    },
+    {
+      "category": "EXTERNAL HDD",
+      "brand": null,
+      "product": "ONE TOUCH PORTABLE",
+      "variant": "1TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 125.0
+    },
+    {
+      "category": "EXTERNAL HDD",
+      "brand": null,
+      "product": "CANVIO USB3.0",
+      "variant": "2TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 160.0
+    },
+    {
+      "category": "EXTERNAL HDD",
+      "brand": null,
+      "product": "CANVIO USB3.0",
+      "variant": "8TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 535.0
+    },
+    {
+      "category": "EXTERNAL HDD",
+      "brand": null,
+      "product": "ONE TOUCH PORTABLE",
+      "variant": "2TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 158.0
+    },
+    {
+      "category": "EXTERNAL HDD",
+      "brand": null,
+      "product": "ONE TOUCH PORTABLE",
+      "variant": "4TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 254.0
+    },
+    {
+      "category": "EXTERNAL HDD",
+      "brand": null,
+      "product": "ONE TOUCH PORTABLE",
+      "variant": "1TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 128.0
+    },
+    {
+      "category": "EXTERNAL HDD",
+      "brand": null,
+      "product": "ONE TOUCH PORTABLE",
+      "variant": "4TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 254.0
+    },
+    {
+      "category": "EXTERNAL HDD",
+      "brand": null,
+      "product": "ONE TOUCH PORTABLE",
+      "variant": "12TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 628.0
+    },
+    {
+      "category": "EXTERNAL HDD",
+      "brand": null,
+      "product": "ONE TOUCH PORTABLE",
+      "variant": "4TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 245.0
+    },
+    {
+      "category": "EXTERNAL HDD",
+      "brand": null,
+      "product": "ONE TOUCH PORTABLE",
+      "variant": "5TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 268.0
+    },
+    {
+      "category": "EXTERNAL HDD",
+      "brand": null,
+      "product": "ONE TOUCH DESKTOP",
+      "variant": "320GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 35.0
+    },
+    {
+      "category": "EXTERNAL HDD",
+      "brand": null,
+      "product": "UNKNOWN",
+      "variant": "2TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 155.0
+    },
+    {
+      "category": "EXTERNAL HDD",
+      "brand": null,
+      "product": "UNKNOWN",
+      "variant": "5TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 265.0
+    },
+    {
+      "category": "EXTERNAL HDD",
+      "brand": null,
+      "product": "UNKNOWN",
+      "variant": "14TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 688.0
+    },
+    {
+      "category": "EXTERNAL HDD",
+      "brand": null,
+      "product": "UNKNOWN",
+      "variant": "2TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 248.0
+    },
+    {
+      "category": "EXTERNAL HDD",
+      "brand": null,
+      "product": "UNKNOWN",
+      "variant": "6TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 355.0
+    },
+    {
+      "category": "EXTERNAL HDD",
+      "brand": null,
+      "product": "UNKNOWN",
+      "variant": "16TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 788.0
+    },
+    {
+      "category": "EXTERNAL HDD",
+      "brand": null,
+      "product": "UNKNOWN",
+      "variant": "8TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 399.0
+    }
+  ],
+  "numeric_tokens_in_source": 0,
+  "status": "quarantined",
+  "quarantine_reason": "requalify: fails current gates (rows_grounded+prices_covered)",
+  "raw_response": null
+}
