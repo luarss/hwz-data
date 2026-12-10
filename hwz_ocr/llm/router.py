@@ -32,6 +32,7 @@ VISION_ORDER = ("gemini", "groq", "zai")
 DEFAULT_ORDER = TEXT_ORDER
 MAX_ATTEMPTS_PER_PROVIDER = 4
 BASE_BACKOFF_SECONDS = 5.0
+COOLDOWN_SECONDS = 900.0
 
 
 class RouterExhausted(RuntimeError):
@@ -96,6 +97,8 @@ class Router:
         today: Callable[[], date] = date.today,
         max_attempts: int = MAX_ATTEMPTS_PER_PROVIDER,
         base_backoff_seconds: float = BASE_BACKOFF_SECONDS,
+        cooldown_seconds: float = COOLDOWN_SECONDS,
+        clock: Callable[[], float] = time.monotonic,
     ):
         self.providers = {provider.name: provider for provider in providers}
         self.ledger = QuotaLedger(quota_path, today)
@@ -103,6 +106,9 @@ class Router:
         self.sleep = sleep
         self.max_attempts = max_attempts
         self.base_backoff_seconds = base_backoff_seconds
+        self.cooldown_seconds = cooldown_seconds
+        self.clock = clock
+        self.cooling_until: dict[tuple[str, str], float] = {}
 
     @classmethod
     def from_env(cls, **options) -> "Router":
@@ -131,9 +137,14 @@ class Router:
         models = [primary, *provider.fallback_models]
         return list(dict.fromkeys(models))
 
+    def is_cooling(self, provider: Provider, model: str) -> bool:
+        return self.clock() < self.cooling_until.get((provider.name, model), 0.0)
+
     def try_provider(
         self, provider: Provider, *, prompt: str, image_png: bytes | None, model: str
     ) -> str | None:
+        if self.is_cooling(provider, model):
+            return None
         for attempt in range(self.max_attempts):
             if not self.has_quota(provider):
                 return None
@@ -150,6 +161,9 @@ class Router:
                     return None
                 if attempt + 1 < self.max_attempts:
                     self.sleep(self.base_backoff_seconds * 2**attempt)
+        # Every attempt failed with a retryable error (usually 429 quota): skip this model
+        # for a while instead of burning minutes of backoff on every later chunk.
+        self.cooling_until[(provider.name, model)] = self.clock() + self.cooldown_seconds
         return None
 
     def complete(

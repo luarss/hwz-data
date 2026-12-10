@@ -199,3 +199,29 @@ def test_network_provider_error_is_retried(tmp_path):
     router, sleeps = build_router(tmp_path, [make_provider("gemini")], caller)
     assert router.complete(prompt="p", image_png=None, needs_vision=False)[0] == "ok:gemini"
     assert len(sleeps) == 1
+
+
+def test_exhausted_model_cools_down_then_recovers(tmp_path):
+    now = [0.0]
+    providers = [make_provider("gemini"), make_provider("nvidia")]
+    caller = FakeCaller({"gemini": [StatusError(429)]})
+    sleeps: list[float] = []
+    router = Router(
+        providers,
+        quota_path=tmp_path / "quota.json",
+        call_function=caller,
+        sleep=sleeps.append,
+        today=lambda: date(2026, 10, 4),
+        cooldown_seconds=100.0,
+        clock=lambda: now[0],
+    )
+    router.complete(prompt="p", image_png=None, needs_vision=False)
+    gemini_calls = [name for name, _ in caller.calls].count("gemini")
+    assert gemini_calls == MAX_ATTEMPTS_PER_PROVIDER
+    sleeps_after_first = len(sleeps)
+    router.complete(prompt="p", image_png=None, needs_vision=False)
+    assert [name for name, _ in caller.calls].count("gemini") == gemini_calls
+    assert len(sleeps) == sleeps_after_first
+    now[0] = 101.0
+    router.complete(prompt="p", image_png=None, needs_vision=False)
+    assert [name for name, _ in caller.calls].count("gemini") > gemini_calls
