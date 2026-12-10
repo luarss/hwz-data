@@ -1,0 +1,67 @@
+# Verifier audit
+
+Status: **interim, 2026-12-10.** Quarantine and hack-rate targets in issue #3 are not yet met, so this records what is measured and what is not.
+
+## What the verifier is
+
+Every extracted page goes through `hwz_ocr.qa.check_page` (numeric recall, price range, duplicate rows, row-count plausibility, non-empty, product-name sanity, row grounding, price coverage). A page that fails is quarantined; its rows are not published. Scanned pages without a text layer can additionally be checked by a vision verifier (`hwz_ocr.verify`).
+
+Because a page that passes QA is not proof its values are right, the verifier is measured separately: `python -m hwz_ocr hack-rate` plants plausible bad rows into the hand-labelled pages in `tests/golden` and counts how many QA catches. Results are written to `data/hackrate.md`.
+
+## Quarantine before and after
+
+| date | pages | quarantined | share |
+|---|---|---|---|
+| 2026-12-04 (handoff) | 2,659 | 1,228 | 46% |
+| 2026-12-09 | 2,696 | 703 | 26.1% |
+| 2026-12-10 (`data/page_state.jsonl`) | 2,696 | 690 | 25.6% |
+
+Target: under 20%, which is 539 pages or fewer.
+
+Per vendor on 2026-12-10:
+
+| vendor | pages | quarantined | share |
+|---|---|---|---|
+| bizgram | 1069 | 173 | 16% |
+| dynacore | 471 | 138 | 29% |
+| fuwell | 158 | 62 | 39% |
+| infinity | 108 | 12 | 11% |
+| laser | 302 | 110 | 36% |
+| pc_themes | 200 | 47 | 24% |
+| prime_pc | 8 | 0 | 0% |
+| techdeals | 180 | 79 | 44% |
+| tradepac | 200 | 69 | 34% |
+
+Most of the drop from 46% came from QA and extraction fixes, not from loosening checks. About 300 of the remaining quarantined pages are dense board by CPU matrices (dynacore, laser, techdeals) where the model's output was cut short. Chunked extraction (#23) recovered 2 of 4 test pages, but costs about 30 minutes per page on the free tier, so re-extracting all of them is a matter of days of quota, not a code change.
+
+## Month coverage
+
+`data/coverage_baseline.json` lists 23 covered months and `pages.yaml` refuses to deploy if that list shrinks. 2026-01 and 2026-07 have no `data/prices/` file because every PDF in those months is byte-identical to an earlier month's (#14). They are accounted for as carried-over months, not as missing data.
+
+## Hack rate
+
+| measurement | overall catch rate |
+|---|---|
+| first complete golden set (#13) | 21.8% |
+| after grounding fixes | 23.2% |
+| with the vision verifier (#24, #25) | 36.9% |
+| `--verify-scanned` at 0b8310e, 2026-12-10 | **88.58%** (359 injections) |
+
+Target: 90%. Per corruption type in the latest run: swap_adjacent_prices 63.6%, drop_rows 44.4%, every other type 100%.
+
+Honest caveats on that number:
+
+- Five scanned golden pages are skipped because the clean page already fails QA (pc_themes_p2, pc_themes_p4, prime_pc_p2, tradepac_p2, tradepac_p8). The 88.58% is measured on the pages that survive, not on all 14. Without the vision verifier the offline rate is 56.3%, and the scanned vendors are caught 0% of the time on every corruption type.
+- The golden set has 14 pages, 10 injections per page and kind at most. The rate has wide error bars.
+- Grounding is gated per vendor. Gating a vendor lifts its catch rate but also quarantines published pages that fail grounding even though its golden page passes (share of published pages that would fail: techdeals 88%, dynacore 95%, bizgram 79%, pc_themes 57%, tradepac 56%). Hack rate and quarantine pull in opposite directions until grounding improves on those layouts.
+- Adding the price-coverage check for bizgram and dynacore catches every planted drop on their golden pages (100% on 40 injections), but their clean golden pages then fail the check (bizgram p1 covers 63 of 444 source prices, dynacore p2 95 of 300), so those pages would be skipped from the measurement. That would raise the number by hiding the problem. It is not merged.
+
+## Bakeoff
+
+The bakeoff on the complete golden set (run 48400303296) scored few providers: most rows are `router_exhausted` (free-tier quota spent), which says nothing about extraction quality. Scored text pages: nvidia mean F1 0.66 over 8 pages, gemini 2 pages at 1.00 and 0.97. Groq and the scanned pages have no scored result, so no provider is demonstrably under 0.5 F1 and none has been dropped. This is a null result until the rerun after a quota reset.
+
+## Honest nulls
+
+- Hack rate is not yet 90% and quarantine is not yet under 20%.
+- The scanned vendors' extraction quality is unmeasured: no provider produced a scored vision page.
+- The dropped-rows gap on published pages (28 to 85% of pages per vendor flagged) may mean real rows are missing from published data. This is unconfirmed.
