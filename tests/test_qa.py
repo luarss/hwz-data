@@ -369,7 +369,9 @@ def test_rows_grounded_fails_when_a_price_is_not_beside_its_product():
 
 
 def test_rows_grounded_skips_vendors_whose_text_layer_is_not_reliable():
-    result = make_result(grounding_rows(first_price=10), 4).model_copy(update={"vendor": "bizgram"})
+    result = make_result(grounding_rows(first_price=10), 4).model_copy(
+        update={"vendor": "tradepac"}
+    )
     check = check_named(check_page(result, GROUNDING_LAYOUT, None), "rows_grounded")
     assert check.passed
     assert check.detail == "vendor layout not grounded"
@@ -387,7 +389,9 @@ def test_without_ungrounded_rows_drops_only_rows_missing_from_source():
 
 
 def test_without_ungrounded_rows_keeps_everything_for_ungated_vendors():
-    result = make_result(grounding_rows(first_price=10), 4).model_copy(update={"vendor": "bizgram"})
+    result = make_result(grounding_rows(first_price=10), 4).model_copy(
+        update={"vendor": "tradepac"}
+    )
     assert without_ungrounded_rows(result, GROUNDING_LAYOUT).rows == result.rows
 
 
@@ -405,7 +409,8 @@ def borderline_page() -> tuple[PageResult, str]:
     ghost = make_row("Phantom Widget Model", 500)
     lines = [f"{row.product}   {int(row.price_sgd)}" for row in grounded]
     lines += [f"{letter_name('Other', index)}   {200 + index}" for index in range(14)]
-    return grounded_vendor_result([*grounded, ghost]), "\n".join(lines)
+    result = grounded_vendor_result([*grounded, ghost]).model_copy(update={"vendor": "dynacore"})
+    return result, "\n".join(lines)
 
 
 def test_borderline_page_passes_checks_but_fails_after_dropping_ungrounded_row():
@@ -431,3 +436,16 @@ def test_requalified_result_fails_when_filtered_page_no_longer_passes():
     candidate, failures = requalified_result(result, layout)
     assert failures == ["numeric_recall"]
     assert len(candidate.rows) == 20
+
+
+def test_prices_covered_fails_when_source_prices_have_no_row():
+    rows = grounding_rows(first_price=15)
+    result = grounded_vendor_result(rows[:-3])
+    check = check_named(check_page(result, GROUNDING_LAYOUT, None), "prices_covered")
+    assert not check.passed
+
+
+def test_prices_covered_skips_vendors_without_a_reliable_layout():
+    rows = grounding_rows(first_price=15)
+    result = grounded_vendor_result(rows[:-3]).model_copy(update={"vendor": "tradepac"})
+    assert check_named(check_page(result, GROUNDING_LAYOUT, None), "prices_covered").passed
