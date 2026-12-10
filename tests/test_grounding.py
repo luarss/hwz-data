@@ -221,3 +221,41 @@ def test_price_glued_to_name_by_one_space_grounds():
         ungrounded_rows([row("JCD387ESK UltraDrive Kit USB C Modular Dock 8 in 1", 58)], layout)
         == []
     )
+
+
+STACKED_LAYOUT = "\n".join(
+    [
+        "   Fortune PC               Fortune PC",
+        "   Bizgram AU3              Bizgram AU4",
+        "   MSI B650I EDGE WIFI      Asus ROG STRIX B850",
+        "   Casing come with Fan     Casing come with Fan",
+        "",
+        "   S$2705                   S$2465",
+    ]
+)
+
+
+def test_card_name_above_a_price_only_line_grounds_its_price():
+    assert ungrounded_rows([row("Fortune PC Bizgram AU3", 2705)], STACKED_LAYOUT) == []
+    assert ungrounded_rows([row("Fortune PC Bizgram AU4", 2465)], STACKED_LAYOUT) == []
+
+
+def test_card_name_does_not_take_the_neighbouring_cards_price():
+    wrong = row("Fortune PC Bizgram AU3", 2465)
+    assert ungrounded_rows([wrong], STACKED_LAYOUT) == [wrong]
+
+
+SRP_LAYOUT = "\n".join(
+    [
+        "   ASUS VY249HGR FHD 1080P      ASUS ZenScreen MB169CK",
+        "   120Hz 1MS FAST IPS GAMING    Type C portable monitor",
+        "   MONITOR",
+        "   SRP S$269 S$105              SRP S$239 S$169",
+    ]
+)
+
+
+def test_name_wrapped_over_lines_grounds_the_srp_card_price():
+    ok = row("ASUS VY249HGR FHD 1080P 120Hz 1MS FAST IPS GAMING MONITOR", 105)
+    wrong = row("ASUS VY249HGR FHD 1080P 120Hz 1MS FAST IPS GAMING MONITOR", 169)
+    assert ungrounded_rows([ok, wrong], SRP_LAYOUT) == [wrong]
