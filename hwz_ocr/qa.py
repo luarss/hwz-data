@@ -19,7 +19,7 @@ MARKED_PRICE_LAYOUT_VENDORS = frozenset({"bizgram"})
 COVER_PAGE_KEYWORDS = ("terms", "warranty", "opening hours", "address")
 UNGROUNDED_ROW_RATIO_LIMIT = 0.05
 UNGROUNDED_EXAMPLES = 3
-GROUNDING_GATED_VENDORS = frozenset({"fuwell", "infinity"})
+GROUNDING_GATED_VENDORS = frozenset({"fuwell", "infinity", "laser"})
 
 MONTH_NAMES = (
     r"(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|jun(?:e)?|jul(?:y)?|aug(?:ust)?"
