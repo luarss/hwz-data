@@ -1,3 +1,4 @@
+import json
 import random
 from pathlib import Path
 
@@ -67,12 +68,20 @@ def golden_outcomes(golden_pages, source_texts):
 UNGROUNDABLE_GOLDEN_PAGES = {"bizgram_p9", "dynacore_p1"}
 
 
+def partially_labelled(name):
+    return not json.loads((GOLDEN_DIR / f"{name}.json").read_text()).get("complete", True)
+
+
 def test_clean_golden_pages_pass_qa_with_their_source_text(golden_pages, source_texts):
     for name, rows in golden_pages.items():
         if name in UNGROUNDABLE_GOLDEN_PAGES:
             continue
         result = injector.page_result(name, rows, len(rows))
-        assert injector.failed_checks(result, source_texts[name]) == ()
+        failed = injector.failed_checks(result, source_texts[name])
+        if partially_labelled(name):
+            # Unlabelled source prices cannot be covered by the labelled rows.
+            failed = tuple(check for check in failed if check != "prices_covered")
+        assert failed == (), name
 
 
 def test_gated_golden_rows_ground_within_the_qa_limit(golden_pages, source_texts):

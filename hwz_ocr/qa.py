@@ -22,7 +22,7 @@ UNGROUNDED_EXAMPLES = 3
 GROUNDING_GATED_VENDORS = frozenset(
     {"bizgram", "dynacore", "fuwell", "infinity", "laser", "techdeals"}
 )
-COVERAGE_GATED_VENDORS = frozenset({"fuwell", "infinity", "laser", "techdeals"})
+COVERAGE_GATED_VENDORS = frozenset({"fuwell", "infinity", "laser", "techdeals", "bizgram"})
 PRICE_COVERAGE_THRESHOLD = 0.95
 
 MONTH_NAMES = (
