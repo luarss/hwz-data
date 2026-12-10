@@ -449,3 +449,29 @@ def test_prices_covered_skips_vendors_without_a_reliable_layout():
     rows = grounding_rows(first_price=15)
     result = grounded_vendor_result(rows[:-3]).model_copy(update={"vendor": "tradepac"})
     assert check_named(check_page(result, GROUNDING_LAYOUT, None), "prices_covered").passed
+
+
+def mostly_grounded_page(ghosts: int) -> tuple[PageResult, str]:
+    grounded = [make_row(letter_name("Gadget", index), 100 + index) for index in range(40)]
+    phantoms = [make_row(letter_name("Phantom", index), 900 + index) for index in range(ghosts)]
+    layout = "\n".join(f"{row.product}   {int(row.price_sgd)}" for row in grounded)
+    result = grounded_vendor_result([*grounded, *phantoms]).model_copy(
+        update={"vendor": "dynacore", "numeric_tokens_in_source": count_numeric_tokens(layout)}
+    )
+    return result, layout
+
+
+def test_apply_qa_salvages_page_failing_only_the_grounding_gate():
+    result, layout = mostly_grounded_page(ghosts=4)
+    assert not check_named(check_page(result, layout, None), "rows_grounded").passed
+    checked = apply_qa(result, PageSource(layout_text=layout))
+    assert checked.status != PageStatus.QUARANTINED
+    assert len(checked.rows) == 40
+
+
+def test_apply_qa_still_quarantines_when_dropping_rows_breaks_another_check():
+    result, layout = mostly_grounded_page(ghosts=4)
+    layout += "\n" + "\n".join(f"{letter_name('Missed', i)}   {300 + i}" for i in range(40))
+    result = result.model_copy(update={"numeric_tokens_in_source": count_numeric_tokens(layout)})
+    checked = apply_qa(result, PageSource(layout_text=layout))
+    assert checked.status == PageStatus.QUARANTINED
