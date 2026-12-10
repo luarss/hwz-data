@@ -64,4 +64,5 @@ The bakeoff on the complete golden set (run 48400303296) scored few providers: m
 
 - Hack rate is not yet 90% and quarantine is not yet under 20%.
 - The scanned vendors' extraction quality is unmeasured: no provider produced a scored vision page.
-- The dropped-rows gap on published pages (28 to 85% of pages per vendor flagged) may mean real rows are missing from published data. This is unconfirmed.
+- Hack rate is 91.43% (run on 23f0a4e, 315 injections) but the figure excludes six skipped golden pages.
+- The dropped-rows gap on published pages is real, at least for bizgram. `requalify --dry-run` on 2026-12-10 (master a6058ad) found 1,264 accepted pages that fail the current gates (bizgram 749, dynacore 182, laser 154, techdeals 89, infinity 58, fuwell 32). Counting them as quarantined would put quarantine near 72% (about 1,954 of 2,696), not the 25.6% in `page_state`. Spot check: bizgram 014e8391 p4 has 679 source price cells but only 479 rows, and rows such as `Asus RT-BE88U` (625) are absent from the published CSV. The old extraction dropped them; the new gates are right to flag them. Getting below 20% needs re-extraction of these pages (chunked, per #16), not looser gates.
