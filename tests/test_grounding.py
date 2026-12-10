@@ -245,6 +245,20 @@ def test_card_name_does_not_take_the_neighbouring_cards_price():
     assert ungrounded_rows([wrong], STACKED_LAYOUT) == [wrong]
 
 
+STACKED_TALL_LAYOUT = "\n".join(
+    ["   Carbon Gaming            EDGE Gaming", "   Bizgram MPLC1            Bizgram MPCL2"]
+    + [f"   Spec line {n} of the card  Other spec {n} here" for n in range(24)]
+    + ["", "   S$3218                   S$2698"]
+)
+
+
+def test_tall_card_name_still_grounds_its_price_but_not_the_neighbours():
+    assert ungrounded_rows([row("Bizgram MPLC1", 3218)], STACKED_TALL_LAYOUT) == []
+    assert ungrounded_rows([row("Bizgram MPCL2", 2698)], STACKED_TALL_LAYOUT) == []
+    wrong = row("Bizgram MPLC1", 2698)
+    assert ungrounded_rows([wrong], STACKED_TALL_LAYOUT) == [wrong]
+
+
 SRP_LAYOUT = "\n".join(
     [
         "   ASUS VY249HGR FHD 1080P      ASUS ZenScreen MB169CK",
