@@ -81,7 +81,7 @@ jobs:
       - name: Process pages
         run: |
           set -o pipefail
-          args=(--max-pages "$INPUT_MAX_PAGES")
+          args=(--max-pages "$INPUT_MAX_PAGES" --budget-minutes 85)
           if [ -n "$INPUT_VENDOR" ]; then
             args+=(--vendor "$INPUT_VENDOR")
           fi

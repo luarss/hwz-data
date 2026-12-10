@@ -103,6 +103,20 @@ def test_failed_qa_without_llm_stays_pending(workspace, monkeypatch, capsys):
     assert "total pages=2 done=0 quarantined=0 pending=2" in capsys.readouterr().out
 
 
+def test_time_budget_stops_before_next_page(workspace, monkeypatch, capsys):
+    data_dir, common = workspace
+    monkeypatch.setitem(sys.modules, "hwz_ocr.qa", fake_qa_module(passed=False))
+    monkeypatch.setitem(sys.modules, "hwz_ocr.structure", fake_structure_module(19.9))
+    clock = iter([0.0, 10_000.0, 10_000.0, 10_000.0])
+    monkeypatch.setattr("hwz_ocr.cli.time.monotonic", lambda: next(clock))
+
+    assert main([*common, "process", "--budget-minutes", "1"]) == 0
+
+    out = capsys.readouterr().out
+    assert "time budget of 1.0 minutes reached" in out
+    assert "total pages=0" in out
+
+
 def test_failed_qa_falls_back_to_llm_and_quarantines(workspace, monkeypatch, capsys):
     data_dir, common = workspace
     monkeypatch.setitem(sys.modules, "hwz_ocr.qa", fake_qa_module(passed=False))
