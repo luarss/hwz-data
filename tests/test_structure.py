@@ -253,6 +253,16 @@ def test_dense_matrix_page_is_extracted_chunk_by_chunk():
     assert result.numeric_tokens_in_source == 42
 
 
+def test_looping_chunk_keeps_one_copy_of_each_row():
+    looping = '{"rows": [%s]}' % ",".join(
+        ['{"product": "Board A", "bundle_cpu": "9600X", "price_sgd": 500}'] * 5
+    )
+    other = '{"rows": [{"product": "Board B", "bundle_cpu": "9600X", "price_sgd": 600}]}'
+    result = run(FakeRouter([looping, other, other]), layout_text=chunked_matrix_text(45))
+    assert result.status == PageStatus.DONE
+    assert [row.price_sgd for row in result.rows] == [500, 600, 600]
+
+
 def test_failed_chunk_quarantines_the_whole_page():
     router = FakeRouter([VALID_ROWS_JSON, "not json", "still not json"])
     result = run(router, layout_text=chunked_matrix_text(70))
