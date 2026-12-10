@@ -1,0 +1,860 @@
+{
+  "sha256": "8892b857130df50f61142a7eabed03d7a1467ac3967a61c1ea29e8981153a5ff",
+  "vendor": "techdeals",
+  "page_number": 4,
+  "method": "text_layer_llm",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "rows": [
+    {
+      "category": "PORTABLE SSD",
+      "brand": null,
+      "product": "X9 upto 1050MB/s",
+      "variant": "1TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 160.0
+    },
+    {
+      "category": "PORTABLE SSD",
+      "brand": null,
+      "product": "X9 upto 1050MB/s",
+      "variant": "2TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 290.0
+    },
+    {
+      "category": "PORTABLE SSD",
+      "brand": null,
+      "product": "X9 upto 1050MB/s",
+      "variant": "4TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 493.0
+    },
+    {
+      "category": "PORTABLE SSD",
+      "brand": null,
+      "product": "X10 upto 2100MB/s",
+      "variant": "2TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 302.0
+    },
+    {
+      "category": "PORTABLE SSD",
+      "brand": null,
+      "product": "X10 upto 2100MB/s",
+      "variant": "4TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 471.0
+    },
+    {
+      "category": "PORTABLE SSD",
+      "brand": null,
+      "product": "E30 upto 520MB/s",
+      "variant": "1TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 225.0
+    },
+    {
+      "category": "PORTABLE SSD",
+      "brand": null,
+      "product": "E30 upto 520MB/s",
+      "variant": "2TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 383.0
+    },
+    {
+      "category": "PORTABLE SSD",
+      "brand": null,
+      "product": "CREATOR upto 1000MB/s",
+      "variant": "1TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 279.0
+    },
+    {
+      "category": "PORTABLE SSD",
+      "brand": null,
+      "product": "CREATOR upto 1000MB/s",
+      "variant": "2TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 445.0
+    },
+    {
+      "category": "PORTABLE SSD",
+      "brand": null,
+      "product": "T7 upto 1050MB/s",
+      "variant": "1TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 206.0
+    },
+    {
+      "category": "PORTABLE SSD",
+      "brand": null,
+      "product": "T7 upto 1050MB/s",
+      "variant": "2TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 314.0
+    },
+    {
+      "category": "PORTABLE SSD",
+      "brand": null,
+      "product": "T7 upto 1050MB/s",
+      "variant": "4TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 570.0
+    },
+    {
+      "category": "PORTABLE SSD",
+      "brand": null,
+      "product": "T7 SHIELD upto 1050MB/s",
+      "variant": "1TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 232.0
+    },
+    {
+      "category": "PORTABLE SSD",
+      "brand": null,
+      "product": "T7 SHIELD upto 1050MB/s",
+      "variant": "2TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 347.0
+    },
+    {
+      "category": "PORTABLE SSD",
+      "brand": null,
+      "product": "T7 SHIELD upto 1050MB/s",
+      "variant": "4TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 620.0
+    },
+    {
+      "category": "PORTABLE SSD",
+      "brand": null,
+      "product": "X10 upto 2100MB/s",
+      "variant": "1TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 171.0
+    },
+    {
+      "category": "PORTABLE SSD",
+      "brand": null,
+      "product": "X10 upto 2100MB/s",
+      "variant": "2TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 312.0
+    },
+    {
+      "category": "PORTABLE SSD",
+      "brand": null,
+      "product": "X10 upto 2100MB/s",
+      "variant": "4TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 595.0
+    },
+    {
+      "category": "PORTABLE SSD",
+      "brand": null,
+      "product": "X10 upto 2100MB/s",
+      "variant": "6TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 753.0
+    },
+    {
+      "category": "PORTABLE SSD",
+      "brand": null,
+      "product": "X10 upto 2100MB/s",
+      "variant": "8TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 893.0
+    },
+    {
+      "category": "PORTABLE SSD",
+      "brand": null,
+      "product": "X10 PRO upto 2100MB/s",
+      "variant": "1TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 199.0
+    },
+    {
+      "category": "PORTABLE SSD",
+      "brand": null,
+      "product": "X10 PRO upto 2100MB/s",
+      "variant": "2TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 387.0
+    },
+    {
+      "category": "PORTABLE SSD",
+      "brand": null,
+      "product": "X10 PRO upto 2100MB/s",
+      "variant": "4TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 599.0
+    },
+    {
+      "category": "PORTABLE SSD",
+      "brand": null,
+      "product": "E61 upto 1050MB/s",
+      "variant": "1TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 279.0
+    },
+    {
+      "category": "PORTABLE SSD",
+      "brand": null,
+      "product": "E61 upto 1050MB/s",
+      "variant": "2TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 445.0
+    },
+    {
+      "category": "PORTABLE SSD",
+      "brand": null,
+      "product": "E61 upto 1050MB/s",
+      "variant": "4TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 796.0
+    },
+    {
+      "category": "PORTABLE SSD",
+      "brand": null,
+      "product": "E81 upto 2000MB/s",
+      "variant": "1TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 293.0
+    },
+    {
+      "category": "PORTABLE SSD",
+      "brand": null,
+      "product": "E81 upto 2000MB/s",
+      "variant": "2TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 462.0
+    },
+    {
+      "category": "PORTABLE SSD",
+      "brand": null,
+      "product": "E81 upto 2000MB/s",
+      "variant": "4TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 810.0
+    },
+    {
+      "category": "PORTABLE SSD",
+      "brand": null,
+      "product": "E81 upto 2000MB/s",
+      "variant": "8TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1493.0
+    },
+    {
+      "category": "PORTABLE SSD",
+      "brand": null,
+      "product": "T9 upto 2000MB/s",
+      "variant": "1TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 223.0
+    },
+    {
+      "category": "PORTABLE SSD",
+      "brand": null,
+      "product": "T9 upto 2000MB/s",
+      "variant": "2TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 348.0
+    },
+    {
+      "category": "PORTABLE SSD",
+      "brand": null,
+      "product": "T9 upto 2000MB/s",
+      "variant": "4TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 628.0
+    },
+    {
+      "category": "PORTABLE SSD",
+      "brand": null,
+      "product": "XS1000R upto 1050MB/s",
+      "variant": "2TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 298.0
+    },
+    {
+      "category": "INTERNAL SSD",
+      "brand": "Crucial",
+      "product": "BX500 2.5in 7mm SATA",
+      "variant": "240GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 86.0
+    },
+    {
+      "category": "INTERNAL SSD",
+      "brand": "Crucial",
+      "product": "BX500 2.5in 7mm SATA",
+      "variant": "500GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 136.0
+    },
+    {
+      "category": "INTERNAL SSD",
+      "brand": "Crucial",
+      "product": "BX500 2.5in 7mm SATA",
+      "variant": "1TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 222.0
+    },
+    {
+      "category": "INTERNAL SSD",
+      "brand": "Crucial",
+      "product": "BX500 2.5in 7mm SATA",
+      "variant": "2TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 429.0
+    },
+    {
+      "category": "INTERNAL SSD",
+      "brand": "Crucial",
+      "product": "BX500 2.5in 7mm SATA",
+      "variant": "4TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 715.0
+    },
+    {
+      "category": "INTERNAL SSD",
+      "brand": null,
+      "product": "E100 NVMe 2280 Gen4",
+      "variant": "480GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 108.0
+    },
+    {
+      "category": "INTERNAL SSD",
+      "brand": null,
+      "product": "E100 NVMe 2280 Gen4",
+      "variant": "1TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 200.0
+    },
+    {
+      "category": "INTERNAL SSD",
+      "brand": null,
+      "product": "E100 NVMe 2280 Gen4",
+      "variant": "2TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 393.0
+    },
+    {
+      "category": "INTERNAL SSD",
+      "brand": null,
+      "product": "NS100 2.5in 7mm SATA",
+      "variant": "256GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 88.0
+    },
+    {
+      "category": "INTERNAL SSD",
+      "brand": null,
+      "product": "NS100 2.5in 7mm SATA",
+      "variant": "512GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 128.0
+    },
+    {
+      "category": "INTERNAL SSD",
+      "brand": null,
+      "product": "NS100 2.5in 7mm SATA",
+      "variant": "1TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 215.0
+    },
+    {
+      "category": "INTERNAL SSD",
+      "brand": null,
+      "product": "NS100 2.5in 7mm SATA",
+      "variant": "2TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 398.0
+    },
+    {
+      "category": "INTERNAL SSD",
+      "brand": null,
+      "product": "NQ780 NVMe 2280 Gen4",
+      "variant": "512GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 139.0
+    },
+    {
+      "category": "INTERNAL SSD",
+      "brand": null,
+      "product": "NQ780 NVMe 2280 Gen4",
+      "variant": "1TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 224.0
+    },
+    {
+      "category": "INTERNAL SSD",
+      "brand": null,
+      "product": "NQ780 NVMe 2280 Gen4",
+      "variant": "2TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 416.0
+    },
+    {
+      "category": "INTERNAL SSD",
+      "brand": null,
+      "product": "NQ780 NVMe 2280 Gen4",
+      "variant": "4TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 585.0
+    },
+    {
+      "category": "INTERNAL SSD",
+      "brand": "Samsung",
+      "product": "870 EVO 2.5in 7mm SATA",
+      "variant": "2TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 550.0
+    },
+    {
+      "category": "INTERNAL SSD",
+      "brand": "Samsung",
+      "product": "870 EVO 2.5in 7mm SATA",
+      "variant": "4TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 698.0
+    },
+    {
+      "category": "INTERNAL SSD",
+      "brand": "Samsung",
+      "product": "990 EVO PLUS NVMe Gen4",
+      "variant": "1TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 232.0
+    },
+    {
+      "category": "INTERNAL SSD",
+      "brand": "Samsung",
+      "product": "990 EVO PLUS NVMe Gen4",
+      "variant": "2TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 388.0
+    },
+    {
+      "category": "INTERNAL SSD",
+      "brand": "Samsung",
+      "product": "990 EVO PLUS NVMe Gen4",
+      "variant": "4TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 599.0
+    },
+    {
+      "category": "INTERNAL SSD",
+      "brand": null,
+      "product": "P310 NVMe 2280 Gen4",
+      "variant": "1TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 208.0
+    },
+    {
+      "category": "INTERNAL SSD",
+      "brand": null,
+      "product": "P310 NVMe 2280 Gen4",
+      "variant": "2TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 408.0
+    },
+    {
+      "category": "INTERNAL SSD",
+      "brand": null,
+      "product": "P310 NVMe 2280 Gen4",
+      "variant": "4TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 772.0
+    },
+    {
+      "category": "INTERNAL SSD",
+      "brand": null,
+      "product": "P510 NVMe 2280 Gen5",
+      "variant": "1TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 285.0
+    },
+    {
+      "category": "INTERNAL SSD",
+      "brand": null,
+      "product": "P510 NVMe 2280 Gen5",
+      "variant": "2TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 443.0
+    },
+    {
+      "category": "INTERNAL SSD",
+      "brand": null,
+      "product": "NM790 NVMe 2280 Gen4",
+      "variant": "1TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 219.0
+    },
+    {
+      "category": "INTERNAL SSD",
+      "brand": null,
+      "product": "NM790 NVMe 2280 Gen4",
+      "variant": "2TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 445.0
+    },
+    {
+      "category": "INTERNAL SSD",
+      "brand": null,
+      "product": "NM790 NVMe 2280 Gen4",
+      "variant": "4TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 725.0
+    },
+    {
+      "category": "INTERNAL SSD",
+      "brand": null,
+      "product": "NM790 NVMe 2280 Gen4",
+      "variant": "8TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1449.0
+    },
+    {
+      "category": "INTERNAL SSD",
+      "brand": null,
+      "product": "NM990 NVMe 2280 Gen5",
+      "variant": "1TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 263.0
+    },
+    {
+      "category": "INTERNAL SSD",
+      "brand": null,
+      "product": "NM990 NVMe 2280 Gen5",
+      "variant": "2TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 480.0
+    },
+    {
+      "category": "INTERNAL SSD",
+      "brand": null,
+      "product": "NM990 NVMe 2280 Gen5",
+      "variant": "4TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 798.0
+    },
+    {
+      "category": "INTERNAL SSD",
+      "brand": "Samsung",
+      "product": "990 PRO NVMe 2280 Gen4",
+      "variant": "1TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 260.0
+    },
+    {
+      "category": "INTERNAL SSD",
+      "brand": "Samsung",
+      "product": "990 PRO NVMe 2280 Gen4",
+      "variant": "1TB w/HS",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 270.0
+    },
+    {
+      "category": "INTERNAL SSD",
+      "brand": "Samsung",
+      "product": "990 PRO NVMe 2280 Gen4",
+      "variant": "2TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 380.0
+    },
+    {
+      "category": "INTERNAL SSD",
+      "brand": null,
+      "product": "9100 PRO NVMe 2280 Gen5",
+      "variant": "1TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 272.0
+    },
+    {
+      "category": "INTERNAL SSD",
+      "brand": null,
+      "product": "9100 PRO NVMe 2280 Gen5",
+      "variant": "4TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 750.0
+    },
+    {
+      "category": "EXTERNAL HDD",
+      "brand": null,
+      "product": "EXPANSION DESKTOP",
+      "variant": "8TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 288.0
+    },
+    {
+      "category": "EXTERNAL HDD",
+      "brand": null,
+      "product": "EXPANSION DESKTOP",
+      "variant": "10TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 348.0
+    },
+    {
+      "category": "EXTERNAL HDD",
+      "brand": null,
+      "product": "EXPANSION PORTABLE",
+      "variant": "1TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 88.0
+    },
+    {
+      "category": "EXTERNAL HDD",
+      "brand": null,
+      "product": "EXPANSION PORTABLE",
+      "variant": "2TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 105.0
+    },
+    {
+      "category": "EXTERNAL HDD",
+      "brand": null,
+      "product": "CANVIO USB3.0",
+      "variant": "1TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 88.0
+    },
+    {
+      "category": "EXTERNAL HDD",
+      "brand": null,
+      "product": "CANVIO USB3.0",
+      "variant": "2TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 105.0
+    },
+    {
+      "category": "EXTERNAL HDD",
+      "brand": null,
+      "product": "CANVIO USB3.0",
+      "variant": "4TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 168.0
+    },
+    {
+      "category": "EXTERNAL HDD",
+      "brand": null,
+      "product": "StoreJet 25H3 USB3.0 Shock Protection",
+      "variant": "2TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 135.0
+    },
+    {
+      "category": "EXTERNAL HDD",
+      "brand": null,
+      "product": "StoreJet 25H3 USB3.0 Shock Protection",
+      "variant": "4TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 212.0
+    },
+    {
+      "category": "EXTERNAL HDD",
+      "brand": null,
+      "product": "MY BOOK DESKTOP USB3.0",
+      "variant": "6TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 232.0
+    },
+    {
+      "category": "EXTERNAL HDD",
+      "brand": null,
+      "product": "MY BOOK DESKTOP USB3.0",
+      "variant": "8TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 289.0
+    },
+    {
+      "category": "EXTERNAL HDD",
+      "brand": null,
+      "product": "MY BOOK DESKTOP USB3.0",
+      "variant": "14TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 462.0
+    },
+    {
+      "category": "EXTERNAL HDD",
+      "brand": null,
+      "product": "MY BOOK DESKTOP USB3.0",
+      "variant": "16TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 498.0
+    },
+    {
+      "category": "EXTERNAL HDD",
+      "brand": null,
+      "product": "MY BOOK DESKTOP USB3.0",
+      "variant": "18TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 555.0
+    },
+    {
+      "category": "EXTERNAL HDD",
+      "brand": null,
+      "product": "MY PASSPORT PORTABLE USB3.0",
+      "variant": "1TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 94.0
+    },
+    {
+      "category": "EXTERNAL HDD",
+      "brand": null,
+      "product": "MY PASSPORT PORTABLE USB3.0",
+      "variant": "2TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 102.0
+    },
+    {
+      "category": "EXTERNAL HDD",
+      "brand": null,
+      "product": "MY PASSPORT PORTABLE USB3.0",
+      "variant": "4TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 175.0
+    },
+    {
+      "category": "EXTERNAL HDD",
+      "brand": null,
+      "product": "MY PASSPORT PORTABLE USB3.0",
+      "variant": "5TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 198.0
+    },
+    {
+      "category": "EXTERNAL HDD",
+      "brand": null,
+      "product": "MY PASSPORT PORTABLE USB3.0",
+      "variant": "6TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 249.0
+    },
+    {
+      "category": "EXTERNAL HDD",
+      "brand": null,
+      "product": "ONE TOUCH PORTABLE",
+      "variant": "4TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 175.0
+    },
+    {
+      "category": "EXTERNAL HDD",
+      "brand": null,
+      "product": "ONE TOUCH PORTABLE",
+      "variant": "5TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 198.0
+    },
+    {
+      "category": "EXTERNAL HDD",
+      "brand": null,
+      "product": "ULTRA TOUCH PORTABLE USB TYPE-C",
+      "variant": "4TB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 205.0
+    }
+  ],
+  "numeric_tokens_in_source": 0,
+  "status": "quarantined",
+  "quarantine_reason": "requalify: fails current gates (rows_grounded+prices_covered)",
+  "raw_response": null
+}

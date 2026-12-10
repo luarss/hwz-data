@@ -1,0 +1,113 @@
+{
+  "sha256": "9a3ae387042a99a4d71d32404b295b72148a1108f1d84664ccbbb84b137f6288",
+  "vendor": "dynacore",
+  "page_number": 7,
+  "method": "text_layer_llm",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "rows": [
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS VIVOBOOK GO 14/15 AMD RYZEN 5 7520U",
+      "variant": "Normal Price",
+      "bundle_cpu": null,
+      "warranty": "1 Year",
+      "price_sgd": 725.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS VIVOBOOK GO 14/15 AMD RYZEN 5 7520U",
+      "variant": "Promo Price",
+      "bundle_cpu": null,
+      "warranty": "1 Year",
+      "price_sgd": 629.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS VIVOBOOK GO 15 AMD RYZEN 3 7320U",
+      "variant": "Normal Price",
+      "bundle_cpu": null,
+      "warranty": "1 Year",
+      "price_sgd": 659.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS VIVOBOOK GO 15 AMD RYZEN 3 7320U",
+      "variant": "Promo Price",
+      "bundle_cpu": null,
+      "warranty": "1 Year",
+      "price_sgd": 588.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS VIVOBOOK S14 INTEL CORE ULTRA 7 PROCESSOR 255H",
+      "variant": "Normal Price",
+      "bundle_cpu": null,
+      "warranty": "2 Year",
+      "price_sgd": 1699.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS VIVOBOOK S14 INTEL CORE ULTRA 7 PROCESSOR 255H",
+      "variant": "Promo Price",
+      "bundle_cpu": null,
+      "warranty": "2 Year",
+      "price_sgd": 1517.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS VIVOBOOK S16 INTEL CORE ULTRA 7 PROCESSOR 255H",
+      "variant": "Normal Price",
+      "bundle_cpu": null,
+      "warranty": "2 Year",
+      "price_sgd": 1699.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS VIVOBOOK S16 INTEL CORE ULTRA 7 PROCESSOR 255H",
+      "variant": "Promo Price",
+      "bundle_cpu": null,
+      "warranty": "2 Year",
+      "price_sgd": 1517.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ZENBOOK 14 INTEL CORE ULTRA 7 PROCESSOR 255H",
+      "variant": "Normal Price",
+      "bundle_cpu": null,
+      "warranty": "2 Year",
+      "price_sgd": 2199.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ZENBOOK 14 INTEL CORE ULTRA 7 PROCESSOR 255H",
+      "variant": "Promo Price",
+      "bundle_cpu": null,
+      "warranty": "2 Year",
+      "price_sgd": 1978.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ZENBOOK S 14 INTEL CORE ULTRA 7 PROCESSOR 258V",
+      "variant": "Normal Price",
+      "bundle_cpu": null,
+      "warranty": "2 Year",
+      "price_sgd": 2799.0
+    }
+  ],
+  "numeric_tokens_in_source": 0,
+  "status": "quarantined",
+  "quarantine_reason": "requalify: fails current gates (rows_grounded)",
+  "raw_response": null
+}

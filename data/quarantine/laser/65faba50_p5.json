@@ -1,0 +1,95 @@
+{
+  "sha256": "65faba508ef429d062237451dda8a651a893a4d2d11b2637f910247d1293c916",
+  "vendor": "laser",
+  "page_number": 5,
+  "method": "text_layer_llm",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "rows": [
+    {
+      "category": null,
+      "brand": "NZXT",
+      "product": "NZXT MIKE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 119.0
+    },
+    {
+      "category": null,
+      "brand": "Philips",
+      "product": "Philips 24E1N1200A 23.8” Monitor",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 128.0
+    },
+    {
+      "category": null,
+      "brand": "Philips",
+      "product": "Philips 27E1N1200A 27” Monitor",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 148.0
+    },
+    {
+      "category": "PORTABLE MONITOR",
+      "brand": "Lenovo",
+      "product": "ThinkVision M15 15.6”",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 225.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS Zen Screen MB166C Portable Monitor",
+      "variant": "15.6”",
+      "bundle_cpu": null,
+      "warranty": "3 Years Local Warranty",
+      "price_sgd": 225.0
+    },
+    {
+      "category": null,
+      "brand": "AOC",
+      "product": "AOC 24G4 Gaming Monitor",
+      "variant": "24G4",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 178.0
+    },
+    {
+      "category": null,
+      "brand": "AOC",
+      "product": "AOC 27G4 Gaming Monitor",
+      "variant": "27G4",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 203.0
+    },
+    {
+      "category": null,
+      "brand": "AOC",
+      "product": "AOC Q27G4 QHD 2560 x 1440",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": "3 Years Warranty",
+      "price_sgd": 285.0
+    },
+    {
+      "category": null,
+      "brand": "Lenovo",
+      "product": "ThinkVision T23d-10",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 129.0
+    }
+  ],
+  "numeric_tokens_in_source": 0,
+  "status": "quarantined",
+  "quarantine_reason": "requalify: fails current gates (rows_grounded+prices_covered)",
+  "raw_response": null
+}

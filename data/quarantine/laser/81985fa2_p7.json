@@ -1,0 +1,32 @@
+{
+  "sha256": "81985fa2ce26e1cda5f54ad5ba5d585b0d8a58362f41324f75aa30ed4307d3be",
+  "vendor": "laser",
+  "page_number": 7,
+  "method": "text_layer_llm",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "rows": [
+    {
+      "category": null,
+      "brand": null,
+      "product": "BE7200 Mesh 10G Wi-Fi 7 Router DPN-BE7212GR",
+      "variant": "LAUNCH SPECIAL",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 199.0
+    },
+    {
+      "category": null,
+      "brand": null,
+      "product": "BE7200 Mesh 10G Wi-Fi 7 Router DPN-BE7212GR",
+      "variant": "Limited Sets",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 299.0
+    }
+  ],
+  "numeric_tokens_in_source": 0,
+  "status": "quarantined",
+  "quarantine_reason": "requalify: fails current gates (prices_covered)",
+  "raw_response": null
+}

@@ -1,0 +1,680 @@
+{
+  "sha256": "074ddfa4beaac246d33fc457bde863660c0d53d6e152007486da8ae1692eb5ab",
+  "vendor": "dynacore",
+  "page_number": 22,
+  "method": "text_layer_llm",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "rows": [
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "iPad mini Wi-Fi + Cellular",
+      "variant": "256GB - Space Grey",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1025.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "iPad mini Wi-Fi + Cellular",
+      "variant": "256GB - Blue",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1025.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "iPad mini Wi-Fi + Cellular",
+      "variant": "256GB - Starlight",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1025.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "iPad mini Wi-Fi + Cellular",
+      "variant": "256GB - Purple",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1025.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "iPad mini Wi-Fi + Cellular",
+      "variant": "512GB - Space Grey",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1310.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "iPad mini Wi-Fi + Cellular",
+      "variant": "512GB - Blue",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1310.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "iPad mini Wi-Fi + Cellular",
+      "variant": "512GB - Starlight",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1310.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "iPad mini Wi-Fi + Cellular",
+      "variant": "512GB - Purple",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1310.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "11-inch iPad Pro WiFi 256GB with Standard glass",
+      "variant": "Space Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1424.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "11-inch iPad Pro WiFi 256GB with Standard glass",
+      "variant": "Silver",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1424.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "11-inch iPad Pro WiFi 512GB with Standard glass",
+      "variant": "Space Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1709.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "11-inch iPad Pro WiFi 512GB with Standard glass",
+      "variant": "Silver",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1709.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "11-inch iPad Pro WiFi 1TB with Standard glass",
+      "variant": "Space Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2279.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "11-inch iPad Pro WiFi 1TB with Standard glass",
+      "variant": "Silver",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2279.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "11-inch iPad Pro WiFi 2TB with Standard glass",
+      "variant": "Space Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2849.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "11-inch iPad Pro WiFi 2TB with Standard glass",
+      "variant": "Silver",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2849.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "11-inch iPad Pro WiFi 1TB with Nano-texture Glass",
+      "variant": "Space Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2422.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "11-inch iPad Pro WiFi 1TB with Nano-texture Glass",
+      "variant": "Silver",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2422.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "11-inch iPad Pro WiFi 2TB with Nano-texture Glass",
+      "variant": "Space Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2992.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "11-inch iPad Pro WiFi 2TB with Nano-texture Glass",
+      "variant": "Silver",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2992.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "11-inch iPad Pro WiFi + Cellular 256GB with Standard glass",
+      "variant": "Space Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1709.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "11-inch iPad Pro WiFi + Cellular 256GB with Standard glass",
+      "variant": "Silver",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1709.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "11-inch iPad Pro WiFi + Cellular 512GB with Standard glass",
+      "variant": "Space Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1994.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "11-inch iPad Pro WiFi + Cellular 512GB with Standard glass",
+      "variant": "Silver",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1994.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "11-inch iPad Pro WiFi + Cellular 1TB with Standard glass",
+      "variant": "Space Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2564.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "11-inch iPad Pro WiFi + Cellular 1TB with Standard glass",
+      "variant": "Silver",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2564.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "11-inch iPad Pro WiFi + Cellular 2TB with Standard glass",
+      "variant": "Space Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3134.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "11-inch iPad Pro WiFi + Cellular 2TB with Standard glass",
+      "variant": "Silver",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3134.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "11-inch iPad Pro WiFi + Cellular 1TB with Nano-texture Glass",
+      "variant": "Space Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2707.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "11-inch iPad Pro WiFi + Cellular 1TB with Nano-texture Glass",
+      "variant": "Silver",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2707.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "11-inch iPad Pro WiFi + Cellular 2TB with Nano-texture Glass",
+      "variant": "Space Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3277.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "11-inch iPad Pro WiFi + Cellular 2TB with Nano-texture Glass",
+      "variant": "Silver",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3277.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "13-inch iPad Pro WiFi 256GB with Standard glass",
+      "variant": "Space Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1899.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "13-inch iPad Pro WiFi 256GB with Standard glass",
+      "variant": "Silver",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1899.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "13-inch iPad Pro WiFi 512GB with Standard glass",
+      "variant": "Space Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2184.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "13-inch iPad Pro WiFi 512GB with Standard glass",
+      "variant": "Silver",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2184.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "13-inch iPad Pro WiFi 1TB with Standard glass",
+      "variant": "Space Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2754.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "13-inch iPad Pro WiFi 1TB with Standard glass",
+      "variant": "Silver",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2754.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "13-inch iPad Pro WiFi 2TB with Standard glass",
+      "variant": "Space Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3324.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "13-inch iPad Pro WiFi 2TB with Standard glass",
+      "variant": "Silver",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3324.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "13-inch iPad Pro WiFi 1TB with Nano-texture Glass",
+      "variant": "Space Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2897.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "13-inch iPad Pro WiFi 1TB with Nano-texture Glass",
+      "variant": "Silver",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2897.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "13-inch iPad Pro WiFi 2TB with Nano-texture Glass",
+      "variant": "Space Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3467.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "13-inch iPad Pro WiFi 2TB with Nano-texture Glass",
+      "variant": "Silver",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3467.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "13-inch iPad Pro WiFi + Cellular 256GB with Standard glass",
+      "variant": "Space Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2184.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "13-inch iPad Pro WiFi + Cellular 256GB with Standard glass",
+      "variant": "Silver",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2184.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "13-inch iPad Pro WiFi + Cellular 512GB with Standard glass",
+      "variant": "Space Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2469.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "13-inch iPad Pro WiFi + Cellular 512GB with Standard glass",
+      "variant": "Silver",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2469.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "13-inch iPad Pro WiFi + Cellular 1TB with Standard glass",
+      "variant": "Space Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3039.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "13-inch iPad Pro WiFi + Cellular 1TB with Standard glass",
+      "variant": "Silver",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3039.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "13-inch iPad Pro WiFi + Cellular 2TB with Standard glass",
+      "variant": "Space Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3609.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "13-inch iPad Pro WiFi + Cellular 2TB with Standard glass",
+      "variant": "Silver",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3609.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "13-inch iPad Pro WiFi + Cellular 1TB with Nano-texture Glass",
+      "variant": "Space Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3182.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "13-inch iPad Pro WiFi + Cellular 1TB with Nano-texture Glass",
+      "variant": "Silver",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3182.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "13-inch iPad Pro WiFi + Cellular 2TB with Nano-texture Glass",
+      "variant": "Space Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3752.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "13-inch iPad Pro WiFi + Cellular 2TB with Nano-texture Glass",
+      "variant": "Silver",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3752.0
+    },
+    {
+      "category": "Apple TV & Homepods",
+      "brand": "Apple",
+      "product": "Apple TV 4K Wi‑Fi with 64GB storage",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 193.0
+    },
+    {
+      "category": "Apple TV & Homepods",
+      "brand": "Apple",
+      "product": "Apple TV 4K Wi‑Fi + Ethernet with 128GB storage",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 231.0
+    },
+    {
+      "category": "Apple TV & Homepods",
+      "brand": "Apple",
+      "product": "Siri Remote",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 86.0
+    },
+    {
+      "category": "Apple TV & Homepods",
+      "brand": "Apple",
+      "product": "HomePod mini",
+      "variant": "Midnight",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 133.0
+    },
+    {
+      "category": "Apple TV & Homepods",
+      "brand": "Apple",
+      "product": "HomePod mini",
+      "variant": "Blue",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 133.0
+    },
+    {
+      "category": "Apple TV & Homepods",
+      "brand": "Apple",
+      "product": "HomePod mini",
+      "variant": "Orange",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 133.0
+    },
+    {
+      "category": "Apple TV & Homepods",
+      "brand": "Apple",
+      "product": "HomePod mini",
+      "variant": "Space Grey",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 133.0
+    },
+    {
+      "category": "Apple TV & Homepods",
+      "brand": "Apple",
+      "product": "HomePod mini",
+      "variant": "White",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 133.0
+    },
+    {
+      "category": "Apple TV & Homepods",
+      "brand": "Apple",
+      "product": "HomePod mini",
+      "variant": "Yellow",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 133.0
+    },
+    {
+      "category": "Apple TV & Homepods",
+      "brand": "Apple",
+      "product": "HomePod",
+      "variant": "Midnight",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 411.0
+    },
+    {
+      "category": "Apple TV & Homepods",
+      "brand": "Apple",
+      "product": "HomePod",
+      "variant": "White",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 411.0
+    },
+    {
+      "category": "Apple Accessories",
+      "brand": "Apple",
+      "product": "AirPods 4",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 189.0
+    },
+    {
+      "category": "Apple Accessories",
+      "brand": "Apple",
+      "product": "AirPods 4 with Active Noise Cancellation",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 237.0
+    },
+    {
+      "category": "Apple Accessories",
+      "brand": "Apple",
+      "product": "AirPods Pro 3",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 332.0
+    },
+    {
+      "category": "Apple Accessories",
+      "brand": "Apple",
+      "product": "AirPods Pro (2nd generation) with MagSafe Case (USB ‑ C)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 332.0
+    },
+    {
+      "category": "Apple Accessories",
+      "brand": "Apple",
+      "product": "EarPods with Lightning Connector",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 28.0
+    },
+    {
+      "category": "Apple Accessories",
+      "brand": "Apple",
+      "product": "EarPods with 3.5mm Headphone Plug",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 28.0
+    },
+    {
+      "category": "Apple Accessories",
+      "brand": "Apple",
+      "product": "EarPods (USB-C)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 28.0
+    }
+  ],
+  "numeric_tokens_in_source": 0,
+  "status": "quarantined",
+  "quarantine_reason": "requalify: fails current gates (rows_grounded)",
+  "raw_response": null
+}

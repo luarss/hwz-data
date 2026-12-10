@@ -1,0 +1,5135 @@
+{
+  "sha256": "ae0ec7ceb314c0d480f891a368d0530535468ed5809a579a284ba828f06fb578",
+  "vendor": "bizgram",
+  "page_number": 9,
+  "method": "text_layer_llm",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "rows": [
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-doorlockrelay-1p",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 180.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-doorlockrelay-2p",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 234.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-patch-el-0.15m-w",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 9.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-patch-el-0.15m-w-24",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 125.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-patch-el-0.3m-w",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 10.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-patch-el-12m-w",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 35.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-patch-el-15m-w",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 40.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-patch-el-1m-w",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 11.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-patch-el-2m-w",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 12.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-patch-el-3m-w",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 16.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-patch-el-5m-w",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 18.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-patch-el-8m-w",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 24.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-patch-el-c6a-0.15m-w",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 10.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-patch-el-0.15m-w-24",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 145.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-patch-el-c6a-0.3m-w",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 11.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-patch-el-c6a-12m-w",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 43.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-patch-el-c6a-15m-w",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 50.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-patch-el-c6a-1m-w",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 12.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-patch-el-c6a-2m-w",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 15.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-patch-el-c6a-3m-w",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 17.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-patch-el-c6a-5m-w",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 22.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-patch-el-c6a-8m-w",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 28.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-patch-outdoor-1m-bk",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 9.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-patch-outdoor-1m-w",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 9.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-patch-outdoor-2m-bk",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 10.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-patch-outdoor-2m-w",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 10.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-patch-outdoor-3m-bk",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 11.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-patch-outdoor-3m-w",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 11.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-patch-outdoor-5m-bk",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 15.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-patch-outdoor-5m-w",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 15.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-patch-outdoor-8m-bk",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 19.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-patch-outdoor-8m-w",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 19.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-patch-outdoor-c6a-12m-w",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 46.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-patch-outdoor-c6a-15m-w",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 53.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-patch-outdoor-c6a-1m-w",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 16.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-patch-outdoor-c6a-2m-w",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 17.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-patch-outdoor-c6a-3m-w",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 20.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-patch-outdoor-c6a-5m-w",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 24.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-patch-outdoor-c6a-8m-w",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 32.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-pt-0.5m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 17.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-pt-1.5m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 22.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-pt-10m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 64.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-pt-20m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 96.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-pt-30m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 142.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-pt-3m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 32.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-pt-50m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 237.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-pt-5m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 48.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cable-pt-ext",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 48.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cablehs-1m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 30.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cablesb-100w-0.3m-bk",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 32.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cablesb-100w-1m-bk",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cablesb-100w-2m-bk",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 47.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-camera-am-",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 74.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-camera-dm",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 87.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-camera-jb",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 74.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-chime-poe",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 119.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-ckg2-plus stand",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 30.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cm-rj45-10g",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 84.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cm-rj45-1g",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 27.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cm-rj45-mg",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 102.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-crb",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cre",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 32.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-crs",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cwdm-4",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 291.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-cwdm-8",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 506.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-dac-qsfp28-0.5m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 55.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-dac-qsfp28-0.5m-10",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 418.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-dac-qsfp28-1m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 61.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-dac-qsfp28-1m-10",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 461.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-dac-qsfp28-3m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 84.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-dac-sfp10-0.5m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 23.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-dac-sfp10-1m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 24.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-dac-sfp10-3m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 32.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-dac-sfp28-0.5m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 37.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-dac-sfp28-1m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-dac-sfp28-3m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 58.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-dac-sfp28-5m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 81.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-display-am",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 456.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-display-fm",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 304.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-display-sm",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 199.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-display-ts",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 230.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-dome-fm-w",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 58.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-dome-ws-w",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 43.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-dual-power-injector",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 119.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-evsl-stand-adapter",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 42.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-fiber-sr-kit",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 46.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-flex-cam-pwm-black",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 20.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-flex-cam-pwm-black-3",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 53.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-flex-cam-pwm-white",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 20.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-flex-cam-pwm-white-3",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 53.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-fm",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 43.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-fm-17cm",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 46.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-g4 doorbell pro poe-gang box",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 61.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-g4 doorbell pro poe-gang box-white",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 61.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-g4-db-pro-cover-brick",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 46.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-g4-dbp-cablesb-7m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 49.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-g4-dome-arm mount",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 30.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-g4-ins-cablesb-4.5m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 33.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-g4-ins-cover",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 19.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-g5-domeltra-fm-",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 58.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-g5-enhancer",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 147.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-g5-ptz-ca",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 43.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-g5-ptz-ca-b",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 43.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-g5-ptz-cm",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 30.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-g5-ptz-cm-b",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 30.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-g5-ptz-icm",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 58.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-g5-ptz-pm",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 30.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-g5-ptz-pm-b",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 30.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-g5-ptz-sm",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 43.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-g5-ptz-sm-b",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 43.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-gb-plate-w",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 58.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-hdd-e-16tb",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 568.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-hdd-e-24tb",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 810.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-hdd-e-8tb",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 391.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-hdd-s-8tb",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 308.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-intercom-fm",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 72.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-intercom-sam",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 72.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-intercom-sunshield",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 72.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-intercom-viewer-ts",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 43.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-intercom-wm",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 72.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-junctiontility",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 173.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-keystone-blank-insert",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 32.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-keystone-blank-insert-th",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 32.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-keystone-coupler-c6",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 43.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-keystone-coupler-c6a",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 58.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-keystone-jack-c6",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 43.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-keystone-jack-c6a",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 58.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-lite-ap-am",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 32.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-lre",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 46.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-oadp-sc-apc-50",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 15.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-ofc-m2-lulu-0.5m-50",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 254.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-ofc-m2-lulu-10m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 23.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-ofc-m2-lulu-15m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 33.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-ofc-m2-lulu-1m-50",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 263.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-ofc-m2-lulu-30m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 48.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-ofc-m2-lulu-3m-50",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 390.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-ofc-m2-lulu-5m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 16.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-ofc-ma-mpmp-0.5m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 68.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-ofc-ma-mpmp-0.5m-10",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 578.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-ofc-ma-mpmp-100m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 686.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-ofc-ma-mpmp-10m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 160.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-ofc-ma-mpmp-15m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 217.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-ofc-ma-mpmp-1m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 72.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-ofc-ma-mpmp-1m-10",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 587.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-ofc-ma-mpmp-30m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 281.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-ofc-ma-mpmp-3m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 87.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-ofc-ma-mpmp-3m-10",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 812.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-ofc-ma-mpmp-5m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 102.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-ofc-ma-mpmp-60m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 416.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-ofc-mm-0.5m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 9.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-ofc-mm-1m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 10.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-ofc-mm-2m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 12.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-ofc-mm-3m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 14.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-ofc-mm-5m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 15.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-ofc-s2-lulu-0.5m-50",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 254.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-ofc-s2-lulu-10m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 23.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-ofc-s2-lulu-15m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 33.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-ofc-s2-lulu-1m-50",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 263.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-ofc-s2-lulu-30m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 48.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-ofc-s2-lulu-3m-50",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 390.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-ofc-s2-lulu-5m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 16.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-ofc-sa-mpmp-0.5m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 97.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-ofc-sa-mpmp-0.5m-10",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 848.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-ofc-sa-mpmp-10m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 116.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-ofc-sa-mpmp-1m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 97.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-ofc-sa-mpmp-1m-10",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 848.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-ofc-sa-mpmp-3m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 102.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-ofc-sa-mpmp-3m-10",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 866.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-ofc-sa-mpmp-5m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 106.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-ofc-sm-patch-apc-apc",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 7.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-ofc-sm-patchpc-apc",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 5.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-om-mm-10g-d",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 32.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-om-mm-10g-d-2",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 61.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-om-mm-10g-d-20",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 521.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-om-mm-1g-d",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 16.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-om-mm-1g-d-2",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 27.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-om-mm-1g-d-20",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 233.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-om-qsfp28-lr4",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 432.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-om-qsfp28-psm4",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 260.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-om-qsfp28-sr4",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 102.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-om-sfp10-1270",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 145.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-om-sfp10-1290",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 145.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-om-sfp10-1310",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 145.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-om-sfp10-1330",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 145.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-om-sfp10-1450",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 217.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-om-sfp10-1470",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 217.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-om-sfp10-1490",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 217.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-om-sfp10-1510",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 217.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-om-sfp10-1530",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 217.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-om-sfp10-1550",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 217.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-om-sfp10-1570",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 217.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-om-sfp10-1590",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 217.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-om-sfp28-lr",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 173.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-om-sfp28-sr",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 74.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-om-sm-10g-d-2",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 131.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-om-sm-10g-d-20",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1168.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-om-sm-10g-s-2",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 242.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-om-sm-10g-s-20",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2176.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-om-sm-1g-s-2",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 37.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-om-sm-1g-s-20",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 304.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-poe+-2.5g",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 30.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-poe+sbc",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 72.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-poe++-10g",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 58.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-pro-ap-am",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-pro-max-16-rm",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 72.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-psu-12v-150w",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 177.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-psu-12v-550w",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 231.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-psu-12v-550wk",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 231.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-psu-27v-250w",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 201.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-psudw",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 193.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-rack-ear-1u",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 16.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-rack-ear-2u",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 24.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-rack-panel-blank-1u",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 32.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-rack-panel-blank-2u",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 47.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-rack-panel-brush-1u",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 62.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-rack-panel-patch-blank-24",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 47.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-rack-panel-vented-1u",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 47.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-rack-panel-vented-2u",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 62.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-rack-pm-kit",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 74.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-rack-shelf-tl",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 78.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-rack-stacking-kit",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 93.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-reader-jb-b",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 46.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-reader-jb-w",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 46.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-reader-pro-am-b",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 46.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-reader-pro-am-w",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 46.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-reader-pro-jb-b",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 46.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-reader-pro-jb-w",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 46.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-retrofit-poe-2wire",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 145.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-rj45-cover",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 32.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-switch-din",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 24.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-switch-fm",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 24.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc7-cover",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 58.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc7-pro-wall-cover",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 43.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc7-pro-wall-fm",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 58.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc7-pro-wall-ts",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 58.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uaccf-ac-100w",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 96.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uaccf-om-xgs",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 425.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uaccf-wdm-xgs",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 390.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacckltra-omni-antenna",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 30.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacckltra-panel-antenna",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 58.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uaccmr-ts",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 30.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uaccplink-sfp28-0.15m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 43.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uaccplink-sfp28-0.15m-10",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 361.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uaccplink-sfp28-0.3m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 58.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uaccplink-sfp28-30m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 118.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uaccplink-sfp28-3m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 89.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uacc-wave-ap-micro-mount",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 148.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uap-ac-hd",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 447.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uap-ac-iw",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 134.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uap-ac-lite",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 119.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uap-ac-lr",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 147.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uap-ac-m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 134.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uap-ac-m-pro",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 263.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uap-ac-pro",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 206.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uap-ac-shd",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 614.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uap-flexhd",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 270.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uap-iw-hd",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 246.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uap-iw-hd-jb-25",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 142.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uap-nanohd",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 240.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uap-nanohd-3",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 697.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uap-nanohd-5",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1181.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uap-xg",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1073.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti ubb",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 722.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti ubb-xg",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1586.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uc-cast",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 304.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uc-cast-lite",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 254.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uc-cast-pro",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 396.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uc-dac-sfp+",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 24.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uc-dac-sfp28",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 48.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uc-display",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1063.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti ucg-fiber",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 570.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti ucg-max",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 403.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti ucg-ultra",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 185.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uck-g2",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 193.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uck-g2-ssd",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 381.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti udb",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 147.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti udb-pro",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 292.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti udb-pro-sector",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 295.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti udbk",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 147.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti udc-1",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 27.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti udc-2",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 34.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti udc-3",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 40.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti udm",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 460.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti udm-pro",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 582.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti udm-pro-max",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 882.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti udm-se",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 738.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti udmk",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 460.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti udr",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 333.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti udr7",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 407.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti udr7k",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 407.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti udw",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1532.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uf-adapter-apc-50",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 15.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uf-ae",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 42.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uf-gp-b+",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 107.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uf-gp-c+",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 118.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uf-instant",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 61.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uf-loco",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 68.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uf-loco-20",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1207.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uf-loco-5",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 308.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uf-nano",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 102.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uf-olt",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2161.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uf-olt-4",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1369.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uf-rj45-10g",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 102.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uf-rj45-1g",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 27.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uf-sm-10g-20",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1168.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uf-sm-10g-s",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 242.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uf-sm-10g-s-20",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2176.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uf-sm-1g-s-20",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 304.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uf-sm-patchpc-apc",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 5.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uf-splitter-16",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uf-splitter-32",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 65.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uf-splitter-4",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 17.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uf-splitter-8",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 22.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uf-terminal-box",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 46.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uf-wifi",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 106.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uf-wifi6",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 150.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uf-wifi6k",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 150.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti ufp-viewport",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 313.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uisp-box",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 93.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uisp-box-plus",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 155.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uisp-cable-carrier",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 254.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uisp-cable-pro",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 192.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uisp-connector-gnd",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 33.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uisp-console",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 396.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uisp-dish",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 246.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uisp-fiber-olt-xgs",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3690.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uisp-fiber-xg",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 154.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uisp-fiber-xgs",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 217.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uisp-horn",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 269.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uisp-p",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 451.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uisp-p-pro",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 767.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uisp-r",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 172.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uisp-r-pro",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 613.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uisp-s",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 172.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uisp-s-plus",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 585.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uisp-s-pro",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 594.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti ukltra",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 118.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uma-d",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 132.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti umr",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 300.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti umr-industrial",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 288.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti umr-industrialk",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 288.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti umrltra",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 145.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti unas-pro",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 767.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti unas-prok",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 767.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti unvr",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 457.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti unvr-pro",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 758.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti up-ai-port",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 395.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti up-chime",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 93.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti up-floodlight",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 154.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti up-sense",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 87.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti up-superlink",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 188.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti upl-amp-b",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 901.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti upl-amp-w",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 901.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti us-24",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 288.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti us-48",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 559.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti us-xg-6poe",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 856.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti usg",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 163.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti usg-pro-4",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 399.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti usp-cable",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 48.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti usp-rps",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 614.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti usw-16-poe",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 438.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti usw-24",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 332.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti usw-24-poe",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 553.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti usw-48",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 585.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti usw-48-poe",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 861.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti usw-aggregation",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 390.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti usw-aggregationk",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 390.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti usw-enterprise-24-poe",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1153.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti usw-enterprise-48-poe",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2250.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti usw-enterprise-8-poe",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 686.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti usw-enterprisexg-24",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1819.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti usw-flex",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 150.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti usw-flex-2.5g-5",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 78.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti usw-flex-2.5g-8",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 233.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti usw-flex-2.5g-8-poe",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 291.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti usw-flex-3",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 407.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti usw-flex-mini",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 48.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti usw-flextility",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 71.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti usw-flex-xg",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 434.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti usw-industrial",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 740.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti usw-lite-16-poe",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 300.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti usw-lite-8-poe",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 164.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti usw-mission-critical",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1442.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti usw-pro-24",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 576.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti usw-pro-24-poe",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1008.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti usw-pro-48",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 865.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti usw-pro-48-poe",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1583.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti usw-pro-8-poe",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 434.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti usw-pro-aggregation",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1264.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti usw-pro-hd-24",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 884.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti usw-pro-hd-24-poe",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1442.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti usw-pro-max-16",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 407.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti usw-pro-max-16-poe",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 578.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti usw-pro-max-24",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 651.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti usw-pro-max-24-poe",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1134.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti usw-pro-max-48",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 938.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti usw-pro-max-48-poe",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1819.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uswltra",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 147.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uswltra-210w",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 291.0
+    },
+    {
+      "category": null,
+      "brand": "ubiquiti",
+      "product": "ubiquiti uswltra-60w",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 204.0
+    },
+    {
+      "category": null,
+      "brand": "Edimax",
+      "product": "Edimax EW-7811ULC AC600 Wireless D",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 18.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "LIAN LI",
+      "product": "LIAN LI UNI FAN TL 120-1pc Pack Bl",
+      "variant": "120-1pc Pack Bl",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 45.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "LIAN LI",
+      "product": "LIAN LI UNI FAN TL 120-1pc White /",
+      "variant": "120-1pc White",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 45.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "LIAN LI",
+      "product": "LIAN LI UNI FAN Reverse TL 120-1pc",
+      "variant": "Reverse TL 120-1pc",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 45.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "LIAN LI",
+      "product": "LIAN LI UNI FAN Reverse TL 120-1pc",
+      "variant": "Reverse TL 120-1pc",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 45.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "LIAN LI",
+      "product": "LIAN LI UNI FAN TL 120-3 with cont",
+      "variant": "TL 120-3 with cont",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 137.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "LIAN LI",
+      "product": "LIAN LI UNI FAN TL 120-3 with cont",
+      "variant": "TL 120-3 with cont",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 137.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "LIAN LI",
+      "product": "LIAN LI UNI FAN Reverse TL 120-3 w",
+      "variant": "Reverse TL 120-3",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 137.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "LIAN LI",
+      "product": "LIAN LI UNI FAN Reverse TL 120-3 w",
+      "variant": "Reverse TL 120-3",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 137.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "LIAN LI",
+      "product": "LIAN LI UNI FAN TL 140-1pc Pack Bl",
+      "variant": "TL 140-1pc Pack Bl",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 48.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "LIAN LI",
+      "product": "LIAN LI UNI FAN TL 140-1pc Pack Wh",
+      "variant": "TL 140-1pc Pack Wh",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 48.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "LIAN LI",
+      "product": "LIAN LI UNI Reverse TL 140mm-1pc P",
+      "variant": "Reverse TL 140mm-1pc",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 48.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "LIAN LI",
+      "product": "LIAN LI UNI Reverse TL 140mm-1pc P",
+      "variant": "Reverse TL 140mm-1pc",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 48.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "LIAN LI",
+      "product": "LIAN LI UNI FAN TL LCD 120-3 with",
+      "variant": "TL LCD 120-3",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 216.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "LIAN LI",
+      "product": "LIAN LI UNI FAN TL LCD 120-3 with",
+      "variant": "TL LCD 120-3",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 216.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "LIAN LI",
+      "product": "LIAN LI UNI FAN Reverse TL LCD 120",
+      "variant": "Reverse TL LCD 120",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 216.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "LIAN LI",
+      "product": "LIAN LI UNI FAN Reverse TL LCD 120",
+      "variant": "Reverse TL LCD 120",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 216.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "LIAN LI",
+      "product": "LIAN LI UNI FAN TL LCD 120-1 Black",
+      "variant": "TL LCD 120-1 Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 72.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "LIAN LI",
+      "product": "LIAN LI UNI FAN TL LCD 120-1 White",
+      "variant": "TL LCD 120-1 White",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 72.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "LIAN LI",
+      "product": "LIAN LI UNI FAN Reverse TL LCD 120",
+      "variant": "Reverse TL LCD 120",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 72.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "LIAN LI",
+      "product": "LIAN LI UNI FAN Reverse TL LCD 120",
+      "variant": "Reverse TL LCD 120",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 72.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "LIAN LI",
+      "product": "LIAN LI UNI FAN TL LCD 140-1 black",
+      "variant": "TL LCD 140-1 black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 78.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "LIAN LI",
+      "product": "LIAN LI UNI FAN TL LCD 140-1 White",
+      "variant": "TL LCD 140-1 White",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 78.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "LIAN LI",
+      "product": "LIAN LI UNI FAN Reverse TL LCD 140",
+      "variant": "Reverse TL LCD 140",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 78.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "LIAN LI",
+      "product": "LIAN LI UNI FAN Reverse TL LCD 140",
+      "variant": "Reverse TL LCD 140",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 78.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Lian Li",
+      "product": "Lian Li Uni Fan P28 3pc PacK - Bla",
+      "variant": "3pc Pack Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 93.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Lian Li",
+      "product": "Lian Li Uni Fan P28 3pc PacK - Whi",
+      "variant": "3pc Pack White",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 93.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Lian Li",
+      "product": "Lian Li Uni Fan P28 1pc Pack - Bla",
+      "variant": "1pc Pack Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 35.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Lian Li",
+      "product": "Lian Li Uni Fan P28 1pc Pack - Whi",
+      "variant": "1pc Pack White",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 35.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "LIAN LI",
+      "product": "LIAN LI UNI FAN SL-INF 120 RGB 3pc",
+      "variant": "SL-INF 120 RGB 3pc",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 127.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "LIAN LI",
+      "product": "LIAN LI UNI FAN SL-INF 120 RGB 3pc",
+      "variant": "SL-INF 120 RGB 3pc",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 127.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "LIAN LI",
+      "product": "LIAN LI UNI FAN SL-INF 120 RGB 1pc",
+      "variant": "SL-INF 120 RGB 1pc",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "LIAN LI",
+      "product": "LIAN LI UNI FAN SL-INF 120 RGB 1pc",
+      "variant": "SL-INF 120 RGB 1pc",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "LIAN LI",
+      "product": "LIAN LI UNI FAN SL-INF 120 Single",
+      "variant": "SL-INF 120 Single",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "LIAN LI",
+      "product": "LIAN LI UNI FAN SL-INF 120 Single",
+      "variant": "SL-INF 120 Single",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "LIAN LI",
+      "product": "LIAN LI UNI FAN SL-INF 140 Single",
+      "variant": "SL-INF 140 Single",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 42.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "LIAN LI",
+      "product": "LIAN LI UNI FAN SL-INF 140 Single",
+      "variant": "SL-INF 140 Single",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 42.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Lian Li",
+      "product": "Lian Li Uni Fan SL 140 2pcs Pack w",
+      "variant": "SL 140 2pcs Pack",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 96.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Lian Li",
+      "product": "Lian Li Uni Fan SL 140 2pcs Pack w",
+      "variant": "SL 140 2pcs Pack",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 96.0
+    },
+    {
+      "category": null,
+      "brand": "LIAN-LI",
+      "product": "LIAN-LI USB 2.0 1 to 3 Port (Type",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 29.0
+    },
+    {
+      "category": null,
+      "brand": "Lian Li",
+      "product": "Lian Li RB-001 Radiator Offset Mou",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 15.0
+    },
+    {
+      "category": null,
+      "brand": "Lian Li",
+      "product": "Lian Li GB-001X Anti-Sag Bracket f",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 19.0
+    },
+    {
+      "category": null,
+      "brand": "Lian Li",
+      "product": "Lian Li A3 left glass panel Black",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 29.0
+    },
+    {
+      "category": null,
+      "brand": "Lian Li",
+      "product": "Lian Li A3 left glass panel White",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 29.0
+    },
+    {
+      "category": null,
+      "brand": "LIAN LI",
+      "product": "LIAN LI wireless RGB STRIMER PL",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 99.0
+    },
+    {
+      "category": null,
+      "brand": "LIAN LI",
+      "product": "LIAN LI wireless RGB STRIMER PL",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 69.0
+    },
+    {
+      "category": null,
+      "brand": "LIAN LI",
+      "product": "LIAN LI ADDRESSABLE RGB STRIMER PL",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 95.0
+    },
+    {
+      "category": null,
+      "brand": "LIAN LI",
+      "product": "LIAN LI ADDRESSABLE RGB STRIMER PL",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 89.0
+    },
+    {
+      "category": null,
+      "brand": "Sony",
+      "product": "PlayStation Pro",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1134.0
+    },
+    {
+      "category": null,
+      "brand": "Sony",
+      "product": "PlayStation 5 Disc Drive",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 210.0
+    },
+    {
+      "category": null,
+      "brand": "LIAN-LI",
+      "product": "LIAN-LI UNI FAN TL L-Connect3 cont",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 49.0
+    },
+    {
+      "category": null,
+      "brand": "LIAN-LI",
+      "product": "LIAN-LI UNI FAN TL L-Connect3 cont",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 49.0
+    },
+    {
+      "category": null,
+      "brand": "Sony",
+      "product": "Sony PlayStation Portal",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 330.0
+    },
+    {
+      "category": null,
+      "brand": "LIAN LI",
+      "product": "PCI-e 4.0 X16 Riser cable, 200mm /",
+      "variant": "200mm",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 99.0
+    },
+    {
+      "category": null,
+      "brand": "LIAN LI",
+      "product": "PCI-e 4.0 X16 Riser cable, 900mm /",
+      "variant": "900mm",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 145.0
+    },
+    {
+      "category": null,
+      "brand": "LIAN LI",
+      "product": "PCI-e 4.0 X16 Riser cable, 900mm /",
+      "variant": "900mm",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 145.0
+    },
+    {
+      "category": null,
+      "brand": "Valve",
+      "product": "Valve Steam Deck 512GB Console OLED",
+      "variant": "512GB OLED",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 882.0
+    },
+    {
+      "category": null,
+      "brand": "Lian Li",
+      "product": "Lian LI A3-mATX Vertical GPU Brack",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 69.0
+    },
+    {
+      "category": null,
+      "brand": "Valve",
+      "product": "Valve Steam Deck 1TB Console OLED",
+      "variant": "1TB OLED",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1026.0
+    },
+    {
+      "category": null,
+      "brand": "Lian Li",
+      "product": "Lian LI A3-mATX Vertical GPU Brack",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 69.0
+    },
+    {
+      "category": null,
+      "brand": "Meta",
+      "product": "Meta Quest 2 128GB",
+      "variant": "128GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 420.0
+    },
+    {
+      "category": null,
+      "brand": "Lian Li",
+      "product": "Lian Li PC-O11D Mini Vertical GPU",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 59.0
+    },
+    {
+      "category": null,
+      "brand": "Meta",
+      "product": "Meta Quest 3 512GB + Batman: Arkham Shadow",
+      "variant": "512GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 810.0
+    },
+    {
+      "category": null,
+      "brand": "Lian Li",
+      "product": "Lian Li PC-O11D Mini Vertical GPU",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 59.0
+    },
+    {
+      "category": null,
+      "brand": "Meta",
+      "product": "Meta Quest 3S 128GB",
+      "variant": "128GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 479.0
+    },
+    {
+      "category": null,
+      "brand": "Lian Li",
+      "product": "Lian Li PC-O11D Mini Vertical GPU",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 99.0
+    },
+    {
+      "category": null,
+      "brand": "Meta",
+      "product": "Meta Quest 3S 256GB",
+      "variant": "256GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 575.0
+    },
+    {
+      "category": null,
+      "brand": "Lian Li",
+      "product": "Lian Li PC-O11D Mini Vertical GPU",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 99.0
+    },
+    {
+      "category": null,
+      "brand": "Meta",
+      "product": "Meta Quest 2 Original Carrying Case",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 71.0
+    },
+    {
+      "category": null,
+      "brand": "Lian Li",
+      "product": "Lian Li Universal 4-Slots Vertical",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 90.0
+    },
+    {
+      "category": null,
+      "brand": "Google",
+      "product": "Google Chromecast TV HD Snow",
+      "variant": "HD",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 90.0
+    },
+    {
+      "category": null,
+      "brand": "Lian Li",
+      "product": "Lian Li Universal 4-Slots Vertical",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 90.0
+    },
+    {
+      "category": null,
+      "brand": "Google",
+      "product": "Google Chromecast TV 4K Snow",
+      "variant": "4K",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 102.0
+    },
+    {
+      "category": null,
+      "brand": "Lian Li",
+      "product": "Lian Li O11D EVO XL Upright GPU Br",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 19.0
+    },
+    {
+      "category": null,
+      "brand": "Google",
+      "product": "Google TV Streamer 4K 32GB Porcelain (GA05662)",
+      "variant": "4K 32GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 167.0
+    },
+    {
+      "category": null,
+      "brand": "Lian Li",
+      "product": "Lian Li O11D EVO XL Upright GPU Br",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 19.0
+    },
+    {
+      "category": null,
+      "brand": "Google",
+      "product": "Google Nest Audio Charcoal",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 119.0
+    },
+    {
+      "category": null,
+      "brand": "LAN216",
+      "product": "LAN216 FRONT DUST FILTER BLACK / 1",
+      "variant": "Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 12.0
+    },
+    {
+      "category": null,
+      "brand": "Google",
+      "product": "Google Nest Mini 2nd Generation Chalk",
+      "variant": "Chalk",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 59.0
+    },
+    {
+      "category": null,
+      "brand": "LAN216",
+      "product": "LAN216 FRONT DUST FILTER WHITE / 1",
+      "variant": "White",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 12.0
+    },
+    {
+      "category": null,
+      "brand": "Google",
+      "product": "Google Home",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 71.0
+    },
+    {
+      "category": null,
+      "brand": "LIAN-LI",
+      "product": "LIAN-LI Front Mesh Kit for O11D EV",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 35.0
+    },
+    {
+      "category": null,
+      "brand": "Google",
+      "product": "Google Nest Wi-Fi Router",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 186.0
+    },
+    {
+      "category": null,
+      "brand": "LIAN-LI",
+      "product": "LIAN-LI Front Mesh Kit for O11D EV",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 35.0
+    },
+    {
+      "category": null,
+      "brand": "Google",
+      "product": "Google Pixel Buds",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 131.0
+    },
+    {
+      "category": null,
+      "brand": "Lian Li",
+      "product": "Lian Li Upright GPU Kit for O11D E",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 99.0
+    },
+    {
+      "category": null,
+      "brand": "Amazon",
+      "product": "Amazon Kindle Scribe 16GB with Premium Pen",
+      "variant": "16GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 498.0
+    },
+    {
+      "category": null,
+      "brand": "Lian Li",
+      "product": "Lian Li Upright GPU Kit for O11D E",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 99.0
+    },
+    {
+      "category": null,
+      "brand": "Amazon",
+      "product": "Amazon Kindle Scribe 64GB with Premium Pen",
+      "variant": "64GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 558.0
+    },
+    {
+      "category": null,
+      "brand": "Lian Li",
+      "product": "Lian Li Additional I/O Kit for O11",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 32.0
+    },
+    {
+      "category": null,
+      "brand": "Amazon",
+      "product": "Amazon Kindle WiFi 16GB 2024 Matcha",
+      "variant": "16GB Matcha",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 210.0
+    },
+    {
+      "category": null,
+      "brand": "Lian Li",
+      "product": "Lian Li Additional I/O Kit for O11",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 32.0
+    },
+    {
+      "category": null,
+      "brand": "Amazon",
+      "product": "Amazon Kindle WiFi 16GB 2024 Black",
+      "variant": "16GB Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 192.0
+    },
+    {
+      "category": null,
+      "brand": "Lian Li",
+      "product": "Lian Li Front Mesh Kit for O11D EV",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 28.0
+    },
+    {
+      "category": null,
+      "brand": "Amazon",
+      "product": "Amazon Kindle Paperwhite 16GB 2024 Black",
+      "variant": "16GB Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 270.0
+    },
+    {
+      "category": null,
+      "brand": "Lian Li",
+      "product": "Lian Li Front Mesh Kit for O11D EV",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 28.0
+    },
+    {
+      "category": null,
+      "brand": "Amazon",
+      "product": "Amazon Kindle Paperwhite 16GB 2024 Raspberry",
+      "variant": "16GB Raspberry",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 270.0
+    },
+    {
+      "category": null,
+      "brand": "Lian Li",
+      "product": "Lian Li Top I/O Kit for O11D EVO B",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 28.0
+    },
+    {
+      "category": null,
+      "brand": "Amazon",
+      "product": "Amazon Kindle Paperwhite 16GB 2024 Jade",
+      "variant": "16GB Jade",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 270.0
+    },
+    {
+      "category": null,
+      "brand": "Lian Li",
+      "product": "Lian Li Top I/O Kit for O11D EVO W",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 28.0
+    },
+    {
+      "category": null,
+      "brand": "Amazon",
+      "product": "Amazon Kindle Paperwhite Signature Edition 32GB 2024 Metallic Black",
+      "variant": "32GB Metallic Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 318.0
+    },
+    {
+      "category": null,
+      "brand": "Lian Li",
+      "product": "Lian Li Top I/O Kit for O11D EVO G",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 28.0
+    },
+    {
+      "category": null,
+      "brand": "Amazon",
+      "product": "Amazon Kindle Paperwhite Signature Edition 32GB 2024 Metallic Jade",
+      "variant": "32GB Metallic Jade",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 318.0
+    },
+    {
+      "category": null,
+      "brand": "Amazon",
+      "product": "Amazon Kindle Paperwhite Signature Edition 32GB 2024 Metallic Raspberry",
+      "variant": "32GB Metallic Raspberry",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 318.0
+    },
+    {
+      "category": null,
+      "brand": "Edimax",
+      "product": "Edimax EU-4208 USB 2.0 to 10/100Mb",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 18.0
+    },
+    {
+      "category": null,
+      "brand": "Amazon",
+      "product": "Amazon Kindle Coloursoft Signature Edition 32GB Metallic Black",
+      "variant": "32GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 479.0
+    },
+    {
+      "category": null,
+      "brand": "Edimax",
+      "product": "Edimax EU-4306 V2 USB 3.0 to Gigab",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 22.0
+    },
+    {
+      "category": null,
+      "brand": "Amazon",
+      "product": "Amazon Kindle Paperwhite 16GB Denim x 2pcs Black x 2pcs SLIGHTLY DAMAGED BOXES",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 234.0
+    },
+    {
+      "category": null,
+      "brand": "Edimax",
+      "product": "Edimax EU-4306C USB Trype-C to Gig",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 22.0
+    },
+    {
+      "category": null,
+      "brand": "Amazon",
+      "product": "Amazon Fire HD 10 32GB Denim",
+      "variant": "32GB Denim",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 174.0
+    },
+    {
+      "category": null,
+      "brand": "Edimax",
+      "product": "Edimax EU-4307 V2 USB 3.0 type C t",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 38.0
+    },
+    {
+      "category": null,
+      "brand": "Amazon",
+      "product": "Amazon Fire HD 10 32GB Lavender",
+      "variant": "32GB Lavender",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 174.0
+    },
+    {
+      "category": null,
+      "brand": "Edimax",
+      "product": "Edimax EU-4308 3-Port USB3.0 and",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 30.0
+    },
+    {
+      "category": null,
+      "brand": "Amazon",
+      "product": "Amazon Fire HD 10 32GB Olive",
+      "variant": "32GB Olive",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 174.0
+    },
+    {
+      "category": null,
+      "brand": "Edimax",
+      "product": "Edimax EN-9260TX-E V2 Gigabit PCIe",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 18.0
+    },
+    {
+      "category": null,
+      "brand": "Amazon",
+      "product": "Amazon Echo Show 5 (3rd Generation) White x 8pcs",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 119.0
+    },
+    {
+      "category": null,
+      "brand": "Edimax",
+      "product": "Edimax EN-9320SFP+ V2 10 Gigabit E",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 124.0
+    },
+    {
+      "category": null,
+      "brand": "Amazon",
+      "product": "Amazon Echo Show 8 (3rd Generation) Charcoal x 7pcs Sandstone x 8pcs",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 186.0
+    },
+    {
+      "category": null,
+      "brand": "Edimax",
+      "product": "Edimax EN-9320TX-E V2 10 Gigabit E",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 124.0
+    },
+    {
+      "category": null,
+      "brand": "Edimax",
+      "product": "Edimax MG-10GAMA 10GBase-SX LX SFP",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 74.0
+    },
+    {
+      "category": null,
+      "brand": "Amazon",
+      "product": "Amazon Echo Dot 5th Generation Charcoal x 30pcs Blue x 20pcs White x 17pcs",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 78.0
+    },
+    {
+      "category": null,
+      "brand": "Edimax",
+      "product": "Edimax MG-10GAS1 10GBase-SX LX SFP",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 151.0
+    },
+    {
+      "category": null,
+      "brand": "Amazon",
+      "product": "Amazon Fire TV Stick 4K 2nd Generation",
+      "variant": "4K 2nd Gen",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 66.0
+    },
+    {
+      "category": null,
+      "brand": "Edimax",
+      "product": "Edimax ES-3305P 5P 10/100Mbps SOH",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 11.0
+    },
+    {
+      "category": null,
+      "brand": "Amazon",
+      "product": "Amazon Fire TV Stick 3rd Generation",
+      "variant": "3rd Gen",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 52.0
+    },
+    {
+      "category": null,
+      "brand": "Edimax",
+      "product": "Edimax ES-3308P 8P 10/100Mbps SOH",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 13.0
+    },
+    {
+      "category": null,
+      "brand": "Amazon",
+      "product": "Amazon Fire TV Alexa Voice Remote 3rd Generation",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 23.0
+    },
+    {
+      "category": null,
+      "brand": "Edimax",
+      "product": "Edimax ES-1008P V2 8-Port Fast Eth",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 162.0
+    },
+    {
+      "category": null,
+      "brand": "Edimax",
+      "product": "Edimax ES-5500G V3 Gigabit 5 Ports",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 29.0
+    },
+    {
+      "category": null,
+      "brand": "Ray-Ban",
+      "product": "RAY-BAN | META WAYFARER RW4006 SHINY BLACK/G15 GREEN S50",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 552.0
+    },
+    {
+      "category": null,
+      "brand": "Edimax",
+      "product": "Edimax ES-5800G V3 Gigabit 8 Ports",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 41.0
+    },
+    {
+      "category": null,
+      "brand": "Edimax",
+      "product": "Edimax GS-5008E 8-Port Gigabit Web",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 48.0
+    },
+    {
+      "category": null,
+      "brand": "Ray-Ban",
+      "product": "RAY-BAN | META WAYFARER RW4006 Matte Black/POLAR GRADIENT GRAPHITE S50",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 618.0
+    },
+    {
+      "category": null,
+      "brand": "Edimax",
+      "product": "Edimax GS-1016 V2 16P 10/100/1000M",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 105.0
+    },
+    {
+      "category": null,
+      "brand": "Ray-Ban",
+      "product": "RAY-BAN | META WAYFARER RW4006 Matte Jeans/POLAR DUSTY BLUE S50",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 618.0
+    },
+    {
+      "category": null,
+      "brand": "Edimax",
+      "product": "Edimax GS-1024 24P 10/100/1000M R",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 142.0
+    },
+    {
+      "category": null,
+      "brand": "Ray-Ban",
+      "product": "RAYBAN | META WAYFARER RW4006 Shiny Caramel/POLAR BROWN S50",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 618.0
+    },
+    {
+      "category": null,
+      "brand": "Edimax",
+      "product": "Edimax GS-1026 V3 24P 10/100/1000M",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 150.0
+    },
+    {
+      "category": null,
+      "brand": "Edimax",
+      "product": "Edimax GS-5424G 24-Port Gigabit Po",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 216.0
+    },
+    {
+      "category": null,
+      "brand": "Ray-Ban",
+      "product": "RAY-BAN | META SKYLER RW4010 SHINY BLACK/ TRANSITIONS AMETHYST S52",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 654.0
+    },
+    {
+      "category": null,
+      "brand": "Edimax",
+      "product": "Edimax GS-1105PE 5P Gigabit Switch",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 73.0
+    },
+    {
+      "category": null,
+      "brand": "Ray-Ban",
+      "product": "RAY-BAN | META WAYFARER Warm Stone/ TRANSITIONS CLEAR/WATERMELON RED S50",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 654.0
+    },
+    {
+      "category": null,
+      "brand": "Edimax",
+      "product": "Edimax GS-1008P V2 8-Port Gigabit",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 167.0
+    },
+    {
+      "category": null,
+      "brand": "Sudio",
+      "product": "Sudio A1 Open Ear Earbuds Black",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 30.0
+    },
+    {
+      "category": null,
+      "brand": "Edimax",
+      "product": "Edimax GS-1008PL V2 8-port Gigabit",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 131.0
+    },
+    {
+      "category": null,
+      "brand": "Sudio",
+      "product": "Sudio A2 ANC Earbuds Purple",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 42.0
+    },
+    {
+      "category": null,
+      "brand": "Edimax",
+      "product": "Edimax GS-3005P 5-Port Gigabit Web",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 105.0
+    },
+    {
+      "category": null,
+      "brand": "Sudio",
+      "product": "Sudio S2 Portable Speaker",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 42.0
+    },
+    {
+      "category": null,
+      "brand": "Edimax",
+      "product": "Edimax GS-3008P 8-Port Gigabit Web",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 139.0
+    },
+    {
+      "category": null,
+      "brand": "Sony",
+      "product": "Sony WF1000XM5 Black x 10pcs Silver x 5pcs",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 335.0
+    },
+    {
+      "category": null,
+      "brand": "Asus",
+      "product": "Asus ROG Ally 512GB",
+      "variant": "512GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 948.0
+    },
+    {
+      "category": null,
+      "brand": "Elgato",
+      "product": "Elgato Game Capture 60S",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 119.0
+    },
+    {
+      "category": null,
+      "brand": "Ring",
+      "product": "Ring Video Doorbell",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 167.0
+    },
+    {
+      "category": null,
+      "brand": "Dyson",
+      "product": "Dyson HD07 Supersonic Hairdryer (US/110V)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 479.0
+    },
+    {
+      "category": null,
+      "brand": "Xbox",
+      "product": "Xbox Elite 2 Series Controller CORE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 143.0
+    },
+    {
+      "category": null,
+      "brand": "Edimax",
+      "product": "Edimax EW-7722UTn V3 300M 2T2R 802",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 18.0
+    },
+    {
+      "category": null,
+      "brand": "Edimax",
+      "product": "Edimax EW-7811Un V2 11n 150M 1T1R",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 11.0
+    },
+    {
+      "category": null,
+      "brand": "Edimax",
+      "product": "Edimax EW-7611ULB N150 Wi-Fi BT 4.",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 14.0
+    },
+    {
+      "category": null,
+      "brand": "Edimax",
+      "product": "Edimax EW-7611ULB V2 N150 Wi-Fi BT",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 13.0
+    },
+    {
+      "category": null,
+      "brand": "Edimax",
+      "product": "Edimax BT-8500 Bluetooth 5.0 Nano",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 22.0
+    },
+    {
+      "category": null,
+      "brand": "Edimax",
+      "product": "Edimax EW-7612PIn V2 11n 300M 2T2R",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 19.0
+    },
+    {
+      "category": null,
+      "brand": "Edimax",
+      "product": "Edimax EW-7833AXP Wi-Fi 6 AX3000 P",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 72.0
+    },
+    {
+      "category": null,
+      "brand": "Edimax",
+      "product": "Edimax EW-7833UAC AC1750 Wireless",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 52.0
+    },
+    {
+      "category": null,
+      "brand": "Edimax",
+      "product": "Edimax EW-7822UMX AX1800 Wireless",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 55.0
+    },
+    {
+      "category": null,
+      "brand": "Edimax",
+      "product": "Edimax EW-7822UAD AC1200 Wireless",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 30.0
+    },
+    {
+      "category": null,
+      "brand": "Edimax",
+      "product": "Edimax EW-7822UAC AC1200 Wireless",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.0
+    },
+    {
+      "category": null,
+      "brand": "Edimax",
+      "product": "Edimax EW-7822UTC AC1200 Dual-Band",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 27.0
+    },
+    {
+      "category": null,
+      "brand": "Edimax",
+      "product": "Edimax EW-7822ULC AC1200 Dual-Band",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 25.0
+    },
+    {
+      "category": null,
+      "brand": "Edimax",
+      "product": "Edimax EW-7811UTC AC600 Wireless M",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 19.0
+    }
+  ],
+  "numeric_tokens_in_source": 0,
+  "status": "quarantined",
+  "quarantine_reason": "requalify: fails current gates (prices_covered)",
+  "raw_response": null
+}
