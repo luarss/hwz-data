@@ -8,6 +8,6 @@
   "rows": [],
   "numeric_tokens_in_source": 173,
   "status": "quarantined",
-  "quarantine_reason": "numeric_recall: 0/74 = 0.00; not_empty: no rows extracted",
+  "quarantine_reason": "invalid_response: no rows returned for a page with numbers",
   "raw_response": "{\"rows\": []}"
 }

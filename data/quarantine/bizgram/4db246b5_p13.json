@@ -710,7 +710,7 @@
     },
     {
       "category": null,
-      "brand": null,
+      "brand": "Portal",
       "product": "Portal Smart WiFi Dual-Band (AC2400",
       "variant": null,
       "bundle_cpu": null,
@@ -1147,7 +1147,7 @@
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 59.0
+      "price_sgd": 49.0
     },
     {
       "category": null,
@@ -1224,7 +1224,7 @@
     {
       "category": null,
       "brand": "Corsair",
-      "product": "Corsair Gaming™ Virtuoso RGB Wireless SE High Fidelity Gaming Headset - Espresso",
+      "product": "Corsair Gaming™ Virtuoso RGB Wireless SE High-Fidelity Gaming Headset - Espresso",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -1233,7 +1233,7 @@
     {
       "category": null,
       "brand": "Corsair",
-      "product": "Corsair Gaming™ Virtuoso RGB Wireless SE High Fidelity Gaming Headset - Gunmetal",
+      "product": "Corsair Gaming™ Virtuoso RGB Wireless SE High-Fidelity Gaming Headset - Gunmetal",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -1242,7 +1242,7 @@
     {
       "category": null,
       "brand": "Corsair",
-      "product": "Corsair Gaming™ Virtuoso RGB Wireless High Fidelity Gaming Headset - Carbon",
+      "product": "Corsair Gaming™ Virtuoso RGB Wireless High-Fidelity Gaming Headset - Carbon",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -1251,7 +1251,7 @@
     {
       "category": null,
       "brand": "Corsair",
-      "product": "Corsair Gaming™ Virtuoso RGB Wireless High Fidelity Gaming Headset - Pearl",
+      "product": "Corsair Gaming™ Virtuoso RGB Wireless High-Fidelity Gaming Headset - Pearl",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -1260,7 +1260,7 @@
     {
       "category": null,
       "brand": "Corsair",
-      "product": "Corsair Gaming™ Virtuoso RGB Wireless High Fidelity Gaming Headset - White",
+      "product": "Corsair Gaming™ Virtuoso RGB Wireless High-Fidelity Gaming Headset - White",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -1638,7 +1638,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker PowerCam Webcam PowerConf C300 A3361011",
+      "product": "Anker PowerCam Webcam PowerConf C300 A3361011 194644052621",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -1647,7 +1647,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker PowerConf S500 speakerphone A3305011",
+      "product": "Anker PowerConf S500 speakerphone A3305011 194644144814",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -1656,7 +1656,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker PowerConf Bluetooth Speakerphone with 6 Microphones A3301011",
+      "product": "Anker PowerConf Bluetooth Speakerphone with 6 Microphones A3301011 194644021207",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -1665,7 +1665,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker PowerConf+ Bluetooth Speakerphone with 6 Microphones A3306011",
+      "product": "Anker PowerConf+ Bluetooth Speakerphone with 6 Microphones A3306011 194644024383",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -1674,7 +1674,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker PowerConf H500 Headset with Mic A3511011",
+      "product": "Anker PowerConf H500 Headset with Mic A3511011 194644080297",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -1683,7 +1683,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker PowerCore III Sense 10K Wireless Powerbank A1617H11",
+      "product": "Anker PowerCore III Sense 10K Wireless Powerbank A1617H11 194644023065",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -1692,34 +1692,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker PowerCore 10000mah Redux 25W PD A1246H11",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 69.0
-    },
-    {
-      "category": null,
-      "brand": "Anker",
-      "product": "Anker PowerCore III 10000mah A1247H11",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 59.0
-    },
-    {
-      "category": null,
-      "brand": "Anker",
-      "product": "Anker PowerCore III Sense 10000mah 20W PD A1248H11",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 69.0
-    },
-    {
-      "category": null,
-      "brand": "Anker",
-      "product": "Anker 533 PowerCore 10000mAh 30W PD PowerBank PPS Charging Black A1256H11",
+      "product": "Anker PowerCore 10000mah Redux 25W PD A1246H11 194644076146",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -1728,25 +1701,52 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 321 Magnetic Battery (MagGo 5000mah) Black A1616H11",
+      "product": "Anker PowerCore III 10000mah A1247H11 194644075385",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 59.0
+      "price_sgd": 59.9
     },
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 321 Magnetic Battery (MagGo 5000mah) White A1616H21",
+      "product": "Anker PowerCore III Sense 10000mah 20W PD A1248H11 194644084011",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 59.0
+      "price_sgd": 69.9
     },
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker PowerCore Magnetic 5K with Bracket Black A1611H11",
+      "product": "Anker 533 PowerCore 10000mAh 30W PD PowerBank PPS Charging Black A1256H11 194644123833",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 69.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "Anker 321 Magnetic Battery (MagGo 5000mah) Black A1616H11 194644124083",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 59.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "Anker 321 Magnetic Battery (MagGo 5000mah) White A1616H21 194644124304",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 59.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "Anker PowerCore Magnetic 5K with Bracket Black A1611H11 194644082888",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -1755,7 +1755,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker PowerCore Magnetic 5K with Bracket White A1611H21",
+      "product": "Anker PowerCore Magnetic 5K with Bracket White A1611H21 194644083182",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -1764,7 +1764,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker PowerCore Magnetic 5K with Bracket Blue A1611H31",
+      "product": "Anker PowerCore Magnetic 5K with Bracket Blue A1611H31 194644083052",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -1773,7 +1773,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 633 Magnetic Battery (MagGo) 10000mah Black A1641H11",
+      "product": "Anker 633 Magnetic Battery (MagGo) 10000mah Black A1641H11 194644097400",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -1782,7 +1782,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 633 Magnetic Battery (MagGo) 10000mah White A1641H21",
+      "product": "Anker 633 Magnetic Battery (MagGo) 10000mah White A1641H21 194644097394",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -1791,7 +1791,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 633 Magnetic Battery (MagGo) 10000mah Blue A1641H31",
+      "product": "Anker 633 Magnetic Battery (MagGo) 10000mah Blue A1641H31 194644097585",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -1800,7 +1800,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 334 MagGo Magnetic Powerbank 10000mAh Black A1642H11",
+      "product": "Anker 334 MagGo Magnetic Powerbank 10000mAh Black A1642H11 194644124298",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -1809,7 +1809,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 334 MagGo Magnetic Powerbank 10000mAh White A1642H21",
+      "product": "Anker 334 MagGo Magnetic Powerbank 10000mAh White A1642H21 194644124281",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -1818,7 +1818,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "ANKER POWERCORE ESSENTIAL 20000 BLACK A1268H11",
+      "product": "ANKER POWERCORE ESSENTIAL 20000 BLACK A1268H11 848061060744",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -1827,7 +1827,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 325 PowerBank (PowerCore 20K II) Black A1286H11",
+      "product": "Anker 325 PowerBank (PowerCore 20K II) Black A1286H11 194644123802",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -1845,7 +1845,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "ANKER POWERCORE ESSENTIAL 20000 PD 20W Black A1287H11",
+      "product": "ANKER POWERCORE ESSENTIAL 20000 PD 20W Black A1287H11 194644015633",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -1854,7 +1854,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "ANKER POWERCORE 26800MAH POWERBANK BLACK A1277H11",
+      "product": "ANKER POWERCORE 26800MAH POWERBANK BLACK A1277H11 848061040579",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -1863,7 +1863,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker PowerCore III Elite 19200mah 60W A1284H11",
+      "product": "Anker PowerCore III Elite 19200mah 60W A1284H11 194644049522",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -1872,7 +1872,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 537 PowerBank PowerCore 24000mah 65W Gray A1379H11",
+      "product": "Anker 537 PowerBank PowerCore 24000mah 65W Gray A1379H11 194644113391",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -1881,7 +1881,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 737 Power Bank 140W (PowerCore 24000mah) GanPrime A1289011",
+      "product": "Anker 737 Power Bank 140W (PowerCore 24000mah) GanPrime A1289011 194644098728",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -1890,7 +1890,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "ANKER POWERHOUSE II 400 A1730211",
+      "product": "ANKER POWERHOUSE II 400 A1730211 194644025786",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -1899,7 +1899,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 521 Portable Power Station (PowerHouse 256Wh) A1720213",
+      "product": "Anker 521 Portable Power Station (PowerHouse 256Wh) A1720213 194644096014",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -1908,7 +1908,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 535 Portable Power Station (PowerHouse 512Wh) A1751211",
+      "product": "Anker 535 Portable Power Station (PowerHouse 512Wh) A1751211 194644099107",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -1917,7 +1917,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 757 Portable Power Station A1770211",
+      "product": "Anker 757 Portable Power Station A1770211 194644098674",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -1926,7 +1926,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker PowerExtend USB 4 strip White A9141K21 (4 Plug + 2 USB)",
+      "product": "Anker PowerExtend USB 4 strip White A9141K21 (4 Plug + 2 USB) A9141K21 194644025779",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -1935,7 +1935,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker PowerExtend PD 3 with 1 PD 2 USB Strip (3 Plug + 2 USB + 1 USB C) A9136K21",
+      "product": "Anker PowerExtend PD 3 with 1 PD 2 USB Strip (3 Plug + 2 USB + 1 USB C) A9136K21 194644049799",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -1944,7 +1944,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker PowerPort Mini 2 USB Port 12W Total White A2620222",
+      "product": "Anker PowerPort Mini 2 USB Port 12W Total White A2620222 A2620222 194644021696",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -1953,7 +1953,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "ANKER 24W 4.8A 2-PORT USB CHARGER SG PLUG A2021K11",
+      "product": "ANKER 24W 4.8A 2-PORT USB CHARGER SG PLUG A2021K11 848061040555",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -1962,7 +1962,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "ANKER POWERPORT 6 60W 12A 6-PORT DESKTOP CHARGER SG PLUG (BLACK) A2123K12",
+      "product": "ANKER POWERPORT 6 60W 12A 6-PORT DESKTOP CHARGER SG PLUG (BLACK) A2123K12 848061038064",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -1971,34 +1971,25 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker Nano Pro Charger Dual USB C 40W SG Plug Black A2038K11",
+      "product": "Anker Nano Pro Charger Dual USB C 40W SG Plug Black A2038K11 194644087159",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 59.0
+      "price_sgd": 59.9
     },
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker Nano Pro Charger Dual USB C 40W SG Plug White A2038K21",
+      "product": "Anker Nano Pro Charger Dual USB C 40W SG Plug White A2038K21 194644086695",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 59.0
+      "price_sgd": 59.9
     },
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker PowerPort III Nano-20W version-High voltage black (PD) A2633K12",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 24.9
-    },
-    {
-      "category": null,
-      "brand": "Anker",
-      "product": "Anker PowerPort III Nano-20W version-High voltage white (PD) A2633K22",
+      "product": "Anker PowerPort III Nano-20W version-High voltage black (PD) A2633K12 194644023874",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2007,7 +1998,16 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 511 Charger (Nano 3, 30W) Black A2147K11",
+      "product": "Anker PowerPort III Nano-20W version-High voltage white (PD) A2633K22 194644023881",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 24.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "Anker 511 Charger (Nano 3, 30W) Black A2147K11 194644107444",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2016,7 +2016,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 511 Charger (Nano 3, 30W) White A2147K21",
+      "product": "Anker 511 Charger (Nano 3, 30W) White A2147K21 194644106485",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2025,7 +2025,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 511 Charger (Nano 3, 30W) Blue A2147K31",
+      "product": "Anker 511 Charger (Nano 3, 30W) Blue A2147K31 194644107437",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2034,7 +2034,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 737 Charger (GaNPrime 120W) Black A2148211",
+      "product": "Anker 737 Charger (GaNPrime 120W) Black A2148211 194644098759",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2043,7 +2043,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker PowerPort III 20W Cube Black A2149K11",
+      "product": "Anker PowerPort III 20W Cube Black A2149K11 194644075675",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2052,7 +2052,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker PowerPort III 20W Cube White A2149K21",
+      "product": "Anker PowerPort III 20W Cube White A2149K21 194644075866",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2061,7 +2061,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 313 Charger 45W Black (Samsung Super Fast Charge) A2643K11",
+      "product": "Anker 313 Charger 45W Black A2643K11 (Samsung Super Fast Charge) A2643K11 194644124397",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2070,7 +2070,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 313 Charger 45W Black (Samsung Super Fast Charge) A2643K21",
+      "product": "Anker 313 Charger 45W Black A2643K21 (Samsung Super Fast Charge) A2643K21 194644124380",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2079,7 +2079,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker PowerPort III 3-Port 65W Pod 2C+1A A2667K11",
+      "product": "Anker PowerPort III 3-Port 65W Pod 2C+1A A2667K11 194644086275",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2088,7 +2088,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 735 Charger (GaNPrime 65W) 2C+1A Black A2668211",
+      "product": "Anker 735 Charger (GaNPrime 65W) 2C+1A Black A2668211 194644098742",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2097,7 +2097,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 735 Charger (GaNPrime 65W) 2C+1A Golden A26682B1",
+      "product": "Anker 735 Charger (GaNPrime 65W) 2C+1A Golden A26682B1 194644098902",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2106,7 +2106,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "ANKER POWERPORT I WITH 1 USB C POWER DELIVERY & 4 PowerIQ SG PLUG BLACK A2056K11",
+      "product": "ANKER POWERPORT I WITH 1 USB C POWER DELIVERY & 4 PowerIQ SG PLUG BLACK A2056K11 848061053470",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2115,7 +2115,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "ANKER POWERPORT ATOM III SLIM 4 Ports 65W (USB C 45W) A2045K11",
+      "product": "ANKER POWERPORT ATOM III SLIM 4 Ports 65W (USB C 45W) A2045K11 194644017736",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2124,7 +2124,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 725 Charger (65W) 1A + 1C Black A2325K11",
+      "product": "Anker 725 Charger (65W) 1A + 1C Black A2325K11 194644097660",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2133,7 +2133,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 323 Charger (33W) 1A + 1C Black A2331K11",
+      "product": "Anker 323 Charger (33W) 1A + 1C Black A2331K11 194644123208",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2142,7 +2142,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 323 Charger (33W) 1A + 1C White A2331K21",
+      "product": "Anker 323 Charger (33W) 1A + 1C White A2331K21 194644123185",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2151,7 +2151,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker Powerport Atom III 65W Slim 2 USB C + 2 USB Black A2046212",
+      "product": "Anker Powerport Atom III 65W Slim 2 USB C + 2 USB Black A2046212 194644077372",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2160,7 +2160,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 736 Charger (Nano II 100W) B2B - SA/KW/AE/SG/MY/HK Black Iteration 1 A2145K11",
+      "product": "Anker 736 Charger (Nano II 100W) B2B - SA/KW/AE/SG/MY/HK Black Iteration 1 A2145K11 194644099886",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2169,7 +2169,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "ANKER POWERLINE III LIGHTNING CABLE 6FT 194644099886",
+      "product": "ANKER POWERLINE III LIGHTNING CABLE 6FT A8813H11 194644017484",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2178,16 +2178,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "ANKER POWERLINE III LIGHTNING CABLE 6FT A2633235",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 29.9
-    },
-    {
-      "category": null,
-      "brand": "Anker",
-      "product": "Anker PowerPort III Nano 20W Captain America BLACK A8813H11",
+      "product": "Anker PowerPort III Nano 20W Captain America BLACK A8813H11 194644017484",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2196,7 +2187,16 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker PowerPort III Nano 20W Iron Man WHITE A8813H21",
+      "product": "Anker PowerPort III Nano 20W Iron Man WHITE A8813H21 194644017491",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "ANKER POWERLINE SELECT+ USB LIGHTNING CABLE 3FT BLACK A8012H12 848061016857",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2205,16 +2205,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "ANKER POWERLINE SELECT+ USB LIGHTNING CABLE 3FT BLACK A8012H12",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 29.9
-    },
-    {
-      "category": null,
-      "brand": "Anker",
-      "product": "Anker PowerLine III USB-A to USB-C 2.0 Cable 10ft Black A8874011",
+      "product": "Anker PowerLine III USB-A to USB-C 2.0 Cable 10ft Black A8874011 194644052157",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2223,7 +2214,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "ANKER POWERLINE SELECT+ USB LIGHTNING CABLE 3FT RED A8012H91",
+      "product": "ANKER POWERLINE SELECT+ USB LIGHTNING CABLE 3FT RED A8012H91 848061016857",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2232,7 +2223,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 322 USB-C to Lightning Cable (3ft Braided) Black A81B5H11",
+      "product": "Anker 322 USB-C to Lightning Cable (3ft Braided) Black A81B5H11 194644114510",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2241,7 +2232,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "ANKER POWERLINE SELECT+ USB LIGHTNING CABLE 6FT BLACK A8013H12",
+      "product": "ANKER POWERLINE SELECT+ USB LIGHTNING CABLE 6FT BLACK A8013H12 848061003901",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2250,7 +2241,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 322 USB-C to Lightning Cable (3ft Braided) White A81B5H21",
+      "product": "Anker 322 USB-C to Lightning Cable (3ft Braided) White A81B5H21 194644114503",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2259,7 +2250,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "ANKER POWERLINE SELECT+ USB LIGHTNING CABLE 6FT RED A8013H91",
+      "product": "ANKER POWERLINE SELECT+ USB LIGHTNING CABLE 6FT RED A8013H91 848061016871",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2268,7 +2259,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 322 USB-C to Lightning Cable (6ft Braided) Black A81B6H11",
+      "product": "Anker 322 USB-C to Lightning Cable (6ft Braided) Black A81B6H11 194644114497",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2277,7 +2268,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker Powerline+ II Lightning Cable 1FT RED A8451H91",
+      "product": "Anker Powerline+ II Lightning Cable 1FT RED A8451H91 848061051162",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2286,7 +2277,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 322 USB-C to Lightning Cable (6ft Braided) White A81B6H21",
+      "product": "Anker 322 USB-C to Lightning Cable (6ft Braided) White A81B6H21 194644114480",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2295,7 +2286,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker Powerline+ II Lightning Cable 1FT BLACK A8451H11",
+      "product": "Anker Powerline+ II Lightning Cable 1FT BLACK A8451H11 194644051179",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2308,12 +2299,12 @@
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 49.0
+      "price_sgd": 49.9
     },
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker Powerline+ II Lightning Cable 3FT BLACK A8452H11",
+      "product": "Anker Powerline+ II Lightning Cable 3FT BLACK A8452H11 848061051216",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2322,16 +2313,16 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 322 USB-C to Lightning Cable (10ft Braided) White A81B7H21",
+      "product": "Anker 322 USB-C to Lightning Cable (10ft Braided) White A81B7H21 194644114466",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 49.0
+      "price_sgd": 49.9
     },
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker Powerline+ II Lightning Cable 3FT RED A8452H91",
+      "product": "Anker Powerline+ II Lightning Cable 3FT RED A8452H91 848061051209",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2340,7 +2331,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 542 USB-C to Lightning Cable (Bio-Based 3ft) Black A80B1H11",
+      "product": "Anker 542 USB-C to Lightning Cable (Bio-Based 3ft) Black A80B1H11 194644108380",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2349,7 +2340,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker Powerline+ II Lightning Cable 6FT BLACK A8453H11",
+      "product": "Anker Powerline+ II Lightning Cable 6FT BLACK A8453H11 848061051254",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2358,7 +2349,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 542 USB-C to Lightning Cable (Bio-Based 3ft) White A80B1H21",
+      "product": "Anker 542 USB-C to Lightning Cable (Bio-Based 3ft) White A80B1H21 194644103422",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2367,7 +2358,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker Powerline+ II Lightning Cable 6FT RED A8453H91",
+      "product": "Anker Powerline+ II Lightning Cable 6FT RED A8453H91 848061051247",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2376,7 +2367,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 542 USB-C to Lightning Cable (Bio-Based 3ft) Green A80B1H61",
+      "product": "Anker 542 USB-C to Lightning Cable (Bio-Based 3ft) Green A80B1H61 194644103415",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2385,7 +2376,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "ANKER POWERLINE MICRO USB (3FT/0.9M) BLACK A8132H12",
+      "product": "ANKER POWERLINE MICRO USB (3FT/0.9M) BLACK A8132H12 848061069495",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2394,7 +2385,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 542 USB-C to Lightning Cable (Bio-Based 3ft) Blue A80B1H31",
+      "product": "Anker 542 USB-C to Lightning Cable (Bio-Based 3ft) Blue A80B1H31 194644108595",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2403,7 +2394,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "ANKER POWERLINE MICRO USB (6FT/1.8M) BLACK A8133H12",
+      "product": "ANKER POWERLINE MICRO USB (6FT/1.8M) BLACK A8133H12 848061069457",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2412,7 +2403,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 542 USB-C to Lightning Cable (Bio-Based 6ft) Black A80B2H11",
+      "product": "Anker 542 USB-C to Lightning Cable (Bio-Based 6ft) Black A80B2H11 194644108557",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2421,7 +2412,16 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "ANKER POWERLINE SELECT+ USB-C TO USB-C 60W 3FT BLACK A8032H11",
+      "product": "Anker 542 USB-C to Lightning Cable (Bio-Based 6ft) White A80B2H21 194644103590",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "ANKER POWERLINE SELECT+ USB-C TO USB-C 60W 3FT BLACK A8032H11 194644021740",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2430,7 +2430,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 542 USB-C to Lightning Cable (Bio-Based 6ft) White A80B2H21",
+      "product": "Anker 542 USB-C to Lightning Cable (Bio-Based 6ft) Green A80B2H61 194644103583",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2439,7 +2439,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "ANKER POWERLINE SELECT+ USB-C TO USB-C 60W 3FT RED A8032H91",
+      "product": "ANKER POWERLINE SELECT+ USB-C TO USB-C 60W 3FT RED A8032H91 194644024574",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2448,7 +2448,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 542 USB-C to Lightning Cable (Bio-Based 6ft) Green A80B2H61",
+      "product": "Anker 542 USB-C to Lightning Cable (Bio-Based 6ft) Blue A80B2H31 194644108540",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2457,7 +2457,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "ANKER POWERLINE SELECT+ USB-C TO USB 2.0 BLACK 3FT A8022H11",
+      "product": "ANKER POWERLINE SELECT+ USB-C TO USB 2.0 BLACK 3FT A8022H11 848061059588",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2466,16 +2466,16 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 542 USB-C to Lightning Cable (Bio-Based 6ft) Blue A80B2H31",
+      "product": "Anker Powerline II with lightning connector 3ft Black A8432H12 194644022686",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 39.9
+      "price_sgd": 29.9
     },
     {
       "category": null,
       "brand": "Anker",
-      "product": "ANKER POWERLINE SELECT+ USB-C TO USB 2.0 RED 3FT A8022H91",
+      "product": "ANKER POWERLINE SELECT+ USB-C TO USB 2.0 RED 3FT A8022H91 194644015688",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2484,7 +2484,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker Powerline II with lightning connector 3ft Black A8432H12",
+      "product": "Anker Powerline II with lightning connector 3ft White A8432H22 194644022693",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2493,7 +2493,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "ANKER POWERLINE SELECT+ USB-C TO USB 2.0 BLACK 6FT A8023H11",
+      "product": "ANKER POWERLINE SELECT+ USB-C TO USB 2.0 BLACK 6FT A8023H11 848061059571",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2502,25 +2502,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker Powerline II with lightning connector 3ft White A8432H22",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 29.9
-    },
-    {
-      "category": null,
-      "brand": "Anker",
-      "product": "ANKER POWERLINE SELECT+ USB-C TO USB 2.0 RED 6FT A8023H91",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 29.9
-    },
-    {
-      "category": null,
-      "brand": "Anker",
-      "product": "Anker Powerline II with lightning Connector 6ft Black A8433H12",
+      "product": "Anker Powerline II with lightning Connector 6ft Black A8433H12 194644022778",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2529,7 +2511,25 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "ANKER POWERLINE III USB-C TO USB-C 1FT BLACK A8851011",
+      "product": "ANKER POWERLINE SELECT+ USB-C TO USB 2.0 RED 6FT A8023H91 194644015695",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 29.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "Anker Powerline II with lightning Connector 6ft White A8433H22 194644022785",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "ANKER POWERLINE III USB-C TO USB-C 1FT BLACK A8851011 194644053130",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2538,25 +2538,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker Powerline II with lightning Connector 6ft White A8433H22",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 39.9
-    },
-    {
-      "category": null,
-      "brand": "Anker",
-      "product": "ANKER POWERLINE III USB-C TO USB-C 3FT BLACK A8852H11",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 24.9
-    },
-    {
-      "category": null,
-      "brand": "Anker",
-      "product": "Anker 765 USB-C to USB-C Cable (140W 3ft Nylon) Black A88650A1",
+      "product": "Anker 765 USB-C to USB-C Cable (140W 3ft Nylon) Black A88650A1 194644106812",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2565,7 +2547,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "ANKER POWERLINE III USB-C TO USB-C 3FT WHITE A8852H21",
+      "product": "ANKER POWERLINE III USB-C TO USB-C 3FT BLACK A8852H11 194644018658",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2574,7 +2556,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 765 USB-C to USB-C Cable (140W 6ft Nylon) Black A88660A1",
+      "product": "Anker 765 USB-C to USB-C Cable (140W 6ft Nylon) Black A88660A1 194644106799",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2583,52 +2565,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "ANKER POWERLINE III USB-C TO USB-C 6FT BLACK A8853H11",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 29.9
-    },
-    {
-      "category": null,
-      "brand": "Anker",
-      "product": "Anker 322 USB-C to USB-C Cable (3ft Braided) Black A81F5H11",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 19.9
-    },
-    {
-      "category": null,
-      "brand": "Anker",
-      "product": "ANKER POWERLINE III USB-C TO USB-C 6FT WHITE A8553H21",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 29.9
-    },
-    {
-      "category": null,
-      "brand": "Anker",
-      "product": "Anker 322 USB-C to USB-C Cable (3ft Braided) White A81F5H21",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 19.9
-    },
-    {
-      "category": null,
-      "brand": "Anker",
-      "product": "ANKER POWERLINE III USB-C TO USB-C 10FT BLACK A8854011",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 34.9
-    },
-    {
-      "category": null,
-      "brand": "Anker",
-      "product": "Anker 322 USB-C to USB-C Cable (6ft Braided) Black A81F6H11",
+      "product": "ANKER POWERLINE III USB-C TO USB-C 3FT WHITE A8852H21 194644018689",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2637,7 +2574,16 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "ANKER POWERLINE+ III USB-C TO USB-C 2.0 3ft Cable A8862H11",
+      "product": "Anker 322 USB-C to USB-C Cable (3ft Braided) Black A81F5H11 194644115753",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 19.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "ANKER POWERLINE III USB-C TO USB-C 6FT BLACK A8853H11 194644018764",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2646,7 +2592,25 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 322 USB-C to USB-C Cable (6ft Braided) White A81F6H21",
+      "product": "Anker 322 USB-C to USB-C Cable (3ft Braided) White A81F5H21 194644115548",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 19.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "ANKER POWERLINE III USB-C TO USB-C 6FT WHITE A8553H21 194644080044",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 29.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "Anker 322 USB-C to USB-C Cable (6ft Braided) Black A81F6H11 194644115746",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2655,16 +2619,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "ANKER POWERLINE+ III USB-C TO USB-C 2.0 3ft Cable A8862H91",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 29.9
-    },
-    {
-      "category": null,
-      "brand": "Anker",
-      "product": "Anker 322 USB-C to USB-C Cable (10ft Braided) Black A81F7H11",
+      "product": "ANKER POWERLINE III USB-C TO USB-C 10FT BLACK A8854011 194644048259",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2673,16 +2628,25 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker PowerLine III Flow USB-C to USB-C 3ft Cable Black A8552H11",
+      "product": "Anker 322 USB-C to USB-C Cable (6ft Braided) White A81F6H21 194644115739",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 27.9
+      "price_sgd": 24.9
     },
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 322 USB-C to USB-C Cable (10ft Braided) White A81F7H21",
+      "product": "ANKER POWERLINE+ III USB-C TO USB-C 2.0 3ft Cable A8862H11 194644017187",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 29.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "Anker 322 USB-C to USB-C Cable (10ft Braided) Black A81F7H11 194644115722",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2691,7 +2655,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 544 USB-C to USB-C Cable (Bio-Based 3ft) Black A80F1H11",
+      "product": "ANKER POWERLINE+ III USB-C TO USB-C 2.0 3ft Cable A8862H91 194644017170",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2700,7 +2664,16 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker PowerLine III Flow USB-C to USB-C 3ft Cable White A8552H21",
+      "product": "Anker 322 USB-C to USB-C Cable (10ft Braided) White A81F7H21 194644115531",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 34.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "Anker PowerLine III Flow USB-C to USB-C 3ft Cable Black A8552H11 194644079932",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2709,7 +2682,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 544 USB-C to USB-C Cable (Bio-Based 3ft) White A80F1H21",
+      "product": "Anker 544 USB-C to USB-C Cable (Bio-Based 3ft) Black A80F1H11 194644103576",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2718,7 +2691,25 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker PowerLine III Flow USB-C to USB-C 6ft Cable Black A8553H11",
+      "product": "Anker PowerLine III Flow USB-C to USB-C 3ft Cable White A8552H21 194644079925",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 27.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "Anker 544 USB-C to USB-C Cable (Bio-Based 3ft) White A80F1H21 194644108526",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 29.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "Anker PowerLine III Flow USB-C to USB-C 6ft Cable Black A8553H11 194644080051",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2727,7 +2718,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 544 USB-C to USB-C Cable (Bio-Based 3ft) Green A80F1H61",
+      "product": "Anker 544 USB-C to USB-C Cable (Bio-Based 3ft) Green A80F1H61 194644103569",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2736,7 +2727,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker PowerLine III USB-C to USB-C 100W 2.0 Cable 6ft Black A8856H11",
+      "product": "Anker PowerLine III USB-C to USB-C 100W 2.0 Cable 6ft Black A8856H11 194644024581",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2745,7 +2736,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 544 USB-C to USB-C Cable (Bio-Based 3ft) Blue A80F1H31",
+      "product": "Anker 544 USB-C to USB-C Cable (Bio-Based 3ft) Blue A80F1H31 194644108519",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2754,7 +2745,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker PowerLine III USB-C to USB-C 100W 2.0 Cable 6ft White A8856H21",
+      "product": "Anker PowerLine III USB-C to USB-C 100W 2.0 Cable 6ft White A8856H21 194644024598",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2763,7 +2754,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 544 USB-C to USB-C Cable (Bio-Based 6ft) Black A80F2H11",
+      "product": "Anker 544 USB-C to USB-C Cable (Bio-Based 6ft) Black A80F2H11 194644103552",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2772,7 +2763,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "ANKER POWERLINE+ II USB-C TO USB-A 2.0 CABLE 3FT RED A8462091",
+      "product": "ANKER POWERLINE+ II USB-C TO USB-A 2.0 CABLE 3FT RED A8462091 848061055030",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2781,7 +2772,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 544 USB-C to USB-C Cable (Bio-Based 6ft) White A80F2H21",
+      "product": "Anker 544 USB-C to USB-C Cable (Bio-Based 6ft) White A80F2H21 194644108496",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2790,7 +2781,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "ANKER POWERLINE+ II USB-C TO USB-A 2.0 CABLE 6FT BLACK A8463H11",
+      "product": "ANKER POWERLINE+ II USB-C TO USB-A 2.0 CABLE 6FT BLACK A8463H11 194644017163",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2799,7 +2790,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 544 USB-C to USB-C Cable (Bio-Based 6ft) Green A80F2H61",
+      "product": "Anker 544 USB-C to USB-C Cable (Bio-Based 6ft) Green A80F2H61 194644103545",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2808,7 +2799,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker PowerLine+ II USB C to C Cable 3ft Captain America A9547031",
+      "product": "Anker PowerLine+ II USB C to C Cable 3ft Captain America A9547031 194644078935",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2817,7 +2808,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 544 USB-C to USB-C Cable (Bio-Based 6ft) Blue A80F2H31",
+      "product": "Anker 544 USB-C to USB-C Cable (Bio-Based 6ft) Blue A80F2H31 194644108694",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2826,7 +2817,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker PowerLine+ II USB C to C Cable 6ft Captain America A9549031",
+      "product": "Anker PowerLine+ II USB C to C Cable 6ft Captain America A9549031 194644079079",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2835,7 +2826,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 322 USB-A to USB-C Cable (3ft Braided) Black A81H5H11",
+      "product": "Anker 322 USB-A to USB-C Cable (3ft Braided) Black A81H5H11 194644115562",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2844,7 +2835,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 322 USB-A to USB-C Cable (3ft Braided) White A81H5H21",
+      "product": "Anker 322 USB-A to USB-C Cable (3ft Braided) White A81H5H21 194644115609",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2853,25 +2844,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 322 USB-A to USB-C Cable (6ft Braided) Black A81H6H11",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 24.9
-    },
-    {
-      "category": null,
-      "brand": "Anker",
-      "product": "Anker 322 USB-A to USB-C Cable (6ft Braided) White A81H6H21",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 24.9
-    },
-    {
-      "category": null,
-      "brand": "Anker",
-      "product": "Anker 322 USB-A to USB-C Cable (10ft Braided) Black A81H7H11",
+      "product": "Anker PowerLine+ II USB-C to USB-C Cable 6ft Iron Man A9549091 194644079062",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2880,7 +2853,43 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 322 USB-A to USB-C Cable (10ft Braided) White A81H7H21",
+      "product": "Anker 322 USB-A to USB-C Cable (6ft Braided) Black A81H6H11 194644115593",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 24.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "Anker PowerLine+ II USB-C to USB-C Cable 3ft Iron Man A9547091 194644079109",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 32.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "Anker 322 USB-A to USB-C Cable (6ft Braided) White A81H6H21 194644115777",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 24.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "ANKER POWERLINE+ II USB-C with Lightning 6ft Captain America A9551031 194644079055",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "Anker 322 USB-A to USB-C Cable (10ft Braided) Black A81H7H11 194644115555",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2889,34 +2898,16 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker PowerLine III USB-C to Lightning 2.0 Cable 1ft Black A8831011",
+      "product": "Anker 322 USB-A to USB-C Cable (10ft Braided) White A81H7H21 194644115760",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 29.9
+      "price_sgd": 34.9
     },
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker PowerLine III USB-C to Lightning 2.0 Cable 3ft Black A8832H11",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 29.9
-    },
-    {
-      "category": null,
-      "brand": "Anker",
-      "product": "Anker PowerLine III USB-C to Lightning 2.0 Cable 3ft White A8832H21",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 29.9
-    },
-    {
-      "category": null,
-      "brand": "Anker",
-      "product": "Anker PowerLine III USB-C to Lightning 2.0 Cable 6ft Black A8833H11",
+      "product": "Anker PowerLine+ II USB-C with Lightning 6ft Iron Man A9551091 194644079048",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2925,7 +2916,61 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker PowerLine III USB-C to Lightning 2.0 Cable 6ft White A8833H21",
+      "product": "Anker PowerLine III USB-C to Lightning 2.0 Cable 1ft Black A8831011 194644018856",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 29.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "Anker PowerLine+ II USB-C with Lightning 3ft Iron Man A9548091 194644079086",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 32.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "Anker PowerLine III USB-C to Lightning 2.0 Cable 3ft Black A8832H11 194644021917",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 29.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "Anker PowerLine III Flow USB-C to USB-C Cable A8552031 194644082444",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 19.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "Anker PowerLine III USB-C to Lightning 2.0 Cable 3ft White A8832H21 194644021931",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 29.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "Anker PowerLine III Flow USB-C to USB-C Cable B2C - UN Violet Iteration 1 A85520V1 194644082383",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 19.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "Anker PowerLine III USB-C to Lightning 2.0 Cable 6ft Black A8833H11 194644021986",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2934,7 +2979,34 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker USB-C to USB 3.0 Female Adapter 2-pack B87310A1",
+      "product": "Anker PowerLine III Flow USB-C to USB-C Cable B2C - UN Yellow Iteration 1 A8553071 194644082413",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 19.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "Anker PowerLine III USB-C to Lightning 2.0 Cable 6ft White A8833H21 194644022006",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "Anker PowerLine III Flow USB-C to USB-C Cable B2C - UN Violet Iteration 1 A85530V1 194644082512",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 19.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "Anker USB-C to USB 3.0 Female Adapter 2-pack B87310A1 194644049669",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2943,7 +3015,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "ANKER USB-C TO MICRO USB FEMALE ADAPTER BLACK 2PCS PER PACK B8174011",
+      "product": "ANKER USB-C TO MICRO USB FEMALE ADAPTER BLACK 2PCS PER PACK B8174011 848061037371",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2952,25 +3024,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "ANKER USB-C TO USB-A FEMALE ADAPTER GRAY A81750A1",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 23.9
-    },
-    {
-      "category": null,
-      "brand": "Anker",
-      "product": "Anker USB-C to HDMI 1.8m / 6ft Cable 4K 60Hz Video A8176011",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 39.9
-    },
-    {
-      "category": null,
-      "brand": "Anker",
-      "product": "Anker USB-C to Ethernet Adapter Gray A83410A1",
+      "product": "Anker PowerLine III Flow USB-C to Lightning 3ft Black A8662H11 194644047719",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2979,7 +3033,25 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker USB-C to 4-Port USB 3.0 Hub Gray A83050A1",
+      "product": "ANKER USB-C TO USB-A FEMALE ADAPTER GRAY A81750A1 848061056808",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 23.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "Anker PowerLine III Flow USB-C to Lightning 3ft White A8662H21 194644047726",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 29.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "Anker USB-C to HDMI 1.8m / 6ft Cable 4K 60Hz Video A8176011 848061055702",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2988,7 +3060,52 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Anker 2-in-1 SD3.0 Card Reader - Gray A83260A1",
+      "product": "Anker PowerLine III Flow USB-C to Lightning 3ft Pink A8662H51 194644047733",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 29.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "Anker USB-C to Ethernet Adapter Gray A83410A1 194644023614",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 29.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "Anker PowerLine III Flow USB-C with Lightning Connector 3ft A8662H31 194644076801",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 29.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "Anker USB-C to 4-Port USB 3.0 Hub Gray A83050A1 194644023041",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "Anker PowerLine III Flow USB-C to Lightning 6ft Black A8663H11 194644047764",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 34.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "Anker 2-in-1 SD3.0 Card Reader - Gray A83260A1 194644144777",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -2997,7 +3114,16 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "ANKER PREMIUM 3-IN-1 USB-C HUB GRAY (C to HDMI , USB C) A8335HA1",
+      "product": "Anker PowerLine III Flow USB-C to Lightning 6ft White A8663H21 194644047771",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 34.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "ANKER PREMIUM 3-IN-1 USB-C HUB GRAY (C to HDMI , USB C) A8335HA1 848061023480",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -3006,7 +3132,16 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "ANKER PREMIUM 4-IN-1 USB-C HUB GRAY (C to 4 USB) A8321HA1",
+      "product": "Anker PowerLine III Flow USB-C to Lightning 6ft Pink A8663H51 194644047788",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 34.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "ANKER PREMIUM 4-IN-1 USB-C HUB GRAY (C to 4 USB) A8321HA1 848061009729",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -3015,43 +3150,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "ANKER PREMIUM 4-IN-1 USB-C HUB GRAY A83360A1",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 79.9
-    },
-    {
-      "category": null,
-      "brand": "Anker",
-      "product": "Anker PowerExpand+ 5-in-1 USB-C Ethernet Hub A8338HA1",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 79.9
-    },
-    {
-      "category": null,
-      "brand": "Anker",
-      "product": "Anker PowerExpand+ 7-in-1 USB-C PD Media Hub A83460A2",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 89.9
-    },
-    {
-      "category": null,
-      "brand": "Anker",
-      "product": "Anker 563 USB-C Hub (11-in-1) A83850A3",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 139.95
-    },
-    {
-      "category": null,
-      "brand": "Anker",
-      "product": "ANKER ULTRA SLIM 4-PORT USB 3.0 DATA HUB BLACK (20CM) A7516011",
+      "product": "Anker Powerline Select+ USB C to Lightning 3ft Black A8617H11 194644047238",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -3060,7 +3159,34 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "ANKER ULTRA SLIM 4-PORT USB 3.0 DATA HUB BLACK (60CM) A7516012",
+      "product": "ANKER PREMIUM 4-IN-1 USB-C HUB GRAY A83360A1 848061023732",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 79.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "Anker Powerline Select+ USB C to Lightning 6ft Black A8618H11 194644047269",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "Anker PowerExpand+ 5-in-1 USB-C Ethernet Hub A8338HA1 194644020781",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 79.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "ANKER POWERLINE+ II USB-C TO LIGHTNING CABLE 3FT BLACK (C TO L) A8652H11 848061022742",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -3069,7 +3195,97 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "NEBULA COSMOS MAX 4K HOME ENTERTAINMENT PROJECTOR D2150211",
+      "product": "Anker PowerExpand+ 7-in-1 USB-C PD Media Hub A83460A2 194644020149",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 89.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "ANKER POWERLINE+ II USB-C TO CABLE CONNECTOR 3FT RED (C TO L) A8652H91 848061022759",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 32.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "Anker 563 USB-C Hub (11-in-1) A83850A3 194644108236",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 139.95
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "Anker PowerLine+ III USB-C cable with Lightning 6ft 24K Gold A8843HB1 194644018290",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 99.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "ANKER ULTRA SLIM 4-PORT USB 3.0 DATA HUB BLACK (20CM) A7516011 848061072976",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 29.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "ANKER POWERLINE II 3 IN 1 CABLE BLACK (LIGHTNING / TYPE C / MICRO) A8436H12 194644025588",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "ANKER ULTRA SLIM 4-PORT USB 3.0 DATA HUB BLACK (60CM) A7516012 194644049058",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 32.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "ANKER POWERLINE III LIGHTNING CABLE 3FT BLACK A8812H11 194644017460",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 29.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "NEBULA BY ANKER MARS II PRO PORTABLE PROJECTOR - BLACK D2323211 194644016487",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 49.95
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "ANKER POWERLINE III LIGHTNING CABLE 3FT WHITE A8812H21 194644017477",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 29.9
+    },
+    {
+      "category": null,
+      "brand": "Anker",
+      "product": "NEBULA COSMOS MAX 4K HOME ENTERTAINMENT PROJECTOR D2150211 194644023683",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -3078,7 +3294,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "NUBULA COSMOS 1080P HOME ENTERTAINMENT PROJECTOR D2140211",
+      "product": "NUBULA COSMOS 1080P HOME ENTERTAINMENT PROJECTOR D2140211 194644023973",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -3087,7 +3303,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Nebula Cosmos Laser 4K Projector B2C - UK Black+Gray Iteration 1 Nebula Polaris Pro D23502F1",
+      "product": "Nebula Cosmos Laser 4K Projector B2C - UK Black+Gray Iteration 1 Nebula Polaris Pro D23502F1 194644079192",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -3096,7 +3312,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "NEBULA BY ANKER CAPSULE II PORTABLE PROJECTOR BLACK D2421V11",
+      "product": "NEBULA BY ANKER CAPSULE II PORTABLE PROJECTOR BLACK D2421V11 848061003901",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -3105,7 +3321,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "NEBULA BY ANKER APOLLO UK BLACK D2410V11",
+      "product": "NEBULA BY ANKER APOLLO UK BLACK D2410V11 848061060966",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -3114,7 +3330,7 @@
     {
       "category": null,
       "brand": "Anker",
-      "product": "Nebula Capsule II/Capsule Max Travel Case B2C - US Black Iteration 2 Capsule II/Capsule Max Trav D0708112",
+      "product": "Nebula Capsule II/Capsule Max Travel Case B2C - US Black Iteration 2 Capsule II/Capsule Max Trav D0708112 194644069667",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -3131,7 +3347,7 @@
     },
     {
       "category": null,
-      "brand": null,
+      "brand": "Fitbit",
       "product": "Fitbit Air - Black FB203BK",
       "variant": null,
       "bundle_cpu": null,
@@ -3140,7 +3356,7 @@
     },
     {
       "category": null,
-      "brand": null,
+      "brand": "Fitbit",
       "product": "Fitbit Air - White FB203WT",
       "variant": null,
       "bundle_cpu": null,
@@ -3149,7 +3365,7 @@
     },
     {
       "category": null,
-      "brand": null,
+      "brand": "Fitbit",
       "product": "Fitbit Charge 5, Black/Graphite FB421BKBK-FRCJK",
       "variant": null,
       "bundle_cpu": null,
@@ -3158,7 +3374,7 @@
     },
     {
       "category": null,
-      "brand": null,
+      "brand": "Fitbit",
       "product": "Fitbit Charge 5, Lunar White/Soft Gold FB421GLWT-FRCJK",
       "variant": null,
       "bundle_cpu": null,
@@ -3167,7 +3383,7 @@
     },
     {
       "category": null,
-      "brand": null,
+      "brand": "Fitbit",
       "product": "Fitbit Charge 5, Steel Blue/Platinum FB421SRBU-FRCJK",
       "variant": null,
       "bundle_cpu": null,
@@ -3176,7 +3392,7 @@
     },
     {
       "category": null,
-      "brand": null,
+      "brand": "Fitbit",
       "product": "Fitbit Luxe Black/Black FB422BKBK-FRCJK",
       "variant": null,
       "bundle_cpu": null,
@@ -3185,7 +3401,7 @@
     },
     {
       "category": null,
-      "brand": null,
+      "brand": "Fitbit",
       "product": "Fitbit Luxe Soft Gold/White FB422GLWT-FRCJK",
       "variant": null,
       "bundle_cpu": null,
@@ -3194,7 +3410,7 @@
     },
     {
       "category": null,
-      "brand": null,
+      "brand": "Fitbit",
       "product": "Fitbit Luxe Platinum/Orchid FB422SRMG-FRCJK",
       "variant": null,
       "bundle_cpu": null,
@@ -3203,7 +3419,7 @@
     },
     {
       "category": null,
-      "brand": null,
+      "brand": "Fitbit",
       "product": "FITBIT ACE 3 BLACK/RACER RED-FRCJK FB419BKRD-FRCJK",
       "variant": null,
       "bundle_cpu": null,
@@ -3212,7 +3428,7 @@
     },
     {
       "category": null,
-      "brand": null,
+      "brand": "Fitbit",
       "product": "FITBIT ACE 3 COSMIC BLUE/GREEN-FRCJK FB419BKBU-FRCJK",
       "variant": null,
       "bundle_cpu": null,
@@ -3221,7 +3437,7 @@
     },
     {
       "category": null,
-      "brand": null,
+      "brand": "Fitbit",
       "product": "Fitbit Inspire 3 Black/Midnight Zen FB424BKBK-FRCJK",
       "variant": null,
       "bundle_cpu": null,
@@ -3230,7 +3446,7 @@
     },
     {
       "category": null,
-      "brand": null,
+      "brand": "Fitbit",
       "product": "Fitbit Inspire 3 Black/Morning Glow FB424BKYW-FRCJK",
       "variant": null,
       "bundle_cpu": null,
@@ -3239,7 +3455,7 @@
     },
     {
       "category": null,
-      "brand": null,
+      "brand": "Fitbit",
       "product": "Fitbit Inspire 3 Black/Lilac Bliss FB424BKLV-FRCJK",
       "variant": null,
       "bundle_cpu": null,
@@ -3248,7 +3464,7 @@
     },
     {
       "category": null,
-      "brand": null,
+      "brand": "Fitbit",
       "product": "Fitbit Versa 3 Black FB511BKBK-FRCJK",
       "variant": null,
       "bundle_cpu": null,
@@ -3257,7 +3473,7 @@
     },
     {
       "category": null,
-      "brand": null,
+      "brand": "Fitbit",
       "product": "Fitbit Versa 3 Midnight/Soft Gold FB511GLNV-FRCJK",
       "variant": null,
       "bundle_cpu": null,
@@ -3266,7 +3482,7 @@
     },
     {
       "category": null,
-      "brand": null,
+      "brand": "Fitbit",
       "product": "Fitbit Versa 3 Pink Clay/Soft Gold FB511GLPK-FRCJK",
       "variant": null,
       "bundle_cpu": null,
@@ -3275,7 +3491,7 @@
     },
     {
       "category": null,
-      "brand": null,
+      "brand": "Fitbit",
       "product": "Fitbit Sense 2 Graphite/Graphite FB521BKGB-FRCJK",
       "variant": null,
       "bundle_cpu": null,
@@ -3284,7 +3500,7 @@
     },
     {
       "category": null,
-      "brand": null,
+      "brand": "Fitbit",
       "product": "Fitbit Sense 2 Lunar White/Platinum FB521SRWT-FRCJK",
       "variant": null,
       "bundle_cpu": null,
@@ -3293,7 +3509,7 @@
     },
     {
       "category": null,
-      "brand": null,
+      "brand": "Fitbit",
       "product": "Fitbit Sense 2 Blue Mist/Pale Gold FB521GLBM-FRCJK",
       "variant": null,
       "bundle_cpu": null,
@@ -3302,7 +3518,7 @@
     },
     {
       "category": null,
-      "brand": null,
+      "brand": "Fitbit",
       "product": "Fitbit Versa 4 Black/Graphite FB523BKBK-FRCJK",
       "variant": null,
       "bundle_cpu": null,
@@ -3311,7 +3527,7 @@
     },
     {
       "category": null,
-      "brand": null,
+      "brand": "Fitbit",
       "product": "Fitbit Versa 4 Pink Sand/Copper Rose FB523RGRW-FRCJK",
       "variant": null,
       "bundle_cpu": null,
@@ -3320,7 +3536,7 @@
     },
     {
       "category": null,
-      "brand": null,
+      "brand": "Fitbit",
       "product": "Fitbit Versa 4 Waterfall Blue/Platinum FB523SRAG-FRCJK",
       "variant": null,
       "bundle_cpu": null,
@@ -3329,7 +3545,7 @@
     },
     {
       "category": null,
-      "brand": null,
+      "brand": "Fitbit",
       "product": "Fitbit Versa 4 Beet/Copper Rose FB523RGRD-FRCJK",
       "variant": null,
       "bundle_cpu": null,
@@ -3499,7 +3715,7 @@
       "price_sgd": 182.0
     },
     {
-      "category": "Crucial Ram Part Numbers",
+      "category": null,
       "brand": "Crucial",
       "product": "Crucial CT102464BD160B 1600 DESKTOP",
       "variant": "8GB",
@@ -3508,7 +3724,7 @@
       "price_sgd": 8.0
     },
     {
-      "category": "Crucial Ram Part Numbers",
+      "category": null,
       "brand": "Crucial",
       "product": "Crucial CT102464BF160B 1600 LAPTOP",
       "variant": "8GB",
@@ -3517,7 +3733,7 @@
       "price_sgd": 8.0
     },
     {
-      "category": "Crucial Ram Part Numbers",
+      "category": null,
       "brand": "Crucial",
       "product": "Crucial CT4G4DFS824A 2400 DESKTOP",
       "variant": "4GB",
@@ -3526,7 +3742,7 @@
       "price_sgd": 4.0
     },
     {
-      "category": "Crucial Ram Part Numbers",
+      "category": null,
       "brand": "Crucial",
       "product": "Crucial CT4G4DFS8266 2666 DESKTOP",
       "variant": "4GB",
@@ -3535,7 +3751,7 @@
       "price_sgd": 4.0
     },
     {
-      "category": "Crucial Ram Part Numbers",
+      "category": null,
       "brand": "Crucial",
       "product": "Crucial CT4G4SFS824A 2400 LAPTOP",
       "variant": "4GB",
@@ -3544,7 +3760,7 @@
       "price_sgd": 4.0
     },
     {
-      "category": "Crucial Ram Part Numbers",
+      "category": null,
       "brand": "Crucial",
       "product": "Crucial CT4G4SFS8266 2666 LAPTOP",
       "variant": "4GB",
@@ -3553,7 +3769,7 @@
       "price_sgd": 4.0
     },
     {
-      "category": "Crucial Ram Part Numbers",
+      "category": null,
       "brand": "Crucial",
       "product": "Crucial CT16G4DFD8266 2666 DESKTOP",
       "variant": "16GB",
@@ -3562,7 +3778,7 @@
       "price_sgd": 16.0
     },
     {
-      "category": "Crucial Ram Part Numbers",
+      "category": null,
       "brand": "Crucial",
       "product": "Crucial CT16G4DFD832A 3200 DESKTOP",
       "variant": "16GB",
@@ -3571,7 +3787,7 @@
       "price_sgd": 16.0
     },
     {
-      "category": "Crucial Ram Part Numbers",
+      "category": null,
       "brand": "Crucial",
       "product": "Crucial CT16G4SFD824A 2400 LAPTOP",
       "variant": "16GB",
@@ -3580,7 +3796,7 @@
       "price_sgd": 16.0
     },
     {
-      "category": "Crucial Ram Part Numbers",
+      "category": null,
       "brand": "Crucial",
       "product": "Crucial CT16G4SFD8266 2666 LAPTOP",
       "variant": "16GB",
@@ -3589,7 +3805,7 @@
       "price_sgd": 16.0
     },
     {
-      "category": "Crucial Ram Part Numbers",
+      "category": null,
       "brand": "Crucial",
       "product": "Crucial CT16G4SFD832A 3200 LAPTOP",
       "variant": "16GB",
@@ -3598,7 +3814,7 @@
       "price_sgd": 16.0
     },
     {
-      "category": "Crucial Ram Part Numbers",
+      "category": null,
       "brand": "Crucial",
       "product": "Crucial CT16G4SFS8266 2666 LAPTOP",
       "variant": "16GB",
@@ -3607,7 +3823,7 @@
       "price_sgd": 16.0
     },
     {
-      "category": "Crucial Ram Part Numbers",
+      "category": null,
       "brand": "Crucial",
       "product": "Crucial CT32G4DFD8266 2666 DESKTOP",
       "variant": "32GB",
@@ -3616,7 +3832,7 @@
       "price_sgd": 32.0
     },
     {
-      "category": "Crucial Ram Part Numbers",
+      "category": null,
       "brand": "Crucial",
       "product": "Crucial CT32G4SFD8266 2666 LAPTOP",
       "variant": "32GB",
@@ -3625,7 +3841,7 @@
       "price_sgd": 32.0
     },
     {
-      "category": "Crucial Ram Part Numbers",
+      "category": null,
       "brand": "Crucial",
       "product": "Crucial CT51264BD160B 1600 DESKTOP",
       "variant": "4GB",
@@ -3634,7 +3850,7 @@
       "price_sgd": 4.0
     },
     {
-      "category": "Crucial Ram Part Numbers",
+      "category": null,
       "brand": "Crucial",
       "product": "Crucial CT51264BF160B 1600 LAPTOP",
       "variant": "4GB",
@@ -3643,7 +3859,7 @@
       "price_sgd": 4.0
     },
     {
-      "category": "Crucial Ram Part Numbers",
+      "category": null,
       "brand": "Crucial",
       "product": "Crucial CT8G4DFRA266 2666 DESKTOP",
       "variant": "8GB",
@@ -3652,7 +3868,7 @@
       "price_sgd": 8.0
     },
     {
-      "category": "Crucial Ram Part Numbers",
+      "category": null,
       "brand": "Crucial",
       "product": "Crucial CT8G4DFS824A 2400 DESKTOP",
       "variant": "8GB",
@@ -3661,7 +3877,7 @@
       "price_sgd": 8.0
     },
     {
-      "category": "Crucial Ram Part Numbers",
+      "category": null,
       "brand": "Crucial",
       "product": "Crucial CT8G4DFS8266 2666 DESKTOP",
       "variant": "8GB",
@@ -3670,7 +3886,7 @@
       "price_sgd": 8.0
     },
     {
-      "category": "Crucial Ram Part Numbers",
+      "category": null,
       "brand": "Crucial",
       "product": "Crucial CT8G4SFS6266 2666 LAPTOP",
       "variant": "8GB",
@@ -3679,7 +3895,7 @@
       "price_sgd": 8.0
     },
     {
-      "category": "Crucial Ram Part Numbers",
+      "category": null,
       "brand": "Crucial",
       "product": "Crucial CT8G4SFS824A 2400 LAPTOP",
       "variant": "8GB",
@@ -3688,7 +3904,7 @@
       "price_sgd": 8.0
     },
     {
-      "category": "Crucial Ram Part Numbers",
+      "category": null,
       "brand": "Crucial",
       "product": "Crucial CT8G4SFS8266 2666 LAPTOP",
       "variant": "8GB",
@@ -3697,7 +3913,7 @@
       "price_sgd": 8.0
     },
     {
-      "category": "Crucial Ram Part Numbers",
+      "category": null,
       "brand": "Crucial",
       "product": "Crucial CT8G4SFS832A 3200 LAPTOP",
       "variant": "8GB",
@@ -3706,7 +3922,7 @@
       "price_sgd": 8.0
     },
     {
-      "category": "Crucial Ram Part Numbers",
+      "category": null,
       "brand": "Crucial",
       "product": "Crucial CT8G4DFS832A 3200 DESKTOP",
       "variant": "8GB",
@@ -3715,7 +3931,7 @@
       "price_sgd": 8.0
     },
     {
-      "category": "Crucial Ram Part Numbers",
+      "category": null,
       "brand": "Crucial",
       "product": "Crucial CT32G4DFD832A 3200 DESKTOP",
       "variant": "32GB",
@@ -3724,7 +3940,7 @@
       "price_sgd": 32.0
     },
     {
-      "category": "Crucial Ram Part Numbers",
+      "category": null,
       "brand": "Crucial",
       "product": "Crucial CT32G4SFD832A 3200 LAPTOP",
       "variant": "32GB",
@@ -3733,28 +3949,28 @@
       "price_sgd": 32.0
     },
     {
-      "category": "Crucial Ram Part Numbers",
+      "category": null,
       "brand": "Crucial",
-      "product": "Crucial Ballistix BL8G32C16U4B 3200Mhz",
-      "variant": "8GB",
+      "product": "Crucial Ballistix BL8G32C16U4B 3200Mhz 8GB",
+      "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 8.0
     },
     {
-      "category": "Crucial Ram Part Numbers",
+      "category": null,
       "brand": "Crucial",
-      "product": "Crucial Ballistix BL8G32C16U4R 3200Mhz",
-      "variant": "8GB",
+      "product": "Crucial Ballistix BL8G32C16U4R 3200Mhz 8GB",
+      "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 8.0
     },
     {
-      "category": "Crucial Ram Part Numbers",
+      "category": null,
       "brand": "Crucial",
-      "product": "Crucial Ballistix BL8G32C16U4W 3200Mhz",
-      "variant": "8GB",
+      "product": "Crucial Ballistix BL8G32C16U4W 3200Mhz 8GB",
+      "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 8.0
@@ -3763,7 +3979,7 @@
       "category": null,
       "brand": "Transcend",
       "product": "Transcend SSD220Q 50 TS500GSSD220Q",
-      "variant": null,
+      "variant": "500GB",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 89.0
@@ -3772,7 +3988,7 @@
       "category": null,
       "brand": "Transcend",
       "product": "Transcend SSD220Q 1T TS1TSSD220Q",
-      "variant": null,
+      "variant": "1TB",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 155.0
@@ -3781,7 +3997,7 @@
       "category": null,
       "brand": "Transcend",
       "product": "Transcend SSD220Q 2T TS2TSSD220Q",
-      "variant": null,
+      "variant": "2TB",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 299.0
@@ -3790,7 +4006,7 @@
       "category": null,
       "brand": "Transcend",
       "product": "Transcend SSD230S 12 TS128GSSD230S",
-      "variant": null,
+      "variant": "128GB",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 42.0
@@ -3799,7 +4015,7 @@
       "category": null,
       "brand": "Transcend",
       "product": "Transcend SSD230S 25 TS256GSSD230S",
-      "variant": null,
+      "variant": "256GB",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 65.0
@@ -3808,7 +4024,7 @@
       "category": null,
       "brand": "Transcend",
       "product": "Transcend SSD230S 51 TS512GSSD230S",
-      "variant": null,
+      "variant": "512GB",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 109.0
@@ -3817,7 +4033,7 @@
       "category": null,
       "brand": "Transcend",
       "product": "Transcend SSD230S 1T TS1TSSD230S",
-      "variant": null,
+      "variant": "1TB",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 199.0
@@ -3826,7 +4042,7 @@
       "category": null,
       "brand": "Transcend",
       "product": "Transcend SSD230S 2T TS2TSSD230S",
-      "variant": null,
+      "variant": "2TB",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 399.0
@@ -3835,7 +4051,7 @@
       "category": null,
       "brand": "Transcend",
       "product": "Transcend SSD220 120 TS120GSSD220S",
-      "variant": null,
+      "variant": "120GB",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 34.0
@@ -3844,7 +4060,7 @@
       "category": null,
       "brand": "Transcend",
       "product": "Transcend SSD220 240 TS240GSSD220S",
-      "variant": null,
+      "variant": "240GB",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 55.0
@@ -3853,7 +4069,7 @@
       "category": null,
       "brand": "Transcend",
       "product": "Transcend SSD220 480 TS480GSSD220S",
-      "variant": null,
+      "variant": "480GB",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 95.0
@@ -3862,7 +4078,7 @@
       "category": null,
       "brand": "Transcend",
       "product": "Transcend MTS820S 12 TS120GMTS820S",
-      "variant": null,
+      "variant": "120GB",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 34.0
@@ -3871,7 +4087,7 @@
       "category": null,
       "brand": "Transcend",
       "product": "Transcend MTS820S 24 TS240GMTS820S",
-      "variant": null,
+      "variant": "240GB",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 55.0
@@ -3880,7 +4096,7 @@
       "category": null,
       "brand": "Transcend",
       "product": "Transcend MTS820S 48 TS480GMTS820S",
-      "variant": null,
+      "variant": "480GB",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 95.0
@@ -3889,7 +4105,7 @@
       "category": null,
       "brand": "Transcend",
       "product": "Transcend MTS430S 25 TS256GMTS430S",
-      "variant": null,
+      "variant": "256GB",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 69.0
@@ -3898,7 +4114,7 @@
       "category": null,
       "brand": "Transcend",
       "product": "Transcend MTS430S 51 TS512GMTS430S",
-      "variant": null,
+      "variant": "512GB",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 109.0
@@ -3907,7 +4123,7 @@
       "category": null,
       "brand": "Transcend",
       "product": "Transcend MTS830S 25 TS256GMTS830S",
-      "variant": null,
+      "variant": "256GB",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 65.0
@@ -3916,7 +4132,7 @@
       "category": null,
       "brand": "Transcend",
       "product": "Transcend MTS830S 51 TS512GMTS830S",
-      "variant": null,
+      "variant": "512GB",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 105.0
@@ -3925,7 +4141,7 @@
       "category": null,
       "brand": "Transcend",
       "product": "Transcend MTS830S 1T TS1TMTS830S",
-      "variant": null,
+      "variant": "1TB",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 199.0
@@ -3934,7 +4150,7 @@
       "category": null,
       "brand": "Transcend",
       "product": "Transcend MTS830S 2T TS2TMTS830S",
-      "variant": null,
+      "variant": "2TB",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 399.0
@@ -3943,23 +4159,14 @@
       "category": null,
       "brand": "Transcend",
       "product": "Transcend MTE220S 25 TS256GMTE220S",
-      "variant": null,
+      "variant": "256GB",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 85.0
-    },
-    {
-      "category": null,
-      "brand": "Anker",
-      "product": "NEBULA BY ANKER MARS II PRO PORTABLE PROJECTOR - BLACK D2323211",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 109.9
     }
   ],
-  "numeric_tokens_in_source": 0,
+  "numeric_tokens_in_source": 572,
   "status": "quarantined",
-  "quarantine_reason": "requalify: fails current gates (rows_grounded+prices_covered)",
-  "raw_response": null
+  "quarantine_reason": "rows_grounded: 218/462 not found in source: Razer Nommo Chroma 2.0 Gaming Speak = 229.9, Corsair 4-IN-1 GAMING BUNDLE, 2022 Edition (K55 RGB Pro, Harpoon RGB Pro, HS55 Stereo, MM100 Mouse Pad = 192, Corsair K70 PRO MINI WIRELESS RGB 60% Mechanical Gaming Keyboard – Black – Hot Swappable - Cherry MX Red = 305; prices_covered: 402/444 source prices covered",
+  "raw_response": "{\n  \"rows\": [\n    {\n      \"brand\": \"Asus\",\n      \"product\": \"Asus HG100 Smart Home Gateway\",\n      \"price_sgd\": 339\n    },\n    {\n      \"brand\": \"Asus\",\n      \"product\": \"Asus MS101 Smart Home Motion Sensor\",\n      \"price_sgd\": 109\n    },\n    {\n      \"brand\": \"Asus\",\n      \"product\": \"Asus WS101 Smart Home Open/Close Sensor\",\n      \"price_sgd\": 69\n    },\n    {\n      \"brand\": \"Asus\",\n      \"product\": \"Asus MW250 Smart Home Meter Plug\",\n      \"price_sgd\": 99\n    },\n    {\n      \"brand\": \"Asus\",\n      \"product\": \"Asus AS101 Smart Home Siren\",\n      \"price_sgd\": 99\n    },\n    {\n      \"brand\": \"Asus\",\n      \"product\": \"Asus TS101 Temperature/Humidity Sensor\",\n      \"price_sgd\": 69\n    },\n    {\n      \"brand\": \"Asus\",\n      \"product\": \"Asus DL101 Smart Home Door Lock\",\n      \"price_sgd\": 599\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer DeathAdder Elite - Ergonomic\",\n      \"price_sgd\": 109.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Deathadder V2 - Ergonomic Wir\",\n      \"price_sgd\": 109.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Basilisk - Multi-color FPS Ga\",\n      \"price_sgd\": 109.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Basilisk V2 - Ergonomic Wired\",\n      \"price_sgd\": 129.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Naga Trinity - Multi-color Wi\",\n      \"price_sgd\": 159.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Viper - Ambidextrous Wired Ga\",\n      \"price_sgd\": 124.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Viper Mini - Wired Gaming Mou\",\n      \"price_sgd\": 69.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Mamba Elite - Right-Handed Ga\",\n      \"price_sgd\": 149.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Atheris - Mobile Mouse - AP P\",\n      \"price_sgd\": 84.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Basilisk X HyperSpeed - Wirel\",\n      \"price_sgd\": 89.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Basilisk Ultimate -Wireless G\",\n      \"price_sgd\": 259.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Viper Ultimate - Wireless Gam\",\n      \"price_sgd\": 230.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Mamba Wireless - Right-Handed\",\n      \"price_sgd\": 159.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Mamba HyperFlux & Razer Firef\",\n      \"price_sgd\": 399.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Vespula V2 Mouse Mat\",\n      \"price_sgd\": 59.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Firefly V2\",\n      \"price_sgd\": 79.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Firefly - Hard Gaming Mouse Mat\",\n      \"price_sgd\": 89.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Firelfy Cloth Edition - Gaming\",\n      \"price_sgd\": 89.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Goliathus Chroma Soft Gaming\",\n      \"price_sgd\": 59.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Goliathus Chroma Extended - S\",\n      \"price_sgd\": 89.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Gigantus Elite Soft Gaming Mo\",\n      \"price_sgd\": 49.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Goliathus Mobile Stealth Edit\",\n      \"price_sgd\": 13.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Sphex V2 - Gaming Mouse Mat -\",\n      \"price_sgd\": 24.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Sphex V2 Mini - Gaming Mouse\",\n      \"price_sgd\": 13.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Huntsman Elite – Opto-Mechani\",\n      \"price_sgd\": 339.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Huntsman Elite – Optical Gami\",\n      \"price_sgd\": 339.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Huntsman – Opto-Mechanical Ga\",\n      \"price_sgd\": 229.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Huntsman Tournament Edition –\",\n      \"price_sgd\": 199.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer BlackWidow Elite - Mechanical\",\n      \"price_sgd\": 279.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer BlackWidow Elite - Mechanical\",\n      \"price_sgd\": 279.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer BlackWidow Elite - Mechanical\",\n      \"price_sgd\": 279.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer BlackWidow - Mechanical Gamin\",\n      \"price_sgd\": 199.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Ornata Chroma – Multi-color M\",\n      \"price_sgd\": 159.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Cynosa Chroma Multicolor MEM\",\n      \"price_sgd\": 99.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Orbweaver Chroma - Elite RGB\",\n      \"price_sgd\": 239.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Tartarus Pro – Analog Optical\",\n      \"price_sgd\": 206.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Tartarus V2 Mecha-Membrane Ga\",\n      \"price_sgd\": 129.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Nari Ultimate - Wireless Gami\",\n      \"price_sgd\": 309.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Nari - Wireless Gaming Headse\",\n      \"price_sgd\": 229.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Nari Essential - Essential Wi\",\n      \"price_sgd\": 159.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Kraken Kitty - Chroma USB Gam\",\n      \"price_sgd\": 221.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Kraken Kitty - Chroma USB Gam\",\n      \"price_sgd\": 221.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Kraken Ultimate\",\n      \"price_sgd\": 211.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Kraken Tournament Edition - W\",\n      \"price_sgd\": 159.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Kraken Tournament Edition - W\",\n      \"price_sgd\": 159.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Kraken - Multi-Platform Wired\",\n      \"price_sgd\": 129.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Kraken - Multi-Platform Wired\",\n      \"price_sgd\": 129.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Kraken X – Multi-Platform Wir\",\n      \"price_sgd\": 79.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Kraken X USB – Digital Surrou\",\n      \"price_sgd\": 92.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Hammerhead True Wireless - Ea\",\n      \"price_sgd\": 158.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Hammerhead BT - Wireless In-E\",\n      \"price_sgd\": 159.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Hammerhead Lightning – Digita\",\n      \"price_sgd\": 159.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Hammerhead for iOS Mercury Ed\",\n      \"price_sgd\": 159.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Hammerhead USB-C ANC\",\n      \"price_sgd\": 159.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Hammerhead USB-C - Digital Ga\",\n      \"price_sgd\": 129.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Hammerhead Duo - FRML Packagi\",\n      \"price_sgd\": 99.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Hammerhead V2 – Analog Gaming\",\n      \"price_sgd\": 89.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Hammerhead Pro V2 – Analog Ga\",\n      \"price_sgd\": 124.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Nommo Pro - 2.1 Gaming Speake\",\n      \"price_sgd\": 799.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Nommo Chroma 2.0 Gaming Speak\",\n      \"price_sgd\": 229.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Nommo 2.0 Gaming Speakers\",\n      \"price_sgd\": 159.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Leviathan - Elite Gaming & Mu\",\n      \"price_sgd\": 329.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Raiju Ultimate - Wireless and\",\n      \"price_sgd\": 359.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Raiju Tournament Edition - Wi\",\n      \"price_sgd\": 239.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Raiju Mobile Gaming Controlle\",\n      \"price_sgd\": 239.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Raion Fightpad\",\n      \"price_sgd\": 159.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Panthera Evo Arcade Stick for\",\n      \"price_sgd\": 329.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Thresher Ultimate for PlaySta\",\n      \"price_sgd\": 419.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Thresher Designed for PS4 – W\",\n      \"price_sgd\": 209.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Ripsaw HD - Game Capture Card\",\n      \"price_sgd\": 269.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Sila – Mesh Gaming Router - E\",\n      \"price_sgd\": 409.9\n    },\n    {\n      \"brand\": \"Portal\",\n      \"product\": \"Portal Smart WiFi Dual-Band (AC2400\",\n      \"price_sgd\": 249.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Basilisk - Multi-color FPS Ga\",\n      \"price_sgd\": 109.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Huntsman – Opto-Mechanical Ga\",\n      \"price_sgd\": 229.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Kraken - Multi-Platform Wired\",\n      \"price_sgd\": 129.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Goliathus Extended Chroma - S\",\n      \"price_sgd\": 89.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Raiju Tournament Edition - Qu\",\n      \"price_sgd\": 239.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Seiren X Quartz Edition - FRM\",\n      \"price_sgd\": 159.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Base Station Chroma - Chroma\",\n      \"price_sgd\": 89.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Atheris - Mobile Mouse - Merc\",\n      \"price_sgd\": 84.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Basilisk - Multi-color FPS Ga\",\n      \"price_sgd\": 109.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Huntsman – Opto-Mechanical Ga\",\n      \"price_sgd\": 229.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer BlackWidow Lite – Silent Mech\",\n      \"price_sgd\": 149.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Kraken - Multi-Platform Wired\",\n      \"price_sgd\": 129.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Goliathus Extended Chroma - S\",\n      \"price_sgd\": 89.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Raiju Tournament Edition - Wi\",\n      \"price_sgd\": 239.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Seiren X - Condenser Streamin\",\n      \"price_sgd\": 159.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Base Station Chroma - Chroma\",\n      \"price_sgd\": 89.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Base Station Chroma - Chroma\",\n      \"price_sgd\": 89.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Mouse Bungee - Mouse Cord Man\",\n      \"price_sgd\": 29.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Ergonomic Wrist Rest Pro For\",\n      \"price_sgd\": 56.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Ergonomic Wrist Rest For Full\",\n      \"price_sgd\": 32.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Protective Sleeve for 13” Not\",\n      \"price_sgd\": 59.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Nylon Sleeve (17”)\",\n      \"price_sgd\": 59.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Razer Blade Nylon Stealth Bag\",\n      \"price_sgd\": 159.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Tactical Backpack\",\n      \"price_sgd\": 249.9\n    },\n    {\n      \"brand\": \"Razer\",\n      \"product\": \"Razer Rogue Backpack (15.6”)\",\n      \"price_sgd\": 149.9\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair 4-IN-1 GAMING BUNDLE, 2022 Edition (K55 RGB Pro, Harpoon RGB Pro, HS55 Stereo, MM100 Mouse Pad\",\n      \"price_sgd\": 192\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair K70 PRO MINI WIRELESS RGB 60% Mechanical Gaming Keyboard – Black – Hot Swappable - Cherry MX Red\",\n      \"price_sgd\": 305\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair K70 PRO MINI WIRELESS RGB 60% Mechanical Gaming Keyboard – Black – Hot Swappable - Cherry MX Speed\",\n      \"price_sgd\": 305\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair K70 PRO MINI WIRELESS RGB 60% Mechanical Gaming Keyboard – White – Hot Swappable - Cherry MX Red\",\n      \"price_sgd\": 305\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair K70 PRO MINI WIRELESS RGB 60% Mechanical Gaming Keyboard – White – Hot Swappable - Cherry MX Speed\",\n      \"price_sgd\": 305\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair K65 RGB MINI 60% Mechanical Gaming Keyboard - White - Cherry MX Speed\",\n      \"price_sgd\": 182\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair K65 RGB MINI 60% Mechanical Gaming Keyboard - Cherry MX Speed\",\n      \"price_sgd\": 182\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"CORSAIR K65 PRO MINI RGB 65% Optical-Mechanical Gaming Keyboard, CORSAIR OPX Switches, Black\",\n      \"price_sgd\": 185\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair K70 RGB TKL Champion Optical-Mechanical Gaming Keyboard - Corsair OPX Switch\",\n      \"price_sgd\": 235\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair K60 RGB PRO TKL Tenkeyless Optical-Mechanical Gaming Keyboard - Corsair OPX Switch\",\n      \"price_sgd\": 159\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair K60 RGB PRO TKL Tenkeyless Optical-Mechanical Gaming Keyboard - Corsair OPX Switch - White\",\n      \"price_sgd\": 159\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair K70 CORE RGB Mechanical Gaming Keyboard - CORSAIR Red Linear Switch - Rotary Dial\",\n      \"price_sgd\": 159\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"CORSAIR K65 PLUS WIRELESS RGB 75% Gaming Keyboard - Hot Swappable Linear Mechanical Keyswitches (Tri-Mode)\",\n      \"price_sgd\": 239\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair K70 MAX RGB Magnetic-Mechanical Gaming Keyboard - Corsair MGX Switch\",\n      \"price_sgd\": 379\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair K70 RGB PRO Optical-Mechanical Gaming Keyboard - Corsair OPX Switch\",\n      \"price_sgd\": 275\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair K70 RGB PRO Optical-Mechanical Gaming Keyboard - White - Corsair OPX Switch\",\n      \"price_sgd\": 275\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair K70 RGB PRO Mechanical Gaming Keyboard with PBT DOUBLE SHOT PRO Keycaps - Cherry MX Blue\",\n      \"price_sgd\": 255\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair K70 RGB PRO Mechanical Gaming Keyboard with PBT DOUBLE SHOT PRO Keycaps - Cherry MX Brown\",\n      \"price_sgd\": 255\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair K70 RGB PRO Mechanical Gaming Keyboard with PBT DOUBLE SHOT PRO Keycaps - Cherry MX Speed\",\n      \"price_sgd\": 265\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair K60 RGB PRO SE Mechanical Gaming Keyboard - Cherry VIOLA\",\n      \"price_sgd\": 172\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair K60 PRO Mechanical Gaming Keyboard (Red LED) - Cherry VIOLA\",\n      \"price_sgd\": 140\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair K55 RGB PRO LITE Gaming Keyboard (IP42 Protection, Spill Resistance)\",\n      \"price_sgd\": 79\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"CORSAIR K55 CORE RGB Gaming Keyboard (Dedicated Media Controls, 300ml SPILL RESISTANCE)\",\n      \"price_sgd\": 49\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair K100 RGB Mechanical Gaming Keyboard - Cherry MX Speed\",\n      \"price_sgd\": 375\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair iCUE NEXUS Companion Touch Screen, 5” TFT LCD\",\n      \"price_sgd\": 162\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair PBT Double-Shot Pro Keycap Mod Kit - Onyx Black\",\n      \"price_sgd\": 49\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair PBT Double-Shot Pro Keycap Mod Kit - Mint Green\",\n      \"price_sgd\": 49\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair PBT Double-Shot Pro Keycap Mod Kit - Elgato Blue\",\n      \"price_sgd\": 49\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair PBT Double-Shot Pro Keycap Mod Kit - Origin Red\",\n      \"price_sgd\": 49\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair VIRTUOSO PRO Wired Open Back Streaming/Gaming Headset, Carbon\",\n      \"price_sgd\": 329\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair VIRTUOSO PRO Wired Open Back Streaming/Gaming Headset, White\",\n      \"price_sgd\": 329\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair Gaming™ Virtuoso RGB Wireless SE High-Fidelity Gaming Headset - Espresso\",\n      \"price_sgd\": 335\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair Gaming™ Virtuoso RGB Wireless SE High-Fidelity Gaming Headset - Gunmetal\",\n      \"price_sgd\": 335\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair Gaming™ Virtuoso RGB Wireless High-Fidelity Gaming Headset - Carbon\",\n      \"price_sgd\": 285\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair Gaming™ Virtuoso RGB Wireless High-Fidelity Gaming Headset - Pearl\",\n      \"price_sgd\": 285\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair Gaming™ Virtuoso RGB Wireless High-Fidelity Gaming Headset - White\",\n      \"price_sgd\": 285\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair VOID RGB ELITE Wireless Premium Gaming Headset with 7.1 Surround Sound - Carbon\",\n      \"price_sgd\": 192\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair VOID RGB ELITE Wireless Premium Gaming Headset with 7.1 Surround Sound - White\",\n      \"price_sgd\": 192\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair HS80 MAX Wireless Premium Gaming Headset with Spatial Audio - Carbon\",\n      \"price_sgd\": 255\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair HS80 MAX Wireless Premium Gaming Headset with Spatial Audio - White\",\n      \"price_sgd\": 255\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair HS80 RGB Wireless Premium Gaming Headset with Spatial Audio - Carbon\",\n      \"price_sgd\": 235\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair HS80 RGB Wireless Premium Gaming Headset with Spatial Audio - White\",\n      \"price_sgd\": 235\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair HS80 RGB USB Premium Gaming Headset with 7.1 Surround Sound, Carbon\",\n      \"price_sgd\": 172\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair HS80 RGB USB Premium Gaming Headset with 7.1 Surround Sound, White\",\n      \"price_sgd\": 172\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair HS65 Wireless Gaming Headset with DOLBY AUDIO 7.1 SURROUND, Carbon\",\n      \"price_sgd\": 199\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair HS65 Wireless Gaming Headset with DOLBY AUDIO 7.1 SURROUND, White\",\n      \"price_sgd\": 199\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair HS55 Wireless CORE Gaming Headset, Carbon\",\n      \"price_sgd\": 119\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair HS70 Bluetooth Multi-Platform Wired Gaming Headset\",\n      \"price_sgd\": 182\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair HS50 Pro Gaming Headset - Green\",\n      \"price_sgd\": 99\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair HS50 Pro Gaming Headset - Blue\",\n      \"price_sgd\": 99\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair HS55 Surround Gaming Headset, Carbon\",\n      \"price_sgd\": 79\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair HS55 Surround Gaming Headset, White\",\n      \"price_sgd\": 79\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair HS60 Pro Gaming Headset - Yellow\",\n      \"price_sgd\": 129\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair HS65 Surround Gaming Headset, Carbon\",\n      \"price_sgd\": 99\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair HS65 Surround Gaming Headset, White\",\n      \"price_sgd\": 99\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair HS70 Pro Wireless SE Gaming Headset - Cream\",\n      \"price_sgd\": 182\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair HS70 Pro Wireless Gaming Headset - Carbon\",\n      \"price_sgd\": 182\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair ST50 Premium Headset Stand\",\n      \"price_sgd\": 69\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair ST100 RGB Premium Headset Stand\",\n      \"price_sgd\": 129\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"CORSAIR M75 RGB Lightweight Wired Gaming Mouse - Black\",\n      \"price_sgd\": 119\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair M75 AIR WIRELESS Ultra-Lightweight Gaming Mouse - Black\",\n      \"price_sgd\": 149\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair M75 RGB Lightweight Wireless Gaming Mouse - Black\",\n      \"price_sgd\": 199\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair M75 RGB Lightweight Wireless Gaming Mouse - White\",\n      \"price_sgd\": 199\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair DARKSTAR Wireless MMO/MOBA Gaming Mouse\",\n      \"price_sgd\": 249\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair NIGHTSABRE Wireless RGB Gaming Mouse\",\n      \"price_sgd\": 249\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair SCIMITAR ELITE Wirelesss MMO/MOBA Gaming Mouse\",\n      \"price_sgd\": 209\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair SABRE RGB PRO CHAMPION Optical Gaming Mouse, Black\",\n      \"price_sgd\": 75\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair SABRE RGB PRO Wireless Champion Optical Gaming Mouse\",\n      \"price_sgd\": 119\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair KATAR PRO Wired Gaming Mouse\",\n      \"price_sgd\": 27\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair KATAR ELITE Wireless Gaming Mouse\",\n      \"price_sgd\": 89\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair HARPOON RGB Wireless Gaming Mouse\",\n      \"price_sgd\": 89\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair MM500 Premium Ant-Fray Cloth Gaming Mouse Pad - Extended 3XL\",\n      \"price_sgd\": 79\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair MM150 Ultra-Thin Gaming Mouse Pad - Medium\",\n      \"price_sgd\": 29\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair MM300 PRO Premium Spill-Proof Gaming Mouse Pad - Medium\",\n      \"price_sgd\": 29\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair MM300 PRO Premium Spill-Proof Gaming Mouse Pad - Extended\",\n      \"price_sgd\": 46\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair MM350 PRO Premium Spill-Proof Gaming Mouse Pad - Extended XL\",\n      \"price_sgd\": 50\n    },\n    {\n      \"brand\": \"Corsair\",\n      \"product\": \"Corsair MM700 RGB Extended Mouse Pad\",\n      \"price_sgd\": 100\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerCam Webcam PowerConf C300 A3361011 194644052621\",\n      \"price_sgd\": 189.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerConf S500 speakerphone A3305011 194644144814\",\n      \"price_sgd\": 299\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerConf Bluetooth Speakerphone with 6 Microphones A3301011 194644021207\",\n      \"price_sgd\": 189.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerConf+ Bluetooth Speakerphone with 6 Microphones A3306011 194644024383\",\n      \"price_sgd\": 229.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerConf H500 Headset with Mic A3511011 194644080297\",\n      \"price_sgd\": 199.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerCore III Sense 10K Wireless Powerbank A1617H11 194644023065\",\n      \"price_sgd\": 79.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerCore 10000mah Redux 25W PD A1246H11 194644076146\",\n      \"price_sgd\": 69.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerCore III 10000mah A1247H11 194644075385\",\n      \"price_sgd\": 59.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerCore III Sense 10000mah 20W PD A1248H11 194644084011\",\n      \"price_sgd\": 69.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 533 PowerCore 10000mAh 30W PD PowerBank PPS Charging Black A1256H11 194644123833\",\n      \"price_sgd\": 69.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 321 Magnetic Battery (MagGo 5000mah) Black A1616H11 194644124083\",\n      \"price_sgd\": 59.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 321 Magnetic Battery (MagGo 5000mah) White A1616H21 194644124304\",\n      \"price_sgd\": 59.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerCore Magnetic 5K with Bracket Black A1611H11 194644082888\",\n      \"price_sgd\": 79.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerCore Magnetic 5K with Bracket White A1611H21 194644083182\",\n      \"price_sgd\": 79.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerCore Magnetic 5K with Bracket Blue A1611H31 194644083052\",\n      \"price_sgd\": 79.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 633 Magnetic Battery (MagGo) 10000mah Black A1641H11 194644097400\",\n      \"price_sgd\": 109.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 633 Magnetic Battery (MagGo) 10000mah White A1641H21 194644097394\",\n      \"price_sgd\": 109.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 633 Magnetic Battery (MagGo) 10000mah Blue A1641H31 194644097585\",\n      \"price_sgd\": 109.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 334 MagGo Magnetic Powerbank 10000mAh Black A1642H11 194644124298\",\n      \"price_sgd\": 89.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 334 MagGo Magnetic Powerbank 10000mAh White A1642H21 194644124281\",\n      \"price_sgd\": 89.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"ANKER POWERCORE ESSENTIAL 20000 BLACK A1268H11 848061060744\",\n      \"price_sgd\": 79.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 325 PowerBank (PowerCore 20K II) Black A1286H11 194644123802\",\n      \"price_sgd\": 79.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 325 PowerBank (PowerCore 20K II) White A1286H21\",\n      \"price_sgd\": 79.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"ANKER POWERCORE ESSENTIAL 20000 PD 20W Black A1287H11 194644015633\",\n      \"price_sgd\": 99.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"ANKER POWERCORE 26800MAH POWERBANK BLACK A1277H11 848061040579\",\n      \"price_sgd\": 99.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerCore III Elite 19200mah 60W A1284H11 194644049522\",\n      \"price_sgd\": 119.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 537 PowerBank PowerCore 24000mah 65W Gray A1379H11 194644113391\",\n      \"price_sgd\": 139.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 737 Power Bank 140W (PowerCore 24000mah) GanPrime A1289011 194644098728\",\n      \"price_sgd\": 249.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"ANKER POWERHOUSE II 400 A1730211 194644025786\",\n      \"price_sgd\": 799\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 521 Portable Power Station (PowerHouse 256Wh) A1720213 194644096014\",\n      \"price_sgd\": 699\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 535 Portable Power Station (PowerHouse 512Wh) A1751211 194644099107\",\n      \"price_sgd\": 999\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 757 Portable Power Station A1770211 194644098674\",\n      \"price_sgd\": 2199\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerExtend USB 4 strip White A9141K21 (4 Plug + 2 USB) A9141K21 194644025779\",\n      \"price_sgd\": 39.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerExtend PD 3 with 1 PD 2 USB Strip (3 Plug + 2 USB + 1 USB C) A9136K21 194644049799\",\n      \"price_sgd\": 49.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerPort Mini 2 USB Port 12W Total White A2620222 A2620222 194644021696\",\n      \"price_sgd\": 23.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"ANKER 24W 4.8A 2-PORT USB CHARGER SG PLUG A2021K11 848061040555\",\n      \"price_sgd\": 29.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"ANKER POWERPORT 6 60W 12A 6-PORT DESKTOP CHARGER SG PLUG (BLACK) A2123K12 848061038064\",\n      \"price_sgd\": 59.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker Nano Pro Charger Dual USB C 40W SG Plug Black A2038K11 194644087159\",\n      \"price_sgd\": 59.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker Nano Pro Charger Dual USB C 40W SG Plug White A2038K21 194644086695\",\n      \"price_sgd\": 59.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerPort III Nano-20W version-High voltage black (PD) A2633K12 194644023874\",\n      \"price_sgd\": 24.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerPort III Nano-20W version-High voltage white (PD) A2633K22 194644023881\",\n      \"price_sgd\": 24.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 511 Charger (Nano 3, 30W) Black A2147K11 194644107444\",\n      \"price_sgd\": 39.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 511 Charger (Nano 3, 30W) White A2147K21 194644106485\",\n      \"price_sgd\": 39.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 511 Charger (Nano 3, 30W) Blue A2147K31 194644107437\",\n      \"price_sgd\": 39.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 737 Charger (GaNPrime 120W) Black A2148211 194644098759\",\n      \"price_sgd\": 129.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerPort III 20W Cube Black A2149K11 194644075675\",\n      \"price_sgd\": 24.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerPort III 20W Cube White A2149K21 194644075866\",\n      \"price_sgd\": 24.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 313 Charger 45W Black A2643K11 (Samsung Super Fast Charge) A2643K11 194644124397\",\n      \"price_sgd\": 39.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 313 Charger 45W Black A2643K21 (Samsung Super Fast Charge) A2643K21 194644124380\",\n      \"price_sgd\": 39.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerPort III 3-Port 65W Pod 2C+1A A2667K11 194644086275\",\n      \"price_sgd\": 69.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 735 Charger (GaNPrime 65W) 2C+1A Black A2668211 194644098742\",\n      \"price_sgd\": 79.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 735 Charger (GaNPrime 65W) 2C+1A Golden A26682B1 194644098902\",\n      \"price_sgd\": 79.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"ANKER POWERPORT I WITH 1 USB C POWER DELIVERY & 4 PowerIQ SG PLUG BLACK A2056K11 848061053470\",\n      \"price_sgd\": 69.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"ANKER POWERPORT ATOM III SLIM 4 Ports 65W (USB C 45W) A2045K11 194644017736\",\n      \"price_sgd\": 65.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 725 Charger (65W) 1A + 1C Black A2325K11 194644097660\",\n      \"price_sgd\": 55.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 323 Charger (33W) 1A + 1C Black A2331K11 194644123208\",\n      \"price_sgd\": 39.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 323 Charger (33W) 1A + 1C White A2331K21 194644123185\",\n      \"price_sgd\": 39.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker Powerport Atom III 65W Slim 2 USB C + 2 USB Black A2046212 194644077372\",\n      \"price_sgd\": 69.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 736 Charger (Nano II 100W) B2B - SA/KW/AE/SG/MY/HK Black Iteration 1 A2145K11 194644099886\",\n      \"price_sgd\": 109.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"ANKER POWERLINE III LIGHTNING CABLE 6FT A8813H11 194644017484\",\n      \"price_sgd\": 39.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerPort III Nano 20W Captain America BLACK A8813H11 194644017484\",\n      \"price_sgd\": 39.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerPort III Nano 20W Iron Man WHITE A8813H21 194644017491\",\n      \"price_sgd\": 39.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"ANKER POWERLINE SELECT+ USB LIGHTNING CABLE 3FT BLACK A8012H12 848061016857\",\n      \"price_sgd\": 29.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerLine III USB-A to USB-C 2.0 Cable 10ft Black A8874011 194644052157\",\n      \"price_sgd\": 34.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"ANKER POWERLINE SELECT+ USB LIGHTNING CABLE 3FT RED A8012H91 848061016857\",\n      \"price_sgd\": 29.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 322 USB-C to Lightning Cable (3ft Braided) Black A81B5H11 194644114510\",\n      \"price_sgd\": 29.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"ANKER POWERLINE SELECT+ USB LIGHTNING CABLE 6FT BLACK A8013H12 848061003901\",\n      \"price_sgd\": 39.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 322 USB-C to Lightning Cable (3ft Braided) White A81B5H21 194644114503\",\n      \"price_sgd\": 29.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"ANKER POWERLINE SELECT+ USB LIGHTNING CABLE 6FT RED A8013H91 848061016871\",\n      \"price_sgd\": 39.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 322 USB-C to Lightning Cable (6ft Braided) Black A81B6H11 194644114497\",\n      \"price_sgd\": 39.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker Powerline+ II Lightning Cable 1FT RED A8451H91 848061051162\",\n      \"price_sgd\": 34.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 322 USB-C to Lightning Cable (6ft Braided) White A81B6H21 194644114480\",\n      \"price_sgd\": 39.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker Powerline+ II Lightning Cable 1FT BLACK A8451H11 194644051179\",\n      \"price_sgd\": 34.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 322 USB-C to Lightning Cable (10ft Braided) Black A81B7H11\",\n      \"price_sgd\": 49.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker Powerline+ II Lightning Cable 3FT BLACK A8452H11 848061051216\",\n      \"price_sgd\": 36.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 322 USB-C to Lightning Cable (10ft Braided) White A81B7H21 194644114466\",\n      \"price_sgd\": 49.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker Powerline+ II Lightning Cable 3FT RED A8452H91 848061051209\",\n      \"price_sgd\": 36.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 542 USB-C to Lightning Cable (Bio-Based 3ft) Black A80B1H11 194644108380\",\n      \"price_sgd\": 32.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker Powerline+ II Lightning Cable 6FT BLACK A8453H11 848061051254\",\n      \"price_sgd\": 39.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 542 USB-C to Lightning Cable (Bio-Based 3ft) White A80B1H21 194644103422\",\n      \"price_sgd\": 32.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker Powerline+ II Lightning Cable 6FT RED A8453H91 848061051247\",\n      \"price_sgd\": 39.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 542 USB-C to Lightning Cable (Bio-Based 3ft) Green A80B1H61 194644103415\",\n      \"price_sgd\": 32.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"ANKER POWERLINE MICRO USB (3FT/0.9M) BLACK A8132H12 848061069495\",\n      \"price_sgd\": 19.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 542 USB-C to Lightning Cable (Bio-Based 3ft) Blue A80B1H31 194644108595\",\n      \"price_sgd\": 32.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"ANKER POWERLINE MICRO USB (6FT/1.8M) BLACK A8133H12 848061069457\",\n      \"price_sgd\": 22.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 542 USB-C to Lightning Cable (Bio-Based 6ft) Black A80B2H11 194644108557\",\n      \"price_sgd\": 39.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 542 USB-C to Lightning Cable (Bio-Based 6ft) White A80B2H21 194644103590\",\n      \"price_sgd\": 39.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"ANKER POWERLINE SELECT+ USB-C TO USB-C 60W 3FT BLACK A8032H11 194644021740\",\n      \"price_sgd\": 29.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 542 USB-C to Lightning Cable (Bio-Based 6ft) Green A80B2H61 194644103583\",\n      \"price_sgd\": 39.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"ANKER POWERLINE SELECT+ USB-C TO USB-C 60W 3FT RED A8032H91 194644024574\",\n      \"price_sgd\": 29.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 542 USB-C to Lightning Cable (Bio-Based 6ft) Blue A80B2H31 194644108540\",\n      \"price_sgd\": 39.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"ANKER POWERLINE SELECT+ USB-C TO USB 2.0 BLACK 3FT A8022H11 848061059588\",\n      \"price_sgd\": 27.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker Powerline II with lightning connector 3ft Black A8432H12 194644022686\",\n      \"price_sgd\": 29.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"ANKER POWERLINE SELECT+ USB-C TO USB 2.0 RED 3FT A8022H91 194644015688\",\n      \"price_sgd\": 27.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker Powerline II with lightning connector 3ft White A8432H22 194644022693\",\n      \"price_sgd\": 29.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"ANKER POWERLINE SELECT+ USB-C TO USB 2.0 BLACK 6FT A8023H11 848061059571\",\n      \"price_sgd\": 29.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker Powerline II with lightning Connector 6ft Black A8433H12 194644022778\",\n      \"price_sgd\": 39.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"ANKER POWERLINE SELECT+ USB-C TO USB 2.0 RED 6FT A8023H91 194644015695\",\n      \"price_sgd\": 29.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker Powerline II with lightning Connector 6ft White A8433H22 194644022785\",\n      \"price_sgd\": 39.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"ANKER POWERLINE III USB-C TO USB-C 1FT BLACK A8851011 194644053130\",\n      \"price_sgd\": 19.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 765 USB-C to USB-C Cable (140W 3ft Nylon) Black A88650A1 194644106812\",\n      \"price_sgd\": 35.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"ANKER POWERLINE III USB-C TO USB-C 3FT BLACK A8852H11 194644018658\",\n      \"price_sgd\": 24.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 765 USB-C to USB-C Cable (140W 6ft Nylon) Black A88660A1 194644106799\",\n      \"price_sgd\": 39.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"ANKER POWERLINE III USB-C TO USB-C 3FT WHITE A8852H21 194644018689\",\n      \"price_sgd\": 24.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 322 USB-C to USB-C Cable (3ft Braided) Black A81F5H11 194644115753\",\n      \"price_sgd\": 19.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"ANKER POWERLINE III USB-C TO USB-C 6FT BLACK A8853H11 194644018764\",\n      \"price_sgd\": 29.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 322 USB-C to USB-C Cable (3ft Braided) White A81F5H21 194644115548\",\n      \"price_sgd\": 19.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"ANKER POWERLINE III USB-C TO USB-C 6FT WHITE A8553H21 194644080044\",\n      \"price_sgd\": 29.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 322 USB-C to USB-C Cable (6ft Braided) Black A81F6H11 194644115746\",\n      \"price_sgd\": 24.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"ANKER POWERLINE III USB-C TO USB-C 10FT BLACK A8854011 194644048259\",\n      \"price_sgd\": 34.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 322 USB-C to USB-C Cable (6ft Braided) White A81F6H21 194644115739\",\n      \"price_sgd\": 24.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"ANKER POWERLINE+ III USB-C TO USB-C 2.0 3ft Cable A8862H11 194644017187\",\n      \"price_sgd\": 29.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 322 USB-C to USB-C Cable (10ft Braided) Black A81F7H11 194644115722\",\n      \"price_sgd\": 34.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"ANKER POWERLINE+ III USB-C TO USB-C 2.0 3ft Cable A8862H91 194644017170\",\n      \"price_sgd\": 29.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 322 USB-C to USB-C Cable (10ft Braided) White A81F7H21 194644115531\",\n      \"price_sgd\": 34.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerLine III Flow USB-C to USB-C 3ft Cable Black A8552H11 194644079932\",\n      \"price_sgd\": 27.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 544 USB-C to USB-C Cable (Bio-Based 3ft) Black A80F1H11 194644103576\",\n      \"price_sgd\": 29.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerLine III Flow USB-C to USB-C 3ft Cable White A8552H21 194644079925\",\n      \"price_sgd\": 27.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 544 USB-C to USB-C Cable (Bio-Based 3ft) White A80F1H21 194644108526\",\n      \"price_sgd\": 29.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerLine III Flow USB-C to USB-C 6ft Cable Black A8553H11 194644080051\",\n      \"price_sgd\": 32.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 544 USB-C to USB-C Cable (Bio-Based 3ft) Green A80F1H61 194644103569\",\n      \"price_sgd\": 29.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerLine III USB-C to USB-C 100W 2.0 Cable 6ft Black A8856H11 194644024581\",\n      \"price_sgd\": 34.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 544 USB-C to USB-C Cable (Bio-Based 3ft) Blue A80F1H31 194644108519\",\n      \"price_sgd\": 29.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerLine III USB-C to USB-C 100W 2.0 Cable 6ft White A8856H21 194644024598\",\n      \"price_sgd\": 34.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 544 USB-C to USB-C Cable (Bio-Based 6ft) Black A80F2H11 194644103552\",\n      \"price_sgd\": 35.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"ANKER POWERLINE+ II USB-C TO USB-A 2.0 CABLE 3FT RED A8462091 848061055030\",\n      \"price_sgd\": 28.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 544 USB-C to USB-C Cable (Bio-Based 6ft) White A80F2H21 194644108496\",\n      \"price_sgd\": 35.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"ANKER POWERLINE+ II USB-C TO USB-A 2.0 CABLE 6FT BLACK A8463H11 194644017163\",\n      \"price_sgd\": 32.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 544 USB-C to USB-C Cable (Bio-Based 6ft) Green A80F2H61 194644103545\",\n      \"price_sgd\": 35.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerLine+ II USB C to C Cable 3ft Captain America A9547031 194644078935\",\n      \"price_sgd\": 32.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 544 USB-C to USB-C Cable (Bio-Based 6ft) Blue A80F2H31 194644108694\",\n      \"price_sgd\": 35.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerLine+ II USB C to C Cable 6ft Captain America A9549031 194644079079\",\n      \"price_sgd\": 34.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 322 USB-A to USB-C Cable (3ft Braided) Black A81H5H11 194644115562\",\n      \"price_sgd\": 19.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 322 USB-A to USB-C Cable (3ft Braided) White A81H5H21 194644115609\",\n      \"price_sgd\": 19.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerLine+ II USB-C to USB-C Cable 6ft Iron Man A9549091 194644079062\",\n      \"price_sgd\": 34.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 322 USB-A to USB-C Cable (6ft Braided) Black A81H6H11 194644115593\",\n      \"price_sgd\": 24.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerLine+ II USB-C to USB-C Cable 3ft Iron Man A9547091 194644079109\",\n      \"price_sgd\": 32.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 322 USB-A to USB-C Cable (6ft Braided) White A81H6H21 194644115777\",\n      \"price_sgd\": 24.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"ANKER POWERLINE+ II USB-C with Lightning 6ft Captain America A9551031 194644079055\",\n      \"price_sgd\": 39.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 322 USB-A to USB-C Cable (10ft Braided) Black A81H7H11 194644115555\",\n      \"price_sgd\": 34.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 322 USB-A to USB-C Cable (10ft Braided) White A81H7H21 194644115760\",\n      \"price_sgd\": 34.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerLine+ II USB-C with Lightning 6ft Iron Man A9551091 194644079048\",\n      \"price_sgd\": 39.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerLine III USB-C to Lightning 2.0 Cable 1ft Black A8831011 194644018856\",\n      \"price_sgd\": 29.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerLine+ II USB-C with Lightning 3ft Iron Man A9548091 194644079086\",\n      \"price_sgd\": 32.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerLine III USB-C to Lightning 2.0 Cable 3ft Black A8832H11 194644021917\",\n      \"price_sgd\": 29.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerLine III Flow USB-C to USB-C Cable A8552031 194644082444\",\n      \"price_sgd\": 19.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerLine III USB-C to Lightning 2.0 Cable 3ft White A8832H21 194644021931\",\n      \"price_sgd\": 29.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerLine III Flow USB-C to USB-C Cable B2C - UN Violet Iteration 1 A85520V1 194644082383\",\n      \"price_sgd\": 19.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerLine III USB-C to Lightning 2.0 Cable 6ft Black A8833H11 194644021986\",\n      \"price_sgd\": 39.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerLine III Flow USB-C to USB-C Cable B2C - UN Yellow Iteration 1 A8553071 194644082413\",\n      \"price_sgd\": 19.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerLine III USB-C to Lightning 2.0 Cable 6ft White A8833H21 194644022006\",\n      \"price_sgd\": 39.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerLine III Flow USB-C to USB-C Cable B2C - UN Violet Iteration 1 A85530V1 194644082512\",\n      \"price_sgd\": 19.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker USB-C to USB 3.0 Female Adapter 2-pack B87310A1 194644049669\",\n      \"price_sgd\": 23.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"ANKER USB-C TO MICRO USB FEMALE ADAPTER BLACK 2PCS PER PACK B8174011 848061037371\",\n      \"price_sgd\": 23.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerLine III Flow USB-C to Lightning 3ft Black A8662H11 194644047719\",\n      \"price_sgd\": 29.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"ANKER USB-C TO USB-A FEMALE ADAPTER GRAY A81750A1 848061056808\",\n      \"price_sgd\": 23.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerLine III Flow USB-C to Lightning 3ft White A8662H21 194644047726\",\n      \"price_sgd\": 29.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker USB-C to HDMI 1.8m / 6ft Cable 4K 60Hz Video A8176011 848061055702\",\n      \"price_sgd\": 39.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerLine III Flow USB-C to Lightning 3ft Pink A8662H51 194644047733\",\n      \"price_sgd\": 29.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker USB-C to Ethernet Adapter Gray A83410A1 194644023614\",\n      \"price_sgd\": 29.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerLine III Flow USB-C with Lightning Connector 3ft A8662H31 194644076801\",\n      \"price_sgd\": 29.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker USB-C to 4-Port USB 3.0 Hub Gray A83050A1 194644023041\",\n      \"price_sgd\": 39.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerLine III Flow USB-C to Lightning 6ft Black A8663H11 194644047764\",\n      \"price_sgd\": 34.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 2-in-1 SD3.0 Card Reader - Gray A83260A1 194644144777\",\n      \"price_sgd\": 29.95\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerLine III Flow USB-C to Lightning 6ft White A8663H21 194644047771\",\n      \"price_sgd\": 34.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"ANKER PREMIUM 3-IN-1 USB-C HUB GRAY (C to HDMI , USB C) A8335HA1 848061023480\",\n      \"price_sgd\": 79.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerLine III Flow USB-C to Lightning 6ft Pink A8663H51 194644047788\",\n      \"price_sgd\": 34.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"ANKER PREMIUM 4-IN-1 USB-C HUB GRAY (C to 4 USB) A8321HA1 848061009729\",\n      \"price_sgd\": 59.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker Powerline Select+ USB C to Lightning 3ft Black A8617H11 194644047238\",\n      \"price_sgd\": 29.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"ANKER PREMIUM 4-IN-1 USB-C HUB GRAY A83360A1 848061023732\",\n      \"price_sgd\": 79.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker Powerline Select+ USB C to Lightning 6ft Black A8618H11 194644047269\",\n      \"price_sgd\": 39.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerExpand+ 5-in-1 USB-C Ethernet Hub A8338HA1 194644020781\",\n      \"price_sgd\": 79.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"ANKER POWERLINE+ II USB-C TO LIGHTNING CABLE 3FT BLACK (C TO L) A8652H11 848061022742\",\n      \"price_sgd\": 32.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerExpand+ 7-in-1 USB-C PD Media Hub A83460A2 194644020149\",\n      \"price_sgd\": 89.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"ANKER POWERLINE+ II USB-C TO CABLE CONNECTOR 3FT RED (C TO L) A8652H91 848061022759\",\n      \"price_sgd\": 32.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker 563 USB-C Hub (11-in-1) A83850A3 194644108236\",\n      \"price_sgd\": 139.95\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Anker PowerLine+ III USB-C cable with Lightning 6ft 24K Gold A8843HB1 194644018290\",\n      \"price_sgd\": 99.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"ANKER ULTRA SLIM 4-PORT USB 3.0 DATA HUB BLACK (20CM) A7516011 848061072976\",\n      \"price_sgd\": 29.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"ANKER POWERLINE II 3 IN 1 CABLE BLACK (LIGHTNING / TYPE C / MICRO) A8436H12 194644025588\",\n      \"price_sgd\": 39.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"ANKER ULTRA SLIM 4-PORT USB 3.0 DATA HUB BLACK (60CM) A7516012 194644049058\",\n      \"price_sgd\": 32.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"ANKER POWERLINE III LIGHTNING CABLE 3FT BLACK A8812H11 194644017460\",\n      \"price_sgd\": 29.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"NEBULA BY ANKER MARS II PRO PORTABLE PROJECTOR - BLACK D2323211 194644016487\",\n      \"price_sgd\": 49.95\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"ANKER POWERLINE III LIGHTNING CABLE 3FT WHITE A8812H21 194644017477\",\n      \"price_sgd\": 29.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"NEBULA COSMOS MAX 4K HOME ENTERTAINMENT PROJECTOR D2150211 194644023683\",\n      \"price_sgd\": 1999\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"NUBULA COSMOS 1080P HOME ENTERTAINMENT PROJECTOR D2140211 194644023973\",\n      \"price_sgd\": 1099\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Nebula Cosmos Laser 4K Projector B2C - UK Black+Gray Iteration 1 Nebula Polaris Pro D23502F1 194644079192\",\n      \"price_sgd\": 3099\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"NEBULA BY ANKER CAPSULE II PORTABLE PROJECTOR BLACK D2421V11 848061003901\",\n      \"price_sgd\": 999\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"NEBULA BY ANKER APOLLO UK BLACK D2410V11 848061060966\",\n      \"price_sgd\": 699\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Nebula Capsule II/Capsule Max Travel Case B2C - US Black Iteration 2 Capsule II/Capsule Max Trav D0708112 194644069667\",\n      \"price_sgd\": 59.9\n    },\n    {\n      \"brand\": \"Anker\",\n      \"product\": \"Nebula Apollo Carry Case B2C - US Black Iteration 1 Apollo Carry Case D0709111\",\n      \"price_sgd\": 49.95\n    },\n    {\n      \"brand\": \"Fitbit\",\n      \"product\": \"Fitbit Air - Black FB203BK\",\n      \"price_sgd\": 78\n    },\n    {\n      \"brand\": \"Fitbit\",\n      \"product\": \"Fitbit Air - White FB203WT\",\n      \"price_sgd\": 78\n    },\n    {\n      \"brand\": \"Fitbit\",\n      \"product\": \"Fitbit Charge 5, Black/Graphite FB421BKBK-FRCJK\",\n      \"price_sgd\": 238\n    },\n    {\n      \"brand\": \"Fitbit\",\n      \"product\": \"Fitbit Charge 5, Lunar White/Soft Gold FB421GLWT-FRCJK\",\n      \"price_sgd\": 238\n    },\n    {\n      \"brand\": \"Fitbit\",\n      \"product\": \"Fitbit Charge 5, Steel Blue/Platinum FB421SRBU-FRCJK\",\n      \"price_sgd\": 238\n    },\n    {\n      \"brand\": \"Fitbit\",\n      \"product\": \"Fitbit Luxe Black/Black FB422BKBK-FRCJK\",\n      \"price_sgd\": 198\n    },\n    {\n      \"brand\": \"Fitbit\",\n      \"product\": \"Fitbit Luxe Soft Gold/White FB422GLWT-FRCJK\",\n      \"price_sgd\": 198\n    },\n    {\n      \"brand\": \"Fitbit\",\n      \"product\": \"Fitbit Luxe Platinum/Orchid FB422SRMG-FRCJK\",\n      \"price_sgd\": 198\n    },\n    {\n      \"brand\": \"Fitbit\",\n      \"product\": \"FITBIT ACE 3 BLACK/RACER RED-FRCJK FB419BKRD-FRCJK\",\n      \"price_sgd\": 118\n    },\n    {\n      \"brand\": \"Fitbit\",\n      \"product\": \"FITBIT ACE 3 COSMIC BLUE/GREEN-FRCJK FB419BKBU-FRCJK\",\n      \"price_sgd\": 118\n    },\n    {\n      \"brand\": \"Fitbit\",\n      \"product\": \"Fitbit Inspire 3 Black/Midnight Zen FB424BKBK-FRCJK\",\n      \"price_sgd\": 148\n    },\n    {\n      \"brand\": \"Fitbit\",\n      \"product\": \"Fitbit Inspire 3 Black/Morning Glow FB424BKYW-FRCJK\",\n      \"price_sgd\": 148\n    },\n    {\n      \"brand\": \"Fitbit\",\n      \"product\": \"Fitbit Inspire 3 Black/Lilac Bliss FB424BKLV-FRCJK\",\n      \"price_sgd\": 148\n    },\n    {\n      \"brand\": \"Fitbit\",\n      \"product\": \"Fitbit Versa 3 Black FB511BKBK-FRCJK\",\n      \"price_sgd\": 298\n    },\n    {\n      \"brand\": \"Fitbit\",\n      \"product\": \"Fitbit Versa 3 Midnight/Soft Gold FB511GLNV-FRCJK\",\n      \"price_sgd\": 298\n    },\n    {\n      \"brand\": \"Fitbit\",\n      \"product\": \"Fitbit Versa 3 Pink Clay/Soft Gold FB511GLPK-FRCJK\",\n      \"price_sgd\": 298\n    },\n    {\n      \"brand\": \"Fitbit\",\n      \"product\": \"Fitbit Sense 2 Graphite/Graphite FB521BKGB-FRCJK\",\n      \"price_sgd\": 428\n    },\n    {\n      \"brand\": \"Fitbit\",\n      \"product\": \"Fitbit Sense 2 Lunar White/Platinum FB521SRWT-FRCJK\",\n      \"price_sgd\": 428\n    },\n    {\n      \"brand\": \"Fitbit\",\n      \"product\": \"Fitbit Sense 2 Blue Mist/Pale Gold FB521GLBM-FRCJK\",\n      \"price_sgd\": 428\n    },\n    {\n      \"brand\": \"Fitbit\",\n      \"product\": \"Fitbit Versa 4 Black/Graphite FB523BKBK-FRCJK\",\n      \"price_sgd\": 358\n    },\n    {\n      \"brand\": \"Fitbit\",\n      \"product\": \"Fitbit Versa 4 Pink Sand/Copper Rose FB523RGRW-FRCJK\",\n      \"price_sgd\": 358\n    },\n    {\n      \"brand\": \"Fitbit\",\n      \"product\": \"Fitbit Versa 4 Waterfall Blue/Platinum FB523SRAG-FRCJK\",\n      \"price_sgd\": 358\n    },\n    {\n      \"brand\": \"Fitbit\",\n      \"product\": \"Fitbit Versa 4 Beet/Copper Rose FB523RGRD-FRCJK\",\n      \"price_sgd\": 358\n    },\n    {\n      \"brand\": \"Gigabyte\",\n      \"product\": \"Gigabyte GP AMP300 Hybrid Gaming Mo\",\n      \"price_sgd\": 39\n    },\n    {\n      \"brand\": \"Gigabyte\",\n      \"product\": \"Gigabyte GP AMP500 Hybrid Gaming Mou\",\n      \"price_sgd\": 47\n    },\n    {\n      \"brand\": \"Gigabyte\",\n      \"product\": \"Gigabyte AMP 900 MICRO FABRIC SPILL\",\n      \"price_sgd\": 34\n    },\n    {\n      \"brand\": \"Gigabyte\",\n      \"product\": \"Gigabyte AORUS P7 RGB Mouse Pad\",\n      \"price_sgd\": 80\n    },\n    {\n      \"brand\": \"Gigabyte\",\n      \"product\": \"Gigabyte M6880X USB 1600 DPI LASER T\",\n      \"price_sgd\": 26\n    },\n    {\n      \"brand\": \"Gigabyte\",\n      \"product\": \"Gigabyte AORUS M2 USB 6200 DPI OPTIC\",\n      \"price_sgd\": 34\n    },\n    {\n      \"brand\": \"Gigabyte\",\n      \"product\": \"Gigabyte AORUS M5 USB 16000 DPI OPTI\",\n      \"price_sgd\": 93\n    },\n    {\n      \"brand\": \"Gigabyte\",\n      \"product\": \"Gigabyte AORUS H1 USB GAMING STEREO\",\n      \"price_sgd\": 93\n    },\n    {\n      \"brand\": \"Gigabyte\",\n      \"product\": \"Gigabyte AORUS H5 USB GAMING STEREO\",\n      \"price_sgd\": 101\n    },\n    {\n      \"brand\": \"Gigabyte\",\n      \"product\": \"Gigabyte KM6300 LOW PROFILE MULTIMED\",\n      \"price_sgd\": 20\n    },\n    {\n      \"brand\": \"Gigabyte\",\n      \"product\": \"Gigabyte GM FORCE M9 ICE Performance\",\n      \"price_sgd\": 47\n    },\n    {\n      \"brand\": \"Gigabyte\",\n      \"product\": \"Gigabyte GM XM300 Gaming Optical Sen\",\n      \"price_sgd\": 74\n    },\n    {\n      \"brand\": \"Gigabyte\",\n      \"product\": \"Gigabyte GM KRYPTON Aivia Krypton Du\",\n      \"price_sgd\": 101\n    },\n    {\n      \"brand\": \"Gigabyte\",\n      \"product\": \"Gigabyte GM URANIUM AIVIA URANIUM WI\",\n      \"price_sgd\": 169\n    },\n    {\n      \"brand\": \"Gigabyte\",\n      \"product\": \"Gigabyte GM NEON Dynamic Wireless Pr\",\n      \"price_sgd\": 53\n    },\n    {\n      \"brand\": \"Gigabyte\",\n      \"product\": \"Gigabyte GK FORCE K81 BLUE GIGABYTE\",\n      \"price_sgd\": 104\n    },\n    {\n      \"brand\": \"Gigabyte\",\n      \"product\": \"Gigabyte GK AORUS K1 Cherry MX Mecha\",\n      \"price_sgd\": 147\n    },\n    {\n      \"brand\": \"Gigabyte\",\n      \"product\": \"Gigabyte GK AORUS K7 Cherry MX Mecha\",\n      \"price_sgd\": 182\n    },\n    {\n      \"brand\": \"Crucial\",\n      \"product\": \"Crucial CT102464BD160B 1600 DESKTOP\",\n      \"variant\": \"8GB\",\n      \"price_sgd\": 8\n    },\n    {\n      \"brand\": \"Crucial\",\n      \"product\": \"Crucial CT102464BF160B 1600 LAPTOP\",\n      \"variant\": \"8GB\",\n      \"price_sgd\": 8\n    },\n    {\n      \"brand\": \"Crucial\",\n      \"product\": \"Crucial CT4G4DFS824A 2400 DESKTOP\",\n      \"variant\": \"4GB\",\n      \"price_sgd\": 4\n    },\n    {\n      \"brand\": \"Crucial\",\n      \"product\": \"Crucial CT4G4DFS8266 2666 DESKTOP\",\n      \"variant\": \"4GB\",\n      \"price_sgd\": 4\n    },\n    {\n      \"brand\": \"Crucial\",\n      \"product\": \"Crucial CT4G4SFS824A 2400 LAPTOP\",\n      \"variant\": \"4GB\",\n      \"price_sgd\": 4\n    },\n    {\n      \"brand\": \"Crucial\",\n      \"product\": \"Crucial CT4G4SFS8266 2666 LAPTOP\",\n      \"variant\": \"4GB\",\n      \"price_sgd\": 4\n    },\n    {\n      \"brand\": \"Crucial\",\n      \"product\": \"Crucial CT16G4DFD8266 2666 DESKTOP\",\n      \"variant\": \"16GB\",\n      \"price_sgd\": 16\n    },\n    {\n      \"brand\": \"Crucial\",\n      \"product\": \"Crucial CT16G4DFD832A 3200 DESKTOP\",\n      \"variant\": \"16GB\",\n      \"price_sgd\": 16\n    },\n    {\n      \"brand\": \"Crucial\",\n      \"product\": \"Crucial CT16G4SFD824A 2400 LAPTOP\",\n      \"variant\": \"16GB\",\n      \"price_sgd\": 16\n    },\n    {\n      \"brand\": \"Crucial\",\n      \"product\": \"Crucial CT16G4SFD8266 2666 LAPTOP\",\n      \"variant\": \"16GB\",\n      \"price_sgd\": 16\n    },\n    {\n      \"brand\": \"Crucial\",\n      \"product\": \"Crucial CT16G4SFD832A 3200 LAPTOP\",\n      \"variant\": \"16GB\",\n      \"price_sgd\": 16\n    },\n    {\n      \"brand\": \"Crucial\",\n      \"product\": \"Crucial CT16G4SFS8266 2666 LAPTOP\",\n      \"variant\": \"16GB\",\n      \"price_sgd\": 16\n    },\n    {\n      \"brand\": \"Crucial\",\n      \"product\": \"Crucial CT32G4DFD8266 2666 DESKTOP\",\n      \"variant\": \"32GB\",\n      \"price_sgd\": 32\n    },\n    {\n      \"brand\": \"Crucial\",\n      \"product\": \"Crucial CT32G4SFD8266 2666 LAPTOP\",\n      \"variant\": \"32GB\",\n      \"price_sgd\": 32\n    },\n    {\n      \"brand\": \"Crucial\",\n      \"product\": \"Crucial CT51264BD160B 1600 DESKTOP\",\n      \"variant\": \"4GB\",\n      \"price_sgd\": 4\n    },\n    {\n      \"brand\": \"Crucial\",\n      \"product\": \"Crucial CT51264BF160B 1600 LAPTOP\",\n      \"variant\": \"4GB\",\n      \"price_sgd\": 4\n    },\n    {\n      \"brand\": \"Crucial\",\n      \"product\": \"Crucial CT8G4DFRA266 2666 DESKTOP\",\n      \"variant\": \"8GB\",\n      \"price_sgd\": 8\n    },\n    {\n      \"brand\": \"Crucial\",\n      \"product\": \"Crucial CT8G4DFS824A 2400 DESKTOP\",\n      \"variant\": \"8GB\",\n      \"price_sgd\": 8\n    },\n    {\n      \"brand\": \"Crucial\",\n      \"product\": \"Crucial CT8G4DFS8266 2666 DESKTOP\",\n      \"variant\": \"8GB\",\n      \"price_sgd\": 8\n    },\n    {\n      \"brand\": \"Crucial\",\n      \"product\": \"Crucial CT8G4SFS6266 2666 LAPTOP\",\n      \"variant\": \"8GB\",\n      \"price_sgd\": 8\n    },\n    {\n      \"brand\": \"Crucial\",\n      \"product\": \"Crucial CT8G4SFS824A 2400 LAPTOP\",\n      \"variant\": \"8GB\",\n      \"price_sgd\": 8\n    },\n    {\n      \"brand\": \"Crucial\",\n      \"product\": \"Crucial CT8G4SFS8266 2666 LAPTOP\",\n      \"variant\": \"8GB\",\n      \"price_sgd\": 8\n    },\n    {\n      \"brand\": \"Crucial\",\n      \"product\": \"Crucial CT8G4SFS832A 3200 LAPTOP\",\n      \"variant\": \"8GB\",\n      \"price_sgd\": 8\n    },\n    {\n      \"brand\": \"Crucial\",\n      \"product\": \"Crucial CT8G4DFS832A 3200 DESKTOP\",\n      \"variant\": \"8GB\",\n      \"price_sgd\": 8\n    },\n    {\n      \"brand\": \"Crucial\",\n      \"product\": \"Crucial CT32G4DFD832A 3200 DESKTOP\",\n      \"variant\": \"32GB\",\n      \"price_sgd\": 32\n    },\n    {\n      \"brand\": \"Crucial\",\n      \"product\": \"Crucial CT32G4SFD832A 3200 LAPTOP\",\n      \"variant\": \"32GB\",\n      \"price_sgd\": 32\n    },\n    {\n      \"brand\": \"Crucial\",\n      \"product\": \"Crucial Ballistix BL8G32C16U4B 3200Mhz 8GB\",\n      \"price_sgd\": 8\n    },\n    {\n      \"brand\": \"Crucial\",\n      \"product\": \"Crucial Ballistix BL8G32C16U4R 3200Mhz 8GB\",\n      \"price_sgd\": 8\n    },\n    {\n      \"brand\": \"Crucial\",\n      \"product\": \"Crucial Ballistix BL8G32C16U4W 3200Mhz 8GB\",\n      \"price_sgd\": 8\n    },\n    {\n      \"brand\": \"Transcend\",\n      \"product\": \"Transcend SSD220Q 50 TS500GSSD220Q\",\n      \"variant\": \"500GB\",\n      \"price_sgd\": 89\n    },\n    {\n      \"brand\": \"Transcend\",\n      \"product\": \"Transcend SSD220Q 1T TS1TSSD220Q\",\n      \"variant\": \"1TB\",\n      \"price_sgd\": 155\n    },\n    {\n      \"brand\": \"Transcend\",\n      \"product\": \"Transcend SSD220Q 2T TS2TSSD220Q\",\n      \"variant\": \"2TB\",\n      \"price_sgd\": 299\n    },\n    {\n      \"brand\": \"Transcend\",\n      \"product\": \"Transcend SSD230S 12 TS128GSSD230S\",\n      \"variant\": \"128GB\",\n      \"price_sgd\": 42\n    },\n    {\n      \"brand\": \"Transcend\",\n      \"product\": \"Transcend SSD230S 25 TS256GSSD230S\",\n      \"variant\": \"256GB\",\n      \"price_sgd\": 65\n    },\n    {\n      \"brand\": \"Transcend\",\n      \"product\": \"Transcend SSD230S 51 TS512GSSD230S\",\n      \"variant\": \"512GB\",\n      \"price_sgd\": 109\n    },\n    {\n      \"brand\": \"Transcend\",\n      \"product\": \"Transcend SSD230S 1T TS1TSSD230S\",\n      \"variant\": \"1TB\",\n      \"price_sgd\": 199\n    },\n    {\n      \"brand\": \"Transcend\",\n      \"product\": \"Transcend SSD230S 2T TS2TSSD230S\",\n      \"variant\": \"2TB\",\n      \"price_sgd\": 399\n    },\n    {\n      \"brand\": \"Transcend\",\n      \"product\": \"Transcend SSD220 120 TS120GSSD220S\",\n      \"variant\": \"120GB\",\n      \"price_sgd\": 34\n    },\n    {\n      \"brand\": \"Transcend\",\n      \"product\": \"Transcend SSD220 240 TS240GSSD220S\",\n      \"variant\": \"240GB\",\n      \"price_sgd\": 55\n    },\n    {\n      \"brand\": \"Transcend\",\n      \"product\": \"Transcend SSD220 480 TS480GSSD220S\",\n      \"variant\": \"480GB\",\n      \"price_sgd\": 95\n    },\n    {\n      \"brand\": \"Transcend\",\n      \"product\": \"Transcend MTS820S 12 TS120GMTS820S\",\n      \"variant\": \"120GB\",\n      \"price_sgd\": 34\n    },\n    {\n      \"brand\": \"Transcend\",\n      \"product\": \"Transcend MTS820S 24 TS240GMTS820S\",\n      \"variant\": \"240GB\",\n      \"price_sgd\": 55\n    },\n    {\n      \"brand\": \"Transcend\",\n      \"product\": \"Transcend MTS820S 48 TS480GMTS820S\",\n      \"variant\": \"480GB\",\n      \"price_sgd\": 95\n    },\n    {\n      \"brand\": \"Transcend\",\n      \"product\": \"Transcend MTS430S 25 TS256GMTS430S\",\n      \"variant\": \"256GB\",\n      \"price_sgd\": 69\n    },\n    {\n      \"brand\": \"Transcend\",\n      \"product\": \"Transcend MTS430S 51 TS512GMTS430S\",\n      \"variant\": \"512GB\",\n      \"price_sgd\": 109\n    },\n    {\n      \"brand\": \"Transcend\",\n      \"product\": \"Transcend MTS830S 25 TS256GMTS830S\",\n      \"variant\": \"256GB\",\n      \"price_sgd\": 65\n    },\n    {\n      \"brand\": \"Transcend\",\n      \"product\": \"Transcend MTS830S 51 TS512GMTS830S\",\n      \"variant\": \"512GB\",\n      \"price_sgd\": 105\n    },\n    {\n      \"brand\": \"Transcend\",\n      \"product\": \"Transcend MTS830S 1T TS1TMTS830S\",\n      \"variant\": \"1TB\",\n      \"price_sgd\": 199\n    },\n    {\n      \"brand\": \"Transcend\",\n      \"product\": \"Transcend MTS830S 2T TS2TMTS830S\",\n      \"variant\": \"2TB\",\n      \"price_sgd\": 399\n    },\n    {\n      \"brand\": \"Transcend\",\n      \"product\": \"Transcend MTE220S 25 TS256GMTE220S\",\n      \"variant\": \"256GB\",\n      \"price_sgd\": 85\n    }\n  ]\n}"
 }
