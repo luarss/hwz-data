@@ -392,6 +392,7 @@ def run_requalify(arguments: argparse.Namespace) -> int:
         page_state_path_for(arguments.data_dir),
         vendor=vendor,
         dry_run=arguments.dry_run,
+        demote_failing=arguments.demote_failing,
     )
     released = sum(report.requalified.values()) if arguments.dry_run else 0
     if not arguments.dry_run:
@@ -469,6 +470,7 @@ def build_parser() -> argparse.ArgumentParser:
     requalify_parser = commands.add_parser("requalify")
     requalify_parser.add_argument("--vendor")
     requalify_parser.add_argument("--dry-run", action="store_true")
+    requalify_parser.add_argument("--demote-failing", action="store_true")
     requalify_parser.set_defaults(handler=run_requalify)
     audit_parser = commands.add_parser("audit")
     audit_parser.add_argument("--vendor")
