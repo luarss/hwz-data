@@ -3,7 +3,14 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 from hwz_ocr.manifest import load_page_states, record_page_status
-from hwz_ocr.output import read_records, rows_csv_path, sha_prefix, subdir, write_page_rows
+from hwz_ocr.output import (
+    read_records,
+    rows_csv_path,
+    sha_prefix,
+    subdir,
+    write_page_rows,
+    write_quarantine,
+)
 from hwz_ocr.qa import check_page, count_numeric_tokens, without_ungrounded_rows
 from hwz_ocr.schema import (
     INTERMEDIATE_DIR,
@@ -143,11 +150,29 @@ def accepted_results(entry: ManifestEntry, data_dir: Path) -> list[PageResult]:
     ]
 
 
+def demote(
+    entry: ManifestEntry,
+    result: PageResult,
+    failures: list[str],
+    data_dir: Path,
+    state_path: Path,
+) -> None:
+    quarantined = result.model_copy(
+        update={
+            "status": PageStatus.QUARANTINED,
+            "quarantine_reason": f"requalify: fails current gates ({'+'.join(failures)})",
+        }
+    )
+    write_quarantine(entry, quarantined, data_dir)
+    record_page_status(entry, result.page_number, PageStatus.QUARANTINED, state_path)
+
+
 def report_accepted(
     manifest: dict[str, ManifestEntry],
     data_dir: Path,
     vendor: str | None,
     report: RequalifyReport,
+    demote_state_path: Path | None = None,
 ) -> None:
     for entry in manifest.values():
         if vendor and entry.vendor != vendor:
@@ -161,6 +186,8 @@ def report_accepted(
                 report.accepted_now_failing.append(
                     page_label(entry.vendor, entry.sha256, result.page_number)
                 )
+                if demote_state_path is not None:
+                    demote(entry, result, failures, data_dir, demote_state_path)
 
 
 def requalify(
@@ -169,10 +196,12 @@ def requalify(
     state_path: Path,
     vendor: str | None = None,
     dry_run: bool = False,
+    demote_failing: bool = False,
 ) -> RequalifyReport:
     report = RequalifyReport()
     requalify_quarantined(manifest, data_dir, state_path, vendor, dry_run, report)
-    report_accepted(manifest, data_dir, vendor, report)
+    demote_path = state_path if demote_failing and not dry_run else None
+    report_accepted(manifest, data_dir, vendor, report, demote_path)
     return report
 
 

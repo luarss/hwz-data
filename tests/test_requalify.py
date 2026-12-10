@@ -150,3 +150,27 @@ def test_cli_write_saves_manifest_counters(workspace, capsys):
 
     assert "quarantine_before=2/4 (50.0%) quarantine_after=1/4 (25.0%)" in capsys.readouterr().out
     assert load_manifest(data_dir / "manifest.jsonl")[SHA256].pages_quarantined == 1
+
+
+def test_demote_failing_moves_accepted_page_to_quarantine(workspace):
+    data_dir, entry = workspace
+    manifest = load_manifest(data_dir / "manifest.jsonl")
+
+    report = requalify(manifest, data_dir, data_dir / "page_state.jsonl", demote_failing=True)
+
+    assert report.accepted_now_failing == [f"bizgram/{SHA256[:8]}_p4"]
+    assert quarantine_path(entry, 4, data_dir).exists()
+    pages = {int(record["page_number"]) for record in read_records(rows_csv_path(entry, data_dir))}
+    assert 4 not in pages
+    states = load_page_states(data_dir / "page_state.jsonl")[SHA256]
+    assert states[4] == PageStatus.QUARANTINED
+    assert "requalify" in quarantine_path(entry, 4, data_dir).read_text()
+
+
+def test_demote_failing_is_inert_on_dry_run(workspace):
+    data_dir, entry = workspace
+
+    manifest = load_manifest(data_dir / "manifest.jsonl")
+    requalify(manifest, data_dir, data_dir / "page_state.jsonl", dry_run=True, demote_failing=True)
+
+    assert not quarantine_path(entry, 4, data_dir).exists()
