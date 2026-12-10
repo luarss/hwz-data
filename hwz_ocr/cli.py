@@ -1,6 +1,7 @@
 import argparse
 import re
 import sys
+import time
 from collections import Counter
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -308,8 +309,13 @@ def run_process(arguments: argparse.Namespace) -> int:
     use_llm = not arguments.no_llm
     totals = ProcessTotals()
     last_page = ""
+    minutes = getattr(arguments, "budget_minutes", 0) or 0
+    deadline = time.monotonic() + minutes * 60 if minutes else None
     for entry, page_number in page_queue(arguments, manifest):
         if budget_exhausted(totals, use_llm, arguments.max_pages):
+            break
+        if deadline is not None and time.monotonic() >= deadline:
+            print(f"time budget of {minutes} minutes reached; stopping before next page")
             break
         result = process_page(entry, page_number, arguments.data_dir, use_llm)
         print(describe_page(entry, page_number, result), flush=True)
@@ -456,6 +462,12 @@ def build_parser() -> argparse.ArgumentParser:
     process.add_argument("--vendor")
     process.add_argument("--sha")
     process.add_argument("--max-pages", type=int)
+    process.add_argument(
+        "--budget-minutes",
+        type=float,
+        default=0,
+        help="stop starting new pages after this many minutes (0 = no limit)",
+    )
     process.add_argument("--no-llm", action="store_true")
     process.add_argument("--retry-quarantined", action="store_true")
     process.add_argument("--after")
