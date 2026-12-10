@@ -1,12 +1,9 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "counts": {
-    "gemini": 923,
-    "nvidia": 108,
-    "groq": 100,
-    "zai": 208,
-    "ollama": 9,
-    "runcrate": 24,
-    "openrouter": 10
+    "gemini": 106,
+    "zai": 30,
+    "runcrate": 12,
+    "openrouter": 5
   }
 }
