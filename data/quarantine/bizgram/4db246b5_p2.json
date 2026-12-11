@@ -3,11 +3,120 @@
   "vendor": "bizgram",
   "page_number": 2,
   "method": "text_layer_llm",
-  "provider": "openrouter",
-  "model": "nvidia/nemotron-3.5-lightning:free",
-  "rows": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "rows": [
+    {
+      "category": null,
+      "brand": "Bizgram",
+      "product": "HALO 1 Gaming Bizgram KPAC-N1 Gigabyte Z890 UD WIFI 6E Intel BX80768245KF 245KF 14/14 4.2ghz CORSAIR VENGEANCE RGB DDR5 32GB (2x16GB) 6000Mhz C36 1.30V - Black Lexar NQ710 2TB Gen4 NVME (5000R) Gigabyte RTX 4070 Ti S 16GB GV N407TSAI TOP-16GD",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1.0
+    },
+    {
+      "category": null,
+      "brand": "Bizgram",
+      "product": "HALO 2 Gaming Bizgram KAPC-N2 Gigabyte B760M DS3H AX Intel BX8071514100 i3-14100 4/8 3.5ghz CORSAIR VENGEANCE RGB DDR5 96GB (2x48GB) 6400Mhz C32 1.40V - Black Lexar NQ710 2TB Gen4 NVME (5000R) Gigabyte RX7600 8GB GV R76GAMING OC-8GD",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2.0
+    },
+    {
+      "category": null,
+      "brand": "Bizgram",
+      "product": "HALO 3 Gaming Bizgram KPAC-N3 Gigabyte Z890 AORUS ELITE WIFI 7 ICE Intel BX8071514900 i9-14900 24/32 2ghz CORSAIR VENGEANCE RGB DDR5 32GB (2x16GB) 6000Mhz C36 1.30V - Black Adata XPG GAMMIX S70 Blade 4TB (NVMe 1.4 | DRAM Cache) Gigabyte RX7600XT 16GB GV",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3.0
+    },
+    {
+      "category": null,
+      "brand": "Bizgram",
+      "product": "Nvidia HALO 4 Gaming Bizgram KPCA-N4 Gigabyte B760 GAMING X AX WIFI 7 Intel BX8071514600K I5-14600K 14/20 3.5ghz CORSAIR VENGEANCE RGB DDR5 96GB (2x48GB) 6400Mhz C32 1.40V - Black LEXAR NQ710 1TB Gen4 NVME SSD (5000MB/s) Gigabyte RTX 4080 16GB GV N4080EAGLE OC-16GD",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 4.0
+    },
+    {
+      "category": null,
+      "brand": "Bizgram",
+      "product": "HALO 5 Gaming Bizgram KAPC-N5 Gigabyte Z790 AORUS ELITE X Intel BX8071514700F i7-14700F 20/28 2.1ghz G.Skill DDR5 6000 MT/s 2 x CL46 16GB 16GB Ram LEXAR NM790 1TB NVME Gen4 (7400R/6500W) Gigabyte RTX 4060 8GB GV N4060EAGLEOC ICE-8GD",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 5.0
+    },
+    {
+      "category": null,
+      "brand": "Zotac",
+      "product": "Zotac HALO 6 Gaming Bizgram KPCA-N6 Gigabyte Z790 UD AX Intel BX8071514400 i5-14400 10/16 2.5ghz ADATA UDIMM DDR5-5600 LEXAR NM620 512GB NVME 3500MB/s Gigabyte RTX 4070 S 12GB GV N407SGAMING OC-12GD Thermalright SG Gold 650W",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 6.0
+    },
+    {
+      "category": "HALO 1 Gaming",
+      "brand": "Gigabyte",
+      "product": "Bizgram KPAC-N1 (Gigabyte Z890 UD WIFI 6E, Intel BX80768245KF 245KF 14/14 4.2ghz, CORSAIR VENGEANCE RGB DDR5 32GB (2x16GB) 6000Mhz C36 1.30V - Black, Lexar NQ710 2TB Gen4 NVME, GIGABYTE ATX 12V 650W PSU 80PLUS, AORUS Waterforce CPU Cooler 2*120mm, NZXT H5 Flow RGB (2024) - White, NZXT F120 RGB Single (Black))",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": "3Y",
+      "price_sgd": 3168.0
+    },
+    {
+      "category": "HALO 2 Gaming",
+      "brand": "Gigabyte",
+      "product": "Bizgram KAPC-N2 (Gigabyte B760M DS3H AX, Intel BX8071514100 i3-14100 4/8 3.5ghz, CORSAIR VENGEANCE RGB DDR5 96GB (2x48GB) 6400Mhz C32 1.40V - Black, Lexar NQ710 2TB Gen4 NVME, GIGABYTE ATX 12V 650W PSU 80PLUS, AORUS Waterforce CPU Cooler 3*120mm, NZXT H7 (2022) - WHITE, Be Quiet! LIGHT WINGS White 120mm PWM high-speed Triple)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": "3Y",
+      "price_sgd": 2185.0
+    },
+    {
+      "category": "HALO 3 Gaming",
+      "brand": "Gigabyte",
+      "product": "Bizgram KPAC-N3 (Gigabyte Z890 AORUS ELITE WIFI 7 ICE, Intel BX8071514900 i9-14900 24/32 2ghz, CORSAIR VENGEANCE RGB DDR5 32GB (2x16GB) 6000Mhz C36 1.30V - Black, R76XTGAMING OC-16GD, FSP HV PRO 85+ 650W BRONZE (ATX 3.0), ID-Cooling FX360 PRO, Tecware VXL EVO ARGB x4 - be quiet! SILENT WINGS PRO 4 140mm PWM)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": "3Y",
+      "price_sgd": 2905.0
+    },
+    {
+      "category": "Nvidia HALO 4 Gaming",
+      "brand": "Gigabyte",
+      "product": "Bizgram KPCA-N4 (Gigabyte B760 GAMING X AX, Intel BX8071514600K I5-14600K 14/20 3.5ghz, CORSAIR VENGEANCE RGB DDR5 96GB (2x48GB) 6400Mhz C32 1.40V - Black, LEXAR NQ710 1TB Gen4 NVME, Thermalright SG Gold 750W (Non Modular ATX3.1+Gen5), ID-Cooling FX360 INF - BLACK, NZXT H5 Flow RGB (2024) - Thermalright TL-M12-S ARGB)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": "3Y",
+      "price_sgd": 3649.0
+    },
+    {
+      "category": "HALO 5 Gaming",
+      "brand": "Gigabyte",
+      "product": "Bizgram KAPC-N5 (Gigabyte Z790 AORUS ELITE X WIFI 7, Intel BX8071514700F i7-14700F 20/28 2.1ghz, G.Skill DDR5 6000 MT/s 2 x CL46 16GB, LEXAR NM790 1TB NVME Gen4, MONTECH AP 650W 80PLUS (Non Modular ATX 3.1) - Black, Thermalright Phantom Spirit 120 SE ARGB - Black, NZXT H5 Elite (2022) - White, NZXT F360 RGB Core Fan - Black)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": "3Y",
+      "price_sgd": 2068.0
+    },
+    {
+      "category": "Zotac HALO 6 Gaming",
+      "brand": "Gigabyte",
+      "product": "Bizgram KPCA-N6 (Gigabyte Z790 UD AX, Intel BX8071514400 i5-14400 10/16 2.5ghz, ADATA UDIMM DDR5-5600 16GB Ram, LEXAR NM620 512GB NVME 3500MB/s, Thermalright Phantom Spirit 120 SE, NZXT H7 (2022) - WHITE, Thermalright TL-S12 ARGB 3 Fan Pack - Black)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": "3Y",
+      "price_sgd": 2125.0
+    }
+  ],
   "numeric_tokens_in_source": 134,
   "status": "quarantined",
   "quarantine_reason": "invalid_response: no rows returned for a page with numbers",
-  "raw_response": "{\"rows\": []}"
+  "raw_response": "{\"rows\": [\n  {\"category\": null, \"brand\": \"Bizgram\", \"product\": \"HALO 1 Gaming Bizgram KPAC-N1 Gigabyte Z890 UD WIFI 6E Intel BX80768245KF 245KF 14/14 4.2ghz CORSAIR VENGEANCE RGB DDR5 32GB (2x16GB) 6000Mhz C36 1.30V - Black Lexar NQ710 2TB Gen4 NVME (5000R) Gigabyte RTX 4070 Ti S 16GB GV N407TSAI TOP-16GD\", \"price_sgd\": 1},\n  {\"category\": null, \"brand\": \"Bizgram\", \"product\": \"HALO 2 Gaming Bizgram KAPC-N2 Gigabyte B760M DS3H AX Intel BX8071514100 i3-14100 4/8 3.5ghz CORSAIR VENGEANCE RGB DDR5 96GB (2x48GB) 6400Mhz C32 1.40V - Black Lexar NQ710 2TB Gen4 NVME (5000R) Gigabyte RX7600 8GB GV R76GAMING OC-8GD\", \"price_sgd\": 2},\n  {\"category\": null, \"brand\": \"Bizgram\", \"product\": \"HALO 3 Gaming Bizgram KPAC-N3 Gigabyte Z890 AORUS ELITE WIFI 7 ICE Intel BX8071514900 i9-14900 24/32 2ghz CORSAIR VENGEANCE RGB DDR5 32GB (2x16GB) 6000Mhz C36 1.30V - Black Adata XPG GAMMIX S70 Blade 4TB (NVMe 1.4 | DRAM Cache) Gigabyte RX7600XT 16GB GV\", \"price_sgd\": 3},\n  {\"category\": null, \"brand\": \"Bizgram\", \"product\": \"Nvidia HALO 4 Gaming Bizgram KPCA-N4 Gigabyte B760 GAMING X AX WIFI 7 Intel BX8071514600K I5-14600K 14/20 3.5ghz CORSAIR VENGEANCE RGB DDR5 96GB (2x48GB) 6400Mhz C32 1.40V - Black LEXAR NQ710 1TB Gen4 NVME SSD (5000MB/s) Gigabyte RTX 4080 16GB GV N4080EAGLE OC-16GD\", \"price_sgd\": 4},\n  {\"category\": null, \"brand\": \"Bizgram\", \"product\": \"HALO 5 Gaming Bizgram KAPC-N5 Gigabyte Z790 AORUS ELITE X Intel BX8071514700F i7-14700F 20/28 2.1ghz G.Skill DDR5 6000 MT/s 2 x CL46 16GB 16GB Ram LEXAR NM790 1TB NVME Gen4 (7400R/6500W) Gigabyte RTX 4060 8GB GV N4060EAGLEOC ICE-8GD\", \"price_sgd\": 5},\n  {\"category\": null, \"brand\": \"Zotac\", \"product\": \"Zotac HALO 6 Gaming Bizgram KPCA-N6 Gigabyte Z790 UD AX Intel BX8071514400 i5-14400 10/16 2.5ghz ADATA UDIMM DDR5-5600 LEXAR NM620 512GB NVME 3500MB/s Gigabyte RTX 4070 S 12GB GV N407SGAMING OC-12GD Thermalright SG Gold 650W\", \"price_sgd\": 6}\n]}\n{\n  \"rows\": [\n    {\n      \"category\": \"HALO 1 Gaming\",\n      \"brand\": \"Gigabyte\",\n      \"product\": \"Bizgram KPAC-N1 (Gigabyte Z890 UD WIFI 6E, Intel BX80768245KF 245KF 14/14 4.2ghz, CORSAIR VENGEANCE RGB DDR5 32GB (2x16GB) 6000Mhz C36 1.30V - Black, Lexar NQ710 2TB Gen4 NVME, GIGABYTE ATX 12V 650W PSU 80PLUS, AORUS Waterforce CPU Cooler 2*120mm, NZXT H5 Flow RGB (2024) - White, NZXT F120 RGB Single (Black))\",\n      \"warranty\": \"3Y\",\n      \"price_sgd\": 3168\n    },\n    {\n      \"category\": \"HALO 2 Gaming\",\n      \"brand\": \"Gigabyte\",\n      \"product\": \"Bizgram KAPC-N2 (Gigabyte B760M DS3H AX, Intel BX8071514100 i3-14100 4/8 3.5ghz, CORSAIR VENGEANCE RGB DDR5 96GB (2x48GB) 6400Mhz C32 1.40V - Black, Lexar NQ710 2TB Gen4 NVME, GIGABYTE ATX 12V 650W PSU 80PLUS, AORUS Waterforce CPU Cooler 3*120mm, NZXT H7 (2022) - WHITE, Be Quiet! LIGHT WINGS White 120mm PWM high-speed Triple)\",\n      \"warranty\": \"3Y\",\n      \"price_sgd\": 2185\n    },\n    {\n      \"category\": \"HALO 3 Gaming\",\n      \"brand\": \"Gigabyte\",\n      \"product\": \"Bizgram KPAC-N3 (Gigabyte Z890 AORUS ELITE WIFI 7 ICE, Intel BX8071514900 i9-14900 24/32 2ghz, CORSAIR VENGEANCE RGB DDR5 32GB (2x16GB) 6000Mhz C36 1.30V - Black, R76XTGAMING OC-16GD, FSP HV PRO 85+ 650W BRONZE (ATX 3.0), ID-Cooling FX360 PRO, Tecware VXL EVO ARGB x4 - be quiet! SILENT WINGS PRO 4 140mm PWM)\",\n      \"warranty\": \"3Y\",\n      \"price_sgd\": 2905\n    },\n    {\n      \"category\": \"Nvidia HALO 4 Gaming\",\n      \"brand\": \"Gigabyte\",\n      \"product\": \"Bizgram KPCA-N4 (Gigabyte B760 GAMING X AX, Intel BX8071514600K I5-14600K 14/20 3.5ghz, CORSAIR VENGEANCE RGB DDR5 96GB (2x48GB) 6400Mhz C32 1.40V - Black, LEXAR NQ710 1TB Gen4 NVME, Thermalright SG Gold 750W (Non Modular ATX3.1+Gen5), ID-Cooling FX360 INF - BLACK, NZXT H5 Flow RGB (2024) - Thermalright TL-M12-S ARGB)\",\n      \"warranty\": \"3Y\",\n      \"price_sgd\": 3649\n    },\n    {\n      \"category\": \"HALO 5 Gaming\",\n      \"brand\": \"Gigabyte\",\n      \"product\": \"Bizgram KAPC-N5 (Gigabyte Z790 AORUS ELITE X WIFI 7, Intel BX8071514700F i7-14700F 20/28 2.1ghz, G.Skill DDR5 6000 MT/s 2 x CL46 16GB, LEXAR NM790 1TB NVME Gen4, MONTECH AP 650W 80PLUS (Non Modular ATX 3.1) - Black, Thermalright Phantom Spirit 120 SE ARGB - Black, NZXT H5 Elite (2022) - White, NZXT F360 RGB Core Fan - Black)\",\n      \"warranty\": \"3Y\",\n      \"price_sgd\": 2068\n    },\n    {\n      \"category\": \"Zotac HALO 6 Gaming\",\n      \"brand\": \"Gigabyte\",\n      \"product\": \"Bizgram KPCA-N6 (Gigabyte Z790 UD AX, Intel BX8071514400 i5-14400 10/16 2.5ghz, ADATA UDIMM DDR5-5600 16GB Ram, LEXAR NM620 512GB NVME 3500MB/s, Thermalright Phantom Spirit 120 SE, NZXT H7 (2022) - WHITE, Thermalright TL-S12 ARGB 3 Fan Pack - Black)\",\n      \"warranty\": \"3Y\",\n      \"price_sgd\": 2125\n    },\n    {\n      \"category\": \"Asrock Gaming\",\n      \"brand\": \"Gigabyte\",\n      \"product\": \"Bizgram PCN-G1 (Gigabyte Z790 AORUS XTREME)\",\n      \"warranty\": \"3Y\",\n      \"price_sgd\": 0\n    },\n    {\n      \"category\": \"Fraction Gaming\",\n      \"brand\": \"Gigabyte\",\n      \"product\": \"Bizgram PC-G2N (Gigabyte Z790 UD AX)\",\n      \"warranty\": \"3Y\",\n      \"price_sgd\": 0\n    },\n    {\n      \"category\": \"Elite Force Gaming\",\n      \"brand\": \"Gigabyte\",\n      \"product\": \"Bizgram PC-GN3 (Gigabyte Z790 GAMING X AX)\",\n      \"warranty\": \"3Y\",\n      \"price_sgd\": 0\n    },\n    {\n      \"category\": \"Lexas Gaming\",\n      \"brand\": \"Gigabyte\",\n      \"product\": \"Bizgram PNC-G4 (Gigabyte Z790 UD AX)\",\n      \"warranty\": \"3Y\",\n      \"price_sgd\": 0\n    },\n    {\n      \"category\": \"Cross Gaming\",\n      \"brand\": \"Gigabyte\",\n      \"product\": \"Bizgram NPC-G5 (Gigabyte Z890 AORUS ELITE)\",\n      \"warranty\": \"3Y\",\n      \"price_sgd\": 0\n    },\n    {\n      \"category\": \"Trophy 6 Gaming\",\n      \"brand\": \"Gigabyte\",\n      \"product\": \"Bizgram PC-GN6 (Gigabyte B760 AORUS ELITE AX)\",\n      \"warranty\": \"3Y\",\n      \"price_sgd\": 0\n    }\n  ]\n}\n{\"rows\": []}"
 }

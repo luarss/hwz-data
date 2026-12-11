@@ -3,48 +3,2883 @@
   "vendor": "bizgram",
   "page_number": 11,
   "method": "text_layer_llm",
-  "provider": "openrouter",
-  "model": "nvidia/nemotron-3.5-lightning:free",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
   "rows": [
     {
-      "category": "Motherboard",
-      "brand": "ASUS",
-      "product": "ASUS TUF GAMING X870-PLUS WIFI",
+      "category": null,
+      "brand": "ATEN",
+      "product": "ATEN USB to Serial + Cable UC-232A",
       "variant": null,
       "bundle_cpu": null,
-      "warranty": "3Y",
-      "price_sgd": 568.0
+      "warranty": null,
+      "price_sgd": 29.0
     },
     {
-      "category": "Motherboard",
-      "brand": "ASUS",
-      "product": "ASUS TUF GAMING X870-PLUS WIFI",
+      "category": null,
+      "brand": "Akko",
+      "product": "Akko Jelly Pink",
       "variant": null,
-      "bundle_cpu": "7500F",
-      "warranty": "3Y",
-      "price_sgd": 761.0
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 121.0
     },
     {
-      "category": "Motherboard",
-      "brand": "ASUS",
-      "product": "ASUS TUF GAMING X870-PLUS WIFI",
-      "variant": null,
-      "bundle_cpu": "7600X",
-      "warranty": "3Y",
-      "price_sgd": 881.0
+      "category": null,
+      "brand": "Keychron",
+      "product": "Keychron Q3 Knob Barebones - Blue",
+      "variant": "Blue",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 206.0
     },
     {
-      "category": "Motherboard",
-      "brand": "ASUS",
-      "product": "ASUS TUF GAMING X870-PLUS WIFI",
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi with Black Fluororubber Strap BHR7211GL BHR8942GB 6941812795279",
       "variant": null,
-      "bundle_cpu": "9800X3D",
-      "warranty": "3Y",
-      "price_sgd": 1453.0
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 79.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Instant Photo Printer 1S Set EU",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 269.0
+    },
+    {
+      "category": null,
+      "brand": "ATEN",
+      "product": "ATEN USB to Serial + Cable UC-232B",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.0
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO ACR PRO Alice Barebone",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 137.0
+    },
+    {
+      "category": null,
+      "brand": "Keychron",
+      "product": "Keychron Q3 - Space Grey + Brown S",
+      "variant": "Space Grey + Brown",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 226.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi 6941812724781",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 269.0
+    },
+    {
+      "category": null,
+      "brand": "Mi",
+      "product": "Mi Smart Projector 2 BHR5211GL BHR6747GL 6941812701614",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 175.0
+    },
+    {
+      "category": null,
+      "brand": "ATEN",
+      "product": "ATEN USB to Parallel Printer UC1284B",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 29.0
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO Keycap - Herb Garden OSA 227pcs",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 86.0
+    },
+    {
+      "category": null,
+      "brand": "Keychron",
+      "product": "Keychron Q3 - Navy Blue + Red Swit",
+      "variant": "Navy Blue + Red",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 226.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Smart Kids Watch (Pink) BHR7069GL 6934177746383",
+      "variant": "Pink",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 699.0
+    },
+    {
+      "category": null,
+      "brand": "Mi",
+      "product": "Mi Portable Photo Printer TEJ4018GL",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 85.0
+    },
+    {
+      "category": null,
+      "brand": "ATEN",
+      "product": "ATEN VE829 Wireless Externer",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 556.0
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO Keycap - Palace OSA 187 pcs",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 86.0
+    },
+    {
+      "category": null,
+      "brand": "Keychron",
+      "product": "Keychron Q3 - Navy Blue + Brown Sw",
+      "variant": "Navy Blue + Brown",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 226.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi 6941812718629",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 85.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Smart Projector L1 UK BHR9418EN 6934177715488",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 76.0
+    },
+    {
+      "category": null,
+      "brand": "ATEN",
+      "product": "ATEN RS-232 to RS-485/RS-422 IC485S",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 66.0
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO Keycap - Starry Sky OSA 227 pcs",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 86.0
+    },
+    {
+      "category": null,
+      "brand": "Keychron",
+      "product": "Keychron Q3 Knob - Space Grey + Bl",
+      "variant": "Space Grey + Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 235.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Smart Kids Watch (Blue) BHR7070GL 6941812706213",
+      "variant": "Blue",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 279.0
+    },
+    {
+      "category": null,
+      "brand": "Mi",
+      "product": "Mi Portable Photo Printer Paper (2x3-inch, 20-sheets) TEJ4019GL 6934177716485",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 17.5
+    },
+    {
+      "category": null,
+      "brand": "Aten",
+      "product": "Aten VC920 Mini DisplayPort to VGA Adapter",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 20.0
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO Clear Transparent Keycap Sets (Full Transparent) Purple Character ASA",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 35.0
+    },
+    {
+      "category": null,
+      "brand": "Keychron",
+      "product": "Keychron Q3 Red Switch Knob Versio",
+      "variant": "Red Switch Knob",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 235.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi 6941812718636",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 85.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Smart Projector L1 Pro UK BHR9586EN",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 409.0
+    },
+    {
+      "category": null,
+      "brand": "ATEN",
+      "product": "ATEN HDMI Splitter VS182a",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 138.0
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO Keycap - Red Fuji JDA 161 pcs",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 86.0
+    },
+    {
+      "category": null,
+      "brand": "Keychron",
+      "product": "Keychron Q3 Blue Switch Knob Versi",
+      "variant": "Blue Switch Knob",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 235.0
+    },
+    {
+      "category": null,
+      "brand": "Redmi",
+      "product": "Redmi Watch 5 Active Midnight Black BHR8784GL 6941812791585",
+      "variant": "Midnight Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.0
+    },
+    {
+      "category": null,
+      "brand": "Mi",
+      "product": "Mi x Simpleway Foaming Hand Soap BHR4559GL",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 29.9
+    },
+    {
+      "category": null,
+      "brand": "ATEN",
+      "product": "ATEN HDMI Splitter VS184a",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 245.0
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO World Tour Beijing Keycap set",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 48.0
+    },
+    {
+      "category": null,
+      "brand": "Keychron",
+      "product": "Keychron Q3 Brown Switch Knob Vers",
+      "variant": "Brown Switch Knob",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 235.0
+    },
+    {
+      "category": null,
+      "brand": "Redmi",
+      "product": "Redmi Watch 5 Active Matte Silver BHR8790GL 6971408157082",
+      "variant": "Matte Silver",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 66.9
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Automatic Soap Dispenser (Blue) BHR9362GL 6941812737996",
+      "variant": "Blue",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 29.9
+    },
+    {
+      "category": null,
+      "brand": "ATEN",
+      "product": "ATEN 2 port VGA Splitter VS0102",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 112.0
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO Provence JDA keycaps",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 69.0
+    },
+    {
+      "category": null,
+      "brand": "KEYCHRON",
+      "product": "KEYCHRON S1 RGB H.Swap - Black - R",
+      "variant": "Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 170.0
+    },
+    {
+      "category": null,
+      "brand": "Redmi",
+      "product": "Redmi Watch 5 Active 6941812791547",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Automatic Soap Dispenser (Pink)",
+      "variant": "Pink",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 29.9
+    },
+    {
+      "category": null,
+      "brand": "ATEN",
+      "product": "ATEN USB2.0 Extender Cable 5M UE250",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 36.0
+    },
+    {
+      "category": null,
+      "brand": "KEYCHRON",
+      "product": "KEYCHRON V1 RGB Hotswap - Carbon B",
+      "variant": "Carbon Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 122.0
+    },
+    {
+      "category": null,
+      "brand": "Redmi",
+      "product": "Redmi Watch 5 Lite Black BHR8789GL 6934177728525",
+      "variant": "Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 45.9
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi TV A 32 ELA5212GL BHR9301GL 6941812754450",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 15.9
+    },
+    {
+      "category": null,
+      "brand": "ATEN",
+      "product": "ATEN USB2.0 Extender Cable 12M UE2120",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 90.0
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO Switch - Wine White (Lubed) 45pcs",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 21.0
+    },
+    {
+      "category": null,
+      "brand": "KEYCHRON",
+      "product": "KEYCHRON V1 Knob RGB Hotswap - Fro",
+      "variant": "Frosted",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 132.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi 6941812791530",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 62.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Automatic Soap Dispenser 1S BHR8853GL",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 15.9
+    },
+    {
+      "category": null,
+      "brand": "Ubiquiti",
+      "product": "AF60-LR airFiber 60 Long-Range",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 479.0
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO Switch - POM Brown (45pcs)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 22.0
+    },
+    {
+      "category": null,
+      "brand": "Redmi",
+      "product": "Redmi Watch 5 Lite Light Gold BHR8791GL 6941948700208",
+      "variant": "Light Gold",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 229.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi TV A Pro 2025 43 ELA5509GL 6941812792193",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 25.9
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO Switch - Crystal Blue 45pcs",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 21.0
+    },
+    {
+      "category": null,
+      "brand": "KEYCHRON",
+      "product": "KEYCHRON V3 - Frosted Black - Blue",
+      "variant": "Frosted Black - Blue",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 108.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi 6941812791554",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 62.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi TV A Pro 2025 55 ELA5511GL 6941812796436",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 15.9
+    },
+    {
+      "category": null,
+      "brand": "Ubiquiti",
+      "product": "GBE-Plus airMAX GigaBeam Plus",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 279.0
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO Keyboard - ACR PRO Alice Spray Painted Acrylic White pre-assembled Bundle Akko silver",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 178.0
+    },
+    {
+      "category": null,
+      "brand": "KEYCHRON",
+      "product": "KEYCHRON V3 KNOB - Carbon Black -",
+      "variant": "Carbon Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 118.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Smart Body Composition Scale S400 6941948702592",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 439.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Nose Hair Trimmer BHR7793GL 6941812751985",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.0
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO Barebones - ACR Pro 75 S Black",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 130.0
+    },
+    {
+      "category": null,
+      "brand": "KEYCHRON",
+      "product": "KEYCHRON V5 - Frosted Black - Red",
+      "variant": "Frosted Black - Red",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 118.0
+    },
+    {
+      "category": null,
+      "brand": "Mi",
+      "product": "Mi Smart Scale 2 (White) NUN4056GL 6941948702608",
+      "variant": "White",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 649.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi TV A Pro 2025 65 ELA5513GL BHR7647GL 6941812745427",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.0
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO Barebones - ACR Pro 68 S Black",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 130.0
+    },
+    {
+      "category": null,
+      "brand": "KEYCHRON",
+      "product": "KEYCHRON V5 - Frosted Black - Blue",
+      "variant": "Frosted Black - Blue",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 118.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Smart Camera C200 BHR6766GL 6941948702615",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 799.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Electric Toothbrush T302 (Dark Blue)",
+      "variant": "Dark Blue",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 19.5
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO Switch - CS Air 45pcs",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 14.0
+    },
+    {
+      "category": null,
+      "brand": "KEYCHRON",
+      "product": "KEYCHRON V5 - Carbon Black - Red S",
+      "variant": "Carbon Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 118.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi 6941812703410",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 35.9
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Electric Toothbrush T302 (Silver Gray)",
+      "variant": "Silver Gray",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.0
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO Switch - Crystal Wine Red 45pcs",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 21.0
+    },
+    {
+      "category": null,
+      "brand": "KEYCHRON",
+      "product": "KEYCHRON V5 - Carbon Black - Blue",
+      "variant": "Carbon Black - Blue",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 118.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Smart Camera C300 BHR6540GL 6941948702622",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1199.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi TV A Pro 2025 75 ELA5515GL BHR7595GL 6941812743782",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 59.0
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO Switch - Crystal Silver 45pcs",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 21.0
+    },
+    {
+      "category": null,
+      "brand": "KEYCHRON",
+      "product": "KEYCHRON V5 KNOB - Frosted Black -",
+      "variant": "Frosted Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 129.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Smart Electric Toothbrush T501 (Dark Grey) BHR8810GL 6941812791875",
+      "variant": "Dark Grey",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 40.9
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Dual-interface Flash Drive 64GB BHR7792GL 6941812751954",
+      "variant": "64GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 59.0
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO Keycap - Panda MDA 227 pcs",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 59.0
+    },
+    {
+      "category": null,
+      "brand": "KEYCHRON",
+      "product": "KEYCHRON V5 Barebone - Frosted Bla",
+      "variant": "Frosted Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 90.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Smart Camera C400 BHR6619GL 6934177799921",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 49.9
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Smart Electric Toothbrush T501 (White)",
+      "variant": "White",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 59.0
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO Keycap - Neon 227pcs MDA Profile",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.0
+    },
+    {
+      "category": null,
+      "brand": "KEYCHRON",
+      "product": "KEYCHRON SWITCH - Gateron Ink V2 R",
+      "variant": "Gateron Ink V2 R",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Dual-interface Flash Drive 128GB BHR7791GL 6941812751961",
+      "variant": "128GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 43.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Water Flosser 2 BHR9235GL 6941812706756",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 30.4
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO Keycap - Olivia 227pcs MDA Profile",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.0
+    },
+    {
+      "category": null,
+      "brand": "KEYCHRON",
+      "product": "KEYCHRON SWITCH - Gateron Ink V2 B",
+      "variant": "Gateron Ink V2 B",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.0
+    },
+    {
+      "category": null,
+      "brand": "Mi",
+      "product": "Mi Camera 2K (Magnetic Mount) BHR5255GL 6934177749032",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 44.9
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi 5-in-1 Type-C Hub BHR8804GL 6941812791639",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 34.9
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO Keycap - Cool Gray Cherry Profile 132 pcs",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 41.0
+    },
+    {
+      "category": null,
+      "brand": "KEYCHRON",
+      "product": "KEYCHRON SWITCH - Gateron Ink V2 Y",
+      "variant": "Gateron Ink V2 Y",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Outdoor Camera AW200 BHR6398GL 6934177794469",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 64.9
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Electric Shaver S101 BHR7465GL 6941812736616",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 22.0
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO Keycap - Warm Gray Cherry Profile 132 pcs",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 41.0
+    },
+    {
+      "category": null,
+      "brand": "KEYCHRON",
+      "product": "KEYCHRON SWITCH - Gateron Phantom",
+      "variant": "Gateron Phantom",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 16.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Smart Camera C500 Pro BHR8088GL 6934177787096",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 79.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Wireless Mouse Lite BHR6099GL 6941812766392",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 12.9
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO Keycap - 9009 Retro R2 Industrial Style Novelty 38 pcs",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 14.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Smart Camera C700 EU BHR9182EU 6941812799390",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 11.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Electric Shaver S200 Silver GL BHR9529GL 6941812784518",
+      "variant": "Silver",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 26.5
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO Marrs Green Keycap Set(184-key)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 58.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Smart Camera C300 Dual EU BHR9166EU 6941812799161",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 68.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Wireless Mouse Lite 2 Black GL BHR8916GL 6941812792988",
+      "variant": "Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 11.0
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO Keycap - Cream 282pcs MDA profile",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.0
+    },
+    {
+      "category": null,
+      "brand": "KEYCHRON",
+      "product": "KEYCHRON SWITCH - Gateron Cap Gold",
+      "variant": "Gateron Cap Gold",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 25.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Smart Camera C500 Dual EU BHR8755EU 6941812790861",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 79.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Electric Shaver S200 Gray GL BHR9523GL 6941812778135",
+      "variant": "Gray",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 26.5
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO Keycap - WOB Building Blocks MDA 282pcs",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 52.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Outdoor Camera CW300 EU BHR8097EU 6941812767603",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 54.9
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Wireless Mouse Lite 2 White GL BHR8915GL 6941812792995",
+      "variant": "White",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 11.0
+    },
+    {
+      "category": null,
+      "brand": "KEYCHRON",
+      "product": "KEYCHRON SWITCH - Gateron Cap Milk",
+      "variant": "Gateron Cap Milk",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 15.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Outdoor Camera CW400 UK BHR7625HK 6941812744383",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 66.9
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Electric Shaver S301 BHR7461GL 6941812736654",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 36.0
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO Lavender Purple Pro switches",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 10.0
+    },
+    {
+      "category": null,
+      "brand": "Asus",
+      "product": "Asus PE200U + Intel i5-8365UE Dual LAN Ports+4*COM+4*USB ADP 120W 20V C6 90D 5.5P",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1599.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Outdoor Camera CW500 Dual EU BHR9402EU 6941812713006",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 87.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Electric Shaver S700 BHR5721GL 6934177767029",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 89.0
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO Cream Black Pro Switches",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 12.0
+    },
+    {
+      "category": null,
+      "brand": "Asus",
+      "product": "Asus PE200U + Intel i3-8145UE Dual LAN Ports+4*COM+4*USB ADP 120W 20V C6 90D 5.5P",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1329.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Outdoor Camera AW300 BHR6816EU 6941812704325",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 49.9
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi UniBlade Trimmer BHR7051GL 6941812717974",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 37.9
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO BOW keycaps(MDA)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 30.0
+    },
+    {
+      "category": null,
+      "brand": "Asus",
+      "product": "Asus PE100U + MB + I/O board + CPU + DRAM (4GB) + eMMC (16GB) ADP 65W 12V C14 AIOT TERMINAL B",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 569.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Solar Outdoor Camera BW400 Pro Set BHR7747GL 6941812748244",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 149.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Wireless Mouse 3 Black GL BHR8913GL 6941812792834",
+      "variant": "Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 20.0
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO 3098B Ocean Star Multi-Mode Cream Yellow Pro",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 78.0
+    },
+    {
+      "category": null,
+      "brand": "Asus",
+      "product": "Asus PE1000N+ Jetson Nano w/ on-board 4GB memory & 16GB eMMC ADP 65W 19V C6 90D 5.5P",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 829.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Outdoor Camera BW500 BHR8301GL 6941812774984",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 99.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Wireless Mouse 3 Blue GL BHR8914GL 6941812792827",
+      "variant": "Blue",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 20.0
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO 3098B Ocean Star Multi-Mode Cream Blue Pro",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 78.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Outdoor Camera Solar Panel (BW Series) BHR8352GL 6941812776360",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 45.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Wireless Mouse 3 Pink GL BHR8911GL 6941812792858",
+      "variant": "Pink",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 20.0
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO 3098 Neon Cream Yellow",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 48.0
+    },
+    {
+      "category": null,
+      "brand": "Google",
+      "product": "Google Chromecast 4K with Google TV",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 125.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Outdoor Camera Base Station BHR8618GL 6941812786475",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 33.9
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Wireless Mouse 3 White GL BHR8912GL 6941812792841",
+      "variant": "White",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 20.0
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO 3098 Neon Cream Blue",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 48.0
+    },
+    {
+      "category": null,
+      "brand": "Microsoft",
+      "product": "Microsoft Wireless Display Adapter V1",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 199.0
+    },
+    {
+      "category": null,
+      "brand": "Redmi",
+      "product": "Redmi Buds 5 Pro-Midnight Black BHR7660GL 6941812746165",
+      "variant": "Midnight Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 99.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Hair Clipper BHR5891GL 6934177776908",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 29.9
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO 3084B Plus White & Blue Multi-Mode Akko Cream Yellow",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 90.0
+    },
+    {
+      "category": null,
+      "brand": "Roku",
+      "product": "Roku Streaming Stick + 4K",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 129.0
+    },
+    {
+      "category": null,
+      "brand": "Redmi",
+      "product": "Redmi Buds 5 Pro-Moonlight White BHR7662GL 6941812746110",
+      "variant": "Moonlight White",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 99.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Hair Clipper 2 BHR8999GL 6941812796450",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 37.6
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO Pochacco 5108B Plus Blue Cream Yellow Pro",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 113.0
+    },
+    {
+      "category": null,
+      "brand": "Cooler Master",
+      "product": "Cooler Master Notebook Cooler Cooling Fan CM ERGOSTAND AIR SLIM NOTEBOOK STA",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 58.0
+    },
+    {
+      "category": null,
+      "brand": "Redmi",
+      "product": "Redmi Buds 5 Pro-Aurora Purple BHR7799GL 6941812752067",
+      "variant": "Aurora Purple",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 99.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Gaming Mouse Lite GL BHR8869GL 6941812792421",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 26.0
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO Piano Pro Switches",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 13.0
+    },
+    {
+      "category": null,
+      "brand": "Redmi",
+      "product": "Redmi Buds 6 Play White BHR8773GL 6934177778278",
+      "variant": "White",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 11.5
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Grooming Kit Pro BHR6395GL 6934177794308",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 48.0
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO Keyboard 3108 - Ocean Star SP (Cherry MX Red Linear)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 121.0
+    },
+    {
+      "category": null,
+      "brand": "Cooler Master",
+      "product": "Cooler Master CM NOTEPAL ERGOSTAND III 4 USB HUB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 74.0
+    },
+    {
+      "category": null,
+      "brand": "Redmi",
+      "product": "Redmi Buds 6 Play Pink BHR8775GL 6941812777152",
+      "variant": "Pink",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 11.5
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Wireless Keyboard and Mouse Combo BHR6100GL 6934177787089",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 32.0
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO Keyboard 3108 - Ocean Star SP (Cherry MX Brown Tactile)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 121.0
+    },
+    {
+      "category": null,
+      "brand": "Cooler Master",
+      "product": "Cooler Master CM NOTEPAL ERGOSTAND LITE W/2 USB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 49.0
+    },
+    {
+      "category": null,
+      "brand": "Redmi",
+      "product": "Redmi Buds 6 Play Black BHR8776GL 6941812791240",
+      "variant": "Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 11.5
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Compact Hair Dryer H101（White（UK BHR8225GB 6941812773215",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 19.0
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO Keycap - Monsgeek Rainbow 132pcs OEM",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 29.0
+    },
+    {
+      "category": null,
+      "brand": "Cooler Master",
+      "product": "Cooler Master CM NOTEPAL X3 W/20CM BLUE LED FAN",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 49.0
+    },
+    {
+      "category": null,
+      "brand": "Redmi",
+      "product": "Redmi Buds 6 Play Blue BHR9283GL 6941812737071",
+      "variant": "Blue",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 11.5
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi WiFi Range Extender N300 UK DVB4417UK 6941948702127",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 11.9
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO Barebones - MonsGeek M2 Purple",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 161.0
+    },
+    {
+      "category": null,
+      "brand": "Cooler Master",
+      "product": "Cooler Master CM NOTEPAL i300 BLACK 16CM BLUE LE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 33.0
+    },
+    {
+      "category": null,
+      "brand": "Redmi",
+      "product": "Redmi Buds 6 Lite Black BHR8653GL 6941812787823",
+      "variant": "Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 24.0
+    },
+    {
+      "category": null,
+      "brand": "Mi",
+      "product": "Mi Ionic Hair Dryer H300 BHR4782HK 6934177725937",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 32.0
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO MonsGeek D1 Wireless Mouse Black",
+      "variant": "Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 6.0
+    },
+    {
+      "category": null,
+      "brand": "Cooler Master",
+      "product": "Cooler Master CM NOTEPAL X-SLIM II 20CM FAN",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 33.0
+    },
+    {
+      "category": null,
+      "brand": "Redmi",
+      "product": "Redmi Buds 6 Lite White BHR8655GL 6941812785201",
+      "variant": "White",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 24.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Water Ionic Hair Dryer H500 UK BHR5045HK 6934177741869",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 56.0
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO MonsGeek D1 Wireless Mouse White",
+      "variant": "White",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 6.0
+    },
+    {
+      "category": null,
+      "brand": "Cooler Master",
+      "product": "Cooler Master CM NOTEPAL X-LITE II 2 USB HUB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 33.0
+    },
+    {
+      "category": null,
+      "brand": "Redmi",
+      "product": "Redmi Buds 6 Lite Blue BHR8660GL 6941812787793",
+      "variant": "Blue",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 24.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Smart Multifunctional Rice Cooker UK BHR7925UK 6941812758489",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 52.9
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO MonsGeek D1 Wireless Mouse Pink",
+      "variant": "Pink",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 6.0
+    },
+    {
+      "category": null,
+      "brand": "Cooler Master",
+      "product": "Cooler Master CM NOTEPAL L2 W/16CM LED FAN (1Y)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": "1Y",
+      "price_sgd": 33.0
+    },
+    {
+      "category": null,
+      "brand": "Redmi",
+      "product": "Redmi Buds 6 Active - White BHR8391GL 6941812777527",
+      "variant": "White",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 20.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi High-speed Iconic Hair Dryer GB BHR9108GB 6941812798034",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 66.0
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO MonsGeek MG108B Ranbow Cream Yellow Pro",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 70.0
+    },
+    {
+      "category": null,
+      "brand": "Cooler Master",
+      "product": "Cooler Master CM NOTEPAL L1 16CM FAN",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 28.0
+    },
+    {
+      "category": null,
+      "brand": "Redmi",
+      "product": "Redmi Buds 6 Active - Black BHR8396GL 6941812777572",
+      "variant": "Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 20.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Massage Gun UK BHR5609EN 6934177762079",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 119.0
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO MonsGeek MG108B Ranbow Cream Blue Pro",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 70.0
+    },
+    {
+      "category": null,
+      "brand": "Cooler Master",
+      "product": "Cooler Master CM NOTEPAL i100 W/14CM FAN BLACK",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 24.0
+    },
+    {
+      "category": null,
+      "brand": "Redmi",
+      "product": "Redmi Buds 6 Active - Transparent blue BHR8394GL 6941812777558",
+      "variant": "Transparent blue",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 20.0
+    },
+    {
+      "category": null,
+      "brand": "Mi",
+      "product": "Mi Fascia gun mini Type-C BHR6083GL 6934177786099",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 81.0
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO MonsGeek MG108B Blue on White Cream Blue Pro",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 61.0
+    },
+    {
+      "category": null,
+      "brand": "Cooler Master",
+      "product": "Cooler Master CM NOTEPAL CMC3 W/20CM FAN",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 20.0
+    },
+    {
+      "category": null,
+      "brand": "Redmi",
+      "product": "Redmi Buds 6 Active - Transparent powder BHR8395GL 6941812777565",
+      "variant": "Transparent powder",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 20.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Handheld Garment Steamer UK BHR8271UK 6941812774564",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 27.9
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO MonsGeek ICE75 Blue Crystal Pro",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 83.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi 33W Power Bank 10000mAh Pocket Edition Pro (Ivory) BHR5909GL 6934177777165",
+      "variant": "Ivory",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 52.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Buds 5-Titan Gray BHR8116GL 6941812797594",
+      "variant": "Titan Gray",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 29.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Standing Garment Steamer UK BHR9025GB 6941812796702",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 85.0
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO MonsGeek ICE75 Pink Crystal Pro",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 83.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi 33W Power Bank 10000mAh Pocket Edition Pro (Midnight Blue) BHR5785GL 6934177771682",
+      "variant": "Midnight Blue",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 52.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Buds 5-Ceramic White BHR8117GL 6941812796603",
+      "variant": "Ceramic White",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 59.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Electric Kettle S1 EU BHR9539EU BHR9026GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 37.0
+    },
+    {
+      "category": null,
+      "brand": "AKKO",
+      "product": "AKKO MonsGeek ICE75 Purple Crystal Pro",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 83.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Power Bank 10000mAh 22.5W Lite TH BHR9357TH 6941812755518",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 14.5
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Buds 5-Graphite Black BHR8118GL 6941812796696",
+      "variant": "Graphite Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 65.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Handheld Steam Iron EK BHR9026GB 6941812720974",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 45.9
+    },
+    {
+      "category": null,
+      "brand": "KEYCHRON",
+      "product": "KEYCHRON C1 Pro HotSwap RGB - Red",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 92.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Magnetic Power Bank 6000mAh TH BHR9077TH 6941812797556",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 53.9
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi OpenWear Stereo Sandstone Beige BHR8473GL 6941812780794",
+      "variant": "Sandstone Beige",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 149.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Smart Kettle 2 Pro GB BHR9001GB 6941812797853",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 70.0
+    },
+    {
+      "category": null,
+      "brand": "KEYCHRON",
+      "product": "KEYCHRON C1 Pro HotSwap RGB - Brow",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 92.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Power Bank 10000mAh (Integrated Cable) Ice Blue TH BHR9103TH 6941812797877",
+      "variant": "Ice Blue",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 21.9
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi OpenWear Stereo Cosmic Gray BHR8474GL 6941812780800",
+      "variant": "Cosmic Gray",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 149.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Portable Electric Air Compressor 2 BHR7112GL 6934177719783",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 54.9
+    },
+    {
+      "category": null,
+      "brand": "KEYCHRON",
+      "product": "KEYCHRON C2 Pro HotSwap RGB - Red",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 101.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Power Bank 10000mAh (Integrated Cable) Tan TH BHR9139TH 6941812798492",
+      "variant": "Tan",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 21.9
+    },
+    {
+      "category": null,
+      "brand": "Mi",
+      "product": "Mi Portable Bluetooth Speaker -Grey BHR4802GL 6934177726774",
+      "variant": "Grey",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 32.5
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Portable Electric Air Compressor 2 Pro BHR9099GL 6941812729229",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 48.9
+    },
+    {
+      "category": null,
+      "brand": "KEYCHRON",
+      "product": "KEYCHRON C2 Pro HotSwap RGB - Brow",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 101.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi 33W Power Bank 20000mAh (Integrated Cable) Tan TH BHR8974TH 6941812795606",
+      "variant": "Tan",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 31.9
+    },
+    {
+      "category": null,
+      "brand": "Mi",
+      "product": "Mi Bedside Lamp 2 MUE4093GL 6934177708268",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 46.9
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Smart Air Fryer 5.5L GB BHR8239GB 6941812773086",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 112.0
+    },
+    {
+      "category": null,
+      "brand": "Keychron",
+      "product": "Keychron K Pro Pre Lubed Red Switc",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 19.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi 33W Power Bank 20000mAh (Integrated Cable) Blue TH BHR8977TH 6941812795668",
+      "variant": "Blue",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 31.9
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Bluetooth Speaker Mini QBH4274GL 6941948703384",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 44.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Air Fryer Essential 6L GB BHR8589GB 6941812739068",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 89.9
+    },
+    {
+      "category": null,
+      "brand": "Keychron",
+      "product": "Keychron K Pro Pre Lubed Blue Swit",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 19.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi 18W Power Bank 30000mAh TH BHR9130TH 6941812798584",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.9
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi 50W Wireless Charging Stand Pro BHR7560GL 6941812741368",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 53.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Cordless Pressure Washer BHR7532GL 6941812776933",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 25.9
+    },
+    {
+      "category": null,
+      "brand": "KEYCHRON",
+      "product": "KEYCHRON Keychron K Pro Switch - Y",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 19.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi 80W Adaptive Wireless Charging Stand BHR8304GL 6941812775035",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 110.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Bluetooth Speaker QBH4275GL 6941948703391",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 87.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Smart Air Fryer 6.5L White GB BHR7359GB 6941812729328",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 109.0
+    },
+    {
+      "category": null,
+      "brand": "Keychron",
+      "product": "Keychron Keycap - Dye-Sub PBT OEM",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.0
+    },
+    {
+      "category": null,
+      "brand": "Mi",
+      "product": "Mi 20W Wireless Charging Stand GDS4145GL 6934177716188",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 19.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Desktop Speaker QBH4276GL 6934177709937",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 42.9
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Multi-function Camping Lantern BHR7349GL 6941812729229",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 48.9
+    },
+    {
+      "category": null,
+      "brand": "KEYCHRON",
+      "product": "KEYCHRON Double Shot ABS Keycap -",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 22.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Smart Band 9 Midnight Black BHR8337GL 6941812775714",
+      "variant": "Midnight Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 49.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi LED Desk Lamp 1S MUE4105GL 6934177719059",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 80.9
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Smart Blender UK BHR5961GB 6941812713211",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.9
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Smart Band 9 Glacier Silver BHR8340GL 6941812775745",
+      "variant": "Glacier Silver",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 49.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi LED Desk Lamp 2 BHR9186GL 6941812706961",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 54.9
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Magnetic Reading Light Bar GL BHR8956GL 6941812795910",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 17.9
+    },
+    {
+      "category": null,
+      "brand": "Keychron",
+      "product": "Keychron K8 OEM Profile Dye-Sub PB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 34.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Smart Band 9 Titan Gray BHR8642GL 6941812786932",
+      "variant": "Titan Gray",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 49.0
+    },
+    {
+      "category": null,
+      "brand": "Mi",
+      "product": "Mi Smart LED Desk Lamp Pro BHR4119GL 6934177778377",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 60.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Flexible Rechargeable Lamp GL BHR8959GL 6941812795958",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 25.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Smart Band 9 Mystic Rose BHR8345GL 6941812775790",
+      "variant": "Mystic Rose",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 49.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Smart Lightstrip BHR5933GL 6941812703427",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 48.0
+    },
+    {
+      "category": null,
+      "brand": "Mi",
+      "product": "Mi LCD Writing Tablet 13.5” BHR4245GL 6934177720222",
+      "variant": "13.5\"",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 19.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Smart Band 9 Pro Obsidian Black BHR8710GL 6941812789704",
+      "variant": "Obsidian Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 95.0
+    },
+    {
+      "category": null,
+      "brand": "Mi",
+      "product": "Mi Motion Sensor 2S BHR8995GL 6941812792049",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 19.9
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Faucet Water Purifier BHR9098GL 6941812797860",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 29.9
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Smart Band 9 Pro Rose Gold BHR8714GL 6941812789681",
+      "variant": "Rose Gold",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 95.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Smart Home Hub 2 BHR6765GL 6934177723391",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 59.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi LCD Writing Tablet 13.5” (Color Edition) BHR7278GL 6941812726792",
+      "variant": "Color Edition 13.5\"",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 23.9
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Smart Band 9 Pro Moonlight Silver BHR8715GL 6941812789698",
+      "variant": "Moonlight Silver",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 95.0
+    },
+    {
+      "category": null,
+      "brand": "Mi",
+      "product": "Mi Temperature And Humidity Monitor 2 NUN4126GL 6934177717079",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 6.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Smart Electric Hot Water Dispenser 5L GB BHR9012GB 6941812796511",
+      "variant": "5L",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 89.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Smart Band 9 Active Beige White BHR9441GL 6941812706312",
+      "variant": "Beige White",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 30.0
+    },
+    {
+      "category": null,
+      "brand": "Mi",
+      "product": "Mi Temperature and Humidity Monitor 3 BHR9041GL 6941812797228",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 13.9
+    },
+    {
+      "category": null,
+      "brand": "Mi",
+      "product": "Mi Smart Clock QBH4191GL 6934177723384",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 6.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Smart Band 9 Active Black BHR9444GL 6941812706251",
+      "variant": "Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 30.0
+    },
+    {
+      "category": null,
+      "brand": "Mi",
+      "product": "Mi Temperature and Humidity Monitor Pro BHR5435GL 6934177756016",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 19.9
+    },
+    {
+      "category": null,
+      "brand": "Mi",
+      "product": "Mi Cordless Screwdriver DZN4019TW 6934177717024",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.9
+    },
+    {
+      "category": null,
+      "brand": "Keychron",
+      "product": "Keychron K1 v5 RGB Optical - Centr",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 109.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Smart Band 9 Active Pink BHR9917GL 6932554415389",
+      "variant": "Pink",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 30.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Smart Dehumidifier UK BHR5864HK 6934177775390",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 309.0
+    },
+    {
+      "category": null,
+      "brand": "Mi",
+      "product": "Mi 16-in-1 Ratchet Screwdriver BHR4779GL 6934177726361",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 23.9
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Smart Band 9 Arctic Blue BHR8346GL 6941812775806",
+      "variant": "Arctic Blue",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 49.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Robot Vacuum S20+ (White) EU BHR8159EU 6941812771327",
+      "variant": "White",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 339.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Smart Doorbell 3S BHR7068GL 6941812718599",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 92.9
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Watch S3 Silver BHR7873GL 6941812757079",
+      "variant": "Silver",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 239.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Smart Dehumidifier Lite UK BHR8375GB 6941812777459",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 219.0
+    },
+    {
+      "category": null,
+      "brand": "Mi",
+      "product": "Mi Cordless Precision Screwdriver Kit BHR5474GL 6934177756474",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 37.9
+    },
+    {
+      "category": null,
+      "brand": "Keychron",
+      "product": "Keychron K1 v4 104 Key RGB Gateron",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 123.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Watch S3 Black BHR7874GL 6941812757086",
+      "variant": "Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 239.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Robot Vacuum S20 (White) EU BHR8629EU 6941812786604",
+      "variant": "White",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 229.0
+    },
+    {
+      "category": null,
+      "brand": "Mi",
+      "product": "Mi Motion-Activated Night Light 2 (Bluetooth) BHR5278GL 6934177751325",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 13.5
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Robot Vacuum X20+ UK BHR8125EN 6941812768549",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 579.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Humidifier 2 Lite EU BHR6605EU 6934177799785",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 29.0
+    },
+    {
+      "category": null,
+      "brand": "Mi",
+      "product": "Mi Precision Screwdriver Kit BHR4680GL 6934177724404",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 19.9
+    },
+    {
+      "category": null,
+      "brand": "Keychron",
+      "product": "Keychron K12 61 Key RGB Hot Swap K",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 109.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Watch 2 Silver Case With Gray TPU Strap BHR8034GL 6941812764404",
+      "variant": "Silver Case With Gray TPU Strap",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 199.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Robot Vacuum X20 Pro UK BHR8872EN 6941812792391",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 639.0
+    },
+    {
+      "category": null,
+      "brand": "Mi",
+      "product": "Mi Smart Standing Fan 2 EU BHR4828GL 6934177727719",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 99.0
+    },
+    {
+      "category": null,
+      "brand": "Keychron",
+      "product": "Keychron K12 61 Key RGB Aluminium",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 123.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Watch 2 Black Case With Black TPU Strap BHR8035GL 6941812764350",
+      "variant": "Black Case With Black TPU Strap",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 199.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Robot Vacuum X20 Max UK BHR9217GB 6941812777183",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 729.0
+    },
+    {
+      "category": null,
+      "brand": "Mi",
+      "product": "Mi Smart Standing Fan 2 Lite PYV4007GL 6934177716836",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 55.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Watch 2 Titan Gray Case With White Leather Strap BHR9306GL 6941812757321",
+      "variant": "Titan Gray Case With White Leather Strap",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 229.0
+    },
+    {
+      "category": null,
+      "brand": "Mi",
+      "product": "Mi Vacuum Cleaner mini BHR4916GL 6934177726514",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 49.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Smart Tower Fan 2 EU BHR8846EU 6941812792254",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 93.9
+    },
+    {
+      "category": null,
+      "brand": "Keychron",
+      "product": "Keychron K2 v2 84 Key RGB Aluminum",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 123.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Watch 2 Pro - 4G LTE Black Case with Black Fluororubber Strap BHR7208GL 6941812724750",
+      "variant": "4G LTE Black Case",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 309.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Smart Air Purifier 4 Compact EU BHR5860EU 6934177775345",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 109.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Watch 2 Pro - 4G LTE Silver Case with Brown Leather Strap BHR7210GL 6941812724774",
+      "variant": "4G LTE Silver Case",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 309.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Smart Air Purifier 4 EU BHR5096GL 6934177744761",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 219.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Vacuum Cleaner G20 EU BHR8831EU 6941812791936",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 249.0
+    },
+    {
+      "category": null,
+      "brand": "Keychron",
+      "product": "Keychron K4v2 RGB Aluminum Hot Swa",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 133.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Watch 2 Pro - Bluetooth® Silver Case with Brown Leather Strap BHR7216GL 6941812724804",
+      "variant": "Bluetooth Silver Case",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 269.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Smart Air Purifier 4 Lite BHR5274GL 6934177751158",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 139.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Vacuum Cleaner G20 Max EU BHR8828EU 6941812791967",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 329.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Watch 2 Pro-Bluetooth® Black Case 6941812724781",
+      "variant": "Bluetooth Black Case",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 269.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Smart Air Purifier 4 Pro BHR5056EU 6934177743665",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 279.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Truclean W20 Wet Dry Vacuum EU BHR8833EU 6941812791929",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 249.0
+    },
+    {
+      "category": null,
+      "brand": "KEYCHRON",
+      "product": "KEYCHRON K4 Pro - Blue Switch Wire",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 150.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Dust Mite Vacuum Cleaner 2 GB BHR8277GB 6941812774502",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 55.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Smart Air Purifier Elite EU BHR6359EU 6934177793394",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 535.0
+    },
+    {
+      "category": null,
+      "brand": "Xiaomi",
+      "product": "Xiaomi Dust Mite Vacuum Cleaner Pro GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 535.0
     }
   ],
   "numeric_tokens_in_source": 598,
   "status": "quarantined",
-  "quarantine_reason": "numeric_recall: 4/477 = 0.01; rows_grounded: 4/4 not found in source: ASUS TUF GAMING X870-PLUS WIFI = 568, ASUS TUF GAMING X870-PLUS WIFI + 7500F = 761, ASUS TUF GAMING X870-PLUS WIFI + 7600X = 881; prices_covered: 0/506 source prices covered",
-  "raw_response": "{\"rows\": [\n {\"category\": \"Motherboard\", \"brand\": \"ASUS\", \"product\": \"ASUS TUF GAMING X870-PLUS WIFI\", \"warranty\": \"3Y\", \"price_sgd\": 568},\n {\"category\": \"Motherboard\", \"brand\": \"ASUS\", \"product\": \"ASUS TUF GAMING X870-PLUS WIFI\", \"bundle_cpu\": \"7500F\", \"warranty\": \"3Y\", \"price_sgd\": 761},\n {\"category\": \"Motherboard\", \"brand\": \"ASUS\", \"product\": \"ASUS TUF GAMING X870-PLUS WIFI\", \"bundle_cpu\": \"7600X\", \"warranty\": \"3Y\", \"price_sgd\": 881},\n {\"category\": \"Motherboard\", \"brand\": \"ASUS\", \"product\": \"ASUS TUF GAMING X870-PLUS WIFI\", \"bundle_cpu\": \"9800X3D\", \"warranty\": \"3Y\", \"price_sgd\": 1453}\n]}"
+  "quarantine_reason": "rows_grounded: 183/319 not found in source: Xiaomi with Black Fluororubber Strap BHR7211GL BHR8942GB 6941812795279 = 79, Xiaomi Instant Photo Printer 1S Set EU = 269, Xiaomi 6941812724781 = 269; prices_covered: 281/506 source prices covered",
+  "raw_response": "{\"rows\": [\n  {\"category\": null, \"brand\": \"ATEN\", \"product\": \"ATEN USB to Serial + Cable UC-232A\", \"price_sgd\": 29},\n  {\"category\": null, \"brand\": \"Akko\", \"product\": \"Akko Jelly Pink\", \"price_sgd\": 121},\n  {\"category\": null, \"brand\": \"Keychron\", \"product\": \"Keychron Q3 Knob Barebones - Blue\", \"variant\": \"Blue\", \"price_sgd\": 206},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi with Black Fluororubber Strap BHR7211GL BHR8942GB 6941812795279\", \"price_sgd\": 79},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Instant Photo Printer 1S Set EU\", \"price_sgd\": 269},\n  {\"category\": null, \"brand\": \"ATEN\", \"product\": \"ATEN USB to Serial + Cable UC-232B\", \"price_sgd\": 39},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO ACR PRO Alice Barebone\", \"price_sgd\": 137},\n  {\"category\": null, \"brand\": \"Keychron\", \"product\": \"Keychron Q3 - Space Grey + Brown S\", \"variant\": \"Space Grey + Brown\", \"price_sgd\": 226},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi 6941812724781\", \"price_sgd\": 269},\n  {\"category\": null, \"brand\": \"Mi\", \"product\": \"Mi Smart Projector 2 BHR5211GL BHR6747GL 6941812701614\", \"price_sgd\": 175},\n  {\"category\": null, \"brand\": \"ATEN\", \"product\": \"ATEN USB to Parallel Printer UC1284B\", \"price_sgd\": 29},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO Keycap - Herb Garden OSA 227pcs\", \"price_sgd\": 86},\n  {\"category\": null, \"brand\": \"Keychron\", \"product\": \"Keychron Q3 - Navy Blue + Red Swit\", \"variant\": \"Navy Blue + Red\", \"price_sgd\": 226},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Smart Kids Watch (Pink) BHR7069GL 6934177746383\", \"variant\": \"Pink\", \"price_sgd\": 699},\n  {\"category\": null, \"brand\": \"Mi\", \"product\": \"Mi Portable Photo Printer TEJ4018GL\", \"price_sgd\": 85},\n  {\"category\": null, \"brand\": \"ATEN\", \"product\": \"ATEN VE829 Wireless Externer\", \"price_sgd\": 556},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO Keycap - Palace OSA 187 pcs\", \"price_sgd\": 86},\n  {\"category\": null, \"brand\": \"Keychron\", \"product\": \"Keychron Q3 - Navy Blue + Brown Sw\", \"variant\": \"Navy Blue + Brown\", \"price_sgd\": 226},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi 6941812718629\", \"price_sgd\": 85},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Smart Projector L1 UK BHR9418EN 6934177715488\", \"price_sgd\": 76},\n  {\"category\": null, \"brand\": \"ATEN\", \"product\": \"ATEN RS-232 to RS-485/RS-422 IC485S\", \"price_sgd\": 66},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO Keycap - Starry Sky OSA 227 pcs\", \"price_sgd\": 86},\n  {\"category\": null, \"brand\": \"Keychron\", \"product\": \"Keychron Q3 Knob - Space Grey + Bl\", \"variant\": \"Space Grey + Black\", \"price_sgd\": 235},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Smart Kids Watch (Blue) BHR7070GL 6941812706213\", \"variant\": \"Blue\", \"price_sgd\": 279},\n  {\"category\": null, \"brand\": \"Mi\", \"product\": \"Mi Portable Photo Printer Paper (2x3-inch, 20-sheets) TEJ4019GL 6934177716485\", \"price_sgd\": 17.5},\n  {\"category\": null, \"brand\": \"Aten\", \"product\": \"Aten VC920 Mini DisplayPort to VGA Adapter\", \"price_sgd\": 20},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO Clear Transparent Keycap Sets (Full Transparent) Purple Character ASA\", \"price_sgd\": 35},\n  {\"category\": null, \"brand\": \"Keychron\", \"product\": \"Keychron Q3 Red Switch Knob Versio\", \"variant\": \"Red Switch Knob\", \"price_sgd\": 235},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi 6941812718636\", \"price_sgd\": 85},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Smart Projector L1 Pro UK BHR9586EN\", \"price_sgd\": 409},\n  {\"category\": null, \"brand\": \"ATEN\", \"product\": \"ATEN HDMI Splitter VS182a\", \"price_sgd\": 138},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO Keycap - Red Fuji JDA 161 pcs\", \"price_sgd\": 86},\n  {\"category\": null, \"brand\": \"Keychron\", \"product\": \"Keychron Q3 Blue Switch Knob Versi\", \"variant\": \"Blue Switch Knob\", \"price_sgd\": 235},\n  {\"category\": null, \"brand\": \"Redmi\", \"product\": \"Redmi Watch 5 Active Midnight Black BHR8784GL 6941812791585\", \"variant\": \"Midnight Black\", \"price_sgd\": 39},\n  {\"category\": null, \"brand\": \"Mi\", \"product\": \"Mi x Simpleway Foaming Hand Soap BHR4559GL\", \"price_sgd\": 29.9},\n  {\"category\": null, \"brand\": \"ATEN\", \"product\": \"ATEN HDMI Splitter VS184a\", \"price_sgd\": 245},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO World Tour Beijing Keycap set\", \"price_sgd\": 48},\n  {\"category\": null, \"brand\": \"Keychron\", \"product\": \"Keychron Q3 Brown Switch Knob Vers\", \"variant\": \"Brown Switch Knob\", \"price_sgd\": 235},\n  {\"category\": null, \"brand\": \"Redmi\", \"product\": \"Redmi Watch 5 Active Matte Silver BHR8790GL 6971408157082\", \"variant\": \"Matte Silver\", \"price_sgd\": 66.9},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Automatic Soap Dispenser (Blue) BHR9362GL 6941812737996\", \"variant\": \"Blue\", \"price_sgd\": 29.9},\n  {\"category\": null, \"brand\": \"ATEN\", \"product\": \"ATEN 2 port VGA Splitter VS0102\", \"price_sgd\": 112},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO Provence JDA keycaps\", \"price_sgd\": 69},\n  {\"category\": null, \"brand\": \"KEYCHRON\", \"product\": \"KEYCHRON S1 RGB H.Swap - Black - R\", \"variant\": \"Black\", \"price_sgd\": 170},\n  {\"category\": null, \"brand\": \"Redmi\", \"product\": \"Redmi Watch 5 Active 6941812791547\", \"price_sgd\": 39},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Automatic Soap Dispenser (Pink)\", \"variant\": \"Pink\", \"price_sgd\": 29.9},\n  {\"category\": null, \"brand\": \"ATEN\", \"product\": \"ATEN USB2.0 Extender Cable 5M UE250\", \"price_sgd\": 36},\n  {\"category\": null, \"brand\": \"KEYCHRON\", \"product\": \"KEYCHRON V1 RGB Hotswap - Carbon B\", \"variant\": \"Carbon Black\", \"price_sgd\": 122},\n  {\"category\": null, \"brand\": \"Redmi\", \"product\": \"Redmi Watch 5 Lite Black BHR8789GL 6934177728525\", \"variant\": \"Black\", \"price_sgd\": 45.9},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi TV A 32 ELA5212GL BHR9301GL 6941812754450\", \"price_sgd\": 15.9},\n  {\"category\": null, \"brand\": \"ATEN\", \"product\": \"ATEN USB2.0 Extender Cable 12M UE2120\", \"price_sgd\": 90},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO Switch - Wine White (Lubed) 45pcs\", \"price_sgd\": 21},\n  {\"category\": null, \"brand\": \"KEYCHRON\", \"product\": \"KEYCHRON V1 Knob RGB Hotswap - Fro\", \"variant\": \"Frosted\", \"price_sgd\": 132},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi 6941812791530\", \"price_sgd\": 62},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Automatic Soap Dispenser 1S BHR8853GL\", \"price_sgd\": 15.9},\n  {\"category\": null, \"brand\": \"Ubiquiti\", \"product\": \"AF60-LR airFiber 60 Long-Range\", \"price_sgd\": 479},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO Switch - POM Brown (45pcs)\", \"price_sgd\": 22},\n  {\"category\": null, \"brand\": \"KEYCHRON\", \"product\": \"KEYCHRON V1 Knob RGB Hotswap - Fro\", \"variant\": \"Frosted\", \"price_sgd\": 132},\n  {\"category\": null, \"brand\": \"Redmi\", \"product\": \"Redmi Watch 5 Lite Light Gold BHR8791GL 6941948700208\", \"variant\": \"Light Gold\", \"price_sgd\": 229},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi TV A Pro 2025 43 ELA5509GL 6941812792193\", \"price_sgd\": 25.9},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO Switch - Crystal Blue 45pcs\", \"price_sgd\": 21},\n  {\"category\": null, \"brand\": \"KEYCHRON\", \"product\": \"KEYCHRON V3 - Frosted Black - Blue\", \"variant\": \"Frosted Black - Blue\", \"price_sgd\": 108},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi 6941812791554\", \"price_sgd\": 62},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi TV A Pro 2025 55 ELA5511GL 6941812796436\", \"price_sgd\": 15.9},\n  {\"category\": null, \"brand\": \"Ubiquiti\", \"product\": \"GBE-Plus airMAX GigaBeam Plus\", \"price_sgd\": 279},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO Keyboard - ACR PRO Alice Spray Painted Acrylic White pre-assembled Bundle Akko silver\", \"price_sgd\": 178},\n  {\"category\": null, \"brand\": \"KEYCHRON\", \"product\": \"KEYCHRON V3 KNOB - Carbon Black -\", \"variant\": \"Carbon Black\", \"price_sgd\": 118},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Smart Body Composition Scale S400 6941948702592\", \"price_sgd\": 439},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Nose Hair Trimmer BHR7793GL 6941812751985\", \"price_sgd\": 39},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO Barebones - ACR Pro 75 S Black\", \"price_sgd\": 130},\n  {\"category\": null, \"brand\": \"KEYCHRON\", \"product\": \"KEYCHRON V5 - Frosted Black - Red\", \"variant\": \"Frosted Black - Red\", \"price_sgd\": 118},\n  {\"category\": null, \"brand\": \"Mi\", \"product\": \"Mi Smart Scale 2 (White) NUN4056GL 6941948702608\", \"variant\": \"White\", \"price_sgd\": 649},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi TV A Pro 2025 65 ELA5513GL BHR7647GL 6941812745427\", \"price_sgd\": 39},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO Barebones - ACR Pro 68 S Black\", \"price_sgd\": 130},\n  {\"category\": null, \"brand\": \"KEYCHRON\", \"product\": \"KEYCHRON V5 - Frosted Black - Blue\", \"variant\": \"Frosted Black - Blue\", \"price_sgd\": 118},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Smart Camera C200 BHR6766GL 6941948702615\", \"price_sgd\": 799},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Electric Toothbrush T302 (Dark Blue)\", \"variant\": \"Dark Blue\", \"price_sgd\": 19.5},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO Switch - CS Air 45pcs\", \"price_sgd\": 14},\n  {\"category\": null, \"brand\": \"KEYCHRON\", \"product\": \"KEYCHRON V5 - Carbon Black - Red S\", \"variant\": \"Carbon Black\", \"price_sgd\": 118},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi 6941812703410\", \"price_sgd\": 35.9},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Electric Toothbrush T302 (Silver Gray)\", \"variant\": \"Silver Gray\", \"price_sgd\": 39},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO Switch - Crystal Wine Red 45pcs\", \"price_sgd\": 21},\n  {\"category\": null, \"brand\": \"KEYCHRON\", \"product\": \"KEYCHRON V5 - Carbon Black - Blue\", \"variant\": \"Carbon Black - Blue\", \"price_sgd\": 118},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Smart Camera C300 BHR6540GL 6941948702622\", \"price_sgd\": 1199},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi TV A Pro 2025 75 ELA5515GL BHR7595GL 6941812743782\", \"price_sgd\": 59},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO Switch - Crystal Silver 45pcs\", \"price_sgd\": 21},\n  {\"category\": null, \"brand\": \"KEYCHRON\", \"product\": \"KEYCHRON V5 KNOB - Frosted Black -\", \"variant\": \"Frosted Black\", \"price_sgd\": 129},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Smart Electric Toothbrush T501 (Dark Grey) BHR8810GL 6941812791875\", \"variant\": \"Dark Grey\", \"price_sgd\": 40.9},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Dual-interface Flash Drive 64GB BHR7792GL 6941812751954\", \"variant\": \"64GB\", \"price_sgd\": 59},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO Keycap - Panda MDA 227 pcs\", \"price_sgd\": 59},\n  {\"category\": null, \"brand\": \"KEYCHRON\", \"product\": \"KEYCHRON V5 Barebone - Frosted Bla\", \"variant\": \"Frosted Black\", \"price_sgd\": 90},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Smart Camera C400 BHR6619GL 6934177799921\", \"price_sgd\": 49.9},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Smart Electric Toothbrush T501 (White)\", \"variant\": \"White\", \"price_sgd\": 59},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO Keycap - Neon 227pcs MDA Profile\", \"price_sgd\": 39},\n  {\"category\": null, \"brand\": \"KEYCHRON\", \"product\": \"KEYCHRON SWITCH - Gateron Ink V2 R\", \"variant\": \"Gateron Ink V2 R\", \"price_sgd\": 39},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Dual-interface Flash Drive 128GB BHR7791GL 6941812751961\", \"variant\": \"128GB\", \"price_sgd\": 43},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Water Flosser 2 BHR9235GL 6941812706756\", \"price_sgd\": 30.4},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO Keycap - Olivia 227pcs MDA Profile\", \"price_sgd\": 39},\n  {\"category\": null, \"brand\": \"KEYCHRON\", \"product\": \"KEYCHRON SWITCH - Gateron Ink V2 B\", \"variant\": \"Gateron Ink V2 B\", \"price_sgd\": 39},\n  {\"category\": null, \"brand\": \"Mi\", \"product\": \"Mi Camera 2K (Magnetic Mount) BHR5255GL 6934177749032\", \"price_sgd\": 44.9},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi 5-in-1 Type-C Hub BHR8804GL 6941812791639\", \"price_sgd\": 34.9},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO Keycap - Cool Gray Cherry Profile 132 pcs\", \"price_sgd\": 41},\n  {\"category\": null, \"brand\": \"KEYCHRON\", \"product\": \"KEYCHRON SWITCH - Gateron Ink V2 Y\", \"variant\": \"Gateron Ink V2 Y\", \"price_sgd\": 39},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Outdoor Camera AW200 BHR6398GL 6934177794469\", \"price_sgd\": 64.9},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Electric Shaver S101 BHR7465GL 6941812736616\", \"price_sgd\": 22},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO Keycap - Warm Gray Cherry Profile 132 pcs\", \"price_sgd\": 41},\n  {\"category\": null, \"brand\": \"KEYCHRON\", \"product\": \"KEYCHRON SWITCH - Gateron Phantom\", \"variant\": \"Gateron Phantom\", \"price_sgd\": 16},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Smart Camera C500 Pro BHR8088GL 6934177787096\", \"price_sgd\": 79},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Wireless Mouse Lite BHR6099GL 6941812766392\", \"price_sgd\": 12.9},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO Keycap - 9009 Retro R2 Industrial Style Novelty 38 pcs\", \"price_sgd\": 14},\n  {\"category\": null, \"brand\": \"KEYCHRON\", \"product\": \"KEYCHRON SWITCH - Gateron Phantom\", \"variant\": \"Gateron Phantom\", \"price_sgd\": 16},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Smart Camera C700 EU BHR9182EU 6941812799390\", \"price_sgd\": 11},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Electric Shaver S200 Silver GL BHR9529GL 6941812784518\", \"variant\": \"Silver\", \"price_sgd\": 26.5},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO Marrs Green Keycap Set(184-key)\", \"price_sgd\": 58},\n  {\"category\": null, \"brand\": \"KEYCHRON\", \"product\": \"KEYCHRON SWITCH - Gateron Phantom\", \"variant\": \"Gateron Phantom\", \"price_sgd\": 16},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Smart Camera C300 Dual EU BHR9166EU 6941812799161\", \"price_sgd\": 68},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Wireless Mouse Lite 2 Black GL BHR8916GL 6941812792988\", \"variant\": \"Black\", \"price_sgd\": 11},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO Keycap - Cream 282pcs MDA profile\", \"price_sgd\": 39},\n  {\"category\": null, \"brand\": \"KEYCHRON\", \"product\": \"KEYCHRON SWITCH - Gateron Cap Gold\", \"variant\": \"Gateron Cap Gold\", \"price_sgd\": 25},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Smart Camera C500 Dual EU BHR8755EU 6941812790861\", \"price_sgd\": 79},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Electric Shaver S200 Gray GL BHR9523GL 6941812778135\", \"variant\": \"Gray\", \"price_sgd\": 26.5},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO Keycap - WOB Building Blocks MDA 282pcs\", \"price_sgd\": 52},\n  {\"category\": null, \"brand\": \"KEYCHRON\", \"product\": \"KEYCHRON SWITCH - Gateron Cap Gold\", \"variant\": \"Gateron Cap Gold\", \"price_sgd\": 25},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Outdoor Camera CW300 EU BHR8097EU 6941812767603\", \"price_sgd\": 54.9},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Wireless Mouse Lite 2 White GL BHR8915GL 6941812792995\", \"variant\": \"White\", \"price_sgd\": 11},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO 5108S World Tour Tokyo R2 Gateron Orange(Lubed)\", \" price_sgd\": 113},\n  {\"category\": null, \"brand\": \"KEYCHRON\", \"product\": \"KEYCHRON SWITCH - Gateron Cap Milk\", \"variant\": \"Gateron Cap Milk\", \"price_sgd\": 15},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Outdoor Camera CW400 UK BHR7625HK 6941812744383\", \"price_sgd\": 66.9},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Electric Shaver S301 BHR7461GL 6941812736654\", \"price_sgd\": 36},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO Lavender Purple Pro switches\", \"price_sgd\": 10},\n  {\"category\": null, \"brand\": \"Asus\", \"product\": \"Asus PE200U + Intel i5-8365UE Dual LAN Ports+4*COM+4*USB ADP 120W 20V C6 90D 5.5P\", \"price_sgd\": 1599},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Outdoor Camera CW500 Dual EU BHR9402EU 6941812713006\", \"price_sgd\": 87},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Electric Shaver S700 BHR5721GL 6934177767029\", \"price_sgd\": 89},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO Cream Black Pro Switches\", \"price_sgd\": 12},\n  {\"category\": null, \"brand\": \"Asus\", \"product\": \"Asus PE200U + Intel i3-8145UE Dual LAN Ports+4*COM+4*USB ADP 120W 20V C6 90D 5.5P\", \"price_sgd\": 1329},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Outdoor Camera AW300 BHR6816EU 6941812704325\", \"price_sgd\": 49.9},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi UniBlade Trimmer BHR7051GL 6941812717974\", \"price_sgd\": 37.9},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO BOW keycaps(MDA)\", \"price_sgd\": 30},\n  {\"category\": null, \"brand\": \"Asus\", \"product\": \"Asus PE100U + MB + I/O board + CPU + DRAM (4GB) + eMMC (16GB) ADP 65W 12V C14 AIOT TERMINAL B\", \"price_sgd\": 569},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Solar Outdoor Camera BW400 Pro Set BHR7747GL 6941812748244\", \"price_sgd\": 149},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Wireless Mouse 3 Black GL BHR8913GL 6941812792834\", \"variant\": \"Black\", \"price_sgd\": 20},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO 3098B Ocean Star Multi-Mode Cream Yellow Pro\", \"price_sgd\": 78},\n  {\"category\": null, \"brand\": \"Asus\", \"product\": \"Asus PE1000N+ Jetson Nano w/ on-board 4GB memory & 16GB eMMC ADP 65W 19V C6 90D 5.5P\", \"price_sgd\": 829},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Outdoor Camera BW500 BHR8301GL 6941812774984\", \"price_sgd\": 99},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Wireless Mouse 3 Blue GL BHR8914GL 6941812792827\", \"variant\": \"Blue\", \"price_sgd\": 20},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO 3098B Ocean Star Multi-Mode Cream Blue Pro\", \"price_sgd\": 78},\n  {\"category\": null, \"brand\": \"Google\", \"product\": \"Google Chromecast 3 HDMI\", \" price_sgd\": 85},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Outdoor Camera Solar Panel (BW Series) BHR8352GL 6941812776360\", \"price_sgd\": 45},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Wireless Mouse 3 Pink GL BHR8911GL 6941812792858\", \"variant\": \"Pink\", \"price_sgd\": 20},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO 3098 Neon Cream Yellow\", \"price_sgd\": 48},\n  {\"category\": null, \"brand\": \"Google\", \"product\": \"Google Chromecast 4K with Google TV\", \"price_sgd\": 125},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Outdoor Camera Base Station BHR8618GL 6941812786475\", \"price_sgd\": 33.9},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Wireless Mouse 3 White GL BHR8912GL 6941812792841\", \"variant\": \"White\", \"price_sgd\": 20},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO 3098 Neon Cream Blue\", \"price_sgd\": 48},\n  {\"category\": null, \"brand\": \"Microsoft\", \"product\": \"Microsoft Wireless Display Adapter V1\", \"price_sgd\": 199},\n  {\"category\": null, \"brand\": \"Redmi\", \"product\": \"Redmi Buds 5 Pro-Midnight Black BHR7660GL 6941812746165\", \"variant\": \"Midnight Black\", \"price_sgd\": 99},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Hair Clipper BHR5891GL 6934177776908\", \"price_sgd\": 29.9},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO 3084B Plus White & Blue Multi-Mode Akko Cream Yellow\", \"price_sgd\": 90},\n  {\"category\": null, \"brand\": \"Roku\", \"product\": \"Roku Streaming Stick + 4K\", \"price_sgd\": 129},\n  {\"category\": null, \"brand\": \"Redmi\", \"product\": \"Redmi Buds 5 Pro-Moonlight White BHR7662GL 6941812746110\", \"variant\": \"Moonlight White\", \"price_sgd\": 99},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Hair Clipper 2 BHR8999GL 6941812796450\", \"price_sgd\": 37.6},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO Pochacco 5108B Plus Blue Cream Yellow Pro\", \"price_sgd\": 113},\n  {\"category\": null, \"brand\": \"Cooler Master\", \"product\": \"Cooler Master Notebook Cooler Cooling Fan CM ERGOSTAND AIR SLIM NOTEBOOK STA\", \"price_sgd\": 58},\n  {\"category\": null, \"brand\": \"Redmi\", \"product\": \"Redmi Buds 5 Pro-Aurora Purple BHR7799GL 6941812752067\", \"variant\": \"Aurora Purple\", \"price_sgd\": 99},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Gaming Mouse Lite GL BHR8869GL 6941812792421\", \"price_sgd\": 26},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO Piano Pro Switches\", \"price_sgd\": 13},\n  {\"category\": null, \"brand\": \"Cooler Master\", \"product\": \"Cooler Master Notebook Cooler Cooling Fan CM ERGOSTAND AIR SLIM NOTEBOOK STA\", \"price_sgd\": 58},\n  {\"category\": null, \"brand\": \"Redmi\", \"product\": \"Redmi Buds 6 Play White BHR8773GL 6934177778278\", \"variant\": \"White\", \"price_sgd\": 11.5},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Grooming Kit Pro BHR6395GL 6934177794308\", \"price_sgd\": 48},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO Keyboard 3108 - Ocean Star SP (Cherry MX Red Linear)\", \"price_sgd\": 121},\n  {\"category\": null, \"brand\": \"Cooler Master\", \"product\": \"Cooler Master CM NOTEPAL ERGOSTAND III 4 USB HUB\", \"price_sgd\": 74},\n  {\"category\": null, \"brand\": \"Redmi\", \"product\": \"Redmi Buds 6 Play Pink BHR8775GL 6941812777152\", \"variant\": \"Pink\", \"price_sgd\": 11.5},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Wireless Keyboard and Mouse Combo BHR6100GL 6934177787089\", \"price_sgd\": 32},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO Keyboard 3108 - Ocean Star SP (Cherry MX Brown Tactile)\", \"price_sgd\": 121},\n  {\"category\": null, \"brand\": \"Cooler Master\", \"product\": \"Cooler Master CM NOTEPAL ERGOSTAND LITE W/2 USB\", \"price_sgd\": 49},\n  {\"category\": null, \"brand\": \"Redmi\", \"product\": \"Redmi Buds 6 Play Black BHR8776GL 6941812791240\", \"variant\": \"Black\", \"price_sgd\": 11.5},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Compact Hair Dryer H101（White（UK BHR8225GB 6941812773215\", \"price_sgd\": 19},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO Keycap - Monsgeek Rainbow 132pcs OEM\", \"price_sgd\": 29},\n  {\"category\": null, \"brand\": \"Cooler Master\", \"product\": \"Cooler Master CM NOTEPAL X3 W/20CM BLUE LED FAN\", \"price_sgd\": 49},\n  {\"category\": null, \"brand\": \"Redmi\", \"product\": \"Redmi Buds 6 Play Blue BHR9283GL 6941812737071\", \"variant\": \"Blue\", \"price_sgd\": 11.5},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi WiFi Range Extender N300 UK DVB4417UK 6941948702127\", \"price_sgd\": 11.9},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO Barebones - MonsGeek M2 Purple\", \"price_sgd\": 161},\n  {\"category\": null, \"brand\": \"Cooler Master\", \"product\": \"Cooler Master CM NOTEPAL i300 BLACK 16CM BLUE LE\", \"price_sgd\": 33},\n  {\"category\": null, \"brand\": \"Redmi\", \"product\": \"Redmi Buds 6 Lite Black BHR8653GL 6941812787823\", \"variant\": \"Black\", \"price_sgd\": 24},\n  {\"category\": null, \"brand\": \"Mi\", \"product\": \"Mi Ionic Hair Dryer H300 BHR4782HK 6934177725937\", \"price_sgd\": 32},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO MonsGeek D1 Wireless Mouse Black\", \"variant\": \"Black\", \"price_sgd\": 6},\n  {\"category\": null, \"brand\": \"Cooler Master\", \"product\": \"Cooler Master CM NOTEPAL X-SLIM II 20CM FAN\", \"price_sgd\": 33},\n  {\"category\": null, \"brand\": \"Redmi\", \"product\": \"Redmi Buds 6 Lite White BHR8655GL 6941812785201\", \"variant\": \"White\", \"price_sgd\": 24},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Water Ionic Hair Dryer H500 UK BHR5045HK 6934177741869\", \"price_sgd\": 56},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO MonsGeek D1 Wireless Mouse White\", \"variant\": \"White\", \"price_sgd\": 6},\n  {\"category\": null, \"brand\": \"Cooler Master\", \"product\": \"Cooler Master CM NOTEPAL X-LITE II 2 USB HUB\", \"price_sgd\": 33},\n  {\"category\": null, \"brand\": \"Redmi\", \"product\": \"Redmi Buds 6 Lite Blue BHR8660GL 6941812787793\", \"variant\": \"Blue\", \"price_sgd\": 24},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Smart Multifunctional Rice Cooker UK BHR7925UK 6941812758489\", \"price_sgd\": 52.9},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO MonsGeek D1 Wireless Mouse Pink\", \"variant\": \"Pink\", \"price_sgd\": 6},\n  {\"category\": null, \"brand\": \"Cooler Master\", \"product\": \"Cooler Master CM NOTEPAL L2 W/16CM LED FAN (1Y)\", \"warranty\": \"1Y\", \"price_sgd\": 33},\n  {\"category\": null, \"brand\": \"Redmi\", \"product\": \"Redmi Buds 6 Active - White BHR8391GL 6941812777527\", \"variant\": \"White\", \"price_sgd\": 20},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi High-speed Iconic Hair Dryer GB BHR9108GB 6941812798034\", \"price_sgd\": 66},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO MonsGeek MG108B Ranbow Cream Yellow Pro\", \"price_sgd\": 70},\n  {\"category\": null, \"brand\": \"Cooler Master\", \"product\": \"Cooler Master CM NOTEPAL L1 16CM FAN\", \"price_sgd\": 28},\n  {\"category\": null, \"brand\": \"Redmi\", \"product\": \"Redmi Buds 6 Active - Black BHR8396GL 6941812777572\", \"variant\": \"Black\", \"price_sgd\": 20},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Massage Gun UK BHR5609EN 6934177762079\", \"price_sgd\": 119},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO MonsGeek MG108B Ranbow Cream Blue Pro\", \"price_sgd\": 70},\n  {\"category\": null, \"brand\": \"Cooler Master\", \"product\": \"Cooler Master CM NOTEPAL i100 W/14CM FAN BLACK\", \"price_sgd\": 24},\n  {\"category\": null, \"brand\": \"Redmi\", \"product\": \"Redmi Buds 6 Active - Transparent blue BHR8394GL 6941812777558\", \"variant\": \"Transparent blue\", \"price_sgd\": 20},\n  {\"category\": null, \"brand\": \"Mi\", \"product\": \"Mi Fascia gun mini Type-C BHR6083GL 6934177786099\", \"price_sgd\": 81},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO MonsGeek MG108B Blue on White Cream Blue Pro\", \"price_sgd\": 61},\n  {\"category\": null, \"brand\": \"Cooler Master\", \"product\": \"Cooler Master CM NOTEPAL CMC3 W/20CM FAN\", \"price_sgd\": 20},\n  {\"category\": null, \"brand\": \"Redmi\", \"product\": \"Redmi Buds 6 Active - Transparent powder BHR8395GL 6941812777565\", \"variant\": \"Transparent powder\", \"price_sgd\": 20},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Handheld Garment Steamer UK BHR8271UK 6941812774564\", \"price_sgd\": 27.9},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO MonsGeek ICE75 Blue Crystal Pro\", \"price_sgd\": 83},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi 33W Power Bank 10000mAh Pocket Edition Pro (Ivory) BHR5909GL 6934177777165\", \"variant\": \"Ivory\", \"price_sgd\": 52},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Buds 5-Titan Gray BHR8116GL 6941812797594\", \"variant\": \"Titan Gray\", \"price_sgd\": 29},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Standing Garment Steamer UK BHR9025GB 6941812796702\", \"price_sgd\": 85},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO MonsGeek ICE75 Pink Crystal Pro\", \"price_sgd\": 83},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi 33W Power Bank 10000mAh Pocket Edition Pro (Midnight Blue) BHR5785GL 6934177771682\", \"variant\": \"Midnight Blue\", \"price_sgd\": 52},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Buds 5-Ceramic White BHR8117GL 6941812796603\", \"variant\": \"Ceramic White\", \"price_sgd\": 59},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Electric Kettle S1 EU BHR9539EU BHR9026GB\", \"price_sgd\": 37},\n  {\"category\": null, \"brand\": \"AKKO\", \"product\": \"AKKO MonsGeek ICE75 Purple Crystal Pro\", \"price_sgd\": 83},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Power Bank 10000mAh 22.5W Lite TH BHR9357TH 6941812755518\", \"price_sgd\": 14.5},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Buds 5-Graphite Black BHR8118GL 6941812796696\", \"variant\": \"Graphite Black\", \"price_sgd\": 65},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Handheld Steam Iron EK BHR9026GB 6941812720974\", \"price_sgd\": 45.9},\n  {\"category\": null, \"brand\": \"KEYCHRON\", \"product\": \"KEYCHRON C1 Pro HotSwap RGB - Red\", \"price_sgd\": 92},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Magnetic Power Bank 6000mAh TH BHR9077TH 6941812797556\", \"price_sgd\": 53.9},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi OpenWear Stereo Sandstone Beige BHR8473GL 6941812780794\", \"variant\": \"Sandstone Beige\", \"price_sgd\": 149},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Smart Kettle 2 Pro GB BHR9001GB 6941812797853\", \"price_sgd\": 70},\n  {\"category\": null, \"brand\": \"KEYCHRON\", \"product\": \"KEYCHRON C1 Pro HotSwap RGB - Brow\", \"price_sgd\": 92},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Power Bank 10000mAh (Integrated Cable) Ice Blue TH BHR9103TH 6941812797877\", \"variant\": \"Ice Blue\", \"price_sgd\": 21.9},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi OpenWear Stereo Cosmic Gray BHR8474GL 6941812780800\", \"variant\": \"Cosmic Gray\", \"price_sgd\": 149},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Portable Electric Air Compressor 2 BHR7112GL 6934177719783\", \"price_sgd\": 54.9},\n  {\"category\": null, \"brand\": \"KEYCHRON\", \"product\": \"KEYCHRON C2 Pro HotSwap RGB - Red\", \"price_sgd\": 101},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Power Bank 10000mAh (Integrated Cable) Tan TH BHR9139TH 6941812798492\", \"variant\": \"Tan\", \"price_sgd\": 21.9},\n  {\"category\": null, \"brand\": \"Mi\", \"product\": \"Mi Portable Bluetooth Speaker -Grey BHR4802GL 6934177726774\", \"variant\": \"Grey\", \"price_sgd\": 32.5},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Portable Electric Air Compressor 2 Pro BHR9099GL 6941812729229\", \"price_sgd\": 48.9},\n  {\"category\": null, \"brand\": \"KEYCHRON\", \"product\": \"KEYCHRON C2 Pro HotSwap RGB - Brow\", \"price_sgd\": 101},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi 33W Power Bank 20000mAh (Integrated Cable) Tan TH BHR8974TH 6941812795606\", \"variant\": \"Tan\", \"price_sgd\": 31.9},\n  {\"category\": null, \"brand\": \"Mi\", \"product\": \"Mi Bedside Lamp 2 MUE4093GL 6934177708268\", \"price_sgd\": 46.9},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Smart Air Fryer 5.5L GB BHR8239GB 6941812773086\", \"price_sgd\": 112},\n  {\"category\": null, \"brand\": \"Keychron\", \"product\": \"Keychron K Pro Pre Lubed Red Switc\", \"price_sgd\": 19},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi 33W Power Bank 20000mAh (Integrated Cable) Blue TH BHR8977TH 6941812795668\", \"variant\": \"Blue\", \"price_sgd\": 31.9},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Bluetooth Speaker Mini QBH4274GL 6941948703384\", \"price_sgd\": 44},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Air Fryer Essential 6L GB BHR8589GB 6941812739068\", \"price_sgd\": 89.9},\n  {\"category\": null, \"brand\": \"Keychron\", \"product\": \"Keychron K Pro Pre Lubed Blue Swit\", \"price_sgd\": 19},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi 18W Power Bank 30000mAh TH BHR9130TH 6941812798584\", \"price_sgd\": 39.9},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi 50W Wireless Charging Stand Pro BHR7560GL 6941812741368\", \"price_sgd\": 53},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Cordless Pressure Washer BHR7532GL 6941812776933\", \"price_sgd\": 25.9},\n  {\"category\": null, \"brand\": \"KEYCHRON\", \"product\": \"KEYCHRON Keychron K Pro Switch - Y\", \"price_sgd\": 19},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi 80W Adaptive Wireless Charging Stand BHR8304GL 6941812775035\", \"price_sgd\": 110},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Bluetooth Speaker QBH4275GL 6941948703391\", \"price_sgd\": 87},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Smart Air Fryer 6.5L White GB BHR7359GB 6941812729328\", \"price_sgd\": 109},\n  {\"category\": null, \"brand\": \"Keychron\", \"product\": \"Keychron Keycap - Dye-Sub PBT OEM\", \"price_sgd\": 39},\n  {\"category\": null, \"brand\": \"Mi\", \"product\": \"Mi 20W Wireless Charging Stand GDS4145GL 6934177716188\", \"price_sgd\": 19},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Desktop Speaker QBH4276GL 6934177709937\", \"price_sgd\": 42.9},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Multi-function Camping Lantern BHR7349GL 6941812729229\", \"price_sgd\": 48.9},\n  {\"category\": null, \"brand\": \"KEYCHRON\", \"product\": \"KEYCHRON Double Shot ABS Keycap -\", \"price_sgd\": 22},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Smart Band 9 Midnight Black BHR8337GL 6941812775714\", \"variant\": \"Midnight Black\", \"price_sgd\": 49},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi LED Desk Lamp 1S MUE4105GL 6934177719059\", \"price_sgd\": 80.9},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Smart Blender UK BHR5961GB 6941812713211\", \"price_sgd\": 39.9},\n  {\"category\": null, \"brand\": \"KEYCHRON\", \"product\": \"KEYCHRON Double Shot ABS Keycap -\", \"price_sgd\": 22},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Smart Band 9 Glacier Silver BHR8340GL 6941812775745\", \"variant\": \"Glacier Silver\", \"price_sgd\": 49},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi LED Desk Lamp 2 BHR9186GL 6941812706961\", \"price_sgd\": 54.9},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Magnetic Reading Light Bar GL BHR8956GL 6941812795910\", \"price_sgd\": 17.9},\n  {\"category\": null, \"brand\": \"Keychron\", \"product\": \"Keychron K8 OEM Profile Dye-Sub PB\", \"price_sgd\": 34},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Smart Band 9 Titan Gray BHR8642GL 6941812786932\", \"variant\": \"Titan Gray\", \"price_sgd\": 49},\n  {\"category\": null, \"brand\": \"Mi\", \"product\": \"Mi Smart LED Desk Lamp Pro BHR4119GL 6934177778377\", \"price_sgd\": 60},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Flexible Rechargeable Lamp GL BHR8959GL 6941812795958\", \"price_sgd\": 25},\n  {\"category\": null, \"brand\": \"Keychron\", \"product\": \"Keychron Keycap - Dye-Sub PBT OEM\", \"price_sgd\": 39},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Smart Band 9 Mystic Rose BHR8345GL 6941812775790\", \"variant\": \"Mystic Rose\", \"price_sgd\": 49},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Smart Lightstrip BHR5933GL 6941812703427\", \"price_sgd\": 48},\n  {\"category\": null, \"brand\": \"Mi\", \"product\": \"Mi LCD Writing Tablet 13.5” BHR4245GL 6934177720222\", \"variant\": \"13.5\\\"\", \"price_sgd\": 19},\n  {\"category\": null, \"brand\": \"Keychron\", \"product\": \"Keychron Keycap - Dye-Sub PBT OEM\", \"price_sgd\": 39},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Smart Band 9 Pro Obsidian Black BHR8710GL 6941812789704\", \"variant\": \"Obsidian Black\", \"price_sgd\": 95},\n  {\"category\": null, \"brand\": \"Mi\", \"product\": \"Mi Motion Sensor 2S BHR8995GL 6941812792049\", \"price_sgd\": 19.9},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Faucet Water Purifier BHR9098GL 6941812797860\", \"price_sgd\": 29.9},\n  {\"category\": null, \"brand\": \"Keychron\", \"product\": \"Keychron Keycap - Dye-Sub PBT OEM\", \"price_sgd\": 39},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Smart Band 9 Pro Rose Gold BHR8714GL 6941812789681\", \"variant\": \"Rose Gold\", \"price_sgd\": 95},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Smart Home Hub 2 BHR6765GL 6934177723391\", \"price_sgd\": 59},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi LCD Writing Tablet 13.5” (Color Edition) BHR7278GL 6941812726792\", \"variant\": \"Color Edition 13.5\\\"\", \"price_sgd\": 23.9},\n  {\"category\": null, \"brand\": \"Keychron\", \"product\": \"Keychron Keycap - Dye-Sub PBT OEM\", \"price_sgd\": 39},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Smart Band 9 Pro Moonlight Silver BHR8715GL 6941812789698\", \"variant\": \"Moonlight Silver\", \"price_sgd\": 95},\n  {\"category\": null, \"brand\": \"Mi\", \"product\": \"Mi Temperature And Humidity Monitor 2 NUN4126GL 6934177717079\", \"price_sgd\": 6},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Smart Electric Hot Water Dispenser 5L GB BHR9012GB 6941812796511\", \"variant\": \"5L\", \"price_sgd\": 89},\n  {\"category\": null, \"brand\": \"Keychron\", \"product\": \"Keychron Keycap - Dye-Sub PBT OEM\", \"price_sgd\": 39},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Smart Band 9 Active Beige White BHR9441GL 6941812706312\", \"variant\": \"Beige White\", \"price_sgd\": 30},\n  {\"category\": null, \"brand\": \"Mi\", \"product\": \"Mi Temperature and Humidity Monitor 3 BHR9041GL 6941812797228\", \"price_sgd\": 13.9},\n  {\"category\": null, \"brand\": \"Mi\", \"product\": \"Mi Smart Clock QBH4191GL 6934177723384\", \"price_sgd\": 6},\n  {\"category\": null, \"brand\": \"Keychron\", \"product\": \"Keychron Keycap - Dye-Sub PBT OEM\", \"price_sgd\": 39},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Smart Band 9 Active Black BHR9444GL 6941812706251\", \"variant\": \"Black\", \"price_sgd\": 30},\n  {\"category\": null, \"brand\": \"Mi\", \"product\": \"Mi Temperature and Humidity Monitor Pro BHR5435GL 6934177756016\", \"price_sgd\": 19.9},\n  {\"category\": null, \"brand\": \"Mi\", \"product\": \"Mi Cordless Screwdriver DZN4019TW 6934177717024\", \"price_sgd\": 39.9},\n  {\"category\": null, \"brand\": \"Keychron\", \"product\": \"Keychron K1 v5 RGB Optical - Centr\", \"price_sgd\": 109},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Smart Band 9 Active Pink BHR9917GL 6932554415389\", \"variant\": \"Pink\", \"price_sgd\": 30},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Smart Dehumidifier UK BHR5864HK 6934177775390\", \"price_sgd\": 309},\n  {\"category\": null, \"brand\": \"Mi\", \"product\": \"Mi 16-in-1 Ratchet Screwdriver BHR4779GL 6934177726361\", \"price_sgd\": 23.9},\n  {\"category\": null, \"brand\": \"Keychron\", \"product\": \"Keychron K1 v5 RGB Optical - Centr\", \"price_sgd\": 109},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Smart Band 9 Arctic Blue BHR8346GL 6941812775806\", \"variant\": \"Arctic Blue\", \"price_sgd\": 49},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Robot Vacuum S20+ (White) EU BHR8159EU 6941812771327\", \"variant\": \"White\", \"price_sgd\": 339},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Smart Doorbell 3S BHR7068GL 6941812718599\", \"price_sgd\": 92.9},\n  {\"category\": null, \"brand\": \"Keychron\", \"product\": \"Keychron K1 v5 RGB Optical - Centr\", \"price_sgd\": 109},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Watch S3 Silver BHR7873GL 6941812757079\", \"variant\": \"Silver\", \"price_sgd\": 239},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Smart Dehumidifier Lite UK BHR8375GB 6941812777459\", \"price_sgd\": 219},\n  {\"category\": null, \"brand\": \"Mi\", \"product\": \"Mi Cordless Precision Screwdriver Kit BHR5474GL 6934177756474\", \"price_sgd\": 37.9},\n  {\"category\": null, \"brand\": \"Keychron\", \"product\": \"Keychron K1 v4 104 Key RGB Gateron\", \"price_sgd\": 123},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Watch S3 Black BHR7874GL 6941812757086\", \"variant\": \"Black\", \"price_sgd\": 239},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Robot Vacuum S20 (White) EU BHR8629EU 6941812786604\", \"variant\": \"White\", \"price_sgd\": 229},\n  {\"category\": null, \"brand\": \"Mi\", \"product\": \"Mi Motion-Activated Night Light 2 (Bluetooth) BHR5278GL 6934177751325\", \"price_sgd\": 13.5},\n  {\"category\": null, \"brand\": \"Keychron\", \"product\": \"Keychron K1 v4 104 Key RGB Gateron\", \"price_sgd\": 123},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Robot Vacuum X20+ UK BHR8125EN 6941812768549\", \"price_sgd\": 579},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Humidifier 2 Lite EU BHR6605EU 6934177799785\", \"price_sgd\": 29},\n  {\"category\": null, \"brand\": \"Mi\", \"product\": \"Mi Precision Screwdriver Kit BHR4680GL 6934177724404\", \"price_sgd\": 19.9},\n  {\"category\": null, \"brand\": \"Keychron\", \"product\": \"Keychron K12 61 Key RGB Hot Swap K\", \"price_sgd\": 109},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Watch 2 Silver Case With Gray TPU Strap BHR8034GL 6941812764404\", \"variant\": \"Silver Case With Gray TPU Strap\", \"price_sgd\": 199},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Robot Vacuum X20 Pro UK BHR8872EN 6941812792391\", \"price_sgd\": 639},\n  {\"category\": null, \"brand\": \"Mi\", \"product\": \"Mi Smart Standing Fan 2 EU BHR4828GL 6934177727719\", \"price_sgd\": 99},\n  {\"category\": null, \"brand\": \"Keychron\", \"product\": \"Keychron K12 61 Key RGB Aluminium\", \"price_sgd\": 123},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Watch 2 Black Case With Black TPU Strap BHR8035GL 6941812764350\", \"variant\": \"Black Case With Black TPU Strap\", \"price_sgd\": 199},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Robot Vacuum X20 Max UK BHR9217GB 6941812777183\", \"price_sgd\": 729},\n  {\"category\": null, \"brand\": \"Mi\", \"product\": \"Mi Smart Standing Fan 2 Lite PYV4007GL 6934177716836\", \"price_sgd\": 55},\n  {\"category\": null, \"brand\": \"Keychron\", \"product\": \"Keychron K12 61 Key RGB Aluminium\", \"price_sgd\": 123},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Watch 2 Titan Gray Case With White Leather Strap BHR9306GL 6941812757321\", \"variant\": \"Titan Gray Case With White Leather Strap\", \"price_sgd\": 229},\n  {\"category\": null, \"brand\": \"Mi\", \"product\": \"Mi Vacuum Cleaner mini BHR4916GL 6934177726514\", \"price_sgd\": 49},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Smart Tower Fan 2 EU BHR8846EU 6941812792254\", \"price_sgd\": 93.9},\n  {\"category\": null, \"brand\": \"Keychron\", \"product\": \"Keychron K2 v2 84 Key RGB Aluminum\", \"price_sgd\": 123},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Watch 2 Pro - 4G LTE Black Case with Black Fluororubber Strap BHR7208GL 6941812724750\", \"variant\": \"4G LTE Black Case\", \"price_sgd\": 309},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Smart Air Purifier 4 Compact EU BHR5860EU 6934177775345\", \"price_sgd\": 109},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Vacuum Cleaner G20 Lite EU BHR8195EU 6941812771921\", \" price_sgd\": 109},\n  {\"category\": null, \"brand\": \"Keychron\", \"product\": \"Keychron K2 v2 84 Key RGB Aluminum\", \"price_sgd\": 123},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Watch 2 Pro - 4G LTE Silver Case with Brown Leather Strap BHR7210GL 6941812724774\", \"variant\": \"4G LTE Silver Case\", \"price_sgd\": 309},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Smart Air Purifier 4 EU BHR5096GL 6934177744761\", \"price_sgd\": 219},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Vacuum Cleaner G20 EU BHR8831EU 6941812791936\", \"price_sgd\": 249},\n  {\"category\": null, \"brand\": \"Keychron\", \"product\": \"Keychron K4v2 RGB Aluminum Hot Swa\", \"price_sgd\": 133},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Watch 2 Pro - Bluetooth® Silver Case with Brown Leather Strap BHR7216GL 6941812724804\", \"variant\": \"Bluetooth Silver Case\", \"price_sgd\": 269},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Smart Air Purifier 4 Lite BHR5274GL 6934177751158\", \"price_sgd\": 139},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Vacuum Cleaner G20 Max EU BHR8828EU 6941812791967\", \"price_sgd\": 329},\n  {\"category\": null, \"brand\": \"Keychron\", \"product\": \"Keychron K4v2 RGB Aluminum Hot Swa\", \"price_sgd\": 133},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Watch 2 Pro-Bluetooth® Black Case 6941812724781\", \"variant\": \"Bluetooth Black Case\", \"price_sgd\": 269},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Smart Air Purifier 4 Pro BHR5056EU 6934177743665\", \"price_sgd\": 279},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Truclean W20 Wet Dry Vacuum EU BHR8833EU 6941812791929\", \"price_sgd\": 249},\n  {\"category\": null, \"brand\": \"KEYCHRON\", \"product\": \"KEYCHRON K4 Pro - Blue Switch Wire\", \"price_sgd\": 150},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Dust Mite Vacuum Cleaner 2 GB BHR8277GB 6941812774502\", \"price_sgd\": 55},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Smart Air Purifier Elite EU BHR6359EU 6934177793394\", \"price_sgd\": 535},\n  {\"category\": null, \"brand\": \"Xiaomi\", \"product\": \"Xiaomi Dust Mite Vacuum Cleaner Pro GB\", \"price_sgd\": 535}\n]}"
 }

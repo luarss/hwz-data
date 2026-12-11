@@ -3,11 +3,11 @@
   "vendor": "bizgram",
   "page_number": 24,
   "method": "text_layer_llm",
-  "provider": "openrouter",
-  "model": "nvidia/nemotron-3.5-lightning:free",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
   "rows": [],
   "numeric_tokens_in_source": 173,
   "status": "quarantined",
-  "quarantine_reason": "invalid_response: no JSON value found",
-  "raw_response": ""
+  "quarantine_reason": "invalid_response: no rows returned for a page with numbers",
+  "raw_response": "{\"rows\": []}"
 }
