@@ -3,13 +3,13 @@
   "vendor": "bizgram",
   "page_number": 22,
   "method": "text_layer_llm",
-  "provider": "gemini",
-  "model": "gemini-3.5-flash-lite",
+  "provider": "requesty",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
   "rows": [
     {
       "category": null,
       "brand": "Razer",
-      "product": "Razer DeathAdder V3 - Ultra-lightweight Ergonomic Esports Mouse",
+      "product": "Ergonomic Esports Mouse",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -18,25 +18,16 @@
     {
       "category": null,
       "brand": "Razer",
-      "product": "Razer Basilisk V3 - Ergonomic Wired Gaming Mouse - FRML Packaging",
+      "product": "Razer DeathAdder V3 Pro - Ergonomic Wireless Gaming",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 109.9
+      "price_sgd": 229.0
     },
     {
       "category": null,
       "brand": "Razer",
-      "product": "Razer Cobra - Wired Gaming Mouse - FRML Packaging",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 64.9
-    },
-    {
-      "category": null,
-      "brand": "Razer",
-      "product": "Razer™ Naga X - Wired MMO Gaming Mouse - FRML Packaging",
+      "product": "Razer™ Naga X - Wired MMO",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -45,25 +36,7 @@
     {
       "category": null,
       "brand": "Razer",
-      "product": "Razer DeathAdder V3 Pro - Ergonomic Wireless Gaming Mouse - AP Packaging",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 229.0
-    },
-    {
-      "category": null,
-      "brand": "Razer",
-      "product": "Razer DeathAdder V3 Pro - White Edition - Ultra-lightweight Wireless Ergonomic Esports Mouse",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 229.0
-    },
-    {
-      "category": null,
-      "brand": "Razer",
-      "product": "Razer DeathAdder V3 Pro Faker Edition - Ergonomic Wireless Gaming Mouse - FRML World Packaging",
+      "product": "Razer DeathAdder V3 Pro - White Edition - Ultra-lightweight Wireless",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -81,7 +54,7 @@
     {
       "category": null,
       "brand": "Razer",
-      "product": "Razer Basilisk V3 Pro - Ergonomic Wireless Gaming Mouse - AP Packaging",
+      "product": "Razer Basilisk V3 Pro - Ergonomic Wireless Gaming Mouse",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -90,7 +63,7 @@
     {
       "category": null,
       "brand": "Razer",
-      "product": "Razer Basilisk V3 Pro White Edition - Ergonomic Wireless Gaming Mouse - AP Packaging",
+      "product": "Razer Basilisk V3 Pro White Edition - Ergonomic Wireless Gaming Mouse",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -99,16 +72,7 @@
     {
       "category": null,
       "brand": "Razer",
-      "product": "Razer Basilisk V3 X HyperSpeed - Wireless Ergonomic Gaming Mouse - AP Packaging",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 109.9
-    },
-    {
-      "category": null,
-      "brand": "Razer",
-      "product": "Razer Orochi V2 - Wireless Gaming Mouse - AP Packaging",
+      "product": "Razer Orochi V2 - Mobile Wireless Gaming Mouse",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -117,16 +81,16 @@
     {
       "category": null,
       "brand": "Razer",
-      "product": "Razer Orochi V2 - Mobile Wireless Gaming Mouse - White Edition - AP Packaging",
+      "product": "Razer DeathAdder V3 Pro Faker Edition - Ergonomic Wireless Gaming Mouse",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 104.9
+      "price_sgd": 269.9
     },
     {
       "category": null,
       "brand": "Razer",
-      "product": "Razer Orochi V2 - Wireless Gaming mouse - Quartz Edition - AP Packaging",
+      "product": "Razer Orochi V2 - Wireless Gaming Mouse",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -135,25 +99,7 @@
     {
       "category": null,
       "brand": "Razer",
-      "product": "Razer Cobra Pro - Ambidextrous Wired/Wireless Gaming Mouse - AP Packaging",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 2099.0
-    },
-    {
-      "category": null,
-      "brand": "Razer",
-      "product": "Razer Viper V2 Pro - Wireless Gaming Mouse - AP Packaging",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 229.9
-    },
-    {
-      "category": null,
-      "brand": "Razer",
-      "product": "Razer Viper V2 Pro - Wireless Gaming Mouse - White - AP Packaging",
+      "product": "Razer Viper V2 Pro - Wireless Gaming Mouse",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -171,87 +117,69 @@
     {
       "category": null,
       "brand": "Razer",
-      "product": "Razer Viper V3 HyperSpeed - Wireless Esports Gaming Mouse - FRML Packaging",
+      "product": "Razer Viper V2 Pro - Wireless",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 109.9
+      "price_sgd": 229.9
     },
     {
       "category": null,
       "brand": "Razer",
-      "product": "Razer Naga V2 HyperSpeed - Wireless MMO Gaming Mouse - AP Packaging",
+      "product": "Razer Naga V2 HyperSpeed - Wireless MMO Gaming Mouse",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 159.0
     },
     {
-      "category": "Mouse Mats",
+      "category": null,
       "brand": "Razer",
-      "product": "Razer Goliathus Chroma Soft Gaming Mouse Mat Chroma",
+      "product": "Razer Goliathus Chroma - Soft Gaming Mouse Mat Chroma",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 59.9
     },
     {
-      "category": "Mouse Mats",
+      "category": null,
       "brand": "Razer",
-      "product": "Razer Goliathus Chroma Extended - Soft Gaming Mouse Mat with Chroma - FRML Packaging",
+      "product": "Razer Goliathus Chroma Extended - Soft Gaming Mouse Mat with Chroma",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 89.9
     },
     {
-      "category": "Mouse Mats",
+      "category": null,
       "brand": "Razer",
-      "product": "Razer Goliathus Extended Chroma - Soft Gaming Mouse Mat with Chroma - Mercury - FMRL Packaging",
+      "product": "Razer Goliathus Mobile - Small",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 89.9
+      "price_sgd": 13.9
     },
     {
-      "category": "Mouse Mats",
+      "category": null,
       "brand": "Razer",
-      "product": "Razer Goliathus Extended Chroma - Soft Gaming Mouse Mat with Chroma - Quartz - FMRL Packaging",
+      "product": "Razer Goliathus Mobile - Stealth Edition - Small",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 89.9
+      "price_sgd": 13.9
     },
     {
-      "category": "Mouse Mats",
+      "category": null,
       "brand": "Razer",
-      "product": "Razer Goliathus Chroma 3XL - Soft Gaming Mouse Mat with Chroma - FRML Packaging",
+      "product": "Razer Goliathus Chroma 3XL - Soft Gaming Mouse Mat",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 159.0
-    },
-    {
-      "category": "Mouse Mats",
-      "brand": "Razer",
-      "product": "RAZER GOLIATHUS MOBILE - SMALL",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 13.9
-    },
-    {
-      "category": "Mouse Mats",
-      "brand": "Razer",
-      "product": "Razer Goliathus Mobile Stealth Edition - Small",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 13.9
     }
   ],
-  "numeric_tokens_in_source": 0,
+  "numeric_tokens_in_source": 76,
   "status": "quarantined",
-  "quarantine_reason": "requalify: fails current gates (rows_grounded+prices_covered)",
-  "raw_response": null
+  "quarantine_reason": "numeric_recall: 19/37 = 0.51; rows_grounded: 8/19 not found in source: Razer DeathAdder V3 Pro - Ergonomic Wireless Gaming = 229, Razer DeathAdder V3 Pro - White Edition - Ultra-lightweight Wireless = 269.9, Razer DeathAdder V2 X HyperSpeed - Wireless Ergonomic Gaming Mouse = 94.9; prices_covered: 15/60 source prices covered",
+  "raw_response": "{\"rows\": [{\"brand\": \"Razer\", \"product\": \"Ergonomic Esports Mouse\", \"price_sgd\": 109.9}, {\"brand\": \"Razer\", \"product\": \"Razer DeathAdder V3 Pro - Ergonomic Wireless Gaming\", \"price_sgd\": 229.0}, {\"brand\": \"Razer\", \"product\": \"Razer™ Naga X - Wired MMO\", \"price_sgd\": 129.9}, {\"brand\": \"Razer\", \"product\": \"Razer DeathAdder V3 Pro - White Edition - Ultra-lightweight Wireless\", \"price_sgd\": 269.9}, {\"brand\": \"Razer\", \"product\": \"Razer DeathAdder V2 X HyperSpeed - Wireless Ergonomic Gaming Mouse\", \"price_sgd\": 94.9}, {\"brand\": \"Razer\", \"product\": \"Razer Basilisk V3 Pro - Ergonomic Wireless Gaming Mouse\", \"price_sgd\": 249.0}, {\"brand\": \"Razer\", \"product\": \"Razer Basilisk V3 Pro White Edition - Ergonomic Wireless Gaming Mouse\", \"price_sgd\": 249.0}, {\"brand\": \"Razer\", \"product\": \"Razer Orochi V2 - Mobile Wireless Gaming Mouse\", \"price_sgd\": 104.9}, {\"brand\": \"Razer\", \"product\": \"Razer DeathAdder V3 Pro Faker Edition - Ergonomic Wireless Gaming Mouse\", \"price_sgd\": 269.9}, {\"brand\": \"Razer\", \"product\": \"Razer Orochi V2 - Wireless Gaming Mouse\", \"price_sgd\": 119.9}, {\"brand\": \"Razer\", \"product\": \"Razer Viper V2 Pro - Wireless Gaming Mouse\", \"price_sgd\": 229.9}, {\"brand\": \"Razer\", \"product\": \"Razer Naga V2 Pro - Wireless MMO Gaming Mouse\", \"price_sgd\": 289.0}, {\"brand\": \"Razer\", \"product\": \"Razer Viper V2 Pro - Wireless\", \"price_sgd\": 229.9}, {\"brand\": \"Razer\", \"product\": \"Razer Naga V2 HyperSpeed - Wireless MMO Gaming Mouse\", \"price_sgd\": 159.0}, {\"brand\": \"Razer\", \"product\": \"Razer Goliathus Chroma - Soft Gaming Mouse Mat Chroma\", \"price_sgd\": 59.9}, {\"brand\": \"Razer\", \"product\": \"Razer Goliathus Chroma Extended - Soft Gaming Mouse Mat with Chroma\", \"price_sgd\": 89.9}, {\"brand\": \"Razer\", \"product\": \"Razer Goliathus Mobile - Small\", \"price_sgd\": 13.9}, {\"brand\": \"Razer\", \"product\": \"Razer Goliathus Mobile - Stealth Edition - Small\", \"price_sgd\": 13.9}, {\"brand\": \"Razer\", \"product\": \"Razer Goliathus Chroma 3XL - Soft Gaming Mouse Mat\", \"price_sgd\": 159.0}]}"
 }
