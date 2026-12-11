@@ -4,10 +4,10 @@
   "page_number": 23,
   "method": "text_layer_llm",
   "provider": "gemini",
-  "model": "gemini-3.5-flash-lite",
+  "model": "gemini-3.8-flash",
   "rows": [
     {
-      "category": null,
+      "category": "Mouse",
       "brand": "Razer",
       "product": "Razer Naga V2 Pro - Wireless MMO Gaming Mouse",
       "variant": null,
@@ -16,7 +16,16 @@
       "price_sgd": 289.0
     },
     {
-      "category": null,
+      "category": "Mouse",
+      "brand": "Razer",
+      "product": "Razer Viper V3 HyperSpeed - Wireless Esports Gaming Mouse - FRML Packaging",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 109.9
+    },
+    {
+      "category": "Mouse",
       "brand": "Razer",
       "product": "Razer Naga V2 HyperSpeed - Wireless MMO Gaming Mouse - AP Packaging",
       "variant": null,
@@ -46,7 +55,7 @@
       "category": "Mouse Mats",
       "brand": "Razer",
       "product": "Razer Goliathus Extended Chroma - Soft Gaming Mouse Mat with Chroma - Mercury - FMRL Packaging",
-      "variant": null,
+      "variant": "Mercury",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 89.9
@@ -55,7 +64,7 @@
       "category": "Mouse Mats",
       "brand": "Razer",
       "product": "Razer Goliathus Extended Chroma - Soft Gaming Mouse Mat with Chroma - Quartz - FMRL Packaging",
-      "variant": null,
+      "variant": "Quartz",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 89.9
@@ -64,7 +73,7 @@
       "category": "Mouse Mats",
       "brand": "Razer",
       "product": "Razer Goliathus Chroma 3XL - Soft Gaming Mouse Mat with Chroma - FRML Packaging",
-      "variant": null,
+      "variant": "3XL",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 159.0
@@ -73,7 +82,7 @@
       "category": "Mouse Mats",
       "brand": "Razer",
       "product": "RAZER GOLIATHUS MOBILE - SMALL",
-      "variant": null,
+      "variant": "Small",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 13.9
@@ -82,7 +91,7 @@
       "category": "Mouse Mats",
       "brand": "Razer",
       "product": "Razer Goliathus Mobile Stealth Edition - Small",
-      "variant": null,
+      "variant": "Small",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 13.9
@@ -91,7 +100,7 @@
       "category": "Mouse Mats",
       "brand": "Razer",
       "product": "Razer Gigantus V2 - Soft Gaming Mouse Mat Medium - FRML Packaging",
-      "variant": null,
+      "variant": "Medium",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 15.9
@@ -100,7 +109,7 @@
       "category": "Mouse Mats",
       "brand": "Razer",
       "product": "Razer Gigantus V2 - Soft Gaming Mouse Mat Large - FRML Packaging",
-      "variant": null,
+      "variant": "Large",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 24.9
@@ -109,7 +118,7 @@
       "category": "Mouse Mats",
       "brand": "Razer",
       "product": "Razer Gigantus V2 - Soft Gaming Mouse Mat XXL - FRML Packaging",
-      "variant": null,
+      "variant": "XXL",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 49.9
@@ -118,7 +127,7 @@
       "category": "Mouse Mats",
       "brand": "Razer",
       "product": "Razer Gigantus V2 - Soft Gaming Mouse Mat 3XL - FRML Packaging",
-      "variant": null,
+      "variant": "3XL",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 79.9
@@ -136,7 +145,7 @@
       "category": "Mouse Mats",
       "brand": "Razer",
       "product": "Razer Strider - Hybrid Gaming Mouse Mat - Large - FRML Packaging",
-      "variant": null,
+      "variant": "Large",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 49.9
@@ -145,7 +154,7 @@
       "category": "Mouse Mats",
       "brand": "Razer",
       "product": "Razer Strider - Hybrid Gaming Mouse Mat - Large - Quartz Edition - FRML Packaging",
-      "variant": null,
+      "variant": "Large - Quartz Edition",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 49.9
@@ -154,13 +163,13 @@
       "category": "Mouse Mats",
       "brand": "Razer",
       "product": "Razer Strider - Hybrid Gaming Mouse Mat - XXL - FRML Packaging",
-      "variant": null,
+      "variant": "XXL",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 80.9
     },
     {
-      "category": null,
+      "category": "Mouse Mats",
       "brand": "Razer",
       "product": "Razer Firefly V2",
       "variant": null,
@@ -169,7 +178,7 @@
       "price_sgd": 79.9
     },
     {
-      "category": null,
+      "category": "Mouse Mats",
       "brand": "Razer",
       "product": "Razer Atlas",
       "variant": null,
@@ -178,10 +187,10 @@
       "price_sgd": 159.9
     },
     {
-      "category": null,
+      "category": "Mouse Mats",
       "brand": "Razer",
       "product": "Razer Atlas White Edition",
-      "variant": null,
+      "variant": "White Edition",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 159.9
@@ -190,7 +199,7 @@
       "category": "Mouse Mats",
       "brand": "Razer",
       "product": "Razer Sphex V3 – Ultra-Thin Gaming Mouse Mat - Small - FRML Packaging",
-      "variant": null,
+      "variant": "Small",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 15.9
@@ -199,7 +208,7 @@
       "category": "Mouse Mats",
       "brand": "Razer",
       "product": "Razer Sphex V3 - Ultra-Thin Gaming Mouse Mat - Large - FRML Packaging",
-      "variant": null,
+      "variant": "Large",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 39.9
@@ -235,7 +244,7 @@
       "category": "Keyboard",
       "brand": "Razer",
       "product": "Razer Huntsman V2 - Optical Gaming Keyboard (Clicky Purple Switch) - US Layout - FRML Packaging",
-      "variant": null,
+      "variant": "Clicky Purple Switch",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 299.9
@@ -244,7 +253,7 @@
       "category": "Keyboard",
       "brand": "Razer",
       "product": "Razer Huntsman V2 - Optical Gaming Keyboard (Linear Red Switch)",
-      "variant": null,
+      "variant": "Linear Red Switch",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 309.9
@@ -253,7 +262,7 @@
       "category": "Keyboard",
       "brand": "Razer",
       "product": "Razer Huntsman V2 Tenkeyless - Optical Gaming Keyboard (Clicky Purple Switch) - US Layout",
-      "variant": null,
+      "variant": "Clicky Purple Switch",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 239.9
@@ -262,7 +271,7 @@
       "category": "Keyboard",
       "brand": "Razer",
       "product": "Razer Huntsman V2 Tenkeyless - Optical Gaming Keyboard (Linear Red Switch)",
-      "variant": null,
+      "variant": "Linear Red Switch",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 254.9
@@ -271,7 +280,7 @@
       "category": "Keyboard",
       "brand": "Razer",
       "product": "Razer Huntsman V2 Tenkeyless - Optical Gaming Keyboard (Linear Red Switch) - Quartz Edition - US Layout - FRML",
-      "variant": null,
+      "variant": "Quartz Edition",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 269.9
@@ -280,7 +289,7 @@
       "category": "Keyboard",
       "brand": "Razer",
       "product": "Razer Huntsman Mini - 60% Optical Gaming Keyboard (Clicky Purple Switch) - FRML Packaging",
-      "variant": null,
+      "variant": "Clicky Purple Switch",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 189.9
@@ -289,7 +298,7 @@
       "category": "Keyboard",
       "brand": "Razer",
       "product": "Razer Huntsman Mini - 60% Optical Gaming Keyboard (Linear Red Switch) - FRML Packaging",
-      "variant": null,
+      "variant": "Linear Red Switch",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 209.9
@@ -298,7 +307,7 @@
       "category": "Keyboard",
       "brand": "Razer",
       "product": "Razer Huntsman Mini Analog - 60% Analog Optical Gaming Keyboard (Analog Switch) - US Layout - FRML Packaging",
-      "variant": null,
+      "variant": "Analog Switch",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 229.9
@@ -307,7 +316,7 @@
       "category": "Keyboard",
       "brand": "Razer",
       "product": "Razer BlackWidow V4 Pro - Mechanical Gaming Keyboard (Green Switch) - US Layout - FRML",
-      "variant": null,
+      "variant": "Green Switch",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 359.0
@@ -316,7 +325,7 @@
       "category": "Keyboard",
       "brand": "Razer",
       "product": "Razer BlackWidow V4 Pro - Mechanical Gaming Keyboard (Yellow Switch) - US Layout - FRML",
-      "variant": null,
+      "variant": "Yellow Switch",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 359.0
@@ -325,7 +334,7 @@
       "category": "Keyboard",
       "brand": "Razer",
       "product": "Razer BlackWidow V4 - Mechanical Gaming Keyboard (Green Switch) - US Layout - FRML",
-      "variant": null,
+      "variant": "Green Switch",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 269.9
@@ -334,7 +343,7 @@
       "category": "Keyboard",
       "brand": "Razer",
       "product": "Razer BlackWidow V4 - Mechanical Gaming Keyboard (Yellow Switch) - US Layout - FRML",
-      "variant": null,
+      "variant": "Yellow Switch",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 269.9
@@ -343,7 +352,7 @@
       "category": "Keyboard",
       "brand": "Razer",
       "product": "Razer BlackWidow V4 X - Mechanical Gaming Keyboard (Green Switch) - US Layout - FRML",
-      "variant": null,
+      "variant": "Green Switch",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 209.9
@@ -352,7 +361,7 @@
       "category": "Keyboard",
       "brand": "Razer",
       "product": "Razer BlackWidow V4 X - Mechanical Gaming Keyboard (Yellow Switch) - US Layout - FRML",
-      "variant": null,
+      "variant": "Yellow Switch",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 209.9
@@ -369,8 +378,17 @@
     {
       "category": "Keyboard",
       "brand": "Razer",
-      "product": "Razer BlackWidow V3 - Mechanical Gaming Keyboard (Green Switch) - US Layout – FRML Packaging",
-      "variant": null,
+      "product": "Razer BlackWidow V4 75% - Hot-swappable Mechanical Gaming Keyboard - White Edition - US Layout - World Packaging",
+      "variant": "White Edition",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 305.9
+    },
+    {
+      "category": "Keyboard",
+      "brand": "Razer",
+      "product": "Razer™ BlackWidow V3 - Mechanical Gaming Keyboard (Green Switch) - US Layout – FRML Packaging",
+      "variant": "Green Switch",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 219.9
@@ -378,8 +396,8 @@
     {
       "category": "Keyboard",
       "brand": "Razer",
-      "product": "Razer BlackWidow V3 - Mechanical Gaming Keyboard (Yellow Switch) - US Layout – FRML Packaging",
-      "variant": null,
+      "product": "Razer™ BlackWidow V3 - Mechanical Gaming Keyboard (Yellow Switch) - US Layout – FRML Packaging",
+      "variant": "Yellow Switch",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 219.9
@@ -387,8 +405,8 @@
     {
       "category": "Keyboard",
       "brand": "Razer",
-      "product": "Razer BlackWidow V3 - Mechanical Gaming Keyboard (Green Switch) - Quartz Edition - US Layout FRML Packaging",
-      "variant": null,
+      "product": "Razer™ BlackWidow V3 - Mechanical Gaming Keyboard (Green Switch) - Quartz Edition - US Layout FRML Packaging",
+      "variant": "Quartz Edition",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 219.9
@@ -396,7 +414,7 @@
     {
       "category": "Keyboard",
       "brand": "Razer",
-      "product": "Razer BlackWidow V3 Tenkeyless - Mechanical Gaming Keyboard - US Layout – FRML packaging",
+      "product": "Razer™ BlackWidow V3 Tenkeyless - Mechanical Gaming Keyboard - US Layout – FRML packaging",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -405,8 +423,8 @@
     {
       "category": "Keyboard",
       "brand": "Razer",
-      "product": "Razer BlackWidow V3 Tenkeyless - Mechanical Gaming Keyboard (Yellow Switch) - US Layout - FRML packaging",
-      "variant": null,
+      "product": "Razer™ BlackWidow V3 Tenkeyless - Mechanical Gaming Keyboard (Yellow Switch) - US Layout - FRML packaging",
+      "variant": "Yellow Switch",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 159.9
@@ -414,8 +432,8 @@
     {
       "category": "Keyboard",
       "brand": "Razer",
-      "product": "Razer BlackWidow V3 Mini HyperSpeed - Phantom Pudding Edition - 65% Wireless Mechanical Gaming Keyboard (Yellow Switch) - FRML Packaging",
-      "variant": null,
+      "product": "Razer™ BlackWidow V3 Mini HyperSpeed - Phantom Pudding Edition - 65% Wireless Mechanical Gaming Keyboard (Yellow Switch) - FRML Packaging",
+      "variant": "Phantom Pudding Edition",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 309.9
@@ -424,7 +442,7 @@
       "category": "Keyboard",
       "brand": "Razer",
       "product": "Razer DeathStalker V2 Pro - Wireless Low Profile Optical Gaming Keyboard (Linear Red Switch) - US Layout – FRML",
-      "variant": null,
+      "variant": "Linear Red Switch",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 319.0
@@ -433,7 +451,7 @@
       "category": "Keyboard",
       "brand": "Razer",
       "product": "Razer DeathStalker V2 Pro - Wireless Low Profile Optical Gaming Keyboard (Clicky Purple Switch) - White Edition - US Layout - World Packaging",
-      "variant": null,
+      "variant": "White Edition",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 329.0
@@ -442,7 +460,7 @@
       "category": "Keyboard",
       "brand": "Razer",
       "product": "Razer DeathStalker V2 Pro Tenkeyless - Wireless Low Profile Optical Gaming Keyboard (Linear Red Switch) - US Layout – FRML",
-      "variant": null,
+      "variant": "Linear Red Switch",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 299.0
@@ -451,7 +469,7 @@
       "category": "Keyboard",
       "brand": "Razer",
       "product": "Razer DeathStalker V2 Pro Tenkeyless - Wireless Low Profile Optical Gaming Keyboard (Linear Red Switch) - White Edition - US Layout - World Packaging",
-      "variant": null,
+      "variant": "White Edition",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 309.0
@@ -460,7 +478,7 @@
       "category": "Keyboard",
       "brand": "Razer",
       "product": "Razer DeathStalker V2 - Low Profile Optical Gaming Keyboard (Linear Red Switch) - US Layout – FRML",
-      "variant": null,
+      "variant": "Linear Red Switch",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 249.0
@@ -493,22 +511,22 @@
       "price_sgd": 109.9
     },
     {
-      "category": "Keyboard",
+      "category": "Wireless Keyboard",
       "brand": "Razer",
-      "product": "Razer BlackWidow V3 Pro - Wireless Mechanical Gaming Keyboard (Green Switch) - US Layout - FRML Packaging",
-      "variant": null,
+      "product": "Razer™ BlackWidow V3 Pro - Wireless Mechanical Gaming Keyboard (Green Switch) - US Layout - FRML Packaging",
+      "variant": "Green Switch",
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 359.0
+      "price_sgd": 359.9
     },
     {
-      "category": "Keyboard",
+      "category": "Wireless Keyboard",
       "brand": "Razer",
-      "product": "Razer BlackWidow V3 Pro - Wireless Mechanical Gaming Keyboard (Yellow Switch) - US Layout - FRML Packaging",
-      "variant": null,
+      "product": "Razer™ BlackWidow V3 Pro - Wireless Mechanical Gaming Keyboard (Yellow Switch) - US Layout - FRML Packaging",
+      "variant": "Yellow Switch",
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 359.0
+      "price_sgd": 359.9
     },
     {
       "category": "Audio",
@@ -523,7 +541,7 @@
       "category": "Audio",
       "brand": "Razer",
       "product": "Razer BlackShark V2 Pro (2023) - Wireless Gaming Headset - White Edition - FRML Packaging",
-      "variant": null,
+      "variant": "White Edition",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 324.9
@@ -532,7 +550,7 @@
       "category": "Audio",
       "brand": "Razer",
       "product": "Razer BlackShark V2 Pro - Wireless Gaming Headset - White Edition - FRML Packaging",
-      "variant": null,
+      "variant": "White Edition",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 269.9
@@ -568,7 +586,7 @@
       "category": "Audio",
       "brand": "Razer",
       "product": "Razer BlackShark V2 - Wired Gaming Headset + USB Sound Card - CourageJD Edition - FRML Packaging",
-      "variant": null,
+      "variant": "CourageJD Edition",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 169.9
@@ -577,7 +595,7 @@
       "category": "Audio",
       "brand": "Razer",
       "product": "Razer BlackShark V2 - Wired Gaming Headset + USB Sound Card - SE - World Packaging",
-      "variant": null,
+      "variant": "SE",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 169.9
@@ -604,7 +622,7 @@
       "category": "Audio",
       "brand": "Razer",
       "product": "Razer BlackShark V2 X - Wired Gaming Headset - White - FRML Packaging",
-      "variant": null,
+      "variant": "White",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 94.9
@@ -613,7 +631,7 @@
       "category": "Audio",
       "brand": "Razer",
       "product": "Razer BlackShark V2 X - Wired Gaming Headset - Quartz Edition - FRML Packaging",
-      "variant": null,
+      "variant": "Quartz Edition",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 94.9
@@ -658,7 +676,7 @@
       "category": "Audio",
       "brand": "Razer",
       "product": "Razer Kraken Kitty V2 Pro - Wired RGB Headset with Interchangeable Ears - Black - FRML Packaging",
-      "variant": null,
+      "variant": "Black",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 329.99
@@ -667,7 +685,7 @@
       "category": "Audio",
       "brand": "Razer",
       "product": "Razer Kraken Kitty V2 Pro - Wired RGB Headset with Interchangeable Ears - Quartz Edition - FRML Packaging",
-      "variant": null,
+      "variant": "Quartz Edition",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 329.99
@@ -676,7 +694,7 @@
       "category": "Audio",
       "brand": "Razer",
       "product": "Razer Kraken Kitty V2 - USB Headset with RGB Kitty Ears - Black - FRML Packaging",
-      "variant": null,
+      "variant": "Black",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 155.9
@@ -685,7 +703,7 @@
       "category": "Audio",
       "brand": "Razer",
       "product": "Razer Kraken Kitty V2 - USB Headset with RGB Kitty Ears - Quartz Edition - FRML Packaging",
-      "variant": null,
+      "variant": "Quartz Edition",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 155.9
@@ -693,8 +711,8 @@
     {
       "category": "Audio",
       "brand": "Razer",
-      "product": "Razer BlackWidow V4 75% - Hot-swappable Mechanical Gaming Keyboard - White Headset with Kitty Ears - FRML Packaging",
-      "variant": null,
+      "product": "Razer Kraken Kitty V2 BT - Quartz Edition - Wireless Bluetooth RGB Headset with Kitty Ears - FRML Packaging",
+      "variant": "Quartz Edition",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 155.9
@@ -721,7 +739,16 @@
       "category": "Audio",
       "brand": "Razer",
       "product": "Razer Barracuda - Wireless Multi-platform Gaming and Mobile Headset - Mercury White - FRML Packaging",
-      "variant": null,
+      "variant": "Mercury White",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 279.9
+    },
+    {
+      "category": "Audio",
+      "brand": "Razer",
+      "product": "Razer Barracuda - Wireless Multi-platform Gaming and Mobile Headset - Quartz Pink - FRML Packaging",
+      "variant": "Quartz Pink",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 279.9
@@ -738,8 +765,17 @@
     {
       "category": "Audio",
       "brand": "Razer",
+      "product": "Razer Barracuda X (2022) - Wireless Multi-Platform Gaming and Mobile Headset - Mercury White - FRML Packaging",
+      "variant": "Mercury White",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 159.9
+    },
+    {
+      "category": "Audio",
+      "brand": "Razer",
       "product": "Razer Barracuda X (2022) - Wireless Multi-Platform Gaming and Mobile Headset - Quartz Pink - FRML Packaging",
-      "variant": null,
+      "variant": "Quartz Pink",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 159.9
@@ -748,7 +784,7 @@
       "category": "Audio",
       "brand": "Razer",
       "product": "Razer Opus X - Mercury - Active Noise Cancellation Headset - FRML Packaging",
-      "variant": null,
+      "variant": "Mercury",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 154.9
@@ -757,7 +793,7 @@
       "category": "Audio",
       "brand": "Razer",
       "product": "Razer Opus X - Quartz - Active Noise Cancellation Headset - FRML Packaging",
-      "variant": null,
+      "variant": "Quartz",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 154.9
@@ -766,7 +802,7 @@
       "category": "Audio",
       "brand": "Razer",
       "product": "Razer Opus X - Green - Active Noise Cancellation Headset - FRML Packaging",
-      "variant": null,
+      "variant": "Green",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 154.9
@@ -871,394 +907,16 @@
       "price_sgd": 165.0
     },
     {
-      "category": "Special Editions",
-      "brand": "Razer",
-      "product": "Razer Viper V2 Pro - Wireless Gaming Mouse - PUBG: Battlegrounds Edition - World Packaging",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 265.9
-    },
-    {
-      "category": "Special Editions",
-      "brand": "Razer",
-      "product": "Razer Barracuda Pro - Wireless Gaming Headset with Hybrid ANC - PUBG: Battlegrounds Edition",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 409.9
-    },
-    {
-      "category": "Special Editions",
-      "brand": "Razer",
-      "product": "Razer Barracuda - Wireless Multi-platform Gaming and Mobile Headset - PUBG: Battlegrounds Edition",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 264.9
-    },
-    {
-      "category": "Special Editions",
-      "brand": "Razer",
-      "product": "Razer Barracuda X (2022) - Wireless Multi-Platform Gaming and Mobile Headset - PUBG: Battlegrounds Edition - World Packaging",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 205.9
-    },
-    {
-      "category": "Special Editions",
-      "brand": "Razer",
-      "product": "Razer Huntsman V2 - Optical Gaming Keyboard (Linear Optical Switch) - World Packaging",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 399.9
-    },
-    {
-      "category": "Roblox Edition",
-      "brand": "Razer",
-      "product": "Razer Orochi V2 - Wireless Gaming Mouse - Roblox Edition - FRML Packaging",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 139.9
-    },
-    {
-      "category": "Roblox Edition",
-      "brand": "Razer",
-      "product": "Razer™ BlackWidow V3 - Mechanical Gaming Keyboard - Roblox Edition - US Layout FRML Packaging",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 279.9
-    },
-    {
-      "category": "Roblox Edition",
-      "brand": "Razer",
-      "product": "Razer Barracuda X (2022) - Wireless Multi-Platform Gaming and Mobile Headset - Roblox Edition - FRML Packaging",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 209.9
-    },
-    {
-      "category": "Pokemon Edition",
-      "brand": "Razer",
-      "product": "Razer BlackWidow V3 Tenkeyless (Green Switch) - Pokemon Edition",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 299.9
-    },
-    {
-      "category": "Pokemon Edition",
-      "brand": "Razer",
-      "product": "Razer Gigantus V2 – Soft Gaming Mouse Mat – Medium – Pokemon Edition - AP Packaging",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 43.9
-    },
-    {
-      "category": "Pokemon Edition",
-      "brand": "Razer",
-      "product": "Razer Gigantus V2 – Soft Gaming Mouse Mat – XXL – Pokemon Edition - AP Packaging",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 65.9
-    },
-    {
-      "category": "Pokemon Edition",
-      "brand": "Razer",
-      "product": "Razer Kraken V3 X - Wired USB Gaming Headset - Pokemon Edition - AP Packaging",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 139.9
-    },
-    {
-      "category": "Pokemon Edition",
-      "brand": "Razer",
-      "product": "Razer Leviathan V2 X - PC Gaming Sound Bar - Pokemon Edition - AP Packaging",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 235.9
-    },
-    {
-      "category": "Accessories",
-      "brand": "Razer",
-      "product": "Razer Base Station V2 Chroma - Chroma Enabled Headset Stand with USB 3.1 Hub and 7.1 Surround Sound",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 109.9
-    },
-    {
-      "category": "Accessories",
-      "brand": "Razer",
-      "product": "Razer Base Station V2 Chroma - Chroma Enabled Headset Stand with USB 3.1 Hub and 7.1 Surround Sound - Quartz - FRML Packaging",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 129.9
-    },
-    {
-      "category": "Accessories",
-      "brand": "Razer",
-      "product": "Razer Base Station V2 Chroma - Chroma Enabled Headset Stand with USB 3.1 Hub and 7.1 Surround Sound - Mercury - FRML Packaging",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 129.9
-    },
-    {
-      "category": "Accessories",
-      "brand": "Razer",
-      "product": "Razer Ergonomic Wrist Rest Pro For Full-sized Keyboards - FRML Packaging",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 56.9
-    },
-    {
-      "category": "Accessories",
-      "brand": "Razer",
-      "product": "Razer Ergonomic Wrist Rest For Full-sized Keyboards - FRML Packaging",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 32.9
-    },
-    {
-      "category": "Accessories",
-      "brand": "Razer",
-      "product": "Razer Phantom Keycap Upgrade Set - Black - FRML Packaging",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 59.9
-    },
-    {
-      "category": "Accessories",
-      "brand": "Razer",
-      "product": "Razer Phantom Keycap Upgrade Set - White - FRML Packaging",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 59.9
-    },
-    {
-      "category": "Accessories",
-      "brand": "Razer",
-      "product": "Razer PBT Keycap + Coiled Cable Upgrade Set - Classic Black - FRML Packaging",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 74.9
-    },
-    {
-      "category": "Accessories",
-      "brand": "Razer",
-      "product": "Razer PBT Keycap + Coiled Cable Upgrade Set - Mercury White - FRML Packaging",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 74.9
-    },
-    {
-      "category": "Accessories",
-      "brand": "Razer",
-      "product": "Razer PBT Keycap + Coiled Cable Upgrade Set - Quartz Pink - FRML Packaging",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 74.9
-    },
-    {
-      "category": "Accessories",
-      "brand": "Razer",
-      "product": "Razer PBT Keycap + Coiled Cable Upgrade Set - Razer Green - FRML Packaging",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 74.9
-    },
-    {
-      "category": "Accessories",
-      "brand": "Razer",
-      "product": "Razer PBT Keycap Upgrade Set - Classic Black - FRML Packaging",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 48.9
-    },
-    {
-      "category": "Accessories",
-      "brand": "Razer",
-      "product": "Razer PBT Keycap Upgrade Set - Mercury White - FRML Packaging",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 48.9
-    },
-    {
-      "category": "Accessories",
-      "brand": "Razer",
-      "product": "Razer PBT Keycap Upgrade Set - Quartz Pink - FRML Packaging",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 48.9
-    },
-    {
-      "category": "Accessories",
-      "brand": "Razer",
-      "product": "Razer PBT Keycap Upgrade Set - Razer Green - FRML Packaging",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 48.9
-    },
-    {
-      "category": "Accessories",
-      "brand": "Razer",
-      "product": "Razer Gaming Finger Sleeve",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 14.9
-    },
-    {
-      "category": "Accessories",
-      "brand": "Razer",
-      "product": "Razer Ergonomic Wrist Rest for Tenkeyless Keyboards - FRML Packaging",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 29.9
-    },
-    {
-      "category": "Accessories",
-      "brand": "Razer",
-      "product": "Razer Ergonomic Wrist Rest for Mini Keyboards - FRML Packaging",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 29.9
-    },
-    {
-      "category": "Accessories",
-      "brand": "Razer",
-      "product": "Razer Mouse Dock Pro - FRML Packaging",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 119.9
-    },
-    {
-      "category": "Accessories",
-      "brand": "Razer",
-      "product": "Razer Mouse Dock Chroma – FRML Packaging",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 79.9
-    },
-    {
-      "category": "Accessories",
-      "brand": "Razer",
-      "product": "Razer Mouse Bungee V3 Chroma - FRML Packaging",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 59.9
-    },
-    {
-      "category": "Gaming Chair",
-      "brand": "Razer",
-      "product": "Razer Fujin Headrest - FRML Packaging",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 199.9
-    },
-    {
-      "category": "Gaming Chair",
-      "brand": "Razer",
-      "product": "Razer Fujin Pro - Fully Adjustable Mesh Gaming Chair - NASA+AP Packaging",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 1499.0
-    },
-    {
-      "category": "Gaming Chair",
-      "brand": "Razer",
-      "product": "Razer Fujin – Mesh Gaming Chair - NASA+AP Packaging",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 939.0
-    },
-    {
-      "category": "Gaming Chair",
-      "brand": "Razer",
-      "product": "Razer Iskur - Gaming chair with built-in lumbar support",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 749.9
-    },
-    {
-      "category": "Gaming Chair",
-      "brand": "Razer",
-      "product": "Razer Iskur Gaming chair with built-in lumbar support - Black Colour",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 749.9
-    },
-    {
-      "category": "Gaming Chair",
-      "brand": "Razer",
-      "product": "Razer Iskur - Dark Gray Fabric - Gaming Chair With Built In Lumbar Support - NASA + AP Packaging",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 749.9
-    },
-    {
-      "category": "Gaming Chair",
-      "brand": "Razer",
-      "product": "Razer Iskur X - Ergonomic Gaming Chair",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 599.9
-    },
-    {
-      "category": null,
-      "brand": "Razer",
-      "product": "Razer Stream Controller X - All-in-one Keypad for Streaming - FRML Packaging",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 239.9
-    },
-    {
-      "category": null,
+      "category": "Console",
       "brand": "Razer",
       "product": "Razer Wolverine V2 Pro - Wireless PlayStation 5 & PC Gaming Controller - White - AP Packaging",
-      "variant": null,
+      "variant": "White",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 399.0
     },
     {
-      "category": null,
+      "category": "Console",
       "brand": "Razer",
       "product": "RAZER KAIRA PRO HYPERSPEED-PS5 WLESS GMING HDSET",
       "variant": null,
@@ -1267,7 +925,7 @@
       "price_sgd": 329.9
     },
     {
-      "category": null,
+      "category": "Console",
       "brand": "Razer",
       "product": "RAZER KAIRA HYPERSPEED-PS5 WLESS GAMING HEADSET",
       "variant": null,
@@ -1276,7 +934,7 @@
       "price_sgd": 214.9
     },
     {
-      "category": null,
+      "category": "Console",
       "brand": "Razer",
       "product": "RAZER KAIRA X FOR PLAYSTATION-FOR PS5",
       "variant": null,
@@ -1285,7 +943,7 @@
       "price_sgd": 89.9
     },
     {
-      "category": null,
+      "category": "Console",
       "brand": "Razer",
       "product": "Razer Kaira X - Licensed PlayStation 5 Wired Gaming Headset - AP Packaging",
       "variant": null,
@@ -1294,7 +952,7 @@
       "price_sgd": 99.9
     },
     {
-      "category": null,
+      "category": "Console",
       "brand": "Razer",
       "product": "RAZER HAMMERHEAD HYPERSPEED-PS5",
       "variant": null,
@@ -1303,19 +961,19 @@
       "price_sgd": 249.9
     },
     {
-      "category": null,
+      "category": "Console",
       "brand": "Razer",
       "product": "Razer Kishi V2 - Gaming Controller for Android - FRML Packaging",
-      "variant": null,
+      "variant": "Android",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 149.9
     },
     {
-      "category": null,
+      "category": "Console",
       "brand": "Razer",
       "product": "Razer Kishi V2 - Gaming Controller for iPhone - FRML Packaging",
-      "variant": null,
+      "variant": "iPhone",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 149.9
@@ -1351,7 +1009,7 @@
       "category": "Broadcaster",
       "brand": "Razer",
       "product": "Razer Seiren Mini - Ultra-Compact Condenser Microphone - Quartz - FRML Packaging",
-      "variant": null,
+      "variant": "Quartz",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 79.9
@@ -1360,7 +1018,7 @@
       "category": "Broadcaster",
       "brand": "Razer",
       "product": "Razer Seiren Mini - Ultra-Compact Condenser Microphone - Mercury - FRML Packaging",
-      "variant": null,
+      "variant": "Mercury",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 79.9
@@ -1438,1034 +1096,1394 @@
       "price_sgd": 409.9
     },
     {
-      "category": null,
-      "brand": "Cooler Master",
-      "product": "CM MASTERFRAME 700 OPEN-AIR FRAME",
+      "category": "Broadcaster",
+      "brand": "Razer",
+      "product": "Razer Stream Controller X - All-in-one Keypad for Streaming - FRML Packaging",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 272.94
+      "price_sgd": 239.9
     },
     {
-      "category": null,
+      "category": "Special Editions",
+      "brand": "Razer",
+      "product": "Razer Viper V2 Pro - Wireless Gaming Mouse - PUBG: Battlegrounds Edition - World Packaging",
+      "variant": "PUBG: Battlegrounds Edition",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 265.9
+    },
+    {
+      "category": "Special Editions",
+      "brand": "Razer",
+      "product": "Razer Barracuda X (2022) - Wireless Multi-Platform Gaming and Mobile Headset - PUBG: Battlegrounds Edition - World Packaging",
+      "variant": "PUBG: Battlegrounds Edition",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 205.9
+    },
+    {
+      "category": "Special Editions",
+      "brand": "Razer",
+      "product": "Razer Huntsman V2 - Optical Gaming Keyboard - PUBG: Battlegrounds Edition (Linear Optical Switch) - World Packaging",
+      "variant": "PUBG: Battlegrounds Edition",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 399.9
+    },
+    {
+      "category": "Special Editions",
+      "brand": "Razer",
+      "product": "Razer Orochi V2 - Wireless Gaming Mouse - Roblox Edition - FRML Packaging",
+      "variant": "Roblox Edition",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 139.9
+    },
+    {
+      "category": "Special Editions",
+      "brand": "Razer",
+      "product": "Razer™ BlackWidow V3 - Mechanical Gaming Keyboard - Roblox Edition - US Layout FRML Packaging",
+      "variant": "Roblox Edition",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 279.9
+    },
+    {
+      "category": "Special Editions",
+      "brand": "Razer",
+      "product": "Razer Barracuda X (2022) - Wireless Multi-Platform Gaming and Mobile Headset - Roblox Edition - FRML Packaging",
+      "variant": "Roblox Edition",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 209.9
+    },
+    {
+      "category": "Special Editions",
+      "brand": "Razer",
+      "product": "Razer BlackWidow V3 Tenkeyless (Green Switch) - Pokemon Edition",
+      "variant": "Pokemon Edition",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 299.9
+    },
+    {
+      "category": "Special Editions",
+      "brand": "Razer",
+      "product": "Razer Gigantus V2 – Soft Gaming Mouse Mat – Medium – Pokemon Edition - AP Packaging",
+      "variant": "Medium – Pokemon Edition",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 43.9
+    },
+    {
+      "category": "Special Editions",
+      "brand": "Razer",
+      "product": "Razer Gigantus V2 – Soft Gaming Mouse Mat – XXL – Pokemon Edition - AP Packaging",
+      "variant": "XXL – Pokemon Edition",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 65.9
+    },
+    {
+      "category": "Special Editions",
+      "brand": "Razer",
+      "product": "Razer Kraken V3 X - Wired USB Gaming Headset - Pokemon Edition - AP Packaging",
+      "variant": "Pokemon Edition",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 139.9
+    },
+    {
+      "category": "Special Editions",
+      "brand": "Razer",
+      "product": "Razer Leviathan V2 X - PC Gaming Sound Bar - Pokemon Edition - AP Packaging",
+      "variant": "Pokemon Edition",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 235.9
+    },
+    {
+      "category": "Accessories",
+      "brand": "Razer",
+      "product": "Razer Base Station V2 Chroma - Chroma Enabled Headset Stand with USB 3.1 Hub and 7.1 Surround Sound",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 109.9
+    },
+    {
+      "category": "Accessories",
+      "brand": "Razer",
+      "product": "Razer Base Station V2 Chroma - Chroma Enabled Headset Stand with USB 3.1 Hub and 7.1 Surround Sound - Quartz - FRML Packaging",
+      "variant": "Quartz",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 129.9
+    },
+    {
+      "category": "Accessories",
+      "brand": "Razer",
+      "product": "Razer Base Station V2 Chroma - Chroma Enabled Headset Stand with USB 3.1 Hub and 7.1 Surround Sound - Mercury - FRML Packaging",
+      "variant": "Mercury",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 129.9
+    },
+    {
+      "category": "Accessories",
+      "brand": "Razer",
+      "product": "Razer Ergonomic Wrist Rest Pro For Full-sized Keyboards - FRML Packaging",
+      "variant": "Pro For Full-sized Keyboards",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 56.9
+    },
+    {
+      "category": "Accessories",
+      "brand": "Razer",
+      "product": "Razer Ergonomic Wrist Rest For Full-sized Keyboards - FRML Packaging",
+      "variant": "For Full-sized Keyboards",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 32.9
+    },
+    {
+      "category": "Accessories",
+      "brand": "Razer",
+      "product": "Razer Phantom Keycap Upgrade Set - Black - FRML Packaging",
+      "variant": "Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 59.9
+    },
+    {
+      "category": "Accessories",
+      "brand": "Razer",
+      "product": "Razer Phantom Keycap Upgrade Set - White - FRML Packaging",
+      "variant": "White",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 59.9
+    },
+    {
+      "category": "Accessories",
+      "brand": "Razer",
+      "product": "Razer PBT Keycap + Coiled Cable Upgrade Set - Classic Black - FRML Packaging",
+      "variant": "Classic Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 74.9
+    },
+    {
+      "category": "Accessories",
+      "brand": "Razer",
+      "product": "Razer PBT Keycap + Coiled Cable Upgrade Set - Mercury White - FRML Packaging",
+      "variant": "Mercury White",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 74.9
+    },
+    {
+      "category": "Accessories",
+      "brand": "Razer",
+      "product": "Razer PBT Keycap + Coiled Cable Upgrade Set - Quartz Pink - FRML Packaging",
+      "variant": "Quartz Pink",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 74.9
+    },
+    {
+      "category": "Accessories",
+      "brand": "Razer",
+      "product": "Razer PBT Keycap + Coiled Cable Upgrade Set - Razer Green - FRML Packaging",
+      "variant": "Razer Green",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 74.9
+    },
+    {
+      "category": "Accessories",
+      "brand": "Razer",
+      "product": "Razer PBT Keycap Upgrade Set - Classic Black - FRML Packaging",
+      "variant": "Classic Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 48.9
+    },
+    {
+      "category": "Accessories",
+      "brand": "Razer",
+      "product": "Razer PBT Keycap Upgrade Set - Mercury White - FRML Packaging",
+      "variant": "Mercury White",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 48.9
+    },
+    {
+      "category": "Accessories",
+      "brand": "Razer",
+      "product": "Razer PBT Keycap Upgrade Set - Quartz Pink - FRML Packaging",
+      "variant": "Quartz Pink",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 48.9
+    },
+    {
+      "category": "Accessories",
+      "brand": "Razer",
+      "product": "Razer PBT Keycap Upgrade Set - Razer Green - FRML Packaging",
+      "variant": "Razer Green",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 48.9
+    },
+    {
+      "category": "Accessories",
+      "brand": "Razer",
+      "product": "Razer Gaming Finger Sleeve",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 14.9
+    },
+    {
+      "category": "Accessories",
+      "brand": "Razer",
+      "product": "Razer Ergonomic Wrist Rest for Tenkeyless Keyboards - FRML Packaging",
+      "variant": "for Tenkeyless Keyboards",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 29.9
+    },
+    {
+      "category": "Accessories",
+      "brand": "Razer",
+      "product": "Razer Ergonomic Wrist Rest for Mini Keyboards - FRML Packaging",
+      "variant": "for Mini Keyboards",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 29.9
+    },
+    {
+      "category": "Accessories",
+      "brand": "Razer",
+      "product": "Razer Mouse Dock Pro - FRML Packaging",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 119.9
+    },
+    {
+      "category": "Accessories",
+      "brand": "Razer",
+      "product": "Razer Mouse Dock Chroma – FRML Packaging",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 79.9
+    },
+    {
+      "category": "Accessories",
+      "brand": "Razer",
+      "product": "Razer Mouse Bungee V3 Chroma - FRML Packaging",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 59.9
+    },
+    {
+      "category": "Gaming Chair",
+      "brand": "Razer",
+      "product": "Razer Fujin Headrest - FRML Packaging",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 199.9
+    },
+    {
+      "category": "Gaming Chair",
+      "brand": "Razer",
+      "product": "Razer Fujin Pro - Fully Adjustable Mesh Gaming Chair - NASA+AP Packaging",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1499.0
+    },
+    {
+      "category": "Gaming Chair",
+      "brand": "Razer",
+      "product": "Razer Fujin – Mesh Gaming Chair - NASA+AP Packaging",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 939.0
+    },
+    {
+      "category": "Gaming Chair",
+      "brand": "Razer",
+      "product": "Razer Iskur - Gaming chair with built-in lumbar support",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 749.9
+    },
+    {
+      "category": "Gaming Chair",
+      "brand": "Razer",
+      "product": "Razer Iskur Gaming chair with built-in lumbar support - Black Colour",
+      "variant": "Black",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 749.9
+    },
+    {
+      "category": "Gaming Chair",
+      "brand": "Razer",
+      "product": "Razer Iskur - Dark Gray Fabric - Gaming Chair With Built In Lumbar Support - NASA + AP Packaging",
+      "variant": "Dark Gray Fabric",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 749.9
+    },
+    {
+      "category": "Gaming Chair",
+      "brand": "Razer",
+      "product": "Razer Iskur X - Ergonomic Gaming Chair",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 599.9
+    },
+    {
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin CABLE,CAT6,UTP,RJ45M/M,10M,BLU,PATCH,SNAGLESS",
+      "product": "Belkin CABLE,CAT6,UTP,RJ45M/M,10M,BLU,PATCH,SNAGLESS A3L980bt10MBLUS",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 22.0
     },
     {
-      "category": null,
-      "brand": "Cooler Master",
-      "product": "CM MASTERCASE EG200 eGPU WITH SFX550 GOLD PSU",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 471.28
-    },
-    {
-      "category": null,
-      "brand": "Cooler Master",
-      "product": "CM MASTERCASE H500M ARGB CASE WITH 4 T.G",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 282.39
-    },
-    {
-      "category": null,
-      "brand": "Cooler Master",
-      "product": "CM MASTERCASE H500 ARGB CASE WITH T.G",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 159.61
-    },
-    {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin CABLE,HDMI 2.1, M/M, 2M,BLACK",
+      "product": "Belkin CABLE,HDMI 2.1, M/M, 2M,BLACK AV10175bt2MBKV2",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 59.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin CABLE,HDMI 2.1, M/M, 1M,BLACK",
+      "product": "Belkin CABLE,HDMI 2.1, M/M, 1M,BLACK AV10176bt1M-BLK",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 69.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin CABLE,HDMI 2.1, M/M, 2M,BLACK",
+      "product": "Belkin CABLE,HDMI 2.1, M/M, 2M,BLACK AV10176bt2M-BLK",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 85.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin ADAPTER, USB-C TO VGA, 60W PD, BLK",
+      "product": "Belkin ADAPTER, USB-C TO VGA, 60W PD, BLK AVC001btBK",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 19.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin ADAPTER, USB-C TO HDMI, 60W PD, BLK",
+      "product": "Belkin ADAPTER, USB-C TO HDMI, 60W PD, BLK AVC002btBK",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 69.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin USB-C Video Adapter",
+      "product": "Belkin USB-C Video Adapter AVC003btBK",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 109.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin USB-C 5-IN-1 MULTIPORT ADAPTER",
+      "product": "Belkin USB-C 5-IN-1 MULTIPORT ADAPTER AVC007BTSGY",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 79.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin USB-C 7-IN-1 MULTIPORT ADAPTER",
+      "product": "Belkin USB-C 7-IN-1 MULTIPORT ADAPTER AVC009btSGY",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 99.0
     },
     {
-      "category": null,
-      "brand": "Cooler Master",
-      "product": "CM MASTERBOX CM694 ATX CASE WITH T.G",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 178.5
-    },
-    {
-      "category": null,
-      "brand": "Cooler Master",
-      "product": "CM MASTERBOX TD500 MESH ARGB ATX CASE - WHITE",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 141.33
-    },
-    {
-      "category": null,
-      "brand": "Cooler Master",
-      "product": "CM MASTERBOX TD500 MESH ARGB ATX CASE",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 132.44
-    },
-    {
-      "category": null,
-      "brand": "Cooler Master",
-      "product": "CM MASTERBOX TD300 MESH ARGB m-ATX CASE - WHITE",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 105.78
-    },
-    {
-      "category": null,
-      "brand": "Cooler Master",
-      "product": "CM MASTERBOX TD300 MESH ARGB m-ATX CASE",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 105.78
-    },
-    {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin SURGE,4OT,525J,2M, 2 USB-2.4A SHARED",
+      "product": "Belkin SURGE,4OT,525J,2M, 2 USB-2.4A SHARED BSV401sa2M",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 55.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin SURGE,6OT,650J,2M, 2 USB-2.4A SHARED",
+      "product": "Belkin SURGE,6OT,650J,2M, 2 USB-2.4A SHARED BSV604sa2M",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 63.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin SURGE,80T,900J,2M, 2 USB-2.4A SHARED",
+      "product": "Belkin SURGE,80T,900J,2M, 2 USB-2.4A SHARED BSV804sa2M",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 79.0
     },
     {
-      "category": null,
-      "brand": "Cooler Master",
-      "product": "CM MASTERBOX NR600P ATX CASE WITH HOTSWAP BAYS",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 187.94
-    },
-    {
-      "category": null,
-      "brand": "Cooler Master",
-      "product": "CM MASTERBOX NR600 ATX CASE WITH T.G / ODD",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 105.78
-    },
-    {
-      "category": null,
-      "brand": "Cooler Master",
-      "product": "CM MASTERBOX NR400 m-ATX CASE WITH T.G",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 88.0
-    },
-    {
-      "category": null,
-      "brand": "Cooler Master",
-      "product": "CM MASTERBOX NR200P MAX WITH 850W PSU & 280MM AIO",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 471.28
-    },
-    {
-      "category": null,
-      "brand": "Cooler Master",
-      "product": "CM MASTERBOX NR200P SFF m-ITX CASE WITH T.G PURPLE",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 150.22
-    },
-    {
-      "category": null,
-      "brand": "Cooler Master",
-      "product": "CM MASTERBOX NR200P SFF m-ITX CASE WITH T.G ORANGE",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 150.22
-    },
-    {
-      "category": null,
-      "brand": "Cooler Master",
-      "product": "CM MASTERBOX NR200P SFF m-ITX CASE WITH T.G",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 132.44
-    },
-    {
-      "category": null,
-      "brand": "Cooler Master",
-      "product": "CM MASTERBOX NR200P SFF m-ITX CASE WITH T.G -WHITE",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 132.44
-    },
-    {
-      "category": null,
-      "brand": "Cooler Master",
-      "product": "CM MASTERBOX NR200 SFF m-ITX CASE",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 105.78
-    },
-    {
-      "category": null,
-      "brand": "Cooler Master",
-      "product": "CM MASTERBOX NR200 SFF m-ITX CASE - WHITE",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 105.78
-    },
-    {
-      "category": null,
-      "brand": "Cooler Master",
-      "product": "CM MASTERBOX MB600L V2 ATX CASE WITH ODD",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 70.22
-    },
-    {
-      "category": null,
-      "brand": "Cooler Master",
-      "product": "CM MASTERBOX MB540 ARGB ATX CASE WITH T.G",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 141.33
-    },
-    {
-      "category": null,
-      "brand": "Cooler Master",
-      "product": "CM MASTERBOX MB530 ARGB ATX CASE WITH 3 T.G",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 150.22
-    },
-    {
-      "category": null,
-      "brand": "Cooler Master",
-      "product": "CM MASTERBOX MB520 ARGB ATX CASE WITH T.G",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 114.67
-    },
-    {
-      "category": null,
-      "brand": "Cooler Master",
-      "product": "CM MASTERBOX MB511D ARGB ATX CASE WITH T.G",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 114.67
-    },
-    {
-      "category": null,
-      "brand": "Cooler Master",
-      "product": "CM MASTERBOX MB320L ARGB m-ATX CASE WITH T.G",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 88.0
-    },
-    {
-      "category": null,
-      "brand": "Cooler Master",
-      "product": "CM MASTERBOX MB311L ARGB m-ATX CASE WITH T.G",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 88.0
-    },
-    {
-      "category": null,
-      "brand": "Cooler Master",
-      "product": "CM MASTERBOX 500 ARGB ATX CASE",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 114.67
-    },
-    {
-      "category": null,
-      "brand": "Cooler Master",
-      "product": "CM ELITE 500 ATX CASE WITH ODD",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 70.22
-    },
-    {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin USB-A TO LTG, SILICONE, 1M, BLK",
-      "variant": null,
+      "product": "Belkin USB-A TO LTG, SILICONE, 1M, BLK CAA008bt1MBK",
+      "variant": "BLK",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 27.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin USB-A TO LTG, SILICONE, 1M, BLUE",
-      "variant": null,
+      "product": "Belkin USB-A TO LTG, SILICONE, 1M, BLUE CAA008bt1MBL",
+      "variant": "BLUE",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 27.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin USB-A TO LTG, SILICONE, 1M, PINK",
-      "variant": null,
+      "product": "Belkin USB-A TO LTG, SILICONE, 1M, PINK CAA008BT1MPK",
+      "variant": "PINK",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 27.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin USB-A TO LTG, SILICONE, 1M, WHT",
-      "variant": null,
+      "product": "Belkin USB-A TO LTG, SILICONE, 1M, WHT CAA008bt1MWH",
+      "variant": "WHT",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 27.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin CABLE,THUNDERBOLT 3,C-C,40Gbps,.5M,BLACK,5A",
+      "product": "Belkin CABLE,THUNDERBOLT 3,C-C,40Gbps,.5M,BLACK,5A F2CD084bt0.5MBK",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 59.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin ADAPTER,USB-C,HDMI,4K,60HZ,BLACK",
+      "product": "Belkin ADAPTER,USB-C,HDMI,4K,60HZ,BLACK F2CU038btBLK",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 79.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin USB-C 4-PORT MINI HUB,3.0,BLK",
+      "product": "Belkin USB-C 4-PORT MINI HUB,3.0,BLK F4U090btBLK",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 90.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin USB-C MULTIMEDIA HUB+ POWER,SPACE GRAY",
+      "product": "Belkin USB-C MULTIMEDIA HUB+ POWER,SPACE GRAY F4U092btSGY",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 136.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin KEYCHAIN , PC, PINK",
+      "product": "Belkin KEYCHAIN , PC, PINK F8W973btPNK",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 11.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin STRAP , PC, PINK",
+      "product": "Belkin STRAP , PC, PINK F8W974btPNK",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 11.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin ADAPTER, USB-C TO GIGABIT ETHERNET, 60W PD, BLK",
+      "product": "Belkin ADAPTER, USB-C TO GIGABIT ETHERNET, 60W PD, BLK INC001btBK",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 55.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin USB-C DUAL DISPLAY DOCK",
+      "product": "Belkin USB-C DUAL DISPLAY DOCK INC002qcBK",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 299.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin USB-C 11-IN-1 MULTIPORT DOCK",
+      "product": "Belkin USB-C 11-IN-1 MULTIPORT DOCK INC004btSGY",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 145.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin THUNDERBOLT 4 CABLE 2M ACTIVE",
+      "product": "Belkin THUNDERBOLT 4 CABLE 2M ACTIVE INZ002BT2MBK",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 115.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin GLASS,EZ TRAY,APPLE,13 MINI,TEMPERED GLASS AM",
+      "product": "Belkin GLASS,EZ TRAY,APPLE,13 MINI,TEMPERED GLASS AM OVA068zz",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 24.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin GLASS,EZ TRAY,APPLE,13/13 PRO,TEMPERED GLASS AM",
+      "product": "Belkin GLASS,EZ TRAY,APPLE,13/13 PRO,TEMPERED GLASS AM OVA069zz",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 24.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin GLASS,EZ TRAY,APPLE,13 PRO MAX,TEMPERED GLASS AM",
+      "product": "Belkin GLASS,EZ TRAY,APPLE,13 PRO MAX,TEMPERED GLASS AM OVA070zz",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 24.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin GLASS, EZ TRAY, 2022 C, TEMPERED GLASS AM",
+      "product": "Belkin GLASS, EZ TRAY, 2022 C, TEMPERED GLASS AM OVA101zz",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 24.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin GLASS, EZ TRAY, 2022 D, TEMPERED GLASS AM",
+      "product": "Belkin GLASS, EZ TRAY, 2022 D, TEMPERED GLASS AM OVA102zz",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 24.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin GLASS, EZ TRAY, 2022 C, LAS GLASS AM",
+      "product": "Belkin GLASS, EZ TRAY, 2022 C, LAS GLASS AM OVA103zz",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 26.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin GLASS, EZ TRAY, 2022 D, LAS GLASS AM",
+      "product": "Belkin GLASS, EZ TRAY, 2022 D, LAS GLASS AM OVA104zz",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 26.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin 20W AC CHARGER, STANDALONE, WHT",
+      "product": "Belkin 20W AC CHARGER, STANDALONE, WHT WCA003myWH",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 25.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin PD 25W PPS USB-C WALL CHARGER",
+      "product": "Belkin PD 25W PPS USB-C WALL CHARGER WCA004myWH",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 29.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin 63W USB-C CHARGER,GAN,50C/18C,WHT",
+      "product": "Belkin 63W USB-C CHARGER,GAN,50C/18C,WHT WCH003myWH",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 69.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin 108W USB-C CHARGER,GAN,4-PORT,WHT,2M",
+      "product": "Belkin 108W USB-C CHARGER,GAN,4-PORT,WHT,2M WCH010MYWH",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 119.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin 65W DUAL USB-C GAN WALL CHARGER WITH",
+      "product": "Belkin 65W DUAL USB-C GAN WALL CHARGER WITH WCH013MYWH",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 75.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin MAGSAFE PAD WITH STAND, NO PSU, BK",
-      "variant": null,
+      "product": "Belkin MAGSAFE PAD WITH STAND, NO PSU, BK WIA004btBK",
+      "variant": "BK",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 99.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin MAGSAFE PAD WITH STAND, NO PSU, BL",
-      "variant": null,
+      "product": "Belkin MAGSAFE PAD WITH STAND, NO PSU, BL WIA004btBL",
+      "variant": "BL",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 99.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin MAGSAFE PAD WITH STAND, NO PSU, WH",
-      "variant": null,
+      "product": "Belkin MAGSAFE PAD WITH STAND, NO PSU, WH WIA004btWH",
+      "variant": "WH",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 99.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin MAGNET PAD 7.5W, PSU, BK",
-      "variant": null,
+      "product": "Belkin MAGNET PAD 7.5W, PSU, BK WIA005myBK",
+      "variant": "BK",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 59.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin MAGNET PAD 7.5W, PSU, WH",
-      "variant": null,
+      "product": "Belkin MAGNET PAD 7.5W, PSU, WH WIA005myWH",
+      "variant": "WH",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 59.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin STAND,15W,PSU,BLACK",
-      "variant": null,
+      "product": "Belkin STAND,15W,PSU,BLACK WIB002myBK",
+      "variant": "BLACK",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 59.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin STAND,15W,PSU,WHITE",
-      "variant": null,
+      "product": "Belkin STAND,15W,PSU,WHITE WIB002myWH",
+      "variant": "WHITE",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 59.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin MAGNET STAND 7.5W, PSU, BK",
-      "variant": null,
+      "product": "Belkin MAGNET STAND 7.5W, PSU, BK WIB003myBK",
+      "variant": "BK",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 69.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin MAGNET STAND 7.5W, PSU, WH",
-      "variant": null,
+      "product": "Belkin MAGNET STAND 7.5W, PSU, WH WIB003myWH",
+      "variant": "WH",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 69.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin STAND/PAD/PUCK,PSU,BLACK",
-      "variant": null,
+      "product": "Belkin STAND/PAD/PUCK,PSU,BLACK WIZ001myBK",
+      "variant": "BLACK",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 159.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin STAND/PAD/PUCK,PSU,WHITE",
-      "variant": null,
+      "product": "Belkin STAND/PAD/PUCK,PSU,WHITE WIZ001myWH",
+      "variant": "WHITE",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 159.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin DUAL PAD,15W,PSU,BLACK",
-      "variant": null,
+      "product": "Belkin DUAL PAD,15W,PSU,BLACK WIZ008myBK",
+      "variant": "BLACK",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 99.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin DUAL PAD,15W,PSU,WHITE",
-      "variant": null,
+      "product": "Belkin DUAL PAD,15W,PSU,WHITE WIZ008myWH",
+      "variant": "WHITE",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 99.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin MAGSAFE 2/1 STAND, BK",
-      "variant": null,
+      "product": "Belkin MAGSAFE 2/1 STAND, BK WIZ010myBK",
+      "variant": "BK",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 132.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin MAGSAFE 2/1 STAND, WH",
-      "variant": null,
+      "product": "Belkin MAGSAFE 2/1 STAND, WH WIZ010myWH",
+      "variant": "WH",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 132.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin 3-IN-1 WIRELESS CHARGING PAD WITH MAGSAFE",
-      "variant": null,
+      "product": "Belkin 3-IN-1 WIRELESS CHARGING PAD WITH MAGSAFE WIZ016myBK",
+      "variant": "BK",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 209.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin 3-IN-1 WIRELESS CHARGING PAD WITH MAGSAFE",
-      "variant": null,
+      "product": "Belkin 3-IN-1 WIRELESS CHARGING PAD WITH MAGSAFE WIZ016myWH",
+      "variant": "WH",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 209.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin 3-IN-1 WIRELESS CHARGING STAND WITH",
-      "variant": null,
+      "product": "Belkin 3-IN-1 WIRELESS CHARGING STAND WITH WIZ017MYBK",
+      "variant": "BK",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 209.0
     },
     {
-      "category": null,
+      "category": "BELKIN MARCH 2023 PROMOTION",
       "brand": "Belkin",
-      "product": "Belkin 3-IN-1 WIRELESS CHARGING STAND WITH",
-      "variant": null,
+      "product": "Belkin 3-IN-1 WIRELESS CHARGING STAND WITH WIZ017MYWH",
+      "variant": "WH",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 209.0
     },
     {
-      "category": null,
+      "category": "COOLER MASTER MARCH 2023 PROMOTION",
       "brand": "Cooler Master",
-      "product": "CM COSMOS C700M ARGB TOWER W/T.GLASS",
+      "product": "MCC-C700M-MG5N-S00 CM COSMOS C700M ARGB TOWER W/T.GLASS",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 565.72
     },
     {
-      "category": null,
+      "category": "COOLER MASTER MARCH 2023 PROMOTION",
       "brand": "Cooler Master",
-      "product": "CM HAF700 EVO ARGB TOWER WITH T.G",
+      "product": "H700E-IGNN-S00 CM HAF700 EVO ARGB TOWER WITH T.G",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 660.17
     },
     {
-      "category": null,
+      "category": "COOLER MASTER MARCH 2023 PROMOTION",
       "brand": "Cooler Master",
-      "product": "CM SILENCIO S600 ATX CASE WITH TG / SD CARD READER",
+      "product": "MCS-S600-KG5N-S00 CM SILENCIO S600 ATX CASE WITH TG / SD CARD READER",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 132.44
     },
     {
-      "category": null,
+      "category": "COOLER MASTER MARCH 2023 PROMOTION",
       "brand": "Cooler Master",
-      "product": "CM SILENCIO S400 m-ATX CASE WITH TG /SDCARD READER",
+      "product": "MCS-S400-KG5N-S00 CM SILENCIO S400 m-ATX CASE WITH TG /SDCARD READER",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 114.67
     },
     {
-      "category": null,
+      "category": "COOLER MASTER MARCH 2023 PROMOTION",
       "brand": "Cooler Master",
-      "product": "CM XG PLUS PLATINUM 850 FULL MODULAR ARGB PSU",
+      "product": "MCF-MF700-KGNN-S00 CM MASTERFRAME 700 OPEN-AIR FRAME",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 272.94
+    },
+    {
+      "category": "COOLER MASTER MARCH 2023 PROMOTION",
+      "brand": "Cooler Master",
+      "product": "MCM-EG200-KNNA55-S00 CM MASTERCASE EG200 eGPU WITH SFX550 GOLD PSU",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 471.28
+    },
+    {
+      "category": "COOLER MASTER MARCH 2023 PROMOTION",
+      "brand": "Cooler Master",
+      "product": "MCM-H500M-IHNN-S00 CM MASTERCASE H500M ARGB CASE WITH 4 T.G",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 282.39
+    },
+    {
+      "category": "COOLER MASTER MARCH 2023 PROMOTION",
+      "brand": "Cooler Master",
+      "product": "MCM-H500-IGNN-S01 CM MASTERCASE H500 ARGB CASE WITH T.G",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 159.61
+    },
+    {
+      "category": "COOLER MASTER MARCH 2023 PROMOTION",
+      "brand": "Cooler Master",
+      "product": "MCB-CM694-KG5N-S00 CM MASTERBOX CM694 ATX CASE WITH T.G",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 178.5
+    },
+    {
+      "category": "COOLER MASTER MARCH 2023 PROMOTION",
+      "brand": "Cooler Master",
+      "product": "MCB-D500D-WGNN-S01 CM MASTERBOX TD500 MESH ARGB ATX CASE - WHITE",
+      "variant": "WHITE",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 141.33
+    },
+    {
+      "category": "COOLER MASTER MARCH 2023 PROMOTION",
+      "brand": "Cooler Master",
+      "product": "MCB-D500D-KGNN-S01 CM MASTERBOX TD500 MESH ARGB ATX CASE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 132.44
+    },
+    {
+      "category": "COOLER MASTER MARCH 2023 PROMOTION",
+      "brand": "Cooler Master",
+      "product": "TD300-WGNN-S00 CM MASTERBOX TD300 MESH ARGB m-ATX CASE - WHITE",
+      "variant": "WHITE",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 105.78
+    },
+    {
+      "category": "COOLER MASTER MARCH 2023 PROMOTION",
+      "brand": "Cooler Master",
+      "product": "TD300-KGNN-S00 CM MASTERBOX TD300 MESH ARGB m-ATX CASE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 105.78
+    },
+    {
+      "category": "COOLER MASTER MARCH 2023 PROMOTION",
+      "brand": "Cooler Master",
+      "product": "MCB-NR600P-KNNN-S00 CM MASTERBOX NR600P ATX CASE WITH HOTSWAP BAYS",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 187.94
+    },
+    {
+      "category": "COOLER MASTER MARCH 2023 PROMOTION",
+      "brand": "Cooler Master",
+      "product": "MCB-NR600-KG5N-S00 CM MASTERBOX NR600 ATX CASE WITH T.G / ODD",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 105.78
+    },
+    {
+      "category": "COOLER MASTER MARCH 2023 PROMOTION",
+      "brand": "Cooler Master",
+      "product": "MCB-NR400-KGNN-S00 CM MASTERBOX NR400 m-ATX CASE WITH T.G",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 88.0
+    },
+    {
+      "category": "COOLER MASTER MARCH 2023 PROMOTION",
+      "brand": "Cooler Master",
+      "product": "NR200P-MCNN85-SL0 CM MASTERBOX NR200P MAX WITH 850W PSU & 280MM AIO",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 471.28
+    },
+    {
+      "category": "COOLER MASTER MARCH 2023 PROMOTION",
+      "brand": "Cooler Master",
+      "product": "MCB-NR200P-PCNN-S00 CM MASTERBOX NR200P SFF m-ITX CASE WITH T.G PURPLE",
+      "variant": "PURPLE",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 150.22
+    },
+    {
+      "category": "COOLER MASTER MARCH 2023 PROMOTION",
+      "brand": "Cooler Master",
+      "product": "MCB-NR200P-OCNN-S00 CM MASTERBOX NR200P SFF m-ITX CASE WITH T.G ORANGE",
+      "variant": "ORANGE",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 150.22
+    },
+    {
+      "category": "COOLER MASTER MARCH 2023 PROMOTION",
+      "brand": "Cooler Master",
+      "product": "MCB-NR200P-KGNN-S00 CM MASTERBOX NR200P SFF m-ITX CASE WITH T.G",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 132.44
+    },
+    {
+      "category": "COOLER MASTER MARCH 2023 PROMOTION",
+      "brand": "Cooler Master",
+      "product": "MCB-NR200P-WGNN-S00 CM MASTERBOX NR200P SFF m-ITX CASE WITH T.G -WHITE",
+      "variant": "WHITE",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 132.44
+    },
+    {
+      "category": "COOLER MASTER MARCH 2023 PROMOTION",
+      "brand": "Cooler Master",
+      "product": "MCB-NR200-KNNN-S00 CM MASTERBOX NR200 SFF m-ITX CASE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 105.78
+    },
+    {
+      "category": "COOLER MASTER MARCH 2023 PROMOTION",
+      "brand": "Cooler Master",
+      "product": "MCB-NR200-WNNN-S00 CM MASTERBOX NR200 SFF m-ITX CASE - WHITE",
+      "variant": "WHITE",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 105.78
+    },
+    {
+      "category": "COOLER MASTER MARCH 2023 PROMOTION",
+      "brand": "Cooler Master",
+      "product": "MB600L2-KN5N-S00 CM MASTERBOX MB600L V2 ATX CASE WITH ODD",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 70.22
+    },
+    {
+      "category": "COOLER MASTER MARCH 2023 PROMOTION",
+      "brand": "Cooler Master",
+      "product": "MB540-KGNN-S00 CM MASTERBOX MB540 ARGB ATX CASE WITH T.G",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 141.33
+    },
+    {
+      "category": "COOLER MASTER MARCH 2023 PROMOTION",
+      "brand": "Cooler Master",
+      "product": "MCB-B530P-KHNN-S01 CM MASTERBOX MB530 ARGB ATX CASE WITH 3 T.G",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 150.22
+    },
+    {
+      "category": "COOLER MASTER MARCH 2023 PROMOTION",
+      "brand": "Cooler Master",
+      "product": "MCB-B520-KGNN-RGA CM MASTERBOX MB520 ARGB ATX CASE WITH T.G",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 114.67
+    },
+    {
+      "category": "COOLER MASTER MARCH 2023 PROMOTION",
+      "brand": "Cooler Master",
+      "product": "MCB-B511D-KGNN-RGA CM MASTERBOX MB511 ARGB ATX CASE WITH T.G",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 114.67
+    },
+    {
+      "category": "COOLER MASTER MARCH 2023 PROMOTION",
+      "brand": "Cooler Master",
+      "product": "MCB-B320L-KGNN-S02 CM MASTERBOX MB320L ARGB m-ATX CASE WITH T.G",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 88.0
+    },
+    {
+      "category": "COOLER MASTER MARCH 2023 PROMOTION",
+      "brand": "Cooler Master",
+      "product": "MCB-B311L-KGNN-S02 CM MASTERBOX MB311L ARGB m-ATX CASE WITH T.G",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 88.0
+    },
+    {
+      "category": "COOLER MASTER MARCH 2023 PROMOTION",
+      "brand": "Cooler Master",
+      "product": "MB500-KGNN-S00 CM MASTERBOX 500 ARGB ATX CASE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 114.67
+    },
+    {
+      "category": "COOLER MASTER MARCH 2023 PROMOTION",
+      "brand": "Cooler Master",
+      "product": "E500-KN5N-S00 CM ELITE 500 ATX CASE WITH ODD",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 70.22
+    },
+    {
+      "category": "Power Supply",
+      "brand": "Cooler Master",
+      "product": "MPG-8501-AFBAP-XUK CM XG PLUS PLATINUM 850 FULL MODULAR ARGB PSU",
       "variant": null,
       "bundle_cpu": null,
       "warranty": "10Y",
       "price_sgd": 360.8
     },
     {
-      "category": null,
+      "category": "Power Supply",
       "brand": "Cooler Master",
-      "product": "CM XG PLUS PLATINUM 750 FULL MODULAR ARGB PSU",
+      "product": "MPG-7501-AFBAP-XUK CM XG PLUS PLATINUM 750 FULL MODULAR ARGB PSU",
       "variant": null,
       "bundle_cpu": null,
       "warranty": "10Y",
       "price_sgd": 321.69
     },
     {
-      "category": null,
+      "category": "Power Supply",
       "brand": "Cooler Master",
-      "product": "CM XG PLATINUM 850 FULL MODULAR PSU",
+      "product": "MPG-8501-AFBAP-UK CM XG PLATINUM 850 FULL MODULAR PSU",
       "variant": null,
       "bundle_cpu": null,
       "warranty": "10Y",
       "price_sgd": 263.02
     },
     {
-      "category": null,
+      "category": "Power Supply",
       "brand": "Cooler Master",
-      "product": "CM XG PLATINUM 750 FULL MODULAR PSU",
+      "product": "MPG-7501-AFBAP-UK CM XG PLATINUM 750 FULL MODULAR PSU",
       "variant": null,
       "bundle_cpu": null,
       "warranty": "10Y",
       "price_sgd": 223.91
     },
     {
-      "category": null,
+      "category": "Power Supply",
       "brand": "Cooler Master",
-      "product": "CM V SFX GOLD 850 FULL MODULAR WHITE PSU",
+      "product": "MPY-8501-SFHAGV-WK CM V SFX GOLD 850 FULL MODULAR WHITE PSU",
       "variant": null,
       "bundle_cpu": null,
       "warranty": "10Y",
       "price_sgd": 233.69
     },
     {
-      "category": null,
+      "category": "Power Supply",
       "brand": "Cooler Master",
-      "product": "CM V SFX GOLD 750 FULL MODULAR WHITE PSU",
+      "product": "MPY-7501-SFHAGV-WK CM V SFX GOLD 750 FULL MODULAR WHITE PSU",
       "variant": null,
       "bundle_cpu": null,
       "warranty": "10Y",
       "price_sgd": 214.13
     },
     {
-      "category": null,
+      "category": "Power Supply",
       "brand": "Cooler Master",
-      "product": "CM V SFX GOLD 850 FULL MODULAR PSU",
+      "product": "MPY-8501-SFHAGV-UK CM V SFX GOLD 850 FULL MODULAR PSU",
       "variant": null,
       "bundle_cpu": null,
       "warranty": "10Y",
       "price_sgd": 223.91
     },
     {
-      "category": null,
+      "category": "Power Supply",
       "brand": "Cooler Master",
-      "product": "CM V SFX GOLD 750 FULL MODULAR PSU",
+      "product": "MPY-7501-SFHAGV-UK CM V SFX GOLD 750 FULL MODULAR PSU",
       "variant": null,
       "bundle_cpu": null,
       "warranty": "10Y",
       "price_sgd": 204.36
     },
     {
-      "category": null,
+      "category": "Power Supply",
       "brand": "Cooler Master",
-      "product": "CM V SFX GOLD 650 FULL MODULAR PSU",
+      "product": "MPY-6501-SFHAGV-UK CM V SFX GOLD 650 FULL MODULAR PSU",
       "variant": null,
       "bundle_cpu": null,
       "warranty": "10Y",
       "price_sgd": 184.8
     },
     {
-      "category": null,
+      "category": "Power Supply",
       "brand": "Cooler Master",
-      "product": "CM V PLATINUM 1300 FULL MODULAR PSU",
+      "product": "MPZ-D001-AFBAPV-UK CM V PLATINUM 1300 FULL MODULAR PSU",
       "variant": null,
       "bundle_cpu": null,
       "warranty": "10Y",
       "price_sgd": 419.47
     },
     {
-      "category": null,
+      "category": "Power Supply",
       "brand": "Cooler Master",
-      "product": "CM V PLATINUM 1000 FULL MODULAR PSU",
+      "product": "MPZ-A001-AFBAPV-UK CM V PLATINUM 1000 FULL MODULAR PSU",
       "variant": null,
       "bundle_cpu": null,
       "warranty": "10Y",
       "price_sgd": 360.8
     },
     {
-      "category": null,
+      "category": "Power Supply",
       "brand": "Cooler Master",
-      "product": "CM V PLATINUM 850 FULL MODULAR PSU",
+      "product": "MPZ-8501-AFBAPV-UK CM V PLATINUM 850 FULL MODULAR PSU",
       "variant": null,
       "bundle_cpu": null,
       "warranty": "10Y",
       "price_sgd": 311.91
     },
     {
-      "category": null,
+      "category": "Power Supply",
       "brand": "Cooler Master",
-      "product": "CM V GOLD V2 850 FULL MODULAR PSU",
+      "product": "MPY-850V-AFBAG-UK CM V GOLD V2 850 FULL MODULAR PSU",
       "variant": null,
       "bundle_cpu": null,
       "warranty": "10Y",
       "price_sgd": 223.91
     },
     {
-      "category": null,
+      "category": "Power Supply",
       "brand": "Cooler Master",
-      "product": "CM V GOLD V2 750 FULL MODULAR PSU",
+      "product": "MPY-750V-AFBAG-UK CM V GOLD V2 750 FULL MODULAR PSU",
       "variant": null,
       "bundle_cpu": null,
       "warranty": "10Y",
       "price_sgd": 204.36
     },
     {
-      "category": null,
+      "category": "Power Supply",
       "brand": "Cooler Master",
-      "product": "CM V GOLD V2 650 FULL MODULAR PSU",
+      "product": "MPY-650V-AFBAG-UK CM V GOLD V2 650 FULL MODULAR PSU",
       "variant": null,
       "bundle_cpu": null,
       "warranty": "10Y",
       "price_sgd": 184.8
     },
     {
-      "category": null,
+      "category": "Power Supply",
       "brand": "Cooler Master",
-      "product": "CM V GOLD V2 750 FULL MODULAR WHITE PSU",
+      "product": "MPY-750V-AGBAG-UK CM V GOLD V2 750 FULL MODULAR WHITE PSU",
       "variant": null,
       "bundle_cpu": null,
       "warranty": "10Y",
       "price_sgd": 214.13
     },
     {
-      "category": null,
+      "category": "Power Supply",
       "brand": "Cooler Master",
-      "product": "CM V GOLD V2 650 FULL MODULAR WHITE PSU",
+      "product": "MPY-650V-AGBAG-UK CM V GOLD V2 650 FULL MODULAR WHITE PSU",
       "variant": null,
       "bundle_cpu": null,
       "warranty": "10Y",
       "price_sgd": 194.58
     },
     {
-      "category": null,
+      "category": "Power Supply",
       "brand": "Cooler Master",
-      "product": "CM MWE GOLD V2 1250W FULL MODULAR ATX3 PSU",
+      "product": "MPE-C501-AFCAG-3UK CM MWE GOLD V2 1250W FULL MODULAR ATX3 PSU",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 341.24
     },
     {
-      "category": null,
+      "category": "Power Supply",
       "brand": "Cooler Master",
-      "product": "CM MWE GOLD V2 1050W FULL MODULAR ATX3 PSU",
+      "product": "MPE-A501-AFCAG-3UK CM MWE GOLD V2 1050W FULL MODULAR ATX3 PSU",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 311.92
     },
     {
-      "category": null,
+      "category": "Power Supply",
       "brand": "Cooler Master",
-      "product": "CM MWE GOLD V2 850W FULL MODULAR PSU",
+      "product": "MPE-8501-AFAAG-UK CM MWE GOLD V2 850W FULL MODULAR PSU",
       "variant": null,
       "bundle_cpu": null,
       "warranty": "5Y",
       "price_sgd": 184.8
     },
     {
-      "category": null,
+      "category": "Power Supply",
       "brand": "Cooler Master",
-      "product": "CM MWE GOLD V2 750W FULL MODULAR PSU",
+      "product": "MPE-7501-AFAAG-UK CM MWE GOLD V2 750W FULL MODULAR PSU",
       "variant": null,
       "bundle_cpu": null,
       "warranty": "5Y",
       "price_sgd": 165.24
     },
     {
-      "category": null,
+      "category": "Power Supply",
       "brand": "Cooler Master",
-      "product": "CM MWE GOLD V2 650W FULL MODULAR PSU",
+      "product": "MPE-6501-AFAAG-UK CM MWE GOLD V2 650W FULL MODULAR PSU",
       "variant": null,
       "bundle_cpu": null,
       "warranty": "5Y",
       "price_sgd": 145.69
     },
     {
-      "category": null,
+      "category": "Power Supply",
       "brand": "Cooler Master",
-      "product": "CM G800 GOLD NON MODULAR PSU",
+      "product": "MPW-8001-ACAAG-UK CM G800 GOLD NON MODULAR PSU",
       "variant": null,
       "bundle_cpu": null,
       "warranty": "5Y",
       "price_sgd": 131.28
     },
     {
-      "category": null,
+      "category": "Power Supply",
       "brand": "Cooler Master",
-      "product": "CM MWE WHITE 500W 80+ 230v EU PSU V2",
+      "product": "MPE-5001-ACABW-UK CM MWE WHITE 500W 80+ 230v EU PSU V2",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 79.11
     },
     {
-      "category": null,
+      "category": "Power Supply",
       "brand": "Cooler Master",
-      "product": "CM MWE WHITE 450W 80+ 230v EU PSU V2",
+      "product": "MPE-4501-ACABW-UK CM MWE WHITE 450W 80+ 230v EU PSU V2",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 70.22
     }
   ],
-  "numeric_tokens_in_source": 0,
+  "numeric_tokens_in_source": 590,
   "status": "quarantined",
-  "quarantine_reason": "requalify: fails current gates (rows_grounded+prices_covered)",
-  "raw_response": null
+  "quarantine_reason": "rows_grounded: 181/275 not found in source: Razer Naga V2 Pro - Wireless MMO Gaming Mouse = 289, Razer Viper V3 HyperSpeed - Wireless Esports Gaming Mouse - FRML Packaging = 109.9, Razer Goliathus Chroma Soft Gaming Mouse Mat Chroma = 59.9; prices_covered: 216/417 source prices covered",
+  "raw_response": "{\"rows\": [\n {\"category\": \"Mouse\", \"brand\": \"Razer\", \"product\": \"Razer Naga V2 Pro - Wireless MMO Gaming Mouse\", \"price_sgd\": 289.0},\n {\"category\": \"Mouse\", \"brand\": \"Razer\", \"product\": \"Razer Viper V3 HyperSpeed - Wireless Esports Gaming Mouse - FRML Packaging\", \"price_sgd\": 109.9},\n {\"category\": \"Mouse\", \"brand\": \"Razer\", \"product\": \"Razer Naga V2 HyperSpeed - Wireless MMO Gaming Mouse - AP Packaging\", \"price_sgd\": 159.0},\n {\"category\": \"Mouse Mats\", \"brand\": \"Razer\", \"product\": \"Razer Goliathus Chroma Soft Gaming Mouse Mat Chroma\", \"price_sgd\": 59.9},\n {\"category\": \"Mouse Mats\", \"brand\": \"Razer\", \"product\": \"Razer Goliathus Chroma Extended - Soft Gaming Mouse Mat with Chroma - FRML Packaging\", \"price_sgd\": 89.9},\n {\"category\": \"Mouse Mats\", \"brand\": \"Razer\", \"product\": \"Razer Goliathus Extended Chroma - Soft Gaming Mouse Mat with Chroma - Mercury - FMRL Packaging\", \"variant\": \"Mercury\", \"price_sgd\": 89.9},\n {\"category\": \"Mouse Mats\", \"brand\": \"Razer\", \"product\": \"Razer Goliathus Extended Chroma - Soft Gaming Mouse Mat with Chroma - Quartz - FMRL Packaging\", \"variant\": \"Quartz\", \"price_sgd\": 89.9},\n {\"category\": \"Mouse Mats\", \"brand\": \"Razer\", \"product\": \"Razer Goliathus Chroma 3XL - Soft Gaming Mouse Mat with Chroma - FRML Packaging\", \"variant\": \"3XL\", \"price_sgd\": 159.0},\n {\"category\": \"Mouse Mats\", \"brand\": \"Razer\", \"product\": \"RAZER GOLIATHUS MOBILE - SMALL\", \"variant\": \"Small\", \"price_sgd\": 13.9},\n {\"category\": \"Mouse Mats\", \"brand\": \"Razer\", \"product\": \"Razer Goliathus Mobile Stealth Edition - Small\", \"variant\": \"Small\", \"price_sgd\": 13.9},\n {\"category\": \"Mouse Mats\", \"brand\": \"Razer\", \"product\": \"Razer Gigantus V2 - Soft Gaming Mouse Mat Medium - FRML Packaging\", \"variant\": \"Medium\", \"price_sgd\": 15.9},\n {\"category\": \"Mouse Mats\", \"brand\": \"Razer\", \"product\": \"Razer Gigantus V2 - Soft Gaming Mouse Mat Large - FRML Packaging\", \"variant\": \"Large\", \"price_sgd\": 24.9},\n {\"category\": \"Mouse Mats\", \"brand\": \"Razer\", \"product\": \"Razer Gigantus V2 - Soft Gaming Mouse Mat XXL - FRML Packaging\", \"variant\": \"XXL\", \"price_sgd\": 49.9},\n {\"category\": \"Mouse Mats\", \"brand\": \"Razer\", \"product\": \"Razer Gigantus V2 - Soft Gaming Mouse Mat 3XL - FRML Packaging\", \"variant\": \"3XL\", \"price_sgd\": 79.9},\n {\"category\": \"Mouse Mats\", \"brand\": \"Razer\", \"product\": \"Razer Strider Chroma - Gaming Mouse Mat - FRML Packaging\", \"price_sgd\": 209.0},\n {\"category\": \"Mouse Mats\", \"brand\": \"Razer\", \"product\": \"Razer Strider - Hybrid Gaming Mouse Mat - Large - FRML Packaging\", \"variant\": \"Large\", \"price_sgd\": 49.9},\n {\"category\": \"Mouse Mats\", \"brand\": \"Razer\", \"product\": \"Razer Strider - Hybrid Gaming Mouse Mat - Large - Quartz Edition - FRML Packaging\", \"variant\": \"Large - Quartz Edition\", \"price_sgd\": 49.9},\n {\"category\": \"Mouse Mats\", \"brand\": \"Razer\", \"product\": \"Razer Strider - Hybrid Gaming Mouse Mat - XXL - FRML Packaging\", \"variant\": \"XXL\", \"price_sgd\": 80.9},\n {\"category\": \"Mouse Mats\", \"brand\": \"Razer\", \"product\": \"Razer Firefly V2\", \"price_sgd\": 79.9},\n {\"category\": \"Mouse Mats\", \"brand\": \"Razer\", \"product\": \"Razer Atlas\", \"price_sgd\": 159.9},\n {\"category\": \"Mouse Mats\", \"brand\": \"Razer\", \"product\": \"Razer Atlas White Edition\", \"variant\": \"White Edition\", \"price_sgd\": 159.9},\n {\"category\": \"Mouse Mats\", \"brand\": \"Razer\", \"product\": \"Razer Sphex V3 – Ultra-Thin Gaming Mouse Mat - Small - FRML Packaging\", \"variant\": \"Small\", \"price_sgd\": 15.9},\n {\"category\": \"Mouse Mats\", \"brand\": \"Razer\", \"product\": \"Razer Sphex V3 - Ultra-Thin Gaming Mouse Mat - Large - FRML Packaging\", \"variant\": \"Large\", \"price_sgd\": 39.9},\n {\"category\": \"Keyboard\", \"brand\": \"Razer\", \"product\": \"Razer Huntsman V3 Pro - Analog Optical Esports Keyboard - US Layout - FRML\", \"price_sgd\": 399.9},\n {\"category\": \"Keyboard\", \"brand\": \"Razer\", \"product\": \"Razer Huntsman V3 Pro Tenkeyless - Tenkeyless Analog Optical Esports Keyboard - US Layout - FRML\", \"price_sgd\": 349.9},\n {\"category\": \"Keyboard\", \"brand\": \"Razer\", \"product\": \"Razer Huntsman V3 Pro Mini - 60% Analog Optical Esports Keyboard - US Layout - FRML\", \"price_sgd\": 279.9},\n {\"category\": \"Keyboard\", \"brand\": \"Razer\", \"product\": \"Razer Huntsman V2 - Optical Gaming Keyboard (Clicky Purple Switch) - US Layout - FRML Packaging\", \"variant\": \"Clicky Purple Switch\", \"price_sgd\": 299.9},\n {\"category\": \"Keyboard\", \"brand\": \"Razer\", \"product\": \"Razer Huntsman V2 - Optical Gaming Keyboard (Linear Red Switch)\", \"variant\": \"Linear Red Switch\", \"price_sgd\": 309.9},\n {\"category\": \"Keyboard\", \"brand\": \"Razer\", \"product\": \"Razer Huntsman V2 Tenkeyless - Optical Gaming Keyboard (Clicky Purple Switch) - US Layout\", \"variant\": \"Clicky Purple Switch\", \"price_sgd\": 239.9},\n {\"category\": \"Keyboard\", \"brand\": \"Razer\", \"product\": \"Razer Huntsman V2 Tenkeyless - Optical Gaming Keyboard (Linear Red Switch)\", \"variant\": \"Linear Red Switch\", \"price_sgd\": 254.9},\n {\"category\": \"Keyboard\", \"brand\": \"Razer\", \"product\": \"Razer Huntsman V2 Tenkeyless - Optical Gaming Keyboard (Linear Red Switch) - Quartz Edition - US Layout - FRML\", \"variant\": \"Quartz Edition\", \"price_sgd\": 269.9},\n {\"category\": \"Keyboard\", \"brand\": \"Razer\", \"product\": \"Razer Huntsman Mini - 60% Optical Gaming Keyboard (Clicky Purple Switch) - FRML Packaging\", \"variant\": \"Clicky Purple Switch\", \"price_sgd\": 189.9},\n {\"category\": \"Keyboard\", \"brand\": \"Razer\", \"product\": \"Razer Huntsman Mini - 60% Optical Gaming Keyboard (Linear Red Switch) - FRML Packaging\", \"variant\": \"Linear Red Switch\", \"price_sgd\": 209.9},\n {\"category\": \"Keyboard\", \"brand\": \"Razer\", \"product\": \"Razer Huntsman Mini Analog - 60% Analog Optical Gaming Keyboard (Analog Switch) - US Layout - FRML Packaging\", \"variant\": \"Analog Switch\", \"price_sgd\": 229.9},\n {\"category\": \"Keyboard\", \"brand\": \"Razer\", \"product\": \"Razer BlackWidow V4 Pro - Mechanical Gaming Keyboard (Green Switch) - US Layout - FRML\", \"variant\": \"Green Switch\", \"price_sgd\": 359.0},\n {\"category\": \"Keyboard\", \"brand\": \"Razer\", \"product\": \"Razer BlackWidow V4 Pro - Mechanical Gaming Keyboard (Yellow Switch) - US Layout - FRML\", \"variant\": \"Yellow Switch\", \"price_sgd\": 359.0},\n {\"category\": \"Keyboard\", \"brand\": \"Razer\", \"product\": \"Razer BlackWidow V4 - Mechanical Gaming Keyboard (Green Switch) - US Layout - FRML\", \"variant\": \"Green Switch\", \"price_sgd\": 269.9},\n {\"category\": \"Keyboard\", \"brand\": \"Razer\", \"product\": \"Razer BlackWidow V4 - Mechanical Gaming Keyboard (Yellow Switch) - US Layout - FRML\", \"variant\": \"Yellow Switch\", \"price_sgd\": 269.9},\n {\"category\": \"Keyboard\", \"brand\": \"Razer\", \"product\": \"Razer BlackWidow V4 X - Mechanical Gaming Keyboard (Green Switch) - US Layout - FRML\", \"variant\": \"Green Switch\", \"price_sgd\": 209.9},\n {\"category\": \"Keyboard\", \"brand\": \"Razer\", \"product\": \"Razer BlackWidow V4 X - Mechanical Gaming Keyboard (Yellow Switch) - US Layout - FRML\", \"variant\": \"Yellow Switch\", \"price_sgd\": 209.9},\n {\"category\": \"Keyboard\", \"brand\": \"Razer\", \"product\": \"Razer BlackWidow V4 75% - Hot-swappable Mechanical Gaming Keyboard - US Layout - FRML\", \"price_sgd\": 290.9},\n {\"category\": \"Keyboard\", \"brand\": \"Razer\", \"product\": \"Razer BlackWidow V4 75% - Hot-swappable Mechanical Gaming Keyboard - White Edition - US Layout - World Packaging\", \"variant\": \"White Edition\", \"price_sgd\": 305.9},\n {\"category\": \"Keyboard\", \"brand\": \"Razer\", \"product\": \"Razer™ BlackWidow V3 - Mechanical Gaming Keyboard (Green Switch) - US Layout – FRML Packaging\", \"variant\": \"Green Switch\", \"price_sgd\": 219.9},\n {\"category\": \"Keyboard\", \"brand\": \"Razer\", \"product\": \"Razer™ BlackWidow V3 - Mechanical Gaming Keyboard (Yellow Switch) - US Layout – FRML Packaging\", \"variant\": \"Yellow Switch\", \"price_sgd\": 219.9},\n {\"category\": \"Keyboard\", \"brand\": \"Razer\", \"product\": \"Razer™ BlackWidow V3 - Mechanical Gaming Keyboard (Green Switch) - Quartz Edition - US Layout FRML Packaging\", \"variant\": \"Quartz Edition\", \"price_sgd\": 219.9},\n {\"category\": \"Keyboard\", \"brand\": \"Razer\", \"product\": \"Razer™ BlackWidow V3 Tenkeyless - Mechanical Gaming Keyboard - US Layout – FRML packaging\", \"price_sgd\": 159.9},\n {\"category\": \"Keyboard\", \"brand\": \"Razer\", \"product\": \"Razer™ BlackWidow V3 Tenkeyless - Mechanical Gaming Keyboard (Yellow Switch) - US Layout - FRML packaging\", \"variant\": \"Yellow Switch\", \"price_sgd\": 159.9},\n {\"category\": \"Keyboard\", \"brand\": \"Razer\", \"product\": \"Razer™ BlackWidow V3 Mini HyperSpeed - Phantom Pudding Edition - 65% Wireless Mechanical Gaming Keyboard (Yellow Switch) - FRML Packaging\", \"variant\": \"Phantom Pudding Edition\", \"price_sgd\": 309.9},\n {\"category\": \"Keyboard\", \"brand\": \"Razer\", \"product\": \"Razer DeathStalker V2 Pro - Wireless Low Profile Optical Gaming Keyboard (Linear Red Switch) - US Layout – FRML\", \"variant\": \"Linear Red Switch\", \"price_sgd\": 319.0},\n {\"category\": \"Keyboard\", \"brand\": \"Razer\", \"product\": \"Razer DeathStalker V2 Pro - Wireless Low Profile Optical Gaming Keyboard (Clicky Purple Switch) - White Edition - US Layout - World Packaging\", \"variant\": \"White Edition\", \"price_sgd\": 329.0},\n {\"category\": \"Keyboard\", \"brand\": \"Razer\", \"product\": \"Razer DeathStalker V2 Pro Tenkeyless - Wireless Low Profile Optical Gaming Keyboard (Linear Red Switch) - US Layout – FRML\", \"variant\": \"Linear Red Switch\", \"price_sgd\": 299.0},\n {\"category\": \"Keyboard\", \"brand\": \"Razer\", \"product\": \"Razer DeathStalker V2 Pro Tenkeyless - Wireless Low Profile Optical Gaming Keyboard (Linear Red Switch) - White Edition - US Layout - World Packaging\", \"variant\": \"White Edition\", \"price_sgd\": 309.0},\n {\"category\": \"Keyboard\", \"brand\": \"Razer\", \"product\": \"Razer DeathStalker V2 - Low Profile Optical Gaming Keyboard (Linear Red Switch) - US Layout – FRML\", \"variant\": \"Linear Red Switch\", \"price_sgd\": 249.0},\n {\"category\": \"Keyboard\", \"brand\": \"Razer\", \"product\": \"Razer Ornata V3 - Low Profile Gaming Keyboard - US Layout – FRML\", \"price_sgd\": 109.9},\n {\"category\": \"Keyboard\", \"brand\": \"Razer\", \"product\": \"Razer Ornata V3 X - Low Profile Gaming Keyboard - US Layout – FRML\", \"price_sgd\": 64.9},\n {\"category\": \"Keyboard\", \"brand\": \"Razer\", \"product\": \"Razer Ornata V3 Tenkeyless - Low Profile Gaming Keyboard - US Layout – FRML\", \"price_sgd\": 109.9},\n {\"category\": \"Wireless Keyboard\", \"brand\": \"Razer\", \"product\": \"Razer™ BlackWidow V3 Pro - Wireless Mechanical Gaming Keyboard (Green Switch) - US Layout - FRML Packaging\", \"variant\": \"Green Switch\", \"price_sgd\": 359.9},\n {\"category\": \"Wireless Keyboard\", \"brand\": \"Razer\", \"product\": \"Razer™ BlackWidow V3 Pro - Wireless Mechanical Gaming Keyboard (Yellow Switch) - US Layout - FRML Packaging\", \"variant\": \"Yellow Switch\", \"price_sgd\": 359.9},\n {\"category\": \"Audio\", \"brand\": \"Razer\", \"product\": \"Razer BlackShark V2 Pro (2023) - Wireless Gaming Headset - FRML Packaging\", \"price_sgd\": 324.9},\n {\"category\": \"Audio\", \"brand\": \"Razer\", \"product\": \"Razer BlackShark V2 Pro (2023) - Wireless Gaming Headset - White Edition - FRML Packaging\", \"variant\": \"White Edition\", \"price_sgd\": 324.9},\n {\"category\": \"Audio\", \"brand\": \"Razer\", \"product\": \"Razer BlackShark V2 Pro - Wireless Gaming Headset - White Edition - FRML Packaging\", \"variant\": \"White Edition\", \"price_sgd\": 269.9},\n {\"category\": \"Audio\", \"brand\": \"Razer\", \"product\": \"Razer BlackShark V2 Pro - Wireless Gaming Headset - FRML Packaging\", \"price_sgd\": 269.9},\n {\"category\": \"Audio\", \"brand\": \"Razer\", \"product\": \"Razer BlackShark V2 HyperSpeed - Wireless Ultra-Lightweight Esports Headset - FRML Packaging\", \"price_sgd\": 205.9},\n {\"category\": \"Audio\", \"brand\": \"Razer\", \"product\": \"Razer BlackShark V2 - Wired Gaming Headset + USB Sound Card - FRML Packaging\", \"price_sgd\": 159.9},\n {\"category\": \"Audio\", \"brand\": \"Razer\", \"product\": \"Razer BlackShark V2 - Wired Gaming Headset + USB Sound Card - CourageJD Edition - FRML Packaging\", \"variant\": \"CourageJD Edition\", \"price_sgd\": 169.9},\n {\"category\": \"Audio\", \"brand\": \"Razer\", \"product\": \"Razer BlackShark V2 - Wired Gaming Headset + USB Sound Card - SE - World Packaging\", \"variant\": \"SE\", \"price_sgd\": 169.9},\n {\"category\": \"Audio\", \"brand\": \"Razer\", \"product\": \"Razer BlackShark V2 X USB - Wired Gaming Headset - FRML Packaging\", \"price_sgd\": 105.0},\n {\"category\": \"Audio\", \"brand\": \"Razer\", \"product\": \"Razer BlackShark V2 X - Wired Gaming Headset - FRML Packaging\", \"price_sgd\": 94.9},\n {\"category\": \"Audio\", \"brand\": \"Razer\", \"product\": \"Razer BlackShark V2 X - Wired Gaming Headset - White - FRML Packaging\", \"variant\": \"White\", \"price_sgd\": 94.9},\n {\"category\": \"Audio\", \"brand\": \"Razer\", \"product\": \"Razer BlackShark V2 X - Wired Gaming Headset - Quartz Edition - FRML Packaging\", \"variant\": \"Quartz Edition\", \"price_sgd\": 94.9},\n {\"category\": \"Audio\", \"brand\": \"Razer\", \"product\": \"Razer Kraken V3 Pro - Wireless Gaming Headset with Razer HyperSense - FRML Packaging\", \"price_sgd\": 329.9},\n {\"category\": \"Audio\", \"brand\": \"Razer\", \"product\": \"Razer Kraken V3 HyperSense - Wired USB Gaming Headset with Haptic Technology - FRML Packaging\", \"price_sgd\": 209.9},\n {\"category\": \"Audio\", \"brand\": \"Razer\", \"product\": \"Razer Kraken V3 - Wired USB Gaming Headset - FRML Packaging\", \"price_sgd\": 159.9},\n {\"category\": \"Audio\", \"brand\": \"Razer\", \"product\": \"Razer Kraken V3 X - Wired USB Gaming Headset - FRML Packaging\", \"price_sgd\": 109.9},\n {\"category\": \"Audio\", \"brand\": \"Razer\", \"product\": \"Razer Kraken Kitty V2 Pro - Wired RGB Headset with Interchangeable Ears - Black - FRML Packaging\", \"variant\": \"Black\", \"price_sgd\": 329.99},\n {\"category\": \"Audio\", \"brand\": \"Razer\", \"product\": \"Razer Kraken Kitty V2 Pro - Wired RGB Headset with Interchangeable Ears - Quartz Edition - FRML Packaging\", \"variant\": \"Quartz Edition\", \"price_sgd\": 329.99},\n {\"category\": \"Audio\", \"brand\": \"Razer\", \"product\": \"Razer Kraken Kitty V2 - USB Headset with RGB Kitty Ears - Black - FRML Packaging\", \"variant\": \"Black\", \"price_sgd\": 155.9},\n {\"category\": \"Audio\", \"brand\": \"Razer\", \"product\": \"Razer Kraken Kitty V2 - USB Headset with RGB Kitty Ears - Quartz Edition - FRML Packaging\", \"variant\": \"Quartz Edition\", \"price_sgd\": 155.9},\n {\"category\": \"Audio\", \"brand\": \"Razer\", \"product\": \"Razer Kraken Kitty V2 BT - Quartz Edition - Wireless Bluetooth RGB Headset with Kitty Ears - FRML Packaging\", \"variant\": \"Quartz Edition\", \"price_sgd\": 155.9},\n {\"category\": \"Audio\", \"brand\": \"Razer\", \"product\": \"Razer Barracuda Pro - Wireless Gaming Headset with Hybrid ANC - FRML Packaging\", \"price_sgd\": 409.9},\n {\"category\": \"Audio\", \"brand\": \"Razer\", \"product\": \"Razer Barracuda - Wireless Multi-platform Gaming and Mobile Headset - FRML Packaging\", \"price_sgd\": 264.9},\n {\"category\": \"Audio\", \"brand\": \"Razer\", \"product\": \"Razer Barracuda - Wireless Multi-platform Gaming and Mobile Headset - Mercury White - FRML Packaging\", \"variant\": \"Mercury White\", \"price_sgd\": 279.9},\n {\"category\": \"Audio\", \"brand\": \"Razer\", \"product\": \"Razer Barracuda - Wireless Multi-platform Gaming and Mobile Headset - Quartz Pink - FRML Packaging\", \"variant\": \"Quartz Pink\", \"price_sgd\": 279.9},\n {\"category\": \"Audio\", \"brand\": \"Razer\", \"product\": \"Razer Barracuda X (2022) - Wireless Multi-Platform Gaming and Mobile Headset - FRML Packaging\", \"price_sgd\": 159.9},\n {\"category\": \"Audio\", \"brand\": \"Razer\", \"product\": \"Razer Barracuda X (2022) - Wireless Multi-Platform Gaming and Mobile Headset - Mercury White - FRML Packaging\", \"variant\": \"Mercury White\", \"price_sgd\": 159.9},\n {\"category\": \"Audio\", \"brand\": \"Razer\", \"product\": \"Razer Barracuda X (2022) - Wireless Multi-Platform Gaming and Mobile Headset - Quartz Pink - FRML Packaging\", \"variant\": \"Quartz Pink\", \"price_sgd\": 159.9},\n {\"category\": \"Audio\", \"brand\": \"Razer\", \"product\": \"Razer Opus X - Mercury - Active Noise Cancellation Headset - FRML Packaging\", \"variant\": \"Mercury\", \"price_sgd\": 154.9},\n {\"category\": \"Audio\", \"brand\": \"Razer\", \"product\": \"Razer Opus X - Quartz - Active Noise Cancellation Headset - FRML Packaging\", \"variant\": \"Quartz\", \"price_sgd\": 154.9},\n {\"category\": \"Audio\", \"brand\": \"Razer\", \"product\": \"Razer Opus X - Green - Active Noise Cancellation Headset - FRML Packaging\", \"variant\": \"Green\", \"price_sgd\": 154.9},\n {\"category\": \"Audio\", \"brand\": \"Razer\", \"product\": \"Razer Hammerhead True Wireless Pro - Earbuds - AP Packaging\", \"price_sgd\": 299.9},\n {\"category\": \"Audio\", \"brand\": \"Razer\", \"product\": \"Razer Hammerhead Pro HyperSpeed - Earbuds - AP Packaging\", \"price_sgd\": 299.9},\n {\"category\": \"Audio\", \"brand\": \"Razer\", \"product\": \"Razer Hammerhead HyperSpeed (Xbox Licensed) - Wireless Multi-Platform Gaming Earbuds - AP Packaging\", \"price_sgd\": 249.9},\n {\"category\": \"Audio\", \"brand\": \"Razer\", \"product\": \"Razer Moray - Ergonomic In-ear Monitor for All-day Streaming - FRML Packaging\", \"price_sgd\": 2005.0},\n {\"category\": \"Audio\", \"brand\": \"Razer\", \"product\": \"Razer Nommo V2 Pro - Full-Range 2.1 PC Gaming Speakers with Wireless Subwoofer - EU/IDN + UK/MY/SG/UAE Packaging\", \"price_sgd\": 669.9},\n {\"category\": \"Audio\", \"brand\": \"Razer\", \"product\": \"Razer Nommo V2 - Full-Range 2.1 PC Gaming Speakers with Wired Subwoofer - EU/IDN + UK/MY/SG/UAE Packaging\", \"price_sgd\": 419.9},\n {\"category\": \"Audio\", \"brand\": \"Razer\", \"product\": \"Razer Nommo V2 X - Full-Range 2.0 PC Gaming Speakers - EU/IDN/RUS//UKR/ISR/EGY/ZAF + UK/MY/SG/UAE/SAU Packaging\", \"price_sgd\": 249.9},\n {\"category\": \"Audio\", \"brand\": \"Razer\", \"product\": \"Razer Nommo Chroma 2.0 Gaming Speakers\", \"price_sgd\": 229.9},\n {\"category\": \"Audio\", \"brand\": \"Razer\", \"product\": \"Razer Nommo 2.0 Gaming Speakers\", \"price_sgd\": 159.9},\n {\"category\": \"Audio\", \"brand\": \"Razer\", \"product\": \"Razer Leviathan V2 - PC Gaming Sound Bar with Subwoofer\", \"price_sgd\": 379.0},\n {\"category\": \"Audio\", \"brand\": \"Razer\", \"product\": \"Razer Leviathan V2 X - PC Gaming Soundbar - FRML Packaging\", \"price_sgd\": 165.0},\n {\"category\": \"Console\", \"brand\": \"Razer\", \"product\": \"Razer Wolverine V2 Pro - Wireless PlayStation 5 & PC Gaming Controller - White - AP Packaging\", \"variant\": \"White\", \"price_sgd\": 399.0},\n {\"category\": \"Console\", \"brand\": \"Razer\", \"product\": \"RAZER KAIRA PRO HYPERSPEED-PS5 WLESS GMING HDSET\", \"price_sgd\": 329.9},\n {\"category\": \"Console\", \"brand\": \"Razer\", \"product\": \"RAZER KAIRA HYPERSPEED-PS5 WLESS GAMING HEADSET\", \"price_sgd\": 214.9},\n {\"category\": \"Console\", \"brand\": \"Razer\", \"product\": \"RAZER KAIRA X FOR PLAYSTATION-FOR PS5\", \"price_sgd\": 89.9},\n {\"category\": \"Console\", \"brand\": \"Razer\", \"product\": \"Razer Kaira X - Licensed PlayStation 5 Wired Gaming Headset - AP Packaging\", \"price_sgd\": 99.9},\n {\"category\": \"Console\", \"brand\": \"Razer\", \"product\": \"RAZER HAMMERHEAD HYPERSPEED-PS5\", \"price_sgd\": 249.9},\n {\"category\": \"Console\", \"brand\": \"Razer\", \"product\": \"Razer Kishi V2 - Gaming Controller for Android - FRML Packaging\", \"variant\": \"Android\", \"price_sgd\": 149.9},\n {\"category\": \"Console\", \"brand\": \"Razer\", \"product\": \"Razer Kishi V2 - Gaming Controller for iPhone - FRML Packaging\", \"variant\": \"iPhone\", \"price_sgd\": 149.9},\n {\"category\": \"Broadcaster\", \"brand\": \"Razer\", \"product\": \"Razer Seiren V2 Pro - Professional Grade USB Microphone - FRML Packaging\", \"price_sgd\": 239.9},\n {\"category\": \"Broadcaster\", \"brand\": \"Razer\", \"product\": \"Razer Seiren V2 X - USB Microphone for Streamers - FRML Packaging\", \"price_sgd\": 159.9},\n {\"category\": \"Broadcaster\", \"brand\": \"Razer\", \"product\": \"Razer Seiren Mini - Ultra-Compact Condenser Microphone - FRML Packaging\", \"price_sgd\": 79.9},\n {\"category\": \"Broadcaster\", \"brand\": \"Razer\", \"product\": \"Razer Seiren Mini - Ultra-Compact Condenser Microphone - Quartz - FRML Packaging\", \"variant\": \"Quartz\", \"price_sgd\": 79.9},\n {\"category\": \"Broadcaster\", \"brand\": \"Razer\", \"product\": \"Razer Seiren Mini - Ultra-Compact Condenser Microphone - Mercury - FRML Packaging\", \"variant\": \"Mercury\", \"price_sgd\": 79.9},\n {\"category\": \"Broadcaster\", \"brand\": \"Razer\", \"product\": \"RAZER SEIREN BT-BLUETOOTH MIC FOR MOBILE STREAMING\", \"price_sgd\": 159.9},\n {\"category\": \"Broadcaster\", \"brand\": \"Razer\", \"product\": \"Razer Kiyo Pro - USB Camera with High-Performance Adaptive Light Sensor\", \"price_sgd\": 299.9},\n {\"category\": \"Broadcaster\", \"brand\": \"Razer\", \"product\": \"Razer Kiyo\", \"price_sgd\": 159.9},\n {\"category\": \"Broadcaster\", \"brand\": \"Razer\", \"product\": \"Razer Kiyo X - USB Broadcasting Camera - FRML Packaging\", \"price_sgd\": 119.0},\n {\"category\": \"Broadcaster\", \"brand\": \"Razer\", \"product\": \"Razer Ripsaw X - USB Capture Card - FRML Packaging\", \"price_sgd\": 219.0},\n {\"category\": \"Broadcaster\", \"brand\": \"Razer\", \"product\": \"RAZER AUDIO MIXER\", \"price_sgd\": 386.9},\n {\"category\": \"Broadcaster\", \"brand\": \"Razer\", \"product\": \"Razer Key Light Chroma – All-in-one lighting kit for Streaming - FRML Packaging\", \"price_sgd\": 439.0},\n {\"category\": \"Broadcaster\", \"brand\": \"Razer\", \"product\": \"Razer Stream Controller – All-in-one Keypad for Streaming - FRML Packaging\", \"price_sgd\": 409.9},\n {\"category\": \"Broadcaster\", \"brand\": \"Razer\", \"product\": \"Razer Stream Controller X - All-in-one Keypad for Streaming - FRML Packaging\", \"price_sgd\": 239.9},\n {\"category\": \"Special Editions\", \"brand\": \"Razer\", \"product\": \"Razer Viper V2 Pro - Wireless Gaming Mouse - PUBG: Battlegrounds Edition - World Packaging\", \"variant\": \"PUBG: Battlegrounds Edition\", \"price_sgd\": 265.9},\n {\"category\": \"Special Editions\", \"brand\": \"Razer\", \"product\": \"Razer Barracuda X (2022) - Wireless Multi-Platform Gaming and Mobile Headset - PUBG: Battlegrounds Edition - World Packaging\", \"variant\": \"PUBG: Battlegrounds Edition\", \"price_sgd\": 205.9},\n {\"category\": \"Special Editions\", \"brand\": \"Razer\", \"product\": \"Razer Huntsman V2 - Optical Gaming Keyboard - PUBG: Battlegrounds Edition (Linear Optical Switch) - World Packaging\", \"variant\": \"PUBG: Battlegrounds Edition\", \"price_sgd\": 399.9},\n {\"category\": \"Special Editions\", \"brand\": \"Razer\", \"product\": \"Razer Orochi V2 - Wireless Gaming Mouse - Roblox Edition - FRML Packaging\", \"variant\": \"Roblox Edition\", \"price_sgd\": 139.9},\n {\"category\": \"Special Editions\", \"brand\": \"Razer\", \"product\": \"Razer™ BlackWidow V3 - Mechanical Gaming Keyboard - Roblox Edition - US Layout FRML Packaging\", \"variant\": \"Roblox Edition\", \"price_sgd\": 279.9},\n {\"category\": \"Special Editions\", \"brand\": \"Razer\", \"product\": \"Razer Barracuda X (2022) - Wireless Multi-Platform Gaming and Mobile Headset - Roblox Edition - FRML Packaging\", \"variant\": \"Roblox Edition\", \"price_sgd\": 209.9},\n {\"category\": \"Special Editions\", \"brand\": \"Razer\", \"product\": \"Razer BlackWidow V3 Tenkeyless (Green Switch) - Pokemon Edition\", \"variant\": \"Pokemon Edition\", \"price_sgd\": 299.9},\n {\"category\": \"Special Editions\", \"brand\": \"Razer\", \"product\": \"Razer Gigantus V2 – Soft Gaming Mouse Mat – Medium – Pokemon Edition - AP Packaging\", \"variant\": \"Medium – Pokemon Edition\", \"price_sgd\": 43.9},\n {\"category\": \"Special Editions\", \"brand\": \"Razer\", \"product\": \"Razer Gigantus V2 – Soft Gaming Mouse Mat – XXL – Pokemon Edition - AP Packaging\", \"variant\": \"XXL – Pokemon Edition\", \"price_sgd\": 65.9},\n {\"category\": \"Special Editions\", \"brand\": \"Razer\", \"product\": \"Razer Kraken V3 X - Wired USB Gaming Headset - Pokemon Edition - AP Packaging\", \"variant\": \"Pokemon Edition\", \"price_sgd\": 139.9},\n {\"category\": \"Special Editions\", \"brand\": \"Razer\", \"product\": \"Razer Leviathan V2 X - PC Gaming Sound Bar - Pokemon Edition - AP Packaging\", \"variant\": \"Pokemon Edition\", \"price_sgd\": 235.9},\n {\"category\": \"Accessories\", \"brand\": \"Razer\", \"product\": \"Razer Base Station V2 Chroma - Chroma Enabled Headset Stand with USB 3.1 Hub and 7.1 Surround Sound\", \"price_sgd\": 109.9},\n {\"category\": \"Accessories\", \"brand\": \"Razer\", \"product\": \"Razer Base Station V2 Chroma - Chroma Enabled Headset Stand with USB 3.1 Hub and 7.1 Surround Sound - Quartz - FRML Packaging\", \"variant\": \"Quartz\", \"price_sgd\": 129.9},\n {\"category\": \"Accessories\", \"brand\": \"Razer\", \"product\": \"Razer Base Station V2 Chroma - Chroma Enabled Headset Stand with USB 3.1 Hub and 7.1 Surround Sound - Mercury - FRML Packaging\", \"variant\": \"Mercury\", \"price_sgd\": 129.9},\n {\"category\": \"Accessories\", \"brand\": \"Razer\", \"product\": \"Razer Ergonomic Wrist Rest Pro For Full-sized Keyboards - FRML Packaging\", \"variant\": \"Pro For Full-sized Keyboards\", \"price_sgd\": 56.9},\n {\"category\": \"Accessories\", \"brand\": \"Razer\", \"product\": \"Razer Ergonomic Wrist Rest For Full-sized Keyboards - FRML Packaging\", \"variant\": \"For Full-sized Keyboards\", \"price_sgd\": 32.9},\n {\"category\": \"Accessories\", \"brand\": \"Razer\", \"product\": \"Razer Phantom Keycap Upgrade Set - Black - FRML Packaging\", \"variant\": \"Black\", \"price_sgd\": 59.9},\n {\"category\": \"Accessories\", \"brand\": \"Razer\", \"product\": \"Razer Phantom Keycap Upgrade Set - White - FRML Packaging\", \"variant\": \"White\", \"price_sgd\": 59.9},\n {\"category\": \"Accessories\", \"brand\": \"Razer\", \"product\": \"Razer PBT Keycap + Coiled Cable Upgrade Set - Classic Black - FRML Packaging\", \"variant\": \"Classic Black\", \"price_sgd\": 74.9},\n {\"category\": \"Accessories\", \"brand\": \"Razer\", \"product\": \"Razer PBT Keycap + Coiled Cable Upgrade Set - Mercury White - FRML Packaging\", \"variant\": \"Mercury White\", \"price_sgd\": 74.9},\n {\"category\": \"Accessories\", \"brand\": \"Razer\", \"product\": \"Razer PBT Keycap + Coiled Cable Upgrade Set - Quartz Pink - FRML Packaging\", \"variant\": \"Quartz Pink\", \"price_sgd\": 74.9},\n {\"category\": \"Accessories\", \"brand\": \"Razer\", \"product\": \"Razer PBT Keycap + Coiled Cable Upgrade Set - Razer Green - FRML Packaging\", \"variant\": \"Razer Green\", \"price_sgd\": 74.9},\n {\"category\": \"Accessories\", \"brand\": \"Razer\", \"product\": \"Razer PBT Keycap Upgrade Set - Classic Black - FRML Packaging\", \"variant\": \"Classic Black\", \"price_sgd\": 48.9},\n {\"category\": \"Accessories\", \"brand\": \"Razer\", \"product\": \"Razer PBT Keycap Upgrade Set - Mercury White - FRML Packaging\", \"variant\": \"Mercury White\", \"price_sgd\": 48.9},\n {\"category\": \"Accessories\", \"brand\": \"Razer\", \"product\": \"Razer PBT Keycap Upgrade Set - Quartz Pink - FRML Packaging\", \"variant\": \"Quartz Pink\", \"price_sgd\": 48.9},\n {\"category\": \"Accessories\", \"brand\": \"Razer\", \"product\": \"Razer PBT Keycap Upgrade Set - Razer Green - FRML Packaging\", \"variant\": \"Razer Green\", \"price_sgd\": 48.9},\n {\"category\": \"Accessories\", \"brand\": \"Razer\", \"product\": \"Razer Gaming Finger Sleeve\", \"price_sgd\": 14.9},\n {\"category\": \"Accessories\", \"brand\": \"Razer\", \"product\": \"Razer Ergonomic Wrist Rest for Tenkeyless Keyboards - FRML Packaging\", \"variant\": \"for Tenkeyless Keyboards\", \"price_sgd\": 29.9},\n {\"category\": \"Accessories\", \"brand\": \"Razer\", \"product\": \"Razer Ergonomic Wrist Rest for Mini Keyboards - FRML Packaging\", \"variant\": \"for Mini Keyboards\", \"price_sgd\": 29.9},\n {\"category\": \"Accessories\", \"brand\": \"Razer\", \"product\": \"Razer Mouse Dock Pro - FRML Packaging\", \"price_sgd\": 119.9},\n {\"category\": \"Accessories\", \"brand\": \"Razer\", \"product\": \"Razer Mouse Dock Chroma – FRML Packaging\", \"price_sgd\": 79.9},\n {\"category\": \"Accessories\", \"brand\": \"Razer\", \"product\": \"Razer Mouse Bungee V3 Chroma - FRML Packaging\", \"price_sgd\": 59.9},\n {\"category\": \"Gaming Chair\", \"brand\": \"Razer\", \"product\": \"Razer Fujin Headrest - FRML Packaging\", \"price_sgd\": 199.9},\n {\"category\": \"Gaming Chair\", \"brand\": \"Razer\", \"product\": \"Razer Fujin Pro - Fully Adjustable Mesh Gaming Chair - NASA+AP Packaging\", \"price_sgd\": 1499.0},\n {\"category\": \"Gaming Chair\", \"brand\": \"Razer\", \"product\": \"Razer Fujin – Mesh Gaming Chair - NASA+AP Packaging\", \"price_sgd\": 939.0},\n {\"category\": \"Gaming Chair\", \"brand\": \"Razer\", \"product\": \"Razer Iskur - Gaming chair with built-in lumbar support\", \"price_sgd\": 749.9},\n {\"category\": \"Gaming Chair\", \"brand\": \"Razer\", \"product\": \"Razer Iskur Gaming chair with built-in lumbar support - Black Colour\", \"variant\": \"Black\", \"price_sgd\": 749.9},\n {\"category\": \"Gaming Chair\", \"brand\": \"Razer\", \"product\": \"Razer Iskur - Dark Gray Fabric - Gaming Chair With Built In Lumbar Support - NASA + AP Packaging\", \"variant\": \"Dark Gray Fabric\", \"price_sgd\": 749.9},\n {\"category\": \"Gaming Chair\", \"brand\": \"Razer\", \"product\": \"Razer Iskur X - Ergonomic Gaming Chair\", \"price_sgd\": 599.9},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin CABLE,CAT6,UTP,RJ45M/M,10M,BLU,PATCH,SNAGLESS A3L980bt10MBLUS\", \"price_sgd\": 22.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin CABLE,HDMI 2.1, M/M, 2M,BLACK AV10175bt2MBKV2\", \"price_sgd\": 59.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin CABLE,HDMI 2.1, M/M, 1M,BLACK AV10176bt1M-BLK\", \"price_sgd\": 69.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin CABLE,HDMI 2.1, M/M, 2M,BLACK AV10176bt2M-BLK\", \"price_sgd\": 85.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin ADAPTER, USB-C TO VGA, 60W PD, BLK AVC001btBK\", \"price_sgd\": 19.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin ADAPTER, USB-C TO HDMI, 60W PD, BLK AVC002btBK\", \"price_sgd\": 69.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin USB-C Video Adapter AVC003btBK\", \"price_sgd\": 109.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin USB-C 5-IN-1 MULTIPORT ADAPTER AVC007BTSGY\", \"price_sgd\": 79.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin USB-C 7-IN-1 MULTIPORT ADAPTER AVC009btSGY\", \"price_sgd\": 99.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin SURGE,4OT,525J,2M, 2 USB-2.4A SHARED BSV401sa2M\", \"price_sgd\": 55.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin SURGE,6OT,650J,2M, 2 USB-2.4A SHARED BSV604sa2M\", \"price_sgd\": 63.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin SURGE,80T,900J,2M, 2 USB-2.4A SHARED BSV804sa2M\", \"price_sgd\": 79.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin USB-A TO LTG, SILICONE, 1M, BLK CAA008bt1MBK\", \"variant\": \"BLK\", \"price_sgd\": 27.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin USB-A TO LTG, SILICONE, 1M, BLUE CAA008bt1MBL\", \"variant\": \"BLUE\", \"price_sgd\": 27.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin USB-A TO LTG, SILICONE, 1M, PINK CAA008BT1MPK\", \"variant\": \"PINK\", \"price_sgd\": 27.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin USB-A TO LTG, SILICONE, 1M, WHT CAA008bt1MWH\", \"variant\": \"WHT\", \"price_sgd\": 27.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin CABLE,THUNDERBOLT 3,C-C,40Gbps,.5M,BLACK,5A F2CD084bt0.5MBK\", \"price_sgd\": 59.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin ADAPTER,USB-C,HDMI,4K,60HZ,BLACK F2CU038btBLK\", \"price_sgd\": 79.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin USB-C 4-PORT MINI HUB,3.0,BLK F4U090btBLK\", \"price_sgd\": 90.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin USB-C MULTIMEDIA HUB+ POWER,SPACE GRAY F4U092btSGY\", \"price_sgd\": 136.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin KEYCHAIN , PC, PINK F8W973btPNK\", \"price_sgd\": 11.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin STRAP , PC, PINK F8W974btPNK\", \"price_sgd\": 11.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin ADAPTER, USB-C TO GIGABIT ETHERNET, 60W PD, BLK INC001btBK\", \"price_sgd\": 55.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin USB-C DUAL DISPLAY DOCK INC002qcBK\", \"price_sgd\": 299.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin USB-C 11-IN-1 MULTIPORT DOCK INC004btSGY\", \"price_sgd\": 145.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin THUNDERBOLT 4 CABLE 2M ACTIVE INZ002BT2MBK\", \"price_sgd\": 115.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin GLASS,EZ TRAY,APPLE,13 MINI,TEMPERED GLASS AM OVA068zz\", \"price_sgd\": 24.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin GLASS,EZ TRAY,APPLE,13/13 PRO,TEMPERED GLASS AM OVA069zz\", \"price_sgd\": 24.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin GLASS,EZ TRAY,APPLE,13 PRO MAX,TEMPERED GLASS AM OVA070zz\", \"price_sgd\": 24.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin GLASS, EZ TRAY, 2022 C, TEMPERED GLASS AM OVA101zz\", \"price_sgd\": 24.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin GLASS, EZ TRAY, 2022 D, TEMPERED GLASS AM OVA102zz\", \"price_sgd\": 24.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin GLASS, EZ TRAY, 2022 C, LAS GLASS AM OVA103zz\", \"price_sgd\": 26.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin GLASS, EZ TRAY, 2022 D, LAS GLASS AM OVA104zz\", \"price_sgd\": 26.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin 20W AC CHARGER, STANDALONE, WHT WCA003myWH\", \"price_sgd\": 25.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin PD 25W PPS USB-C WALL CHARGER WCA004myWH\", \"price_sgd\": 29.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin 63W USB-C CHARGER,GAN,50C/18C,WHT WCH003myWH\", \"price_sgd\": 69.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin 108W USB-C CHARGER,GAN,4-PORT,WHT,2M WCH010MYWH\", \"price_sgd\": 119.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin 65W DUAL USB-C GAN WALL CHARGER WITH WCH013MYWH\", \"price_sgd\": 75.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin MAGSAFE PAD WITH STAND, NO PSU, BK WIA004btBK\", \"variant\": \"BK\", \"price_sgd\": 99.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin MAGSAFE PAD WITH STAND, NO PSU, BL WIA004btBL\", \"variant\": \"BL\", \"price_sgd\": 99.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin MAGSAFE PAD WITH STAND, NO PSU, WH WIA004btWH\", \"variant\": \"WH\", \"price_sgd\": 99.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin MAGNET PAD 7.5W, PSU, BK WIA005myBK\", \"variant\": \"BK\", \"price_sgd\": 59.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin MAGNET PAD 7.5W, PSU, WH WIA005myWH\", \"variant\": \"WH\", \"price_sgd\": 59.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin STAND,15W,PSU,BLACK WIB002myBK\", \"variant\": \"BLACK\", \"price_sgd\": 59.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin STAND,15W,PSU,WHITE WIB002myWH\", \"variant\": \"WHITE\", \"price_sgd\": 59.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin MAGNET STAND 7.5W, PSU, BK WIB003myBK\", \"variant\": \"BK\", \"price_sgd\": 69.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin MAGNET STAND 7.5W, PSU, WH WIB003myWH\", \"variant\": \"WH\", \"price_sgd\": 69.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin STAND/PAD/PUCK,PSU,BLACK WIZ001myBK\", \"variant\": \"BLACK\", \"price_sgd\": 159.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin STAND/PAD/PUCK,PSU,WHITE WIZ001myWH\", \"variant\": \"WHITE\", \"price_sgd\": 159.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin DUAL PAD,15W,PSU,BLACK WIZ008myBK\", \"variant\": \"BLACK\", \"price_sgd\": 99.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin DUAL PAD,15W,PSU,WHITE WIZ008myWH\", \"variant\": \"WHITE\", \"price_sgd\": 99.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin MAGSAFE 2/1 STAND, BK WIZ010myBK\", \"variant\": \"BK\", \"price_sgd\": 132.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin MAGSAFE 2/1 STAND, WH WIZ010myWH\", \"variant\": \"WH\", \"price_sgd\": 132.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin 3-IN-1 WIRELESS CHARGING PAD WITH MAGSAFE WIZ016myBK\", \"variant\": \"BK\", \"price_sgd\": 209.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin 3-IN-1 WIRELESS CHARGING PAD WITH MAGSAFE WIZ016myWH\", \"variant\": \"WH\", \"price_sgd\": 209.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin 3-IN-1 WIRELESS CHARGING STAND WITH WIZ017MYBK\", \"variant\": \"BK\", \"price_sgd\": 209.0},\n {\"category\": \"BELKIN MARCH 2023 PROMOTION\", \"brand\": \"Belkin\", \"product\": \"Belkin 3-IN-1 WIRELESS CHARGING STAND WITH WIZ017MYWH\", \"variant\": \"WH\", \"price_sgd\": 209.0},\n {\"category\": \"COOLER MASTER MARCH 2023 PROMOTION\", \"brand\": \"Cooler Master\", \"product\": \"MCC-C700M-MG5N-S00 CM COSMOS C700M ARGB TOWER W/T.GLASS\", \"price_sgd\": 565.72},\n {\"category\": \"COOLER MASTER MARCH 2023 PROMOTION\", \"brand\": \"Cooler Master\", \"product\": \"H700E-IGNN-S00 CM HAF700 EVO ARGB TOWER WITH T.G\", \"price_sgd\": 660.17},\n {\"category\": \"COOLER MASTER MARCH 2023 PROMOTION\", \"brand\": \"Cooler Master\", \"product\": \"MCS-S600-KG5N-S00 CM SILENCIO S600 ATX CASE WITH TG / SD CARD READER\", \"price_sgd\": 132.44},\n {\"category\": \"COOLER MASTER MARCH 2023 PROMOTION\", \"brand\": \"Cooler Master\", \"product\": \"MCS-S400-KG5N-S00 CM SILENCIO S400 m-ATX CASE WITH TG /SDCARD READER\", \"price_sgd\": 114.67},\n {\"category\": \"COOLER MASTER MARCH 2023 PROMOTION\", \"brand\": \"Cooler Master\", \"product\": \"MCF-MF700-KGNN-S00 CM MASTERFRAME 700 OPEN-AIR FRAME\", \"price_sgd\": 272.94},\n {\"category\": \"COOLER MASTER MARCH 2023 PROMOTION\", \"brand\": \"Cooler Master\", \"product\": \"MCM-EG200-KNNA55-S00 CM MASTERCASE EG200 eGPU WITH SFX550 GOLD PSU\", \"price_sgd\": 471.28},\n {\"category\": \"COOLER MASTER MARCH 2023 PROMOTION\", \"brand\": \"Cooler Master\", \"product\": \"MCM-H500M-IHNN-S00 CM MASTERCASE H500M ARGB CASE WITH 4 T.G\", \"price_sgd\": 282.39},\n {\"category\": \"COOLER MASTER MARCH 2023 PROMOTION\", \"brand\": \"Cooler Master\", \"product\": \"MCM-H500-IGNN-S01 CM MASTERCASE H500 ARGB CASE WITH T.G\", \"price_sgd\": 159.61},\n {\"category\": \"COOLER MASTER MARCH 2023 PROMOTION\", \"brand\": \"Cooler Master\", \"product\": \"MCB-CM694-KG5N-S00 CM MASTERBOX CM694 ATX CASE WITH T.G\", \"price_sgd\": 178.5},\n {\"category\": \"COOLER MASTER MARCH 2023 PROMOTION\", \"brand\": \"Cooler Master\", \"product\": \"MCB-D500D-WGNN-S01 CM MASTERBOX TD500 MESH ARGB ATX CASE - WHITE\", \"variant\": \"WHITE\", \"price_sgd\": 141.33},\n {\"category\": \"COOLER MASTER MARCH 2023 PROMOTION\", \"brand\": \"Cooler Master\", \"product\": \"MCB-D500D-KGNN-S01 CM MASTERBOX TD500 MESH ARGB ATX CASE\", \"price_sgd\": 132.44},\n {\"category\": \"COOLER MASTER MARCH 2023 PROMOTION\", \"brand\": \"Cooler Master\", \"product\": \"TD300-WGNN-S00 CM MASTERBOX TD300 MESH ARGB m-ATX CASE - WHITE\", \"variant\": \"WHITE\", \"price_sgd\": 105.78},\n {\"category\": \"COOLER MASTER MARCH 2023 PROMOTION\", \"brand\": \"Cooler Master\", \"product\": \"TD300-KGNN-S00 CM MASTERBOX TD300 MESH ARGB m-ATX CASE\", \"price_sgd\": 105.78},\n {\"category\": \"COOLER MASTER MARCH 2023 PROMOTION\", \"brand\": \"Cooler Master\", \"product\": \"MCB-NR600P-KNNN-S00 CM MASTERBOX NR600P ATX CASE WITH HOTSWAP BAYS\", \"price_sgd\": 187.94},\n {\"category\": \"COOLER MASTER MARCH 2023 PROMOTION\", \"brand\": \"Cooler Master\", \"product\": \"MCB-NR600-KG5N-S00 CM MASTERBOX NR600 ATX CASE WITH T.G / ODD\", \"price_sgd\": 105.78},\n {\"category\": \"COOLER MASTER MARCH 2023 PROMOTION\", \"brand\": \"Cooler Master\", \"product\": \"MCB-NR400-KGNN-S00 CM MASTERBOX NR400 m-ATX CASE WITH T.G\", \"price_sgd\": 88.0},\n {\"category\": \"COOLER MASTER MARCH 2023 PROMOTION\", \"brand\": \"Cooler Master\", \"product\": \"NR200P-MCNN85-SL0 CM MASTERBOX NR200P MAX WITH 850W PSU & 280MM AIO\", \"price_sgd\": 471.28},\n {\"category\": \"COOLER MASTER MARCH 2023 PROMOTION\", \"brand\": \"Cooler Master\", \"product\": \"MCB-NR200P-PCNN-S00 CM MASTERBOX NR200P SFF m-ITX CASE WITH T.G PURPLE\", \"variant\": \"PURPLE\", \"price_sgd\": 150.22},\n {\"category\": \"COOLER MASTER MARCH 2023 PROMOTION\", \"brand\": \"Cooler Master\", \"product\": \"MCB-NR200P-OCNN-S00 CM MASTERBOX NR200P SFF m-ITX CASE WITH T.G ORANGE\", \"variant\": \"ORANGE\", \"price_sgd\": 150.22},\n {\"category\": \"COOLER MASTER MARCH 2023 PROMOTION\", \"brand\": \"Cooler Master\", \"product\": \"MCB-NR200P-KGNN-S00 CM MASTERBOX NR200P SFF m-ITX CASE WITH T.G\", \"price_sgd\": 132.44},\n {\"category\": \"COOLER MASTER MARCH 2023 PROMOTION\", \"brand\": \"Cooler Master\", \"product\": \"MCB-NR200P-WGNN-S00 CM MASTERBOX NR200P SFF m-ITX CASE WITH T.G -WHITE\", \"variant\": \"WHITE\", \"price_sgd\": 132.44},\n {\"category\": \"COOLER MASTER MARCH 2023 PROMOTION\", \"brand\": \"Cooler Master\", \"product\": \"MCB-NR200-KNNN-S00 CM MASTERBOX NR200 SFF m-ITX CASE\", \"price_sgd\": 105.78},\n {\"category\": \"COOLER MASTER MARCH 2023 PROMOTION\", \"brand\": \"Cooler Master\", \"product\": \"MCB-NR200-WNNN-S00 CM MASTERBOX NR200 SFF m-ITX CASE - WHITE\", \"variant\": \"WHITE\", \"price_sgd\": 105.78},\n {\"category\": \"COOLER MASTER MARCH 2023 PROMOTION\", \"brand\": \"Cooler Master\", \"product\": \"MB600L2-KN5N-S00 CM MASTERBOX MB600L V2 ATX CASE WITH ODD\", \"price_sgd\": 70.22},\n {\"category\": \"COOLER MASTER MARCH 2023 PROMOTION\", \"brand\": \"Cooler Master\", \"product\": \"MB540-KGNN-S00 CM MASTERBOX MB540 ARGB ATX CASE WITH T.G\", \"price_sgd\": 141.33},\n {\"category\": \"COOLER MASTER MARCH 2023 PROMOTION\", \"brand\": \"Cooler Master\", \"product\": \"MCB-B530P-KHNN-S01 CM MASTERBOX MB530 ARGB ATX CASE WITH 3 T.G\", \"price_sgd\": 150.22},\n {\"category\": \"COOLER MASTER MARCH 2023 PROMOTION\", \"brand\": \"Cooler Master\", \"product\": \"MCB-B520-KGNN-RGA CM MASTERBOX MB520 ARGB ATX CASE WITH T.G\", \"price_sgd\": 114.67},\n {\"category\": \"COOLER MASTER MARCH 2023 PROMOTION\", \"brand\": \"Cooler Master\", \"product\": \"MCB-B511D-KGNN-RGA CM MASTERBOX MB511 ARGB ATX CASE WITH T.G\", \"price_sgd\": 114.67},\n {\"category\": \"COOLER MASTER MARCH 2023 PROMOTION\", \"brand\": \"Cooler Master\", \"product\": \"MCB-B320L-KGNN-S02 CM MASTERBOX MB320L ARGB m-ATX CASE WITH T.G\", \"price_sgd\": 88.0},\n {\"category\": \"COOLER MASTER MARCH 2023 PROMOTION\", \"brand\": \"Cooler Master\", \"product\": \"MCB-B311L-KGNN-S02 CM MASTERBOX MB311L ARGB m-ATX CASE WITH T.G\", \"price_sgd\": 88.0},\n {\"category\": \"COOLER MASTER MARCH 2023 PROMOTION\", \"brand\": \"Cooler Master\", \"product\": \"MB500-KGNN-S00 CM MASTERBOX 500 ARGB ATX CASE\", \"price_sgd\": 114.67},\n {\"category\": \"COOLER MASTER MARCH 2023 PROMOTION\", \"brand\": \"Cooler Master\", \"product\": \"E500-KN5N-S00 CM ELITE 500 ATX CASE WITH ODD\", \"price_sgd\": 70.22},\n {\"category\": \"Power Supply\", \"brand\": \"Cooler Master\", \"product\": \"MPG-8501-AFBAP-XUK CM XG PLUS PLATINUM 850 FULL MODULAR ARGB PSU\", \"warranty\": \"10Y\", \"price_sgd\": 360.8},\n {\"category\": \"Power Supply\", \"brand\": \"Cooler Master\", \"product\": \"MPG-7501-AFBAP-XUK CM XG PLUS PLATINUM 750 FULL MODULAR ARGB PSU\", \"warranty\": \"10Y\", \"price_sgd\": 321.69},\n {\"category\": \"Power Supply\", \"brand\": \"Cooler Master\", \"product\": \"MPG-8501-AFBAP-UK CM XG PLATINUM 850 FULL MODULAR PSU\", \"warranty\": \"10Y\", \"price_sgd\": 263.02},\n {\"category\": \"Power Supply\", \"brand\": \"Cooler Master\", \"product\": \"MPG-7501-AFBAP-UK CM XG PLATINUM 750 FULL MODULAR PSU\", \"warranty\": \"10Y\", \"price_sgd\": 223.91},\n {\"category\": \"Power Supply\", \"brand\": \"Cooler Master\", \"product\": \"MPY-8501-SFHAGV-WK CM V SFX GOLD 850 FULL MODULAR WHITE PSU\", \"warranty\": \"10Y\", \"price_sgd\": 233.69},\n {\"category\": \"Power Supply\", \"brand\": \"Cooler Master\", \"product\": \"MPY-7501-SFHAGV-WK CM V SFX GOLD 750 FULL MODULAR WHITE PSU\", \"warranty\": \"10Y\", \"price_sgd\": 214.13},\n {\"category\": \"Power Supply\", \"brand\": \"Cooler Master\", \"product\": \"MPY-8501-SFHAGV-UK CM V SFX GOLD 850 FULL MODULAR PSU\", \"warranty\": \"10Y\", \"price_sgd\": 223.91},\n {\"category\": \"Power Supply\", \"brand\": \"Cooler Master\", \"product\": \"MPY-7501-SFHAGV-UK CM V SFX GOLD 750 FULL MODULAR PSU\", \"warranty\": \"10Y\", \"price_sgd\": 204.36},\n {\"category\": \"Power Supply\", \"brand\": \"Cooler Master\", \"product\": \"MPY-6501-SFHAGV-UK CM V SFX GOLD 650 FULL MODULAR PSU\", \"warranty\": \"10Y\", \"price_sgd\": 184.8},\n {\"category\": \"Power Supply\", \"brand\": \"Cooler Master\", \"product\": \"MPZ-D001-AFBAPV-UK CM V PLATINUM 1300 FULL MODULAR PSU\", \"warranty\": \"10Y\", \"price_sgd\": 419.47},\n {\"category\": \"Power Supply\", \"brand\": \"Cooler Master\", \"product\": \"MPZ-A001-AFBAPV-UK CM V PLATINUM 1000 FULL MODULAR PSU\", \"warranty\": \"10Y\", \"price_sgd\": 360.8},\n {\"category\": \"Power Supply\", \"brand\": \"Cooler Master\", \"product\": \"MPZ-8501-AFBAPV-UK CM V PLATINUM 850 FULL MODULAR PSU\", \"warranty\": \"10Y\", \"price_sgd\": 311.91},\n {\"category\": \"Power Supply\", \"brand\": \"Cooler Master\", \"product\": \"MPY-850V-AFBAG-UK CM V GOLD V2 850 FULL MODULAR PSU\", \"warranty\": \"10Y\", \"price_sgd\": 223.91},\n {\"category\": \"Power Supply\", \"brand\": \"Cooler Master\", \"product\": \"MPY-750V-AFBAG-UK CM V GOLD V2 750 FULL MODULAR PSU\", \"warranty\": \"10Y\", \"price_sgd\": 204.36},\n {\"category\": \"Power Supply\", \"brand\": \"Cooler Master\", \"product\": \"MPY-650V-AFBAG-UK CM V GOLD V2 650 FULL MODULAR PSU\", \"warranty\": \"10Y\", \"price_sgd\": 184.8},\n {\"category\": \"Power Supply\", \"brand\": \"Cooler Master\", \"product\": \"MPY-750V-AGBAG-UK CM V GOLD V2 750 FULL MODULAR WHITE PSU\", \"warranty\": \"10Y\", \"price_sgd\": 214.13},\n {\"category\": \"Power Supply\", \"brand\": \"Cooler Master\", \"product\": \"MPY-650V-AGBAG-UK CM V GOLD V2 650 FULL MODULAR WHITE PSU\", \"warranty\": \"10Y\", \"price_sgd\": 194.58},\n {\"category\": \"Power Supply\", \"brand\": \"Cooler Master\", \"product\": \"MPE-C501-AFCAG-3UK CM MWE GOLD V2 1250W FULL MODULAR ATX3 PSU\", \"price_sgd\": 341.24},\n {\"category\": \"Power Supply\", \"brand\": \"Cooler Master\", \"product\": \"MPE-A501-AFCAG-3UK CM MWE GOLD V2 1050W FULL MODULAR ATX3 PSU\", \"price_sgd\": 311.92},\n {\"category\": \"Power Supply\", \"brand\": \"Cooler Master\", \"product\": \"MPE-8501-AFAAG-UK CM MWE GOLD V2 850W FULL MODULAR PSU\", \"warranty\": \"5Y\", \"price_sgd\": 184.8},\n {\"category\": \"Power Supply\", \"brand\": \"Cooler Master\", \"product\": \"MPE-7501-AFAAG-UK CM MWE GOLD V2 750W FULL MODULAR PSU\", \"warranty\": \"5Y\", \"price_sgd\": 165.24},\n {\"category\": \"Power Supply\", \"brand\": \"Cooler Master\", \"product\": \"MPE-6501-AFAAG-UK CM MWE GOLD V2 650W FULL MODULAR PSU\", \"warranty\": \"5Y\", \"price_sgd\": 145.69},\n {\"category\": \"Power Supply\", \"brand\": \"Cooler Master\", \"product\": \"MPW-8001-ACAAG-UK CM G800 GOLD NON MODULAR PSU\", \"warranty\": \"5Y\", \"price_sgd\": 131.28},\n {\"category\": \"Power Supply\", \"brand\": \"Cooler Master\", \"product\": \"MPE-5001-ACABW-UK CM MWE WHITE 500W 80+ 230v EU PSU V2\", \"price_sgd\": 79.11},\n {\"category\": \"Power Supply\", \"brand\": \"Cooler Master\", \"product\": \"MPE-4501-ACABW-UK CM MWE WHITE 450W 80+ 230v EU PSU V2\", \"price_sgd\": 70.22}\n]}"
 }

@@ -4,65 +4,65 @@
   "page_number": 24,
   "method": "text_layer_llm",
   "provider": "gemini",
-  "model": "gemini-3.5-flash-lite",
+  "model": "gemini-3.8-flash",
   "rows": [
     {
       "category": "DIY Desktop",
       "brand": "Bizgram",
-      "product": "Bizgram KPC-37",
+      "product": "Cruzer Gaming Bizgram KPC-37",
       "variant": null,
       "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 1475.0
+      "warranty": "3Y",
+      "price_sgd": 1420.0
     },
     {
       "category": "DIY Desktop",
       "brand": "Bizgram",
-      "product": "Bizgram KPC-38",
+      "product": "Focus Gaming Bizgram KPC-38",
       "variant": null,
       "bundle_cpu": null,
-      "warranty": null,
+      "warranty": "3Y",
       "price_sgd": 1595.0
     },
     {
       "category": "DIY Desktop",
       "brand": "Bizgram",
-      "product": "Bizgram KPC-39",
+      "product": "Mercury Gaming Bizgram KPC-39",
       "variant": null,
       "bundle_cpu": null,
-      "warranty": null,
+      "warranty": "3Y",
       "price_sgd": 1808.0
     },
     {
       "category": "DIY Desktop",
       "brand": "Bizgram",
-      "product": "Bizgram KPC-40",
+      "product": "Crust Gaming Bizgram KPC-40",
       "variant": null,
       "bundle_cpu": null,
-      "warranty": null,
+      "warranty": "3Y",
       "price_sgd": 1868.0
     },
     {
       "category": "DIY Desktop",
       "brand": "Bizgram",
-      "product": "Bizgram KPC-41",
+      "product": "Fury Gaming Bizgram KPC-41",
       "variant": null,
       "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 1310.0
+      "warranty": "3Y",
+      "price_sgd": 1475.0
     },
     {
       "category": "DIY Desktop",
       "brand": "Bizgram",
-      "product": "Bizgram KPC-42",
+      "product": "Beast Gaming Bizgram KPC-42",
       "variant": null,
       "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 1420.0
+      "warranty": "3Y",
+      "price_sgd": 1310.0
     }
   ],
   "numeric_tokens_in_source": 170,
   "status": "quarantined",
-  "quarantine_reason": "numeric_recall: 6/74 = 0.08",
-  "raw_response": "{\"rows\":[{\"category\":\"DIY Desktop\",\"brand\":\"Bizgram\",\"product\":\"Bizgram KPC-37\",\"price_sgd\":1475},{\"category\":\"DIY Desktop\",\"brand\":\"Bizgram\",\"product\":\"Bizgram KPC-38\",\"price_sgd\":1595},{\"category\":\"DIY Desktop\",\"brand\":\"Bizgram\",\"product\":\"Bizgram KPC-39\",\"price_sgd\":1808},{\"category\":\"DIY Desktop\",\"brand\":\"Bizgram\",\"product\":\"Bizgram KPC-40\",\"price_sgd\":1868},{\"category\":\"DIY Desktop\",\"brand\":\"Bizgram\",\"product\":\"Bizgram KPC-41\",\"price_sgd\":1310},{\"category\":\"DIY Desktop\",\"brand\":\"Bizgram\",\"product\":\"Bizgram KPC-42\",\"price_sgd\":1420}]}\n{\"rows\": []}"
+  "quarantine_reason": "invalid_response: no rows returned for a page with numbers",
+  "raw_response": "{\"rows\": [\n  {\"category\": \"DIY Desktop\", \"brand\": \"Bizgram\", \"product\": \"Cruzer Gaming Bizgram KPC-37\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": \"3Y\", \"price_sgd\": 1420},\n  {\"category\": \"DIY Desktop\", \"brand\": \"Bizgram\", \"product\": \"Focus Gaming Bizgram KPC-38\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": \"3Y\", \"price_sgd\": 1595},\n  {\"category\": \"DIY Desktop\", \"brand\": \"Bizgram\", \"product\": \"Mercury Gaming Bizgram KPC-39\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": \"3Y\", \"price_sgd\": 1808},\n  {\"category\": \"DIY Desktop\", \"brand\": \"Bizgram\", \"product\": \"Crust Gaming Bizgram KPC-40\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": \"3Y\", \"price_sgd\": 1868},\n  {\"category\": \"DIY Desktop\", \"brand\": \"Bizgram\", \"product\": \"Fury Gaming Bizgram KPC-41\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": \"3Y\", \"price_sgd\": 1475},\n  {\"category\": \"DIY Desktop\", \"brand\": \"Bizgram\", \"product\": \"Beast Gaming Bizgram KPC-42\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": \"3Y\", \"price_sgd\": 1310}\n]}\n{\"rows\": []}"
 }
