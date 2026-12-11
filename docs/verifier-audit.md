@@ -59,7 +59,15 @@ Honest caveats on that number:
 
 ## Bakeoff
 
-The bakeoff on the complete golden set (run 48400303296) scored few providers: most rows are `router_exhausted` (free-tier quota spent), which says nothing about extraction quality. Scored text pages: nvidia mean F1 0.66 over 8 pages, gemini 2 pages at 1.00 and 0.97. Groq and the scanned pages have no scored result, so no provider is demonstrably under 0.5 F1 and none has been dropped. This is a null result until the rerun after a quota reset.
+Rerun on the 17-page golden set (run 48783725068, committed c5d09d0, 2026-12-11). Most gemini, groq and scanned-page rows are still `router_exhausted` (free-tier quota), which says nothing about quality, so means are over scored pages only:
+
+| provider | scored pages | mean F1 | note |
+|---|---|---|---|
+| gemini | 3 | 0.98 | bizgram_p1 0.96, fuwell_p2 1.00, laser_p2 0.97 |
+| nvidia | 10 | 0.76 | 0.91 to 0.99 on clean text pages; 0.06 to 0.44 on dense matrices (dynacore_p1/p2, bizgram_p3) |
+| groq | 3 | 0.48 | bizgram_p1 1.00, dynacore_p10 0.38, dynacore_p2 0.07 |
+
+Decision: groq is under 0.5 F1 and is dropped from the bakeoff defaults and from the text extraction order (`TEXT_ORDER`). It stays in the vision order and verifier preference, because no scanned-page or verifier-role result exists for it. The evidence is thin (3 pages, 2 of them hard), and the change is reversible by re-adding it. No scanned (vision) page has a scored result from any provider.
 
 ## Honest nulls
 
