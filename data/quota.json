@@ -1,9 +1,11 @@
 {
   "date": "2026-12-11",
   "counts": {
-    "gemini": 94,
-    "zai": 79,
-    "runcrate": 84,
-    "openrouter": 75
+    "gemini": 134,
+    "zai": 106,
+    "runcrate": 132,
+    "openrouter": 111,
+    "requesty": 16,
+    "aihubmix": 3
   }
 }
