@@ -95,13 +95,21 @@ jobs:
           # backoff can outlive the job timeout, so hard-stop the process earlier and
           # still let rollup and the commit step run (pages are saved one by one).
           status=0
-          timeout --signal=TERM 100m uv run python -m hwz_ocr process "${args[@]}" \
+          timeout --signal=TERM 90m uv run python -m hwz_ocr process "${args[@]}" \
             | tee "$RUNNER_TEMP/process.txt" || status=$?
           if [ "$status" -eq 124 ] || [ "$status" -eq 143 ]; then
-            echo "process hit the 100 minute hard stop; committing what finished"
+            echo "process hit the 90 minute hard stop; committing what finished"
           elif [ "$status" -ne 0 ]; then
             exit "$status"
           fi
+      - name: Requalify salvageable quarantined pages
+        # Offline and idempotent: releases quarantined pages whose only failures are
+        # ungrounded rows (#42). Run here, not by hand, so it cannot race the commit.
+        continue-on-error: true
+        run: |
+          for vendor in $(ls data/quarantine); do
+            timeout 6m uv run python -m hwz_ocr requalify --vendor "$vendor" || echo "requalify $vendor skipped ($?)"
+          done
       - name: Roll up prices
         run: uv run python -m hwz_ocr rollup
       - name: Ratchet coverage baseline
