@@ -45,7 +45,8 @@ Most of the drop from 46% came from QA and extraction fixes, not from loosening 
 | first complete golden set (#13) | 21.8% |
 | after grounding fixes | 23.2% |
 | with the vision verifier (#24, #25) | 36.9% |
-| `--verify-scanned` at 0b8310e, 2026-12-10 | **88.58%** (359 injections) |
+| `--verify-scanned` at 0b8310e, 2026-12-10 | 88.58% (359 injections) |
+| `--verify-scanned` at 41c167a (after #42), 2026-12-10 | **90.73%** (356 injections; drop_rows 55.6%, swap_adjacent_prices 69.8%) |
 
 Target: 90%. Per corruption type in the latest run: swap_adjacent_prices 63.6%, drop_rows 44.4%, every other type 100%.
 
@@ -64,5 +65,5 @@ The bakeoff on the complete golden set (run 48400303296) scored few providers: m
 
 - Hack rate is not yet 90% and quarantine is not yet under 20%.
 - The scanned vendors' extraction quality is unmeasured: no provider produced a scored vision page.
-- Hack rate is 91.43% (run on 23f0a4e, 315 injections) but the figure excludes six skipped golden pages.
+- Hack rate is 90.73% (run on 41c167a, 356 injections) but the figure excludes five skipped golden pages (bizgram_p1, pc_themes_p2/p4, tradepac_p2/p8), which fail QA when clean.
 - The dropped-rows gap on published pages is real, at least for bizgram. `requalify --dry-run` on 2026-12-10 (master a6058ad) found 1,264 accepted pages that fail the current gates (bizgram 749, dynacore 182, laser 154, techdeals 89, infinity 58, fuwell 32). Counting them as quarantined would put quarantine near 72% (about 1,954 of 2,696), not the 25.6% in `page_state`. Spot check: bizgram 014e8391 p4 has 679 source price cells but only 479 rows, and rows such as `Asus RT-BE88U` (625) are absent from the published CSV. The old extraction dropped them; the new gates are right to flag them. Getting below 20% needs re-extraction of these pages (chunked, per #16), not looser gates.
