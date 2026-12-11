@@ -1,21 +1,33 @@
 | vendor | method | precision | recall | f1 | price_only_recall | latency | rows (pred/golden) | note |
 |---|---|---|---|---|---|---|---|---|
-| bizgram p1 | baseline_text | 0.00 | 0.00 | 0.00 | 0.00 | 0.5s | 0/194 | partial golden |
-| bizgram p1 | gemini | 0.00 | 0.00 | 0.00 | 0.00 | 5.3s | 0/194 | RuntimeError: quarantined: router_exhausted |
-| bizgram p1 | groq | 0.00 | 0.00 | 0.00 | 0.00 | 0.0s | 0/194 | RuntimeError: quarantined: router_exhausted |
-| bizgram p1 | nvidia | 1.00 | 1.00 | 1.00 | 1.00 | 1793.3s | 1540/194 | partial golden |
-| bizgram p9 | baseline_text | 0.00 | 0.00 | 0.00 | 0.00 | 0.1s | 0/37 |  |
-| bizgram p9 | gemini | 0.00 | 0.00 | 0.00 | 0.00 | 4.4s | 0/37 | RuntimeError: quarantined: router_exhausted |
-| bizgram p9 | groq | 0.00 | 0.00 | 0.00 | 0.00 | 0.0s | 0/37 | RuntimeError: quarantined: router_exhausted |
-| bizgram p9 | nvidia | 0.00 | 0.00 | 0.00 | 0.00 | 2.8s | 0/37 | RuntimeError: quarantined: invalid_response: no rows returned for a page with numbers |
-| dynacore p1 | baseline_text | 0.00 | 0.00 | 0.00 | 0.00 | 0.3s | 0/134 |  |
-| dynacore p1 | gemini | 0.00 | 0.00 | 0.00 | 0.00 | 4.8s | 0/134 | RuntimeError: quarantined: router_exhausted |
-| dynacore p1 | groq | 0.00 | 0.00 | 0.00 | 0.00 | 0.0s | 0/134 | RuntimeError: quarantined: router_exhausted |
-| dynacore p1 | nvidia | 0.28 | 0.56 | 0.37 | 0.98 | 294.8s | 269/134 |  |
-| dynacore p2 | baseline_text | 0.00 | 0.00 | 0.00 | 0.00 | 0.5s | 0/176 | partial golden |
-| dynacore p2 | gemini | 0.00 | 0.00 | 0.00 | 0.00 | 4.5s | 0/176 | RuntimeError: quarantined: router_exhausted |
-| dynacore p2 | groq | 0.00 | 0.00 | 0.00 | 0.00 | 0.1s | 0/176 | RuntimeError: quarantined: router_exhausted |
-| dynacore p2 | nvidia | 0.16 | 0.16 | 0.16 | 1.00 | 2019.8s | 2185/176 | partial golden |
+| bizgram p1 | baseline_text | 0.00 | 0.00 | 0.00 | 0.00 | 0.8s | 0/194 | partial golden |
+| bizgram p1 | gemini | 1.00 | 0.93 | 0.96 | 1.00 | 78.7s | 640/194 | partial golden |
+| bizgram p1 | groq | 1.00 | 1.00 | 1.00 | 1.00 | 27.5s | 224/194 | partial golden |
+| bizgram p1 | nvidia | 1.00 | 1.00 | 1.00 | 1.00 | 2263.9s | 1626/194 | partial golden |
+| bizgram p3 | baseline_text | 0.00 | 0.00 | 0.00 | 0.00 | 1.1s | 0/757 |  |
+| bizgram p3 | gemini | 0.00 | 0.00 | 0.00 | 0.00 | 4.5s | 0/757 | RuntimeError: quarantined: router_exhausted |
+| bizgram p3 | groq | 0.00 | 0.00 | 0.00 | 0.00 | 34.9s | 0/757 | RuntimeError: quarantined: router_exhausted |
+| bizgram p3 | nvidia | 0.27 | 0.99 | 0.43 | 1.00 | 2947.4s | 2822/757 |  |
+| bizgram p5 | baseline_text | 0.00 | 0.00 | 0.00 | 0.00 | 1.1s | 0/758 |  |
+| bizgram p5 | gemini | 0.00 | 0.00 | 0.00 | 0.00 | 4.6s | 0/758 | RuntimeError: quarantined: router_exhausted |
+| bizgram p5 | groq | 0.00 | 0.00 | 0.00 | 0.00 | 0.2s | 0/758 | RuntimeError: quarantined: router_exhausted |
+| bizgram p5 | nvidia | 0.99 | 0.93 | 0.96 | 0.95 | 652.2s | 717/758 |  |
+| bizgram p9 | baseline_text | 0.00 | 0.00 | 0.00 | 0.00 | 0.2s | 0/37 |  |
+| bizgram p9 | gemini | 0.00 | 0.00 | 0.00 | 0.00 | 4.5s | 0/37 | RuntimeError: quarantined: router_exhausted |
+| bizgram p9 | groq | 0.00 | 0.00 | 0.00 | 0.00 | 2.2s | 0/37 | RuntimeError: quarantined: invalid_response: no rows returned for a page with numbers |
+| bizgram p9 | nvidia | 0.00 | 0.00 | 0.00 | 0.00 | 2.3s | 0/37 | RuntimeError: quarantined: invalid_response: no rows returned for a page with numbers |
+| dynacore p1 | baseline_text | 0.00 | 0.00 | 0.00 | 0.00 | 0.5s | 0/134 |  |
+| dynacore p1 | gemini | 0.00 | 0.00 | 0.00 | 0.00 | 4.4s | 0/134 | RuntimeError: quarantined: router_exhausted |
+| dynacore p1 | groq | 0.00 | 0.00 | 0.00 | 0.00 | 0.2s | 0/134 | RuntimeError: quarantined: router_exhausted |
+| dynacore p1 | nvidia | 0.33 | 0.65 | 0.44 | 0.98 | 380.4s | 266/134 |  |
+| dynacore p10 | baseline_text | 0.00 | 0.00 | 0.00 | 0.00 | 0.2s | 0/25 |  |
+| dynacore p10 | gemini | 0.00 | 0.00 | 0.00 | 0.00 | 4.5s | 0/25 | RuntimeError: quarantined: router_exhausted |
+| dynacore p10 | groq | 0.86 | 0.24 | 0.38 | 0.24 | 34.5s | 7/25 |  |
+| dynacore p10 | nvidia | 0.86 | 1.00 | 0.93 | 1.00 | 61.5s | 29/25 |  |
+| dynacore p2 | baseline_text | 0.00 | 0.00 | 0.00 | 0.00 | 0.9s | 0/176 | partial golden |
+| dynacore p2 | gemini | 0.00 | 0.00 | 0.00 | 0.00 | 4.4s | 0/176 | RuntimeError: quarantined: router_exhausted |
+| dynacore p2 | groq | 0.09 | 0.06 | 0.07 | 0.63 | 17.9s | 117/176 | partial golden |
+| dynacore p2 | nvidia | 0.06 | 0.06 | 0.06 | 1.00 | 2545.6s | 2248/176 | partial golden |
 | fuwell p2 | baseline_text | 1.00 | 0.40 | 0.57 | 0.40 | 0.4s | 135/340 |  |
 | fuwell p2 | gemini | 1.00 | 1.00 | 1.00 | 1.00 | 51.9s | 340/340 |  |
 | fuwell p2 | groq | 0.00 | 0.00 | 0.00 | 0.00 | 0.0s | 0/340 | RuntimeError: quarantined: router_exhausted |
