@@ -3,11 +3,1272 @@
   "vendor": "bizgram",
   "page_number": 1,
   "method": "text_layer_llm",
-  "provider": "gemini",
-  "model": "gemini-3.5-flash-lite",
-  "rows": [],
+  "provider": "zai",
+  "model": "glm-4.7-flash",
+  "rows": [
+    {
+      "category": "Fortune PC",
+      "brand": "Asus",
+      "product": "Asus TUF GAMING B760M-PLUS WIFI MATX",
+      "variant": "32GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 329.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "MSI",
+      "product": "MSI MPG Z790 EDGE TI MAX WIFI",
+      "variant": "96GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 599.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "MSI",
+      "product": "MSI Z890 GAMING PLUS WIFI",
+      "variant": "6000 MT/s 2 x 16GB Ram",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 499.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Asus",
+      "product": "Asus PRIME B760M-A WIFI MATX",
+      "variant": "32GB",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 299.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Asus",
+      "product": "Asus TUF GAMING B760M-PLUS WIFI",
+      "variant": "MATX",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2338.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Lexar",
+      "product": "LEXAR NM710 1TB NVME Gen4 (5000R/4000W)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2980.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "MSI",
+      "product": "MSI GeForce RTX 4070 SUPER 12G GAMING X",
+      "variant": "SLIM",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2436.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Lexar",
+      "product": "LEXAR NM620 1TB NVME 3500MB/s",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3175.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Galax",
+      "product": "Galax RTX 4060 EX White 1-Click OC 8GB GDDR6",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3175.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "FSP",
+      "product": "FSP VITA GM 850W 80+ Gold FM ATX3.1+Gen5.1",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3175.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "ID-Cooling",
+      "product": "ID-Cooling FX240 INF - BLACK",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3175.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Lian Li",
+      "product": "Lian Li O11 Vision Compact White",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3175.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Tecware",
+      "product": "Tecware Timber TG w/ 4 Fans (White)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3175.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "NZXT",
+      "product": "NZXT F360 RGB Core Fan - Black",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3175.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "be quiet!",
+      "product": "be quiet! SILENT WINGS PRO 4 140mm PWM",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3175.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "MSI",
+      "product": "MSI MPG Z890 CARBON WIFI",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3175.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Asus",
+      "product": "ASUS ROG STRIX Z890-F GAMING WIFI",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": "3Y",
+      "price_sgd": 3175.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Asus",
+      "product": "ASUS TUF GAMING Z890-PRO WIFI (WHITE)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": "3Y",
+      "price_sgd": 3175.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Asus",
+      "product": "Asus TUF GAMING B760M-PLUS WIFI",
+      "variant": "MATX",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3175.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Asus",
+      "product": "TUF GAMING B760M-PLUS WIFI",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2385.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Bizgram",
+      "product": "AU3",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2385.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Fortune PC",
+      "product": "Bizgram AU3",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2385.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Asus",
+      "product": "TUF GAMING B760M-PLUS WIFI",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2655.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Bizgram",
+      "product": "AU4",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2655.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Fortune PC",
+      "product": "Bizgram AU4",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2655.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Asus",
+      "product": "TUF GAMING B760M-PLUS WIFI",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2535.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Bizgram",
+      "product": "AU5",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2535.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Fortune PC",
+      "product": "Bizgram AU5",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2535.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Fortune PC",
+      "product": "Bizgram PBM-A4",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3078.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Fortune PC",
+      "product": "Bizgram BU3",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2385.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Fortune PC",
+      "product": "Bizgram BU4",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2655.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Fortune PC",
+      "product": "Bizgram BU5",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2535.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Fortune PC",
+      "product": "Bizgram PCM-A4",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3078.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Asus",
+      "product": "Asus TUF GAMING B760M-PLUS WIFI",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3979.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Galax",
+      "product": "Galax RTX 4070 Ti EX Gamer White 1-Click OC V2 12GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2365.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Adata",
+      "product": "Adata LEGEND 850 512GB (NVMe 1.4 | HMB)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2646.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "LEXAR",
+      "product": "LEXAR NM790 2TB NVME Gen4 (7400R/6500W)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2888.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "MSI",
+      "product": "MSI MAG Z790 TOMAHAWK MAX WIFI",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3979.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "MSI",
+      "product": "MSI MAG Z790 TOMAHAWK MAX WIFI",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2365.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "ASRock",
+      "product": "ASRock Z890I NOVA WIFI (ITX)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2646.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "MSI",
+      "product": "MSI MAG Z890 TOMAHAWK WIFI",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2888.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Asus",
+      "product": "Asus TUF GAMING B760M-PLUS WIFI MATX",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3033.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Lexar",
+      "product": "LEXAR NM790 4TB NVME Gen4 (7400R/6500W)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 6400.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "MSI",
+      "product": "MSI GeForce RTX 4070 Ti SUPER 16G VENTUS 2",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 6000.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Thermalright",
+      "product": "Thermalright SG Gold 650W (Modular ATX3.1) -",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1.4
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "ID-Cooling",
+      "product": "ID-Cooling FX240 PRO",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 6500.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Tecware",
+      "product": "Tecware VXL EVO ARGB x4 - White",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 850.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "ARCTIC",
+      "product": "ARCTIC P12 PWM PST (Black)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 120.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "MSI",
+      "product": "MSI GeForce RTX 4080 SUPER 16G EXPERT",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3594.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "MSI",
+      "product": "MSI GeForce RTX 4070 Ti SUPER 16G VENTUS 3X",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2940.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "FSP",
+      "product": "FSP VITA GM 850W 80+ Gold FM ATX3.1+Gen5.1",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2555.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "ID Cooling",
+      "product": "ID Cooling IS-55 BLACK",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 240.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Tecware",
+      "product": "Tecware Timber TG w/ 4 fans (Black)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 120.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "be quiet!",
+      "product": "be quiet! SILENT WINGS PRO 4 120mm PWM",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 120.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Lian Li",
+      "product": "Lian Li O11 Vision Compact White",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 120.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "ARCTIC",
+      "product": "ARCTIC P12 Max PWM (Black)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 120.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "NZXT",
+      "product": "NZXT H7 Flow (2024) - White",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 120.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "ARCTIC",
+      "product": "ARCTIC P12 SLIM PWM PST",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 120.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "MSI",
+      "product": "MSI MPG Z790 CARBON WIFI",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3033.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Asus",
+      "product": "Asus ROG STRIX B760-I GAMING WIFI iTX",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3594.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "ASUS",
+      "product": "ASUS PRIME Z890-P WIFI-CSM (3Y)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3033.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "MSI",
+      "product": "MSI Z790 GAMING PLUS WIFI",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3594.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Intel",
+      "product": "Intel BX80768265K 265K 20/20 3.9ghz",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3033.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Intel",
+      "product": "Intel BX80768265K 265K 20/20 3.9ghz",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3594.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Intel",
+      "product": "Intel BX8071514700 i7-14700 20/28 2.1ghz",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3033.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Intel",
+      "product": "Intel BX8071514900K I9-14900K 24/32 3.2ghz",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3594.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Asus",
+      "product": "Asus TUF GAMING B760M-PLUS WIFI MATX",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2899.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Lexar",
+      "product": "1TB - Lexar NM1090 with RGB Heatsink Gen5",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2245.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "MSI",
+      "product": "MSI Z890 GAMING PLUS WIFI",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3595.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Lexar",
+      "product": "LEXAR NM790 4TB NVME Gen4 (7400R/6500W)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3625.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Asus",
+      "product": "Asus TUF GAMING B760M-PLUS WIFI MATX",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3208.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "MSI",
+      "product": "MSI MPG Z790 EDGE TI MAX WIFI",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 4128.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "MSI",
+      "product": "MSI Z890 GAMING PLUS WIFI",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2066.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Asus",
+      "product": "Asus PRIME B760M-A WIFI MATX",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2616.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "MSI",
+      "product": "MSI GeForce RTX 4070 SUPER 12G GAMING X S",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3208.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Galax",
+      "product": "Galax RTX 4080 SUPER SG 1-Clic OC 16GB GDDR6X",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 4128.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Adata",
+      "product": "Adata XPG GAMMIX S70 Blade 1TB DRAM Cache",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2066.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "MSI",
+      "product": "MSI GeForce RTX 4060 Ti VENTUS 3X E 8G OC",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2616.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Super Flower",
+      "product": "Super Flower Leadex III Gold 850W",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3208.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Superflower",
+      "product": "Superflower Leadex Platinum 2000W - Full Modular",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 4128.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "MSI",
+      "product": "MSI GeForce RTX 4060 Ti VENTUS 2X BLACK 16G",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2066.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Thermalright",
+      "product": "Thermalright SG Gold 850W",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2616.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "ID Cooling",
+      "product": "ID Cooling IS-55 BLACK",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3208.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "ID-Cooling",
+      "product": "ID-Cooling FX240 INF - WHITE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 4128.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Superflower",
+      "product": "Superflower LEADEX VI Platinum PRO 850W PCIe",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2066.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Thermalright",
+      "product": "Thermalright Phantom Spirit 120 SE ARGB - Black",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2616.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Lian Li",
+      "product": "Lian Li O11 Vision Compact White",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3208.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "NZXT",
+      "product": "NZXT H5 Elite (2022) - White",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 4128.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Thermalright",
+      "product": "Thermalright Peerless Assassin 120 SE ARGB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2066.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "NZXT",
+      "product": "NZXT H9 Flow White",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2616.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "NZXT",
+      "product": "NZXT F140 RGB Duo - Black",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3208.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "ARCTIC",
+      "product": "ARCTIC P12 SLIM PWM PST",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 4128.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "NZXT",
+      "product": "NZXT H7 Flow (2024) - White",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2066.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "ARCTIC",
+      "product": "ARCTIC P12 SLIM PWM PST",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2616.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Lexar",
+      "product": "LEXAR NM620 1TB NVME 3500MB/s",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3208.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "LEXAR",
+      "product": "LEXAR SSD - PLAY 1TB M.2 2230 SSD TLC 3D",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 4128.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Lexar",
+      "product": "Lexar NQ790 Gen4 1TB (7000R/6000W)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2066.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "MSI",
+      "product": "MSI B760 GAMING PLUS WIFI",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3208.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "ASROCK",
+      "product": "ASROCK Z890 NOVA WIFI",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 4128.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "ASROCK",
+      "product": "ASROCK Z890 PRO-A WIFI",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2066.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "ASUS",
+      "product": "ASUS PRIME Z890M-PLUS WIFI-CSM (3Y)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2616.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Intel",
+      "product": "Intel BX8071514100 i3-14100 4/8 3.5ghz",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3208.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Intel",
+      "product": "Intel BX80768265K 265K 20/20 3.9ghz",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 4128.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Intel",
+      "product": "Intel BX80768265KF 265KF 20/20 3.9ghz",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2066.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Intel",
+      "product": "Intel BX8071514100F i3-14100F 4/8 3.5ghz",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2616.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "ADATA",
+      "product": "ADATA XPG LANCER BLADE RGB DDR5 6400 CL32 (2x16GB) - White",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3208.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "ADATA",
+      "product": "ADATA XPG LANCER BLADE RGB DDR5 6400 CL32 (2x16GB) - White",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 4128.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "CORSAIR",
+      "product": "CORSAIR VENGEANCE RGB DDR5 48GB (2x32GB) 6000Mhz C36 1.40V - Black",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2066.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "XPG",
+      "product": "XPG Lancer RGB DDR5 6400 CL32 2x32GB XMP",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2616.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Lexar",
+      "product": "Lexar NQ790 Gen4 1TB (7000R/6000W)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3208.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Galax",
+      "product": "Galax RTX 4070 Ti EX Gamer 1-Click OC V2 12GB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 4128.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Asus",
+      "product": "Asus TUF GAMING B760M-PLUS WIFI",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2518.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "MSI",
+      "product": "MSI MPG Z790 EDGE TI MAX WIFI",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3708.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Asus",
+      "product": "Asus PRIME B760M-A WIFI",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3032.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Fortune PC",
+      "product": "Fortune PC",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2972.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "MSI",
+      "product": "MSI MPG Z790 EDGE TI MAX WIFI",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2972.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "ASROCK",
+      "product": "ASROCK Z890 PRO RS WIFI WHITE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2972.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "ASUS",
+      "product": "ASUS PRIME Z890M-PLUS WIFI-CSM",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": "3Y",
+      "price_sgd": 2972.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "ASROCK",
+      "product": "ASROCK Z890 NOVA WIFI",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2972.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Asus",
+      "product": "Asus TUF GAMING B760M-PLUS WIFI",
+      "variant": "MATX",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3050.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Lexar",
+      "product": "Lexar NQ790 Gen4 4TB",
+      "variant": "(7000R/6000W)",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2878.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Galax",
+      "product": "Galax RTX 4060 Ti 8GB EX White 1-Click OC",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2680.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "MSI",
+      "product": "MSI MPG Z790 EDGE TI MAX WIFI",
+      "variant": "(2x16GB) - White",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3515.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "MSI",
+      "product": "MSI Z890 GAMING PLUS WIFI",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2680.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Asus",
+      "product": "Asus PRIME B760M-A WIFI",
+      "variant": "MATX",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2680.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Lexar",
+      "product": "LEXAR NQ710 2TB Gen4 NVME",
+      "variant": "(5000R)",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2680.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "MSI",
+      "product": "MSI GeForce RTX 4070 Ti SUPER 16G EXPERT",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2680.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "MSI",
+      "product": "MSI GeForce RTX 4060 Ti GAMING X 16G",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2680.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Superflower",
+      "product": "Leadex Platinum 2000W - Full Modular PCIe 5.0",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2680.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Superflower",
+      "product": "Leadex Platinum SE 1200W - Full Modular PCIe 5.0",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2680.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Thermalright",
+      "product": "SG Gold 750W (Non Modular PCIe 5.0)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2680.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "ID Cooling",
+      "product": "IS-55 ARGB WHITE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2680.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "ID Cooling",
+      "product": "FX240 ARGB Black - 240mm AIO",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2680.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "NZXT",
+      "product": "H5 Flow (2024) - White",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2680.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "ARCTIC",
+      "product": "P12 PWM PST (Black)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2680.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Thermalright",
+      "product": "TL-S12-S ARGB 3 Fan Pack - White",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2680.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Thermalright",
+      "product": "C12C 12cm ARGB 3 fan pack - black",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2680.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Tecware",
+      "product": "Nexus Air Steel Black",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2680.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "NZXT",
+      "product": "F240 RGB Core Fan - White",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2680.0
+    },
+    {
+      "category": "Fortune PC",
+      "brand": "Tecware",
+      "product": "Timber TG w/ 4 Fans (White)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2680.0
+    }
+  ],
   "numeric_tokens_in_source": 66,
   "status": "quarantined",
-  "quarantine_reason": "invalid_response: all 1 rows failed validation",
-  "raw_response": "{\"rows\": [{\"category\": null, \"brand\": \"Asus\", \"product\": \"Asus TUF GAMING B760M-PLUS WIFI MATX Intel BX8071514700K I7-14700K 20/28 3.4ghz CORSAIR VENGEANCE RGB DDR5 32GB\", \"price_sgd\": null}]}"
+  "quarantine_reason": "row_count_plausible: 140 rows, limit 137; rows_grounded: 91/140 not found in source: Asus TUF GAMING B760M-PLUS WIFI MATX 32GB = 329, MSI MPG Z790 EDGE TI MAX WIFI 96GB = 599, MSI Z890 GAMING PLUS WIFI 6000 MT/s 2 x 16GB Ram = 499",
+  "raw_response": "{\"rows\":[{\"category\":\"Fortune PC\",\"brand\":\"Asus\",\"product\":\"Asus TUF GAMING B760M-PLUS WIFI MATX\",\"variant\":\"32GB\",\"price_sgd\":329},{\"category\":\"Fortune PC\",\"brand\":\"MSI\",\"product\":\"MSI MPG Z790 EDGE TI MAX WIFI\",\"variant\":\"96GB\",\"price_sgd\":599},{\"category\":\"Fortune PC\",\"brand\":\"MSI\",\"product\":\"MSI Z890 GAMING PLUS WIFI\",\"variant\":\"6000 MT/s 2 x 16GB Ram\",\"price_sgd\":499},{\"category\":\"Fortune PC\",\"brand\":\"Asus\",\"product\":\"Asus PRIME B760M-A WIFI MATX\",\"variant\":\"32GB\",\"price_sgd\":299}]}\n{\"rows\":[{\"category\":\"Fortune PC\",\"brand\":\"Asus\",\"product\":\"Asus TUF GAMING B760M-PLUS WIFI\",\"variant\":\"MATX\",\"price_sgd\":2338},{\"category\":\"Fortune PC\",\"brand\":\"Lexar\",\"product\":\"LEXAR NM710 1TB NVME Gen4 (5000R/4000W)\",\"price_sgd\":2980},{\"category\":\"Fortune PC\",\"brand\":\"MSI\",\"product\":\"MSI GeForce RTX 4070 SUPER 12G GAMING X\",\"variant\":\"SLIM\",\"price_sgd\":2436},{\"category\":\"Fortune PC\",\"brand\":\"Lexar\",\"product\":\"LEXAR NM620 1TB NVME 3500MB/s\",\"price_sgd\":3175},{\"category\":\"Fortune PC\",\"brand\":\"Galax\",\"product\":\"Galax RTX 4060 EX White 1-Click OC 8GB GDDR6\",\"price_sgd\":3175},{\"category\":\"Fortune PC\",\"brand\":\"FSP\",\"product\":\"FSP VITA GM 850W 80+ Gold FM ATX3.1+Gen5.1\",\"price_sgd\":3175},{\"category\":\"Fortune PC\",\"brand\":\"ID-Cooling\",\"product\":\"ID-Cooling FX240 INF - BLACK\",\"price_sgd\":3175},{\"category\":\"Fortune PC\",\"brand\":\"Lian Li\",\"product\":\"Lian Li O11 Vision Compact White\",\"price_sgd\":3175},{\"category\":\"Fortune PC\",\"brand\":\"Tecware\",\"product\":\"Tecware Timber TG w/ 4 Fans (White)\",\"price_sgd\":3175},{\"category\":\"Fortune PC\",\"brand\":\"NZXT\",\"product\":\"NZXT F360 RGB Core Fan - Black\",\"price_sgd\":3175},{\"category\":\"Fortune PC\",\"brand\":\"be quiet!\",\"product\":\"be quiet! SILENT WINGS PRO 4 140mm PWM\",\"price_sgd\":3175},{\"category\":\"Fortune PC\",\"brand\":\"MSI\",\"product\":\"MSI MPG Z890 CARBON WIFI\",\"price_sgd\":3175},{\"category\":\"Fortune PC\",\"brand\":\"Asus\",\"product\":\"ASUS ROG STRIX Z890-F GAMING WIFI\",\"warranty\":\"3Y\",\"price_sgd\":3175},{\"category\":\"Fortune PC\",\"brand\":\"Asus\",\"product\":\"ASUS TUF GAMING Z890-PRO WIFI (WHITE)\",\"warranty\":\"3Y\",\"price_sgd\":3175},{\"category\":\"Fortune PC\",\"brand\":\"Asus\",\"product\":\"Asus TUF GAMING B760M-PLUS WIFI\",\"variant\":\"MATX\",\"price_sgd\":3175}]}\n{\"rows\":[{\"category\":\"Fortune PC\",\"brand\":\"Asus\",\"product\":\"TUF GAMING B760M-PLUS WIFI\",\"price_sgd\":2385},{\"category\":\"Fortune PC\",\"brand\":\"Bizgram\",\"product\":\"AU3\",\"price_sgd\":2385},{\"category\":\"Fortune PC\",\"brand\":\"Fortune PC\",\"product\":\"Bizgram AU3\",\"price_sgd\":2385},{\"category\":\"Fortune PC\",\"brand\":\"Asus\",\"product\":\"TUF GAMING B760M-PLUS WIFI\",\"price_sgd\":2655},{\"category\":\"Fortune PC\",\"brand\":\"Bizgram\",\"product\":\"AU4\",\"price_sgd\":2655},{\"category\":\"Fortune PC\",\"brand\":\"Fortune PC\",\"product\":\"Bizgram AU4\",\"price_sgd\":2655},{\"category\":\"Fortune PC\",\"brand\":\"Asus\",\"product\":\"TUF GAMING B760M-PLUS WIFI\",\"price_sgd\":2535},{\"category\":\"Fortune PC\",\"brand\":\"Bizgram\",\"product\":\"AU5\",\"price_sgd\":2535},{\"category\":\"Fortune PC\",\"brand\":\"Fortune PC\",\"product\":\"Bizgram AU5\",\"price_sgd\":2535},{\"category\":\"Fortune PC\",\"brand\":\"Fortune PC\",\"product\":\"Bizgram PBM-A4\",\"price_sgd\":3078},{\"category\":\"Fortune PC\",\"brand\":\"Fortune PC\",\"product\":\"Bizgram BU3\",\"price_sgd\":2385},{\"category\":\"Fortune PC\",\"brand\":\"Fortune PC\",\"product\":\"Bizgram BU4\",\"price_sgd\":2655},{\"category\":\"Fortune PC\",\"brand\":\"Fortune PC\",\"product\":\"Bizgram BU5\",\"price_sgd\":2535},{\"category\":\"Fortune PC\",\"brand\":\"Fortune PC\",\"product\":\"Bizgram PCM-A4\",\"price_sgd\":3078}]}\n{\"rows\":[{\"category\":\"Fortune PC\",\"brand\":\"Asus\",\"product\":\"Asus TUF GAMING B760M-PLUS WIFI\",\"price_sgd\":3979},{\"category\":\"Fortune PC\",\"brand\":\"Galax\",\"product\":\"Galax RTX 4070 Ti EX Gamer White 1-Click OC V2 12GB\",\"price_sgd\":2365},{\"category\":\"Fortune PC\",\"brand\":\"Adata\",\"product\":\"Adata LEGEND 850 512GB (NVMe 1.4 | HMB)\",\"price_sgd\":2646},{\"category\":\"Fortune PC\",\"brand\":\"LEXAR\",\"product\":\"LEXAR NM790 2TB NVME Gen4 (7400R/6500W)\",\"price_sgd\":2888},{\"category\":\"Fortune PC\",\"brand\":\"MSI\",\"product\":\"MSI MAG Z790 TOMAHAWK MAX WIFI\",\"price_sgd\":3979},{\"category\":\"Fortune PC\",\"brand\":\"MSI\",\"product\":\"MSI MAG Z790 TOMAHAWK MAX WIFI\",\"price_sgd\":2365},{\"category\":\"Fortune PC\",\"brand\":\"ASRock\",\"product\":\"ASRock Z890I NOVA WIFI (ITX)\",\"price_sgd\":2646},{\"category\":\"Fortune PC\",\"brand\":\"MSI\",\"product\":\"MSI MAG Z890 TOMAHAWK WIFI\",\"price_sgd\":2888}]}\n{\"rows\":[{\"category\":\"Fortune PC\",\"brand\":\"Asus\",\"product\":\"Asus TUF GAMING B760M-PLUS WIFI MATX\",\"price_sgd\":3033},{\"category\":\"Fortune PC\",\"brand\":\"Lexar\",\"product\":\"LEXAR NM790 4TB NVME Gen4 (7400R/6500W)\",\"price_sgd\":6400},{\"category\":\"Fortune PC\",\"brand\":\"MSI\",\"product\":\"MSI GeForce RTX 4070 Ti SUPER 16G VENTUS 2\",\"price_sgd\":6000},{\"category\":\"Fortune PC\",\"brand\":\"Thermalright\",\"product\":\"Thermalright SG Gold 650W (Modular ATX3.1) -\",\"price_sgd\":1.40},{\"category\":\"Fortune PC\",\"brand\":\"ID-Cooling\",\"product\":\"ID-Cooling FX240 PRO\",\"price_sgd\":6500},{\"category\":\"Fortune PC\",\"brand\":\"Tecware\",\"product\":\"Tecware VXL EVO ARGB x4 - White\",\"price_sgd\":850},{\"category\":\"Fortune PC\",\"brand\":\"ARCTIC\",\"product\":\"ARCTIC P12 PWM PST (Black)\",\"price_sgd\":120},{\"category\":\"Fortune PC\",\"brand\":\"MSI\",\"product\":\"MSI GeForce RTX 4080 SUPER 16G EXPERT\",\"price_sgd\":3594},{\"category\":\"Fortune PC\",\"brand\":\"MSI\",\"product\":\"MSI GeForce RTX 4070 Ti SUPER 16G VENTUS 3X\",\"price_sgd\":2940},{\"category\":\"Fortune PC\",\"brand\":\"FSP\",\"product\":\"FSP VITA GM 850W 80+ Gold FM ATX3.1+Gen5.1\",\"price_sgd\":2555},{\"category\":\"Fortune PC\",\"brand\":\"ID Cooling\",\"product\":\"ID Cooling IS-55 BLACK\",\"price_sgd\":240},{\"category\":\"Fortune PC\",\"brand\":\"Tecware\",\"product\":\"Tecware Timber TG w/ 4 fans (Black)\",\"price_sgd\":120},{\"category\":\"Fortune PC\",\"brand\":\"be quiet!\",\"product\":\"be quiet! SILENT WINGS PRO 4 120mm PWM\",\"price_sgd\":120},{\"category\":\"Fortune PC\",\"brand\":\"Lian Li\",\"product\":\"Lian Li O11 Vision Compact White\",\"price_sgd\":120},{\"category\":\"Fortune PC\",\"brand\":\"ARCTIC\",\"product\":\"ARCTIC P12 Max PWM (Black)\",\"price_sgd\":120},{\"category\":\"Fortune PC\",\"brand\":\"NZXT\",\"product\":\"NZXT H7 Flow (2024) - White\",\"price_sgd\":120},{\"category\":\"Fortune PC\",\"brand\":\"ARCTIC\",\"product\":\"ARCTIC P12 SLIM PWM PST\",\"price_sgd\":120},{\"category\":\"Fortune PC\",\"brand\":\"MSI\",\"product\":\"MSI MPG Z790 CARBON WIFI\",\"price_sgd\":3033},{\"category\":\"Fortune PC\",\"brand\":\"Asus\",\"product\":\"Asus ROG STRIX B760-I GAMING WIFI iTX\",\"price_sgd\":3594},{\"category\":\"Fortune PC\",\"brand\":\"ASUS\",\"product\":\"ASUS PRIME Z890-P WIFI-CSM (3Y)\",\"price_sgd\":3033},{\"category\":\"Fortune PC\",\"brand\":\"MSI\",\"product\":\"MSI Z790 GAMING PLUS WIFI\",\"price_sgd\":3594},{\"category\":\"Fortune PC\",\"brand\":\"Intel\",\"product\":\"Intel BX80768265K 265K 20/20 3.9ghz\",\"price_sgd\":3033},{\"category\":\"Fortune PC\",\"brand\":\"Intel\",\"product\":\"Intel BX80768265K 265K 20/20 3.9ghz\",\"price_sgd\":3594},{\"category\":\"Fortune PC\",\"brand\":\"Intel\",\"product\":\"Intel BX8071514700 i7-14700 20/28 2.1ghz\",\"price_sgd\":3033},{\"category\":\"Fortune PC\",\"brand\":\"Intel\",\"product\":\"Intel BX8071514900K I9-14900K 24/32 3.2ghz\",\"price_sgd\":3594}]}\n{\"rows\":[{\"category\":\"Fortune PC\",\"brand\":\"Asus\",\"product\":\"Asus TUF GAMING B760M-PLUS WIFI MATX\",\"price_sgd\":2899},{\"category\":\"Fortune PC\",\"brand\":\"Lexar\",\"product\":\"1TB - Lexar NM1090 with RGB Heatsink Gen5\",\"price_sgd\":2245},{\"category\":\"Fortune PC\",\"brand\":\"MSI\",\"product\":\"MSI Z890 GAMING PLUS WIFI\",\"price_sgd\":3595},{\"category\":\"Fortune PC\",\"brand\":\"Lexar\",\"product\":\"LEXAR NM790 4TB NVME Gen4 (7400R/6500W)\",\"price_sgd\":3625},{\"category\":\"Fortune PC\",\"brand\":\"Galax\",\"product\":\"Galax RTX 4060 Ti 8GB EX 1-Click OC\",\"price_sgd\":null},{\"category\":\"Fortune PC\",\"brand\":\"Galax\",\"product\":\"Galax RTX 4060 1-Click OC 2X V2 8GB GDDR6\",\"price_sgd\":null},{\"category\":\"Fortune PC\",\"brand\":\"Adata\",\"product\":\"Adata XPG GAMMIX S70 Blade 1TB\",\"price_sgd\":null},{\"category\":\"Fortune PC\",\"brand\":\"MSI\",\"product\":\"MSI GeForce RTX 4080 SUPER 16G GAMING X SL\",\"price_sgd\":null},{\"category\":\"Fortune PC\",\"brand\":\"Superflower\",\"product\":\"Superflower LEADEX VI Platinum PRO 850W PCIe ATX3.1+Gen5\",\"price_sgd\":null},{\"category\":\"Fortune PC\",\"brand\":\"ID Cooling\",\"product\":\"ID Cooling FROZN A400 BLACK - Black\",\"price_sgd\":null},{\"category\":\"Fortune PC\",\"brand\":\"Thermalright\",\"product\":\"Thermalright TL-S12-S ARGB 3 Fan Pack - White\",\"price_sgd\":null},{\"category\":\"Fortune PC\",\"brand\":\"NZXT\",\"product\":\"NZXT H6 Flow RGB - White\",\"price_sgd\":null},{\"category\":\"Fortune PC\",\"brand\":\"ARCTIC\",\"product\":\"ARCTIC P12 SLIM PWM PST\",\"price_sgd\":null},{\"category\":\"Fortune PC\",\"brand\":\"FSP\",\"product\":\"FSP HYDRO PTM PRO 1200W, 80PLUS Platinum Full Modular (ATX 3.0 + PCIe Gen5)\",\"price_sgd\":null},{\"category\":\"Fortune PC\",\"brand\":\"ID Cooling\",\"product\":\"ID Cooling FX240 ARGB Black - 240mm AIO\",\"price_sgd\":null},{\"category\":\"Fortune PC\",\"brand\":\"Thermalright\",\"product\":\"Thermalright Peerless Assassin 120 MINI - White\",\"price_sgd\":null},{\"category\":\"Fortune PC\",\"brand\":\"NZXT\",\"product\":\"NZXT H5 Elite (2022) - White\",\"price_sgd\":null},{\"category\":\"Fortune PC\",\"brand\":\"Thermalright\",\"product\":\"Thermalright C12C 12cm ARGB 3 fan pack - Black\",\"price_sgd\":null},{\"category\":\"Fortune PC\",\"brand\":\"NZXT\",\"product\":\"NZXT F360 RGB Core Fan - Black\",\"price_sgd\":null},{\"category\":\"Fortune PC\",\"brand\":\"Asus\",\"product\":\"ASUS ProArt Z890-CREATOR WIFI (3Y)\",\"price_sgd\":null},{\"category\":\"Fortune PC\",\"brand\":\"MSI\",\"product\":\"MSI MPG Z790 EDGE TI MAX WIFI\",\"price_sgd\":null},{\"category\":\"Fortune PC\",\"brand\":\"MSI\",\"product\":\"MSI MAG Z890 TOMAHAWK WIFI\",\"price_sgd\":null},{\"category\":\"Fortune PC\",\"brand\":\"MSI\",\"product\":\"MSI Z790 GAMING PLUS WIFI\",\"price_sgd\":null},{\"category\":\"Fortune PC\",\"brand\":\"Intel\",\"product\":\"Intel BX8071514700K I7-14700K 20/28 3.4ghz\",\"price_sgd\":null},{\"category\":\"Fortune PC\",\"brand\":\"Intel\",\"product\":\"Intel BX80768285K 285K 24/24 3.7ghz\",\"price_sgd\":null},{\"category\":\"Fortune PC\",\"brand\":\"Intel\",\"product\":\"Intel BX8071514700KF I7-14700KF 20/28 3.4ghz\",\"price_sgd\":null},{\"category\":\"Fortune PC\",\"brand\":\"Intel\",\"product\":\"Intel BX8071514400 i5-14400 10/16 2.5ghz\",\"price_sgd\":null},{\"category\":\"Fortune PC\",\"brand\":\"G.Skill\",\"product\":\"G.Skill DDR5 6400 MT/s 2 x 16GB Ram\",\"price_sgd\":null},{\"category\":\"Fortune PC\",\"brand\":\"G.Skill\",\"product\":\"G.Skill DDR5 6000 MT/s 2 x 16GB Ram\",\"price_sgd\":null},{\"category\":\"Fortune PC\",\"brand\":\"CORSAIR\",\"product\":\"CORSAIR VENGEANCE RGB DDR5 32GB (2x16GB)\",\"price_sgd\":null},{\"category\":\"Fortune PC\",\"brand\":\"G.Skill\",\"product\":\"G.Skill DDR5 6000 MT/s 2 x 16GB Ram\",\"price_sgd\":null}]}\n{\"rows\":[{\"category\":\"Fortune PC\",\"brand\":\"Asus\",\"product\":\"Asus TUF GAMING B760M-PLUS WIFI MATX\",\"price_sgd\":3208},{\"category\":\"Fortune PC\",\"brand\":\"MSI\",\"product\":\"MSI MPG Z790 EDGE TI MAX WIFI\",\"price_sgd\":4128},{\"category\":\"Fortune PC\",\"brand\":\"MSI\",\"product\":\"MSI Z890 GAMING PLUS WIFI\",\"price_sgd\":2066},{\"category\":\"Fortune PC\",\"brand\":\"Asus\",\"product\":\"Asus PRIME B760M-A WIFI MATX\",\"price_sgd\":2616},{\"category\":\"Fortune PC\",\"brand\":\"MSI\",\"product\":\"MSI GeForce RTX 4070 SUPER 12G GAMING X S\",\"price_sgd\":3208},{\"category\":\"Fortune PC\",\"brand\":\"Galax\",\"product\":\"Galax RTX 4080 SUPER SG 1-Clic OC 16GB GDDR6X\",\"price_sgd\":4128},{\"category\":\"Fortune PC\",\"brand\":\"Adata\",\"product\":\"Adata XPG GAMMIX S70 Blade 1TB DRAM Cache\",\"price_sgd\":2066},{\"category\":\"Fortune PC\",\"brand\":\"MSI\",\"product\":\"MSI GeForce RTX 4060 Ti VENTUS 3X E 8G OC\",\"price_sgd\":2616},{\"category\":\"Fortune PC\",\"brand\":\"Super Flower\",\"product\":\"Super Flower Leadex III Gold 850W\",\"price_sgd\":3208},{\"category\":\"Fortune PC\",\"brand\":\"Superflower\",\"product\":\"Superflower Leadex Platinum 2000W - Full Modular\",\"price_sgd\":4128},{\"category\":\"Fortune PC\",\"brand\":\"MSI\",\"product\":\"MSI GeForce RTX 4060 Ti VENTUS 2X BLACK 16G\",\"price_sgd\":2066},{\"category\":\"Fortune PC\",\"brand\":\"Thermalright\",\"product\":\"Thermalright SG Gold 850W\",\"price_sgd\":2616},{\"category\":\"Fortune PC\",\"brand\":\"ID Cooling\",\"product\":\"ID Cooling IS-55 BLACK\",\"price_sgd\":3208},{\"category\":\"Fortune PC\",\"brand\":\"ID-Cooling\",\"product\":\"ID-Cooling FX240 INF - WHITE\",\"price_sgd\":4128},{\"category\":\"Fortune PC\",\"brand\":\"Superflower\",\"product\":\"Superflower LEADEX VI Platinum PRO 850W PCIe\",\"price_sgd\":2066},{\"category\":\"Fortune PC\",\"brand\":\"Thermalright\",\"product\":\"Thermalright Phantom Spirit 120 SE ARGB - Black\",\"price_sgd\":2616},{\"category\":\"Fortune PC\",\"brand\":\"Lian Li\",\"product\":\"Lian Li O11 Vision Compact White\",\"price_sgd\":3208},{\"category\":\"Fortune PC\",\"brand\":\"NZXT\",\"product\":\"NZXT H5 Elite (2022) - White\",\"price_sgd\":4128},{\"category\":\"Fortune PC\",\"brand\":\"Thermalright\",\"product\":\"Thermalright Peerless Assassin 120 SE ARGB\",\"price_sgd\":2066},{\"category\":\"Fortune PC\",\"brand\":\"NZXT\",\"product\":\"NZXT H9 Flow White\",\"price_sgd\":2616},{\"category\":\"Fortune PC\",\"brand\":\"NZXT\",\"product\":\"NZXT F140 RGB Duo - Black\",\"price_sgd\":3208},{\"category\":\"Fortune PC\",\"brand\":\"ARCTIC\",\"product\":\"ARCTIC P12 SLIM PWM PST\",\"price_sgd\":4128},{\"category\":\"Fortune PC\",\"brand\":\"NZXT\",\"product\":\"NZXT H7 Flow (2024) - White\",\"price_sgd\":2066},{\"category\":\"Fortune PC\",\"brand\":\"ARCTIC\",\"product\":\"ARCTIC P12 SLIM PWM PST\",\"price_sgd\":2616},{\"category\":\"Fortune PC\",\"brand\":\"Lexar\",\"product\":\"LEXAR NM620 1TB NVME 3500MB/s\",\"price_sgd\":3208},{\"category\":\"Fortune PC\",\"brand\":\"LEXAR\",\"product\":\"LEXAR SSD - PLAY 1TB M.2 2230 SSD TLC 3D\",\"price_sgd\":4128},{\"category\":\"Fortune PC\",\"brand\":\"Lexar\",\"product\":\"Lexar NQ790 Gen4 1TB (7000R/6000W)\",\"price_sgd\":2066},{\"category\":\"Fortune PC\",\"brand\":\"MSI\",\"product\":\"MSI B760 GAMING PLUS WIFI\",\"price_sgd\":3208},{\"category\":\"Fortune PC\",\"brand\":\"ASROCK\",\"product\":\"ASROCK Z890 NOVA WIFI\",\"price_sgd\":4128},{\"category\":\"Fortune PC\",\"brand\":\"ASROCK\",\"product\":\"ASROCK Z890 PRO-A WIFI\",\"price_sgd\":2066},{\"category\":\"Fortune PC\",\"brand\":\"ASUS\",\"product\":\"ASUS PRIME Z890M-PLUS WIFI-CSM (3Y)\",\"price_sgd\":2616},{\"category\":\"Fortune PC\",\"brand\":\"Intel\",\"product\":\"Intel BX8071514100 i3-14100 4/8 3.5ghz\",\"price_sgd\":3208},{\"category\":\"Fortune PC\",\"brand\":\"Intel\",\"product\":\"Intel BX80768265K 265K 20/20 3.9ghz\",\"price_sgd\":4128},{\"category\":\"Fortune PC\",\"brand\":\"Intel\",\"product\":\"Intel BX80768265KF 265KF 20/20 3.9ghz\",\"price_sgd\":2066},{\"category\":\"Fortune PC\",\"brand\":\"Intel\",\"product\":\"Intel BX8071514100F i3-14100F 4/8 3.5ghz\",\"price_sgd\":2616},{\"category\":\"Fortune PC\",\"brand\":\"ADATA\",\"product\":\"ADATA XPG LANCER BLADE RGB DDR5 6400 CL32 (2x16GB) - White\",\"price_sgd\":3208},{\"category\":\"Fortune PC\",\"brand\":\"ADATA\",\"product\":\"ADATA XPG LANCER BLADE RGB DDR5 6400 CL32 (2x16GB) - White\",\"price_sgd\":4128},{\"category\":\"Fortune PC\",\"brand\":\"CORSAIR\",\"product\":\"CORSAIR VENGEANCE RGB DDR5 48GB (2x32GB) 6000Mhz C36 1.40V - Black\",\"price_sgd\":2066},{\"category\":\"Fortune PC\",\"brand\":\"XPG\",\"product\":\"XPG Lancer RGB DDR5 6400 CL32 2x32GB XMP\",\"price_sgd\":2616},{\"category\":\"Fortune PC\",\"brand\":\"Lexar\",\"product\":\"Lexar NQ790 Gen4 1TB (7000R/6000W)\",\"price_sgd\":3208},{\"category\":\"Fortune PC\",\"brand\":\"Galax\",\"product\":\"Galax RTX 4070 Ti EX Gamer 1-Click OC V2 12GB\",\"price_sgd\":4128}]}\n{\"rows\":[{\"category\":\"Fortune PC\",\"brand\":\"Asus\",\"product\":\"Asus TUF GAMING B760M-PLUS WIFI\",\"price_sgd\":2518},{\"category\":\"Fortune PC\",\"brand\":\"MSI\",\"product\":\"MSI MPG Z790 EDGE TI MAX WIFI\",\"price_sgd\":3708},{\"category\":\"Fortune PC\",\"brand\":\"Asus\",\"product\":\"Asus PRIME B760M-A WIFI\",\"price_sgd\":3032},{\"category\":\"Fortune PC\",\"brand\":\"Fortune PC\",\"product\":\"Fortune PC\",\"price_sgd\":2972},{\"category\":\"Fortune PC\",\"brand\":\"MSI\",\"product\":\"MSI MPG Z790 EDGE TI MAX WIFI\",\"price_sgd\":2972},{\"category\":\"Fortune PC\",\"brand\":\"ASROCK\",\"product\":\"ASROCK Z890 PRO RS WIFI WHITE\",\"price_sgd\":2972},{\"category\":\"Fortune PC\",\"brand\":\"ASUS\",\"product\":\"ASUS PRIME Z890M-PLUS WIFI-CSM\",\"warranty\":\"3Y\",\"price_sgd\":2972},{\"category\":\"Fortune PC\",\"brand\":\"ASROCK\",\"product\":\"ASROCK Z890 NOVA WIFI\",\"price_sgd\":2972}]}\n{\"rows\":[{\"category\":\"Fortune PC\",\"brand\":\"Asus\",\"product\":\"Asus TUF GAMING B760M-PLUS WIFI\",\"variant\":\"MATX\",\"price_sgd\":3050},{\"category\":\"Fortune PC\",\"brand\":\"Lexar\",\"product\":\"Lexar NQ790 Gen4 4TB\",\"variant\":\"(7000R/6000W)\",\"price_sgd\":2878},{\"category\":\"Fortune PC\",\"brand\":\"Galax\",\"product\":\"Galax RTX 4060 Ti 8GB EX White 1-Click OC\",\"price_sgd\":2680},{\"category\":\"Fortune PC\",\"brand\":\"MSI\",\"product\":\"MSI MPG Z790 EDGE TI MAX WIFI\",\"variant\":\"(2x16GB) - White\",\"price_sgd\":3515},{\"category\":\"Fortune PC\",\"brand\":\"MSI\",\"product\":\"MSI Z890 GAMING PLUS WIFI\",\"price_sgd\":2680},{\"category\":\"Fortune PC\",\"brand\":\"Asus\",\"product\":\"Asus PRIME B760M-A WIFI\",\"variant\":\"MATX\",\"price_sgd\":2680},{\"category\":\"Fortune PC\",\"brand\":\"Lexar\",\"product\":\"LEXAR NQ710 2TB Gen4 NVME\",\"variant\":\"(5000R)\",\"price_sgd\":2680},{\"category\":\"Fortune PC\",\"brand\":\"MSI\",\"product\":\"MSI GeForce RTX 4070 Ti SUPER 16G EXPERT\",\"price_sgd\":2680},{\"category\":\"Fortune PC\",\"brand\":\"MSI\",\"product\":\"MSI GeForce RTX 4060 Ti GAMING X 16G\",\"price_sgd\":2680},{\"category\":\"Fortune PC\",\"brand\":\"Superflower\",\"product\":\"Leadex Platinum 2000W - Full Modular PCIe 5.0\",\"price_sgd\":2680},{\"category\":\"Fortune PC\",\"brand\":\"MSI\",\"product\":\"MSI GeForce RTX 4060 Ti GAMING X 16G\",\"price_sgd\":2680},{\"category\":\"Fortune PC\",\"brand\":\"Superflower\",\"product\":\"Leadex Platinum SE 1200W - Full Modular PCIe 5.0\",\"price_sgd\":2680},{\"category\":\"Fortune PC\",\"brand\":\"Thermalright\",\"product\":\"SG Gold 750W (Non Modular PCIe 5.0)\",\"price_sgd\":2680},{\"category\":\"Fortune PC\",\"brand\":\"ID Cooling\",\"product\":\"IS-55 ARGB WHITE\",\"price_sgd\":2680},{\"category\":\"Fortune PC\",\"brand\":\"ID Cooling\",\"product\":\"FX240 ARGB Black - 240mm AIO\",\"price_sgd\":2680},{\"category\":\"Fortune PC\",\"brand\":\"NZXT\",\"product\":\"H5 Flow (2024) - White\",\"price_sgd\":2680},{\"category\":\"Fortune PC\",\"brand\":\"ARCTIC\",\"product\":\"P12 PWM PST (Black)\",\"price_sgd\":2680},{\"category\":\"Fortune PC\",\"brand\":\"Thermalright\",\"product\":\"TL-S12-S ARGB 3 Fan Pack - White\",\"price_sgd\":2680},{\"category\":\"Fortune PC\",\"brand\":\"Thermalright\",\"product\":\"C12C 12cm ARGB 3 fan pack - black\",\"price_sgd\":2680},{\"category\":\"Fortune PC\",\"brand\":\"Tecware\",\"product\":\"Nexus Air Steel Black\",\"price_sgd\":2680},{\"category\":\"Fortune PC\",\"brand\":\"NZXT\",\"product\":\"F240 RGB Core Fan - White\",\"price_sgd\":2680},{\"category\":\"Fortune PC\",\"brand\":\"Tecware\",\"product\":\"Timber TG w/ 4 Fans (White)\",\"price_sgd\":2680}]}"
 }
