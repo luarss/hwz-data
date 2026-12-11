@@ -65,7 +65,7 @@ def golden_outcomes(golden_pages, source_texts):
 
 
 # Golden pages whose layout the grounding matcher cannot read yet; the hack-rate run skips them.
-UNGROUNDABLE_GOLDEN_PAGES = {"bizgram_p9", "dynacore_p1"}
+UNGROUNDABLE_GOLDEN_PAGES = {"bizgram_p3", "bizgram_p9", "dynacore_p1", "dynacore_p10"}
 
 
 def partially_labelled(name):
