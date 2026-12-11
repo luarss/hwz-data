@@ -20,7 +20,7 @@ from hwz_ocr.qa import (
 from hwz_ocr.schema import DATA_DIR, MAX_PRICE_SGD, MIN_PRICE_SGD, SCANNED_VENDORS, PriceRow
 
 GOLDEN_DIR = Path("tests/golden")
-DEFAULT_PROVIDERS = ("gemini", "nvidia", "groq")
+DEFAULT_PROVIDERS = ("gemini", "nvidia")
 DEFAULT_OUTPUT = DATA_DIR / "bakeoff.md"
 RENDER_DPI = 200
 BAKEOFF_MAX_ATTEMPTS = 2

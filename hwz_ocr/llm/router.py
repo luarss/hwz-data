@@ -23,7 +23,6 @@ TEXT_ORDER = (
     "aihubmix",
     "meganova",
     "cerebras",
-    "groq",
     "nvidia",
     "sealion",
     "ollama",
