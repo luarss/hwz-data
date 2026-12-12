@@ -37,14 +37,14 @@
       "category": null,
       "brand": "AOC",
       "product": "AOC 27G4 27” IPS Gaming",
-      "variant": null,
+      "variant": "Fast IPS, 180Hz, 1ms Response, FHD",
       "bundle_cpu": null,
-      "warranty": "3 Years Warranty",
+      "warranty": null,
       "price_sgd": 199.0
     },
     {
       "category": null,
-      "brand": "Benq",
+      "brand": "BenQ",
       "product": "BENQ PD2706U 4K Designer Monitor",
       "variant": null,
       "bundle_cpu": null,
@@ -52,8 +52,8 @@
       "price_sgd": 729.0
     },
     {
-      "category": "Monitor Light Bar Series",
-      "brand": "Benq",
+      "category": null,
+      "brand": "BenQ",
       "product": "BENQ SCREEN BAR PRO",
       "variant": null,
       "bundle_cpu": null,
@@ -64,5 +64,5 @@
   "numeric_tokens_in_source": 12,
   "status": "quarantined",
   "quarantine_reason": "numeric_recall: 6/12 = 0.50",
-  "raw_response": "{\"rows\": [\n  {\"brand\": \"ViewSonic\", \"product\": \"VIEWSONIC 220H 22” Monitor\", \"variant\": \"Full HD 1080P\", \"price_sgd\": 99},\n  {\"brand\": \"Philips\", \"product\": \"Philips 24E1N1200A 23.8” Monitor\", \"price_sgd\": 128},\n  {\"brand\": \"Philips\", \"product\": \"Philips 27E1N1200A 27” Monitor\", \"warranty\": \"3 Years Warranty\", \"price_sgd\": 145},\n  {\"brand\": \"AOC\", \"product\": \"AOC 27G4 27” IPS Gaming\", \"warranty\": \"3 Years Warranty\", \"price_sgd\": 199},\n  {\"brand\": \"Benq\", \"product\": \"BENQ PD2706U 4K Designer Monitor\", \"warranty\": \"3 yrs warranty\", \"price_sgd\": 729},\n  {\"category\": \"Monitor Light Bar Series\", \"brand\": \"Benq\", \"product\": \"BENQ SCREEN BAR PRO\", \"price_sgd\": 199}\n]}"
+  "raw_response": "{\"rows\": [\n  {\"brand\": \"ViewSonic\", \"product\": \"VIEWSONIC 220H 22” Monitor\", \"variant\": \"Full HD 1080P\", \"price_sgd\": 99},\n  {\"brand\": \"Philips\", \"product\": \"Philips 24E1N1200A 23.8” Monitor\", \"price_sgd\": 128},\n  {\"brand\": \"Philips\", \"product\": \"Philips 27E1N1200A 27” Monitor\", \"warranty\": \"3 Years Warranty\", \"price_sgd\": 145},\n  {\"brand\": \"AOC\", \"product\": \"AOC 27G4 27” IPS Gaming\", \"variant\": \"Fast IPS, 180Hz, 1ms Response, FHD\", \"price_sgd\": 199},\n  {\"brand\": \"BenQ\", \"product\": \"BENQ PD2706U 4K Designer Monitor\", \"warranty\": \"3 yrs warranty\", \"price_sgd\": 729},\n  {\"brand\": \"BenQ\", \"product\": \"BENQ SCREEN BAR PRO\", \"price_sgd\": 199}\n]}"
 }

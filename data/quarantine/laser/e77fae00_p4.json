@@ -10,7 +10,7 @@
       "category": "MINI PCS & BareBone Kit",
       "brand": "GMKtec",
       "product": "Intel Alder Lake N97 Mini Pc-NucBox G5 GMKtec Complete Mini PC",
-      "variant": "WINDOWS 11 PRO, DDR5 12 GB RAM 512 GB SSD",
+      "variant": "WINDOWS 11 PRO, DDR5 12 GB RAM, 512 GB SSD",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 279.0
@@ -21,14 +21,14 @@
       "product": "ASUS NUC 14 ESSENTIAL N97 BAREBONE",
       "variant": "RNUC14MNK9700000",
       "bundle_cpu": null,
-      "warranty": null,
+      "warranty": "3 Years",
       "price_sgd": 249.0
     },
     {
       "category": "MINI PCS & BareBone Kit",
       "brand": "GMKtec",
       "product": "MINI PC, GMKtec K7 Plus INTEL Core i7-13620H",
-      "variant": "32 GB DDR5 RAM On Board 1TB SSD",
+      "variant": "32 GB DDR5 RAM, 1TB SSD, Windows 11 Professional",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 845.0
@@ -36,6 +36,6 @@
   ],
   "numeric_tokens_in_source": 9,
   "status": "quarantined",
-  "quarantine_reason": "numeric_recall: 3/9 = 0.33",
-  "raw_response": "{\"rows\": [\n  {\"category\": \"MINI PCS & BareBone Kit\", \"brand\": \"GMKtec\", \"product\": \"Intel Alder Lake N97 Mini Pc-NucBox G5 GMKtec Complete Mini PC\", \"variant\": \"WINDOWS 11 PRO, DDR5 12 GB RAM 512 GB SSD\", \"price_sgd\": 279},\n  {\"category\": \"MINI PCS & BareBone Kit\", \"brand\": \"ASUS\", \"product\": \"ASUS NUC 14 ESSENTIAL N97 BAREBONE\", \"variant\": \"RNUC14MNK9700000\", \"price_sgd\": 249},\n  {\"category\": \"MINI PCS & BareBone Kit\", \"brand\": \"GMKtec\", \"product\": \"MINI PC, GMKtec K7 Plus INTEL Core i7-13620H\", \"variant\": \"32 GB DDR5 RAM On Board 1TB SSD\", \"price_sgd\": 845}\n]}"
+  "quarantine_reason": "numeric_recall: 3/9 = 0.33; prices_covered: 2/5 source prices covered",
+  "raw_response": "{\n  \"rows\": [\n    {\n      \"category\": \"MINI PCS & BareBone Kit\",\n      \"brand\": \"GMKtec\",\n      \"product\": \"Intel Alder Lake N97 Mini Pc-NucBox G5 GMKtec Complete Mini PC\",\n      \"variant\": \"WINDOWS 11 PRO, DDR5 12 GB RAM, 512 GB SSD\",\n      \"price_sgd\": 279\n    },\n    {\n      \"category\": \"MINI PCS & BareBone Kit\",\n      \"brand\": \"ASUS\",\n      \"product\": \"ASUS NUC 14 ESSENTIAL N97 BAREBONE\",\n      \"variant\": \"RNUC14MNK9700000\",\n      \"warranty\": \"3 Years\",\n      \"price_sgd\": 249\n    },\n    {\n      \"category\": \"MINI PCS & BareBone Kit\",\n      \"brand\": \"GMKtec\",\n      \"product\": \"MINI PC, GMKtec K7 Plus INTEL Core i7-13620H\",\n      \"variant\": \"32 GB DDR5 RAM, 1TB SSD, Windows 11 Professional\",\n      \"price_sgd\": 845\n    }\n  ]\n}"
 }

@@ -8,7 +8,7 @@
   "rows": [
     {
       "category": null,
-      "brand": "NZXT",
+      "brand": null,
       "product": "NZXT MIKE",
       "variant": null,
       "bundle_cpu": null,
@@ -17,8 +17,8 @@
     },
     {
       "category": null,
-      "brand": "NZXT",
-      "product": "NZXT MIKE",
+      "brand": null,
+      "product": "UNKNOWN",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -53,6 +53,15 @@
     },
     {
       "category": null,
+      "brand": "Benq",
+      "product": "Benq MA270U 27” 4K UHD Monitor",
+      "variant": "27\"",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 225.0
+    },
+    {
+      "category": null,
       "brand": "ASUS",
       "product": "ASUS Zen Screen MB166C Portable Monitor",
       "variant": "15.6\"",
@@ -63,8 +72,8 @@
     {
       "category": "Gaming Monitor",
       "brand": "AOC",
-      "product": "AOC 24G4",
-      "variant": "24\"",
+      "product": "AOC 24/27G4",
+      "variant": "24G4",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 178.0
@@ -72,8 +81,8 @@
     {
       "category": "Gaming Monitor",
       "brand": "AOC",
-      "product": "AOC 27G4",
-      "variant": "27\"",
+      "product": "AOC 24/27G4",
+      "variant": "27G4",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 203.0
@@ -84,7 +93,7 @@
       "product": "AOC Q27G4 QHD 2560 x 1440",
       "variant": "27\"",
       "bundle_cpu": null,
-      "warranty": null,
+      "warranty": "3 Years Warranty",
       "price_sgd": 285.0
     },
     {
@@ -97,8 +106,8 @@
       "price_sgd": 139.0
     }
   ],
-  "numeric_tokens_in_source": 0,
+  "numeric_tokens_in_source": 15,
   "status": "quarantined",
-  "quarantine_reason": "requalify: fails current gates (rows_grounded+prices_covered)",
-  "raw_response": null
+  "quarantine_reason": "numeric_recall: 8/15 = 0.53; prices_covered: 2/5 source prices covered",
+  "raw_response": "{\n  \"rows\": [\n    {\n      \"product\": \"NZXT MIKE\",\n      \"price_sgd\": 119\n    },\n    {\n      \"product\": \"UNKNOWN\",\n      \"price_sgd\": 155\n    },\n    {\n      \"brand\": \"Philips\",\n      \"product\": \"Philips 24E1N1200A 23.8” Monitor\",\n      \"variant\": \"23.8\\\"\",\n      \"price_sgd\": 128\n    },\n    {\n      \"brand\": \"Philips\",\n      \"product\": \"Philips 27E1N1200A 27” Monitor\",\n      \"variant\": \"27\\\"\",\n      \"price_sgd\": 148\n    },\n    {\n      \"category\": \"PORTABLE MONITOR\",\n      \"brand\": \"Lenovo\",\n      \"product\": \"ThinkVision M15 15.6”\",\n      \"variant\": \"15.6\\\"\",\n      \"price_sgd\": 225\n    },\n    {\n      \"brand\": \"Benq\",\n      \"product\": \"Benq MA270U 27” 4K UHD Monitor\",\n      \"variant\": \"27\\\"\",\n      \"price_sgd\": 225\n    },\n    {\n      \"brand\": \"ASUS\",\n      \"product\": \"ASUS Zen Screen MB166C Portable Monitor\",\n      \"variant\": \"15.6\\\"\",\n      \"warranty\": \"3 Years Local Warranty\",\n      \"price_sgd\": 225\n    },\n    {\n      \"category\": \"Gaming Monitor\",\n      \"brand\": \"AOC\",\n      \"product\": \"AOC 24/27G4\",\n      \"variant\": \"24G4\",\n      \"price_sgd\": 178\n    },\n    {\n      \"category\": \"Gaming Monitor\",\n      \"brand\": \"AOC\",\n      \"product\": \"AOC 24/27G4\",\n      \"variant\": \"27G4\",\n      \"price_sgd\": 203\n    },\n    {\n      \"brand\": \"AOC\",\n      \"product\": \"AOC Q27G4 QHD 2560 x 1440\",\n      \"variant\": \"27\\\"\",\n      \"warranty\": \"3 Years Warranty\",\n      \"price_sgd\": 285\n    },\n    {\n      \"brand\": \"Lenovo\",\n      \"product\": \"ThinkVision T23d-10\",\n      \"variant\": \"22.5\\\"\",\n      \"price_sgd\": 139\n    }\n  ]\n}"
 }

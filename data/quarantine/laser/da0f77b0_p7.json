@@ -10,7 +10,7 @@
       "category": null,
       "brand": "NZXT",
       "product": "NZXT MIKE",
-      "variant": null,
+      "variant": "Black",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 109.0
@@ -19,7 +19,7 @@
       "category": null,
       "brand": "NZXT",
       "product": "NZXT MIKE",
-      "variant": null,
+      "variant": "White",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 149.0
@@ -45,8 +45,8 @@
     {
       "category": "PORTABLE MONITOR",
       "brand": "Lenovo",
-      "product": "ThinkVision M15 15.6”",
-      "variant": null,
+      "product": "ThinkVision M15 15.6” Portable Monitor",
+      "variant": "15.6\"",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 215.0
@@ -55,43 +55,43 @@
       "category": null,
       "brand": "ASUS",
       "product": "ASUS Zen Screen MB166C Portable Monitor",
-      "variant": "15.6”",
+      "variant": "15.6\"",
       "bundle_cpu": null,
       "warranty": "3 Years Local Warranty",
       "price_sgd": 199.0
     },
     {
-      "category": null,
+      "category": "Gaming Monitor",
       "brand": "AOC",
       "product": "AOC 24G4 Gaming Monitor",
-      "variant": "24G4",
+      "variant": "24\"",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 178.0
     },
     {
-      "category": null,
+      "category": "Gaming Monitor",
       "brand": "AOC",
       "product": "AOC 27G4 Gaming Monitor",
-      "variant": "27G4",
+      "variant": "27\"",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 203.0
     },
     {
       "category": null,
-      "brand": "Benq",
+      "brand": "BenQ",
       "product": "Benq MA270U 27” 4K UHD Monitor",
-      "variant": null,
+      "variant": "27\"",
       "bundle_cpu": null,
       "warranty": "3 Years Warranty",
-      "price_sgd": 599.0
+      "price_sgd": 679.0
     },
     {
       "category": null,
       "brand": "AOC",
-      "product": "AOC Q27G4 QHD 2560 x 1440",
-      "variant": null,
+      "product": "AOC Q27G4 QHD 2560 x 1440 Monitor",
+      "variant": "27\"",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 285.0
@@ -99,15 +99,15 @@
     {
       "category": null,
       "brand": "Lenovo",
-      "product": "ThinkVision T23d-10",
-      "variant": null,
+      "product": "ThinkVision T23d-10 22.5” 16:10 WUXGA Display",
+      "variant": "22.5\"",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 139.0
     }
   ],
-  "numeric_tokens_in_source": 0,
+  "numeric_tokens_in_source": 15,
   "status": "quarantined",
-  "quarantine_reason": "requalify: fails current gates (rows_grounded+prices_covered)",
-  "raw_response": null
+  "quarantine_reason": "numeric_recall: 8/15 = 0.53; prices_covered: 3/5 source prices covered",
+  "raw_response": "{\"rows\": [\n  {\"brand\": \"NZXT\", \"product\": \"NZXT MIKE\", \"variant\": \"Black\", \"price_sgd\": 109},\n  {\"brand\": \"NZXT\", \"product\": \"NZXT MIKE\", \"variant\": \"White\", \"price_sgd\": 149},\n  {\"brand\": \"Philips\", \"product\": \"Philips 24E1N1200A 23.8” Monitor\", \"price_sgd\": 128},\n  {\"brand\": \"Philips\", \"product\": \"Philips 27E1N1200A 27” Monitor\", \"price_sgd\": 148},\n  {\"category\": \"PORTABLE MONITOR\", \"brand\": \"Lenovo\", \"product\": \"ThinkVision M15 15.6” Portable Monitor\", \"variant\": \"15.6\\\"\", \"price_sgd\": 215},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS Zen Screen MB166C Portable Monitor\", \"variant\": \"15.6\\\"\", \"warranty\": \"3 Years Local Warranty\", \"price_sgd\": 199},\n  {\"category\": \"Gaming Monitor\", \"brand\": \"AOC\", \"product\": \"AOC 24G4 Gaming Monitor\", \"variant\": \"24\\\"\", \"price_sgd\": 178},\n  {\"category\": \"Gaming Monitor\", \"brand\": \"AOC\", \"product\": \"AOC 27G4 Gaming Monitor\", \"variant\": \"27\\\"\", \"price_sgd\": 203},\n  {\"brand\": \"BenQ\", \"product\": \"Benq MA270U 27” 4K UHD Monitor\", \"variant\": \"27\\\"\", \"warranty\": \"3 Years Warranty\", \"price_sgd\": 679},\n  {\"brand\": \"AOC\", \"product\": \"AOC Q27G4 QHD 2560 x 1440 Monitor\", \"variant\": \"27\\\"\", \"price_sgd\": 285},\n  {\"brand\": \"Lenovo\", \"product\": \"ThinkVision T23d-10 22.5” 16:10 WUXGA Display\", \"variant\": \"22.5\\\"\", \"price_sgd\": 139}\n]}"
 }

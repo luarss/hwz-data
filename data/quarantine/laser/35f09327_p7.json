@@ -9,7 +9,7 @@
     {
       "category": null,
       "brand": "AMD",
-      "product": "AMD Ryzen AI Max+ 395 EVO X2 AI Mini PC",
+      "product": "EVO X2 AI Mini PC",
       "variant": "96GB / 1TB SSD",
       "bundle_cpu": null,
       "warranty": null,
@@ -18,6 +18,6 @@
   ],
   "numeric_tokens_in_source": 9,
   "status": "quarantined",
-  "quarantine_reason": "numeric_recall: 1/9 = 0.11",
-  "raw_response": "{\"rows\": [\n  {\"category\": null, \"brand\": \"AMD\", \"product\": \"AMD Ryzen AI Max+ 395 EVO X2 AI Mini PC\", \"variant\": \"96GB / 1TB SSD\", \"price_sgd\": 3459}\n]}"
+  "quarantine_reason": "numeric_recall: 1/9 = 0.11; prices_covered: 0/2 source prices covered",
+  "raw_response": "{\"rows\": [\n  {\"brand\": \"AMD\", \"product\": \"EVO X2 AI Mini PC\", \"variant\": \"96GB / 1TB SSD\", \"price_sgd\": 3459}\n]}"
 }

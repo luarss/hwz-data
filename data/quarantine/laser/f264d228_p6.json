@@ -4,22 +4,22 @@
   "page_number": 6,
   "method": "text_layer_llm",
   "provider": "gemini",
-  "model": "gemini-3.5-flash-lite",
+  "model": "gemini-3.8-flash",
   "rows": [
     {
-      "category": null,
+      "category": "Mini PC",
       "brand": null,
-      "product": "NUCBox K11 Mini PC AMD Ryzen™ 9 8945HS Processor",
-      "variant": "32GB DDR5 / 1TB SSD",
+      "product": "NUCBox K11 Mini PC AMD Ryzen 9 8945HS",
+      "variant": "32GB RAM / 1TB SSD",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 1229.0
     },
     {
-      "category": null,
+      "category": "Mini PC",
       "brand": null,
       "product": "NucBox M6 Ultra AMD Ryzen 5 7640HS Mini PC",
-      "variant": "32GB DDR5 / 1TB SSD",
+      "variant": "32GB RAM / 1TB SSD",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 1029.0
@@ -27,6 +27,6 @@
   ],
   "numeric_tokens_in_source": 12,
   "status": "quarantined",
-  "quarantine_reason": "numeric_recall: 2/12 = 0.17",
-  "raw_response": "{\n  \"rows\": [\n    {\n      \"brand\": null,\n      \"product\": \"NUCBox K11 Mini PC AMD Ryzen™ 9 8945HS Processor\",\n      \"variant\": \"32GB DDR5 / 1TB SSD\",\n      \"price_sgd\": 1229\n    },\n    {\n      \"brand\": null,\n      \"product\": \"NucBox M6 Ultra AMD Ryzen 5 7640HS Mini PC\",\n      \"variant\": \"32GB DDR5 / 1TB SSD\",\n      \"price_sgd\": 1029\n    }\n  ]\n}"
+  "quarantine_reason": "numeric_recall: 2/12 = 0.17; rows_grounded: 1/2 not found in source: NUCBox K11 Mini PC AMD Ryzen 9 8945HS 32GB RAM / 1TB SSD = 1229",
+  "raw_response": "{\"rows\": [\n {\"category\": \"Mini PC\", \"brand\": null, \"product\": \"NUCBox K11 Mini PC AMD Ryzen 9 8945HS\", \"variant\": \"32GB RAM / 1TB SSD\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 1229},\n {\"category\": \"Mini PC\", \"brand\": null, \"product\": \"NucBox M6 Ultra AMD Ryzen 5 7640HS Mini PC\", \"variant\": \"32GB RAM / 1TB SSD\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 1029}\n]}"
 }

@@ -1,4 +1,914 @@
 sha256,vendor,month,page_number,item,category,brand,product,variant,bundle_cpu,warranty,price_sgd,method,provider,model
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Seagate Barracuda 1TB,HARD DISK 3.5”,Seagate,Seagate Barracuda,1TB,,,82,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Seagate Barracuda 2TB,HARD DISK 3.5”,Seagate,Seagate Barracuda,2TB,,,96,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Seagate Barracuda 3TB,HARD DISK 3.5”,Seagate,Seagate Barracuda,3TB,,,119,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Seagate IRON WOLF 1TB,HARD DISK 3.5”,Seagate,Seagate IRON WOLF,1TB,,,99,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Seagate IRON WOLF 2TB,HARD DISK 3.5”,Seagate,Seagate IRON WOLF,2TB,,,136,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Seagate IRON WOLF 3TB,HARD DISK 3.5”,Seagate,Seagate IRON WOLF,3TB,,,168,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Toshiba P 300 1TB,HARD DISK 3.5”,Toshiba,Toshiba P 300,1TB,,,73,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Toshiba P 300 2TB,HARD DISK 3.5”,Toshiba,Toshiba P 300,2TB,,,8,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Toshiba P 300 3TB,HARD DISK 3.5”,Toshiba,Toshiba P 300,3TB,,,9,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Western Digital Blue 1TB,HARD DISK 3.5”,Western Digital,Western Digital Blue,1TB,,,77,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Western Digital Blue 2TB,HARD DISK 3.5”,Western Digital,Western Digital Blue,2TB,,,9,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Western Digital Blue 3TB,HARD DISK 3.5”,Western Digital,Western Digital Blue,3TB,,,3,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Western Digital Red Plus 3TB,HARD DISK 3.5”,Western Digital,Western Digital Red Plus,3TB,,,149,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Seagate Barracuda 4TB,HARD DISK 3.5”,Seagate,Seagate Barracuda,4TB,,,149,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Seagate Barracuda 6TB,HARD DISK 3.5”,Seagate,Seagate Barracuda,6TB,,,225,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Seagate Barracuda 8TB,HARD DISK 3.5”,Seagate,Seagate Barracuda,8TB,,,260,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Seagate IRON WOLF 4TB,HARD DISK 3.5”,Seagate,Seagate IRON WOLF,4TB,,,182,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Seagate IRON WOLF 6TB,HARD DISK 3.5”,Seagate,Seagate IRON WOLF,6TB,,,289,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Seagate IRON WOLF 8TB,HARD DISK 3.5”,Seagate,Seagate IRON WOLF,8TB,,,355,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Toshiba P300 4TB,HARD DISK 3.5”,Toshiba,Toshiba P300,4TB,,,131,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Synology NAS 4TB,HARD DISK 3.5”,,Synology NAS,4TB,,,178,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Toshiba N 300 4TB,HARD DISK 3.5”,Toshiba,Toshiba N 300,4TB,,,175,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Toshiba N 300 6TB,HARD DISK 3.5”,Toshiba,Toshiba N 300,6TB,,,245,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Toshiba N 300 8TB,HARD DISK 3.5”,Toshiba,Toshiba N 300,8TB,,,278,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Toshiba N 300 PRO 4TB,HARD DISK 3.5”,Toshiba,Toshiba N 300 PRO,4TB,,,195,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Toshiba N 300 PRO 6TB,HARD DISK 3.5”,Toshiba,Toshiba N 300 PRO,6TB,,,255,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Toshiba N 300 PRO 8TB,HARD DISK 3.5”,Toshiba,Toshiba N 300 PRO,8TB,,,309,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Toshiba NearLine Enterprise 4TB,HARD DISK 3.5”,Toshiba,Toshiba NearLine Enterprise,4TB,,,209,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Toshiba NearLine Enterprise 6TB,HARD DISK 3.5”,Toshiba,Toshiba NearLine Enterprise,6TB,,,265,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Toshiba NearLine Enterprise 8TB,HARD DISK 3.5”,Toshiba,Toshiba NearLine Enterprise,8TB,,,295,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Western Digital Red Plus 4TB,HARD DISK 3.5”,Western Digital,Western Digital Red Plus,4TB,,,196,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Western Digital Red Plus 6TB,HARD DISK 3.5”,Western Digital,Western Digital Red Plus,6TB,,,265,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Western Digital Red Plus 8TB,HARD DISK 3.5”,Western Digital,Western Digital Red Plus,8TB,,,316,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,THERMALTAKE TG UPGRADE KIT,,Thermaltake,THERMALTAKE TG UPGRADE KIT,,,,10,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Windows 11 Home 64 bits,,,Windows 11 Home 64 bits,,,,172,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Windows 11 Pro 64 Bits,,,Windows 11 Pro 64 Bits,,,,215,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus Prime H610M-A WIFI D4 + 14100F,Asus Prime H610M-A WIFI D4,Asus,Asus Prime H610M-A WIFI D4,,14100F,,293,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus Prime H610M-A WIFI D4 + 14100,Asus Prime H610M-A WIFI D4,Asus,Asus Prime H610M-A WIFI D4,,14100,,337,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus Prime H610M-A WIFI D4 + 12400,Asus Prime H610M-A WIFI D4,Asus,Asus Prime H610M-A WIFI D4,,12400,,376,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus Prime H610M-A WIFI D4 + 14400,Asus Prime H610M-A WIFI D4,Asus,Asus Prime H610M-A WIFI D4,,14400,,402,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus Prime H610M-A WIFI D4 + 14500,Asus Prime H610M-A WIFI D4,Asus,Asus Prime H610M-A WIFI D4,,14500,,515,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus Prime H610M-A WIFI D4 + 14600K,Asus Prime H610M-A WIFI D4,Asus,Asus Prime H610M-A WIFI D4,,14600K,,483,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus Prime H610M-A WIFI D4 + 14700F,Asus Prime H610M-A WIFI D4,Asus,Asus Prime H610M-A WIFI D4,,14700F,,595,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus Prime H610M-A WIFI D4 + 14700,Asus Prime H610M-A WIFI D4,Asus,Asus Prime H610M-A WIFI D4,,14700,,615,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus Prime H610M-A WIFI D4 + 14700K,Asus Prime H610M-A WIFI D4,Asus,Asus Prime H610M-A WIFI D4,,14700K,,651,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus Prime H610M-A WIFI D4 + 14900K,Asus Prime H610M-A WIFI D4,Asus,Asus Prime H610M-A WIFI D4,,14900K,,829,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus Prime B760M-A Wifi D5 + 14100F,Asus Prime B760M-A Wifi D5,Asus,Asus Prime B760M-A Wifi D5,,14100F,,379,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus Prime B760M-A Wifi D5 + 14100,Asus Prime B760M-A Wifi D5,Asus,Asus Prime B760M-A Wifi D5,,14100,,423,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus Prime B760M-A Wifi D5 + 12400,Asus Prime B760M-A Wifi D5,Asus,Asus Prime B760M-A Wifi D5,,12400,,462,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus Prime B760M-A Wifi D5 + 14400,Asus Prime B760M-A Wifi D5,Asus,Asus Prime B760M-A Wifi D5,,14400,,488,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus Prime B760M-A Wifi D5 + 14500,Asus Prime B760M-A Wifi D5,Asus,Asus Prime B760M-A Wifi D5,,14500,,601,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus Prime B760M-A Wifi D5 + 14600K,Asus Prime B760M-A Wifi D5,Asus,Asus Prime B760M-A Wifi D5,,14600K,,569,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus Prime B760M-A Wifi D5 + 14700F,Asus Prime B760M-A Wifi D5,Asus,Asus Prime B760M-A Wifi D5,,14700F,,681,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus Prime B760M-A Wifi D5 + 14700,Asus Prime B760M-A Wifi D5,Asus,Asus Prime B760M-A Wifi D5,,14700,,702,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus Prime B760M-A Wifi D5 + 14700K,Asus Prime B760M-A Wifi D5,Asus,Asus Prime B760M-A Wifi D5,,14700K,,737,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus Prime B760M-A Wifi D5 + 14900K,Asus Prime B760M-A Wifi D5,Asus,Asus Prime B760M-A Wifi D5,,14900K,,915,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus TUF B760M Plus D4 + 14100F,Asus TUF B760M Plus D4,Asus,Asus TUF B760M Plus D4,,14100F,,432,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus TUF B760M Plus D4 + 14100,Asus TUF B760M Plus D4,Asus,Asus TUF B760M Plus D4,,14100,,476,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus TUF B760M Plus D4 + 12400,Asus TUF B760M Plus D4,Asus,Asus TUF B760M Plus D4,,12400,,514,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus TUF B760M Plus D4 + 14400,Asus TUF B760M Plus D4,Asus,Asus TUF B760M Plus D4,,14400,,540,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus TUF B760M Plus D4 + 14500,Asus TUF B760M Plus D4,Asus,Asus TUF B760M Plus D4,,14500,,654,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus TUF B760M Plus D4 + 14600K,Asus TUF B760M Plus D4,Asus,Asus TUF B760M Plus D4,,14600K,,621,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus TUF B760M Plus D4 + 14700F,Asus TUF B760M Plus D4,Asus,Asus TUF B760M Plus D4,,14700F,,733,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus TUF B760M Plus D4 + 14700,Asus TUF B760M Plus D4,Asus,Asus TUF B760M Plus D4,,14700,,754,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus TUF B760M Plus D4 + 14700K,Asus TUF B760M Plus D4,Asus,Asus TUF B760M Plus D4,,14700K,,789,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus TUF B760M Plus D4 + 14900K,Asus TUF B760M Plus D4,Asus,Asus TUF B760M Plus D4,,14900K,,967,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus TUF Gaming B760 Plus Wifi + 14100F,Asus TUF Gaming B760 Plus Wifi,Asus,Asus TUF Gaming B760 Plus Wifi,,14100F,,462,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus TUF Gaming B760 Plus Wifi + 14100,Asus TUF Gaming B760 Plus Wifi,Asus,Asus TUF Gaming B760 Plus Wifi,,14100,,506,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus TUF Gaming B760 Plus Wifi + 12400,Asus TUF Gaming B760 Plus Wifi,Asus,Asus TUF Gaming B760 Plus Wifi,,12400,,545,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus TUF Gaming B760 Plus Wifi + 14400,Asus TUF Gaming B760 Plus Wifi,Asus,Asus TUF Gaming B760 Plus Wifi,,14400,,571,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus TUF Gaming B760 Plus Wifi + 14500,Asus TUF Gaming B760 Plus Wifi,Asus,Asus TUF Gaming B760 Plus Wifi,,14500,,684,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus TUF Gaming B760 Plus Wifi + 14600K,Asus TUF Gaming B760 Plus Wifi,Asus,Asus TUF Gaming B760 Plus Wifi,,14600K,,652,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus TUF Gaming B760 Plus Wifi + 14700F,Asus TUF Gaming B760 Plus Wifi,Asus,Asus TUF Gaming B760 Plus Wifi,,14700F,,764,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus TUF Gaming B760 Plus Wifi + 14700,Asus TUF Gaming B760 Plus Wifi,Asus,Asus TUF Gaming B760 Plus Wifi,,14700,,784,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus TUF Gaming B760 Plus Wifi + 14700K,Asus TUF Gaming B760 Plus Wifi,Asus,Asus TUF Gaming B760 Plus Wifi,,14700K,,820,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus TUF Gaming B760 Plus Wifi + 14900K,Asus TUF Gaming B760 Plus Wifi,Asus,Asus TUF Gaming B760 Plus Wifi,,14900K,,998,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ROG STRIX B760-I GAMING WIFI + 14100F,ROG STRIX B760-I GAMING WIFI,Asus,ROG STRIX B760-I GAMING WIFI,,14100F,,462,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ROG STRIX B760-I GAMING WIFI + 14100,ROG STRIX B760-I GAMING WIFI,Asus,ROG STRIX B760-I GAMING WIFI,,14100,,506,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ROG STRIX B760-I GAMING WIFI + 12400,ROG STRIX B760-I GAMING WIFI,Asus,ROG STRIX B760-I GAMING WIFI,,12400,,545,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ROG STRIX B760-I GAMING WIFI + 14400,ROG STRIX B760-I GAMING WIFI,Asus,ROG STRIX B760-I GAMING WIFI,,14400,,571,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ROG STRIX B760-I GAMING WIFI + 14500,ROG STRIX B760-I GAMING WIFI,Asus,ROG STRIX B760-I GAMING WIFI,,14500,,684,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ROG STRIX B760-I GAMING WIFI + 14600K,ROG STRIX B760-I GAMING WIFI,Asus,ROG STRIX B760-I GAMING WIFI,,14600K,,652,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ROG STRIX B760-I GAMING WIFI + 14700F,ROG STRIX B760-I GAMING WIFI,Asus,ROG STRIX B760-I GAMING WIFI,,14700F,,764,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ROG STRIX B760-I GAMING WIFI + 14700,ROG STRIX B760-I GAMING WIFI,Asus,ROG STRIX B760-I GAMING WIFI,,14700,,784,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ROG STRIX B760-I GAMING WIFI + 14700K,ROG STRIX B760-I GAMING WIFI,Asus,ROG STRIX B760-I GAMING WIFI,,14700K,,820,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ROG STRIX B760-I GAMING WIFI + 14900K,ROG STRIX B760-I GAMING WIFI,Asus,ROG STRIX B760-I GAMING WIFI,,14900K,,998,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ROG STRIX B760-A GAMING WIF + 14100F,ROG STRIX B760-A GAMING WIF,Asus,ROG STRIX B760-A GAMING WIF,,14100F,,509,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ROG STRIX B760-A GAMING WIF + 14100,ROG STRIX B760-A GAMING WIF,Asus,ROG STRIX B760-A GAMING WIF,,14100,,553,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ROG STRIX B760-A GAMING WIF + 12400,ROG STRIX B760-A GAMING WIF,Asus,ROG STRIX B760-A GAMING WIF,,12400,,591,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ROG STRIX B760-A GAMING WIF + 14400,ROG STRIX B760-A GAMING WIF,Asus,ROG STRIX B760-A GAMING WIF,,14400,,618,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ROG STRIX B760-A GAMING WIF + 14500,ROG STRIX B760-A GAMING WIF,Asus,ROG STRIX B760-A GAMING WIF,,14500,,731,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ROG STRIX B760-A GAMING WIF + 14600K,ROG STRIX B760-A GAMING WIF,Asus,ROG STRIX B760-A GAMING WIF,,14600K,,699,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ROG STRIX B760-A GAMING WIF + 14700F,ROG STRIX B760-A GAMING WIF,Asus,ROG STRIX B760-A GAMING WIF,,14700F,,811,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ROG STRIX B760-A GAMING WIF + 14700,ROG STRIX B760-A GAMING WIF,Asus,ROG STRIX B760-A GAMING WIF,,14700,,831,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ROG STRIX B760-A GAMING WIF + 14700K,ROG STRIX B760-A GAMING WIF,Asus,ROG STRIX B760-A GAMING WIF,,14700K,,867,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ROG STRIX B760-A GAMING WIF + 14900K,ROG STRIX B760-A GAMING WIF,Asus,ROG STRIX B760-A GAMING WIF,,14900K,,1045,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus TUF Z790-PLUS WIFI d4 + 14100F,Asus TUF Z790-PLUS WIFI d4,Asus,Asus TUF Z790-PLUS WIFI d4,,14100F,,582,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus TUF Z790-PLUS WIFI d4 + 14100,Asus TUF Z790-PLUS WIFI d4,Asus,Asus TUF Z790-PLUS WIFI d4,,14100,,626,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus TUF Z790-PLUS WIFI d4 + 12400,Asus TUF Z790-PLUS WIFI d4,Asus,Asus TUF Z790-PLUS WIFI d4,,12400,,664,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus TUF Z790-PLUS WIFI d4 + 14400,Asus TUF Z790-PLUS WIFI d4,Asus,Asus TUF Z790-PLUS WIFI d4,,14400,,691,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus TUF Z790-PLUS WIFI d4 + 14500,Asus TUF Z790-PLUS WIFI d4,Asus,Asus TUF Z790-PLUS WIFI d4,,14500,,804,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus TUF Z790-PLUS WIFI d4 + 14600K,Asus TUF Z790-PLUS WIFI d4,Asus,Asus TUF Z790-PLUS WIFI d4,,14600K,,772,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus TUF Z790-PLUS WIFI d4 + 14700F,Asus TUF Z790-PLUS WIFI d4,Asus,Asus TUF Z790-PLUS WIFI d4,,14700F,,884,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus TUF Z790-PLUS WIFI d4 + 14700,Asus TUF Z790-PLUS WIFI d4,Asus,Asus TUF Z790-PLUS WIFI d4,,14700,,904,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus TUF Z790-PLUS WIFI d4 + 14700K,Asus TUF Z790-PLUS WIFI d4,Asus,Asus TUF Z790-PLUS WIFI d4,,14700K,,940,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus TUF Z790-PLUS WIFI d4 + 14900K,Asus TUF Z790-PLUS WIFI d4,Asus,Asus TUF Z790-PLUS WIFI d4,,14900K,,1118,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asrock B760M-HDV/M.2 DDR5 White + 14100F,Asrock B760M-HDV/M.2 DDR5 (White),Asrock,Asrock B760M-HDV/M.2 DDR5,White,14100F,,254,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asrock B760M-HDV/M.2 DDR5 White + 14100,Asrock B760M-HDV/M.2 DDR5 (White),Asrock,Asrock B760M-HDV/M.2 DDR5,White,14100,,298,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asrock B760M-HDV/M.2 DDR5 White + 12400,Asrock B760M-HDV/M.2 DDR5 (White),Asrock,Asrock B760M-HDV/M.2 DDR5,White,12400,,336,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asrock B760M-HDV/M.2 DDR5 White + 14400,Asrock B760M-HDV/M.2 DDR5 (White),Asrock,Asrock B760M-HDV/M.2 DDR5,White,14400,,363,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asrock B760M-HDV/M.2 DDR5 White + 14500,Asrock B760M-HDV/M.2 DDR5 (White),Asrock,Asrock B760M-HDV/M.2 DDR5,White,14500,,476,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asrock B760M-HDV/M.2 DDR5 White + 14600K,Asrock B760M-HDV/M.2 DDR5 (White),Asrock,Asrock B760M-HDV/M.2 DDR5,White,14600K,,444,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asrock B760M-HDV/M.2 DDR5 White + 14700F,Asrock B760M-HDV/M.2 DDR5 (White),Asrock,Asrock B760M-HDV/M.2 DDR5,White,14700F,,556,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asrock B760M-HDV/M.2 DDR5 White + 14700,Asrock B760M-HDV/M.2 DDR5 (White),Asrock,Asrock B760M-HDV/M.2 DDR5,White,14700,,576,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asrock B760M-HDV/M.2 DDR5 White + 14700K,Asrock B760M-HDV/M.2 DDR5 (White),Asrock,Asrock B760M-HDV/M.2 DDR5,White,14700K,,611,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asrock B760M-HDV/M.2 DDR5 White + 14900K,Asrock B760M-HDV/M.2 DDR5 (White),Asrock,Asrock B760M-HDV/M.2 DDR5,White,14900K,,790,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asrock B760M Pro RS WiFi + 14100F,Asrock B760M Pro RS WiFi,Asrock,Asrock B760M Pro RS WiFi,,14100F,,319,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asrock B760M Pro RS WiFi + 14100,Asrock B760M Pro RS WiFi,Asrock,Asrock B760M Pro RS WiFi,,14100,,363,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asrock B760M Pro RS WiFi + 12400,Asrock B760M Pro RS WiFi,Asrock,Asrock B760M Pro RS WiFi,,12400,,402,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asrock B760M Pro RS WiFi + 14400,Asrock B760M Pro RS WiFi,Asrock,Asrock B760M Pro RS WiFi,,14400,,428,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asrock B760M Pro RS WiFi + 14500,Asrock B760M Pro RS WiFi,Asrock,Asrock B760M Pro RS WiFi,,14500,,542,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asrock B760M Pro RS WiFi + 14600K,Asrock B760M Pro RS WiFi,Asrock,Asrock B760M Pro RS WiFi,,14600K,,509,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asrock B760M Pro RS WiFi + 14700F,Asrock B760M Pro RS WiFi,Asrock,Asrock B760M Pro RS WiFi,,14700F,,621,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asrock B760M Pro RS WiFi + 14700,Asrock B760M Pro RS WiFi,Asrock,Asrock B760M Pro RS WiFi,,14700,,642,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asrock B760M Pro RS WiFi + 14700K,Asrock B760M Pro RS WiFi,Asrock,Asrock B760M Pro RS WiFi,,14700K,,677,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asrock B760M Pro RS WiFi + 14900K,Asrock B760M Pro RS WiFi,Asrock,Asrock B760M Pro RS WiFi,,14900K,,855,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ASUS GT 1030 2GB GDDR5,GRAPHICS CARD,ASUS,ASUS GT 1030 2GB GDDR5,,,,149,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ASUS Dual-RTX 3050 OC 6GB,GRAPHICS CARD,ASUS,ASUS Dual-RTX 3050 OC 6GB,,,,299,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ASUS Dual-RTX4060-O8G-WHITE WHITE,GRAPHICS CARD,ASUS,ASUS Dual-RTX4060-O8G-WHITE,WHITE,,,499,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Seagate IRON WOLF 1TB,HARD DISK 3.5”,Seagate,Seagate IRON WOLF,1TB,,,439,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Seagate IRON WOLF 2TB,HARD DISK 3.5”,Seagate,Seagate IRON WOLF,2TB,,,498,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Seagate IRON WOLF PRO 1TB,HARD DISK 3.5”,Seagate,Seagate IRON WOLF PRO,1TB,,,453,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Seagate IRON WOLF PRO 2TB,HARD DISK 3.5”,Seagate,Seagate IRON WOLF PRO,2TB,,,539,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Seagate IRON WOLF PRO 3TB,HARD DISK 3.5”,Seagate,Seagate IRON WOLF PRO,3TB,,,659,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Toshiba N 300 1TB,HARD DISK 3.5”,Toshiba,Toshiba N 300,1TB,,,355,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Toshiba N 300 2TB,HARD DISK 3.5”,Toshiba,Toshiba N 300,2TB,,,405,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Toshiba N 300 3TB,HARD DISK 3.5”,Toshiba,Toshiba N 300,3TB,,,520,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Toshiba N 300 PRO 1TB,HARD DISK 3.5”,Toshiba,Toshiba N 300 PRO,1TB,,,385,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Toshiba N 300 PRO 2TB,HARD DISK 3.5”,Toshiba,Toshiba N 300 PRO,2TB,,,429,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Toshiba N 300 PRO 3TB,HARD DISK 3.5”,Toshiba,Toshiba N 300 PRO,3TB,,,570,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Toshiba Enterprise NearLine 1TB,HARD DISK 3.5”,Toshiba,Toshiba Enterprise NearLine,1TB,,,398,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Toshiba Enterprise NearLine 2TB,HARD DISK 3.5”,Toshiba,Toshiba Enterprise NearLine,2TB,,,412,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Toshiba Enterprise NearLine 3TB,HARD DISK 3.5”,Toshiba,Toshiba Enterprise NearLine,3TB,,,515,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Western Digital Red Plus 1TB,HARD DISK 3.5”,Western Digital,Western Digital Red Plus,1TB,,,379,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Western Digital Red Plus 2TB,HARD DISK 3.5”,Western Digital,Western Digital Red Plus,2TB,,,458,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Western Digital Purple 1TB,HARD DISK 3.5”,Western Digital,Western Digital Purple,1TB,,,345,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Western Digital Purple 2TB,HARD DISK 3.5”,Western Digital,Western Digital Purple,2TB,,,465,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Seagate Barracuda 500G,HARD DISK 2.5”,Seagate,Seagate Barracuda,500G,,,68,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Seagate Barracuda 1TB,HARD DISK 2.5”,Seagate,Seagate Barracuda,1TB,,,85,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Seagate Barracuda 2TB,HARD DISK 2.5”,Seagate,Seagate Barracuda,2TB,,,145,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Lexar NS100 128,2.5” SSD,Lexar,Lexar NS100,128,,,25,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Lexar NS100 250G,2.5” SSD,Lexar,Lexar NS100,250G,,,29,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Lexar NS100 500G,2.5” SSD,Lexar,Lexar NS100,500G,,,49,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Lexar NS100 1TB,2.5” SSD,Lexar,Lexar NS100,1TB,,,85,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Lexar NS100 2TB,2.5” SSD,Lexar,Lexar NS100,2TB,,,159,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asrock B760I Lighting WiFi ITX 1TB,,Asrock,Asrock B760I Lighting WiFi ITX,1TB,,,401,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asrock B760I Lighting WiFi ITX 2TB,,Asrock,Asrock B760I Lighting WiFi ITX,2TB,,,445,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asrock B760I Lighting WiFi ITX 3TB,,Asrock,Asrock B760I Lighting WiFi ITX,3TB,,,483,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asrock B760I Lighting WiFi ITX 10TB,,Asrock,Asrock B760I Lighting WiFi ITX,10TB,,,510,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asrock B760I Lighting WiFi ITX 12TB,,Asrock,Asrock B760I Lighting WiFi ITX,12TB,,,623,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asrock B760I Lighting WiFi ITX 16TB,,Asrock,Asrock B760I Lighting WiFi ITX,16TB,,,591,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asrock B760I Lighting WiFi ITX Col7,,Asrock,Asrock B760I Lighting WiFi ITX,Col7,,,703,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asrock B760I Lighting WiFi ITX Col8,,Asrock,Asrock B760I Lighting WiFi ITX,Col8,,,723,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asrock B760I Lighting WiFi ITX Col9,,Asrock,Asrock B760I Lighting WiFi ITX,Col9,,,759,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asrock B760I Lighting WiFi ITX Col10,,Asrock,Asrock B760I Lighting WiFi ITX,Col10,,,937,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760 GAMING X AX 1TB,,Gigabyte,Gigabyte B760 GAMING X AX,1TB,,,391,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760 GAMING X AX 2TB,,Gigabyte,Gigabyte B760 GAMING X AX,2TB,,,435,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760 GAMING X AX 3TB,,Gigabyte,Gigabyte B760 GAMING X AX,3TB,,,474,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760 GAMING X AX 10TB,,Gigabyte,Gigabyte B760 GAMING X AX,10TB,,,500,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760 GAMING X AX 12TB,,Gigabyte,Gigabyte B760 GAMING X AX,12TB,,,613,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760 GAMING X AX 16TB,,Gigabyte,Gigabyte B760 GAMING X AX,16TB,,,581,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760 GAMING X AX Col7,,Gigabyte,Gigabyte B760 GAMING X AX,Col7,,,693,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760 GAMING X AX Col8,,Gigabyte,Gigabyte B760 GAMING X AX,Col8,,,714,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760 GAMING X AX Col9,,Gigabyte,Gigabyte B760 GAMING X AX,Col9,,,749,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760 GAMING X AX Col10,,Gigabyte,Gigabyte B760 GAMING X AX,Col10,,,927,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760M DS3H AX DR4 1TB,,Gigabyte,Gigabyte B760M DS3H AX DR4,1TB,,,319,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760M DS3H AX DR4 2TB,,Gigabyte,Gigabyte B760M DS3H AX DR4,2TB,,,363,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760M DS3H AX DR4 3TB,,Gigabyte,Gigabyte B760M DS3H AX DR4,3TB,,,402,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760M DS3H AX DR4 10TB,,Gigabyte,Gigabyte B760M DS3H AX DR4,10TB,,,428,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760M DS3H AX DR4 12TB,,Gigabyte,Gigabyte B760M DS3H AX DR4,12TB,,,542,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760M DS3H AX DR4 16TB,,Gigabyte,Gigabyte B760M DS3H AX DR4,16TB,,,509,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760M DS3H AX DR4 Col7,,Gigabyte,Gigabyte B760M DS3H AX DR4,Col7,,,621,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760M DS3H AX DR4 Col8,,Gigabyte,Gigabyte B760M DS3H AX DR4,Col8,,,642,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760M DS3H AX DR4 Col9,,Gigabyte,Gigabyte B760M DS3H AX DR4,Col9,,,677,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760M DS3H AX DR4 Col10,,Gigabyte,Gigabyte B760M DS3H AX DR4,Col10,,,855,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760M DS3H AX DR5 1TB,,Gigabyte,Gigabyte B760M DS3H AX DR5,1TB,,,330,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760M DS3H AX DR5 2TB,,Gigabyte,Gigabyte B760M DS3H AX DR5,2TB,,,374,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760M DS3H AX DR5 3TB,,Gigabyte,Gigabyte B760M DS3H AX DR5,3TB,,,413,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760M DS3H AX DR5 10TB,,Gigabyte,Gigabyte B760M DS3H AX DR5,10TB,,,439,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760M DS3H AX DR5 12TB,,Gigabyte,Gigabyte B760M DS3H AX DR5,12TB,,,552,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760M DS3H AX DR5 16TB,,Gigabyte,Gigabyte B760M DS3H AX DR5,16TB,,,520,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760M DS3H AX DR5 Col7,,Gigabyte,Gigabyte B760M DS3H AX DR5,Col7,,,632,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760M DS3H AX DR5 Col8,,Gigabyte,Gigabyte B760M DS3H AX DR5,Col8,,,652,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760M DS3H AX DR5 Col9,,Gigabyte,Gigabyte B760M DS3H AX DR5,Col9,,,688,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760M DS3H AX DR5 Col10,,Gigabyte,Gigabyte B760M DS3H AX DR5,Col10,,,866,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760M GAMIN X AX DR4 1TB,,Gigabyte,Gigabyte B760M GAMIN X AX DR4,1TB,,,315,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760M GAMIN X AX DR4 2TB,,Gigabyte,Gigabyte B760M GAMIN X AX DR4,2TB,,,359,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760M GAMIN X AX DR4 3TB,,Gigabyte,Gigabyte B760M GAMIN X AX DR4,3TB,,,397,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760M GAMIN X AX DR4 10TB,,Gigabyte,Gigabyte B760M GAMIN X AX DR4,10TB,,,424,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760M GAMIN X AX DR4 12TB,,Gigabyte,Gigabyte B760M GAMIN X AX DR4,12TB,,,537,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760M GAMIN X AX DR4 16TB,,Gigabyte,Gigabyte B760M GAMIN X AX DR4,16TB,,,505,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760M GAMIN X AX DR4 Col7,,Gigabyte,Gigabyte B760M GAMIN X AX DR4,Col7,,,617,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760M GAMIN X AX DR4 Col8,,Gigabyte,Gigabyte B760M GAMIN X AX DR4,Col8,,,637,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760M GAMIN X AX DR4 Col9,,Gigabyte,Gigabyte B760M GAMIN X AX DR4,Col9,,,673,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760M GAMIN X AX DR4 Col10,,Gigabyte,Gigabyte B760M GAMIN X AX DR4,Col10,,,851,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760i Aorus PRO 1TB,,Gigabyte,Gigabyte B760i Aorus PRO,1TB,,,457,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760i Aorus PRO 2TB,,Gigabyte,Gigabyte B760i Aorus PRO,2TB,,,501,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760i Aorus PRO 3TB,,Gigabyte,Gigabyte B760i Aorus PRO,3TB,,,539,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760i Aorus PRO 10TB,,Gigabyte,Gigabyte B760i Aorus PRO,10TB,,,566,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760i Aorus PRO 12TB,,Gigabyte,Gigabyte B760i Aorus PRO,12TB,,,684,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760i Aorus PRO 16TB,,Gigabyte,Gigabyte B760i Aorus PRO,16TB,,,646,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760i Aorus PRO Col7,,Gigabyte,Gigabyte B760i Aorus PRO,Col7,,,758,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760i Aorus PRO Col8,,Gigabyte,Gigabyte B760i Aorus PRO,Col8,,,779,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760i Aorus PRO Col9,,Gigabyte,Gigabyte B760i Aorus PRO,Col9,,,814,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B760i Aorus PRO Col10,,Gigabyte,Gigabyte B760i Aorus PRO,Col10,,,992,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte Z790 UD AX 1TB,,Gigabyte,Gigabyte Z790 UD AX,1TB,,,457,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte Z790 UD AX 2TB,,Gigabyte,Gigabyte Z790 UD AX,2TB,,,501,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte Z790 UD AX 3TB,,Gigabyte,Gigabyte Z790 UD AX,3TB,,,539,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte Z790 UD AX 10TB,,Gigabyte,Gigabyte Z790 UD AX,10TB,,,566,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte Z790 UD AX 12TB,,Gigabyte,Gigabyte Z790 UD AX,12TB,,,679,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte Z790 UD AX 16TB,,Gigabyte,Gigabyte Z790 UD AX,16TB,,,646,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte Z790 UD AX Col7,,Gigabyte,Gigabyte Z790 UD AX,Col7,,,758,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte Z790 UD AX Col8,,Gigabyte,Gigabyte Z790 UD AX,Col8,,,779,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte Z790 UD AX Col9,,Gigabyte,Gigabyte Z790 UD AX,Col9,,,814,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte Z790 UD AX Col10,,Gigabyte,Gigabyte Z790 UD AX,Col10,,,992,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte Z790 ELITE AX ICE 1TB,,Gigabyte,Gigabyte Z790 ELITE AX ICE,1TB,,,488,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte Z790 ELITE AX ICE 2TB,,Gigabyte,Gigabyte Z790 ELITE AX ICE,2TB,,,532,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte Z790 ELITE AX ICE 3TB,,Gigabyte,Gigabyte Z790 ELITE AX ICE,3TB,,,571,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte Z790 ELITE AX ICE 10TB,,Gigabyte,Gigabyte Z790 ELITE AX ICE,10TB,,,597,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte Z790 ELITE AX ICE 12TB,,Gigabyte,Gigabyte Z790 ELITE AX ICE,12TB,,,710,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte Z790 ELITE AX ICE 16TB,,Gigabyte,Gigabyte Z790 ELITE AX ICE,16TB,,,678,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte Z790 ELITE AX ICE Col7,,Gigabyte,Gigabyte Z790 ELITE AX ICE,Col7,,,790,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte Z790 ELITE AX ICE Col8,,Gigabyte,Gigabyte Z790 ELITE AX ICE,Col8,,,811,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte Z790 ELITE AX ICE Col9,,Gigabyte,Gigabyte Z790 ELITE AX ICE,Col9,,,846,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte Z790 ELITE AX ICE Col10,,Gigabyte,Gigabyte Z790 ELITE AX ICE,Col10,,,1024,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI MAG B760M MORTAR MAX W 1TB,,MSI,MSI MAG B760M MORTAR MAX W,1TB,,,454,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI MAG B760M MORTAR MAX W 2TB,,MSI,MSI MAG B760M MORTAR MAX W,2TB,,,499,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI MAG B760M MORTAR MAX W 3TB,,MSI,MSI MAG B760M MORTAR MAX W,3TB,,,537,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI MAG B760M MORTAR MAX W 10TB,,MSI,MSI MAG B760M MORTAR MAX W,10TB,,,563,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI MAG B760M MORTAR MAX W 12TB,,MSI,MSI MAG B760M MORTAR MAX W,12TB,,,677,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI MAG B760M MORTAR MAX W 16TB,,MSI,MSI MAG B760M MORTAR MAX W,16TB,,,644,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI MAG B760M MORTAR MAX W Col7,,MSI,MSI MAG B760M MORTAR MAX W,Col7,,,756,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI MAG B760M MORTAR MAX W Col8,,MSI,MSI MAG B760M MORTAR MAX W,Col8,,,777,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI MAG B760M MORTAR MAX W Col9,,MSI,MSI MAG B760M MORTAR MAX W,Col9,,,812,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI MAG B760M MORTAR MAX W Col10,,MSI,MSI MAG B760M MORTAR MAX W,Col10,,,990,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus Prime B860M-K-CSM U5,,Asus,Asus Prime B860M-K-CSM,U5,,,550,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus Prime B860M-K-CSM U5,,Asus,Asus Prime B860M-K-CSM,U5,,,572,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus Prime B860M-K-CSM U5,,Asus,Asus Prime B860M-K-CSM,U5,,,586,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus Prime B860M-K-CSM U7,,Asus,Asus Prime B860M-K-CSM,U7,,,700,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus Prime B860M-K-CSM U9,,Asus,Asus Prime B860M-K-CSM,U9,,,1013,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus Prime B860M-K-CSM U5,,Asus,Asus Prime B860M-K-CSM,U5,,,639,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus Prime B860M-K-CSM U7,,Asus,Asus Prime B860M-K-CSM,U7,,,653,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus Prime B860M-K-CSM U9,,Asus,Asus Prime B860M-K-CSM,U9,,,1036,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus TUF Gaming B860M-Plus WiFi U5,,Asus,Asus TUF Gaming B860M-Plus WiFi,U5,,,684,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus TUF Gaming B860M-Plus WiFi U5,,Asus,Asus TUF Gaming B860M-Plus WiFi,U5,,,705,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus TUF Gaming B860M-Plus WiFi U5,,Asus,Asus TUF Gaming B860M-Plus WiFi,U5,,,720,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus TUF Gaming B860M-Plus WiFi U7,,Asus,Asus TUF Gaming B860M-Plus WiFi,U7,,,834,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus TUF Gaming B860M-Plus WiFi U9,,Asus,Asus TUF Gaming B860M-Plus WiFi,U9,,,1147,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus TUF Gaming B860M-Plus WiFi U5,,Asus,Asus TUF Gaming B860M-Plus WiFi,U5,,,772,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus TUF Gaming B860M-Plus WiFi U7,,Asus,Asus TUF Gaming B860M-Plus WiFi,U7,,,787,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus TUF Gaming B860M-Plus WiFi U9,,Asus,Asus TUF Gaming B860M-Plus WiFi,U9,,,1169,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ASUS Dual RX550G -4G,,ASUS,ASUS Dual RX550G -4G,,,,135,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ASUS DUAL RX7700XT -012G,,ASUS,ASUS DUAL RX7700XT -012G,,,,608,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ASUS DUAL RX7800XT -016G,,ASUS,ASUS DUAL RX7800XT -016G,,,,755,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Crucial BX500 1TB,HARD DISK 3.5”,Crucial,Crucial BX500,1TB,,,49,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Crucial BX500 2TB,HARD DISK 3.5”,Crucial,Crucial BX500,2TB,,,89,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Crucial BX500 3TB,HARD DISK 3.5”,Crucial,Crucial BX500,3TB,,,155,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Crucial BX500 4TB,HARD DISK 3.5”,Crucial,Crucial BX500,4TB,,,349,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Samsung 870 Evo 1TB,HARD DISK 3.5”,Samsung,Samsung 870 Evo,1TB,,,88,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Samsung 870 Evo 2TB,HARD DISK 3.5”,Samsung,Samsung 870 Evo,2TB,,,135,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Samsung 870 Evo 3TB,HARD DISK 3.5”,Samsung,Samsung 870 Evo,3TB,,,235,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Samsung 870 Evo 4TB,HARD DISK 3.5”,Samsung,Samsung 870 Evo,4TB,,,479,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,WD 510 SATA SSD 1TB,HARD DISK 3.5”,WD,WD 510 SATA SSD,1TB,,,58,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,WD 510 SATA SSD 2TB,HARD DISK 3.5”,WD,WD 510 SATA SSD,2TB,,,97,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,WD 510 SATA SSD 3TB,HARD DISK 3.5”,WD,WD 510 SATA SSD,3TB,,,195,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,WD 510 SATA SSD 4TB,HARD DISK 3.5”,WD,WD 510 SATA SSD,4TB,,,389,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Crucial P310 1TB,M.2 NVME SSD,Crucial,Crucial P310,1TB,,,95,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Crucial P310 2TB,M.2 NVME SSD,Crucial,Crucial P310,2TB,,,189,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Crucial T500 1TB,M.2 NVME SSD,Crucial,Crucial T500,1TB,,,112,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Crucial T500 2TB,M.2 NVME SSD,Crucial,Crucial T500,2TB,,,205,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Crucial T500 4TB,M.2 NVME SSD,Crucial,Crucial T500,4TB,,,429,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Klevv C910 1TB,M.2 NVME SSD,Klevv,Klevv C910,1TB,,,85,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Klevv C910 2TB,M.2 NVME SSD,Klevv,Klevv C910,2TB,,,152,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Klevv C910 4TB,M.2 NVME SSD,Klevv,Klevv C910,4TB,,,268,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Kioxia G3 Plus 500G,M.2 NVME SSD,Kioxia,Kioxia G3 Plus,500G,,,95,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Samsung 970 EVO+Nvm 500G,M.2 NVME SSD,Samsung,Samsung 970 EVO+Nvm,500G,,,79,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Samsung 990 EVO Plus 1TB,M.2 NVME SSD,Samsung,Samsung 990 EVO Plus,1TB,,,159,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Samsung 990 EVO Plus 2TB,M.2 NVME SSD,Samsung,Samsung 990 EVO Plus,2TB,,,268,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Samsung 990 EVO Plus 4TB,M.2 NVME SSD,Samsung,Samsung 990 EVO Plus,4TB,,,479,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Samsung 990 PRO 1TB,M.2 NVME SSD,Samsung,Samsung 990 PRO,1TB,,,149,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Samsung 990 PRO 2TB,M.2 NVME SSD,Samsung,Samsung 990 PRO,2TB,,,259,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Samsung 990 PRO 4TB,M.2 NVME SSD,Samsung,Samsung 990 PRO,4TB,,,489,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Samsung 990 PRO Heatsink 1TB,M.2 NVME SSD,Samsung,Samsung 990 PRO Heatsink,1TB,,,159,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Samsung 990 PRO Heatsink 2TB,M.2 NVME SSD,Samsung,Samsung 990 PRO Heatsink,2TB,,,279,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Samsung 990 PRO Heatsink 4TB,M.2 NVME SSD,Samsung,Samsung 990 PRO Heatsink,4TB,,,495,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Lexar NM 790 1TB,M.2 NVME SSD,Lexar,Lexar NM 790,1TB,,,125,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Lexar NM 790 2TB,M.2 NVME SSD,Lexar,Lexar NM 790,2TB,,,259,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Lexar NM 790 4TB,M.2 NVME SSD,Lexar,Lexar NM 790,4TB,,,355,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Lexar NQ 790 4TB,M.2 NVME SSD,Lexar,Lexar NQ 790,4TB,,,359,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ROG STRIX B860-I GAMING WIFI,,Asus,ROG STRIX B860-I GAMING WIFI,,,,707,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ROG STRIX B860-I GAMING WIFI,,Asus,ROG STRIX B860-I GAMING WIFI,,,,728,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ROG STRIX B860-I GAMING WIFI,,Asus,ROG STRIX B860-I GAMING WIFI,,,,743,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ROG STRIX B860-I GAMING WIFI,,Asus,ROG STRIX B860-I GAMING WIFI,,,,857,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ROG STRIX B860-I GAMING WIFI,,Asus,ROG STRIX B860-I GAMING WIFI,,,,1170,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ROG STRIX B860-I GAMING WIFI,,Asus,ROG STRIX B860-I GAMING WIFI,,,,795,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ROG STRIX B860-I GAMING WIFI,,Asus,ROG STRIX B860-I GAMING WIFI,,,,810,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ROG STRIX B860-I GAMING WIFI,,Asus,ROG STRIX B860-I GAMING WIFI,,,,1192,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ROG STRIX B860-A GAMING WIFI,,Asus,ROG STRIX B860-A GAMING WIFI,,,,753,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ROG STRIX B860-A GAMING WIFI,,Asus,ROG STRIX B860-A GAMING WIFI,,,,774,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ROG STRIX B860-A GAMING WIFI,,Asus,ROG STRIX B860-A GAMING WIFI,,,,789,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ROG STRIX B860-A GAMING WIFI,,Asus,ROG STRIX B860-A GAMING WIFI,,,,903,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ROG STRIX B860-A GAMING WIFI,,Asus,ROG STRIX B860-A GAMING WIFI,,,,1216,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ROG STRIX B860-A GAMING WIFI,,Asus,ROG STRIX B860-A GAMING WIFI,,,,841,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ROG STRIX B860-A GAMING WIFI,,Asus,ROG STRIX B860-A GAMING WIFI,,,,856,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ROG STRIX B860-A GAMING WIFI,,Asus,ROG STRIX B860-A GAMING WIFI,,,,1238,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte GV N4060WF2OC-8GD,,Gigabyte,Gigabyte GV N4060WF2OC-8GD,,,,449,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte N5070EAGALE OC -12GD,,Gigabyte,Gigabyte N5070EAGALE OC -12GD,,,,985,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B860M EAGLE WIFI6,GRAPHICS CARD,Gigabyte,Gigabyte B860M EAGLE WIFI6,,,,537,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B860M EAGLE WIFI6,GRAPHICS CARD,Gigabyte,Gigabyte B860M EAGLE WIFI6,,,,559,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B860M EAGLE WIFI6,GRAPHICS CARD,Gigabyte,Gigabyte B860M EAGLE WIFI6,,,,573,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B860M EAGLE WIFI6,GRAPHICS CARD,Gigabyte,Gigabyte B860M EAGLE WIFI6,,,,687,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B860M EAGLE WIFI6,GRAPHICS CARD,Gigabyte,Gigabyte B860M EAGLE WIFI6,,,,1000,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B860M EAGLE WIFI6,GRAPHICS CARD,Gigabyte,Gigabyte B860M EAGLE WIFI6,,,,626,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B860M EAGLE WIFI6,GRAPHICS CARD,Gigabyte,Gigabyte B860M EAGLE WIFI6,,,,640,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B860M EAGLE WIFI6,GRAPHICS CARD,Gigabyte,Gigabyte B860M EAGLE WIFI6,,,,1023,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B860M DS3H WiFi 6 e,GRAPHICS CARD,Gigabyte,Gigabyte B860M DS3H WiFi 6 e,,,,570,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B860M DS3H WiFi 6 e,GRAPHICS CARD,Gigabyte,Gigabyte B860M DS3H WiFi 6 e,,,,592,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B860M DS3H WiFi 6 e,GRAPHICS CARD,Gigabyte,Gigabyte B860M DS3H WiFi 6 e,,,,606,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B860M DS3H WiFi 6 e,GRAPHICS CARD,Gigabyte,Gigabyte B860M DS3H WiFi 6 e,,,,720,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B860M DS3H WiFi 6 e,GRAPHICS CARD,Gigabyte,Gigabyte B860M DS3H WiFi 6 e,,,,1033,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B860M DS3H WiFi 6 e,GRAPHICS CARD,Gigabyte,Gigabyte B860M DS3H WiFi 6 e,,,,659,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B860M DS3H WiFi 6 e,GRAPHICS CARD,Gigabyte,Gigabyte B860M DS3H WiFi 6 e,,,,673,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B860M DS3H WiFi 6 e,GRAPHICS CARD,Gigabyte,Gigabyte B860M DS3H WiFi 6 e,,,,1056,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B860 DS3H WiFi 6E,GRAPHICS CARD,Gigabyte,Gigabyte B860 DS3H WiFi 6E,,,,587,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B860 DS3H WiFi 6E,GRAPHICS CARD,Gigabyte,Gigabyte B860 DS3H WiFi 6E,,,,609,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B860 DS3H WiFi 6E,GRAPHICS CARD,Gigabyte,Gigabyte B860 DS3H WiFi 6E,,,,624,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B860 DS3H WiFi 6E,GRAPHICS CARD,Gigabyte,Gigabyte B860 DS3H WiFi 6E,,,,737,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B860 DS3H WiFi 6E,GRAPHICS CARD,Gigabyte,Gigabyte B860 DS3H WiFi 6E,,,,1050,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B860 DS3H WiFi 6E,GRAPHICS CARD,Gigabyte,Gigabyte B860 DS3H WiFi 6E,,,,676,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B860 DS3H WiFi 6E,GRAPHICS CARD,Gigabyte,Gigabyte B860 DS3H WiFi 6E,,,,691,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B860 DS3H WiFi 6E,GRAPHICS CARD,Gigabyte,Gigabyte B860 DS3H WiFi 6E,,,,1073,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte Z890M AORUS ELITE WIFI 7,GRAPHICS CARD,Gigabyte,Gigabyte Z890M AORUS ELITE WIFI 7,,,,697,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte Z890M AORUS ELITE WIFI 7,GRAPHICS CARD,Gigabyte,Gigabyte Z890M AORUS ELITE WIFI 7,,,,719,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte Z890M AORUS ELITE WIFI 7,GRAPHICS CARD,Gigabyte,Gigabyte Z890M AORUS ELITE WIFI 7,,,,733,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte Z890M AORUS ELITE WIFI 7,GRAPHICS CARD,Gigabyte,Gigabyte Z890M AORUS ELITE WIFI 7,,,,847,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte Z890M AORUS ELITE WIFI 7,GRAPHICS CARD,Gigabyte,Gigabyte Z890M AORUS ELITE WIFI 7,,,,1160,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte Z890M AORUS ELITE WIFI 7,GRAPHICS CARD,Gigabyte,Gigabyte Z890M AORUS ELITE WIFI 7,,,,786,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte Z890M AORUS ELITE WIFI 7,GRAPHICS CARD,Gigabyte,Gigabyte Z890M AORUS ELITE WIFI 7,,,,800,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte Z890M AORUS ELITE WIFI 7,GRAPHICS CARD,Gigabyte,Gigabyte Z890M AORUS ELITE WIFI 7,,,,1183,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte Z890 UD WIFI 6E,GRAPHICS CARD,Gigabyte,Gigabyte Z890 UD WIFI 6E,,,,679,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte Z890 UD WIFI 6E,GRAPHICS CARD,Gigabyte,Gigabyte Z890 UD WIFI 6E,,,,701,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte Z890 UD WIFI 6E,GRAPHICS CARD,Gigabyte,Gigabyte Z890 UD WIFI 6E,,,,716,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte Z890 UD WIFI 6E,GRAPHICS CARD,Gigabyte,Gigabyte Z890 UD WIFI 6E,,,,829,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte Z890 UD WIFI 6E,GRAPHICS CARD,Gigabyte,Gigabyte Z890 UD WIFI 6E,,,,1142,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte Z890 UD WIFI 6E,GRAPHICS CARD,Gigabyte,Gigabyte Z890 UD WIFI 6E,,,,768,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte Z890 UD WIFI 6E,GRAPHICS CARD,Gigabyte,Gigabyte Z890 UD WIFI 6E,,,,783,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte Z890 UD WIFI 6E,GRAPHICS CARD,Gigabyte,Gigabyte Z890 UD WIFI 6E,,,,1165,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte Z890 EAGLE WIFI 7,GRAPHICS CARD,Gigabyte,Gigabyte Z890 EAGLE WIFI 7,,,,697,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte Z890 EAGLE WIFI 7,GRAPHICS CARD,Gigabyte,Gigabyte Z890 EAGLE WIFI 7,,,,719,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte Z890 EAGLE WIFI 7,GRAPHICS CARD,Gigabyte,Gigabyte Z890 EAGLE WIFI 7,,,,733,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte Z890 EAGLE WIFI 7,GRAPHICS CARD,GRAPHICS CARD,Gigabyte Z890 EAGLE WIFI 7,,,,847,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte Z890 EAGLE WIFI 7,GRAPHICS CARD,Gigabyte,Gigabyte Z890 EAGLE WIFI 7,,,,1160,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte Z890 EAGLE WIFI 7,GRAPHICS CARD,Gigabyte,Gigabyte Z890 EAGLE WIFI 7,,,,786,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte Z890 EAGLE WIFI 7,GRAPHICS CARD,Gigabyte,Gigabyte Z890 EAGLE WIFI 7,,,,800,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte Z890 EAGLE WIFI 7,GRAPHICS CARD,Gigabyte,Gigabyte Z890 EAGLE WIFI 7,,,,1183,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI Z890 GAMING PLUS WIFI,GRAPHICS CARD,MSI,MSI Z890 GAMING PLUS WIFI,,,,741,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI Z890 GAMING PLUS WIFI,GRAPHICS CARD,MSI,MSI Z890 GAMING PLUS WIFI,,,,762,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI Z890 GAMING PLUS WIFI,GRAPHICS CARD,MSI,MSI Z890 GAMING PLUS WIFI,,,,777,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI Z890 GAMING PLUS WIFI,GRAPHICS CARD,MSI,MSI Z890 GAMING PLUS WIFI,,,,891,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI Z890 GAMING PLUS WIFI,GRAPHICS CARD,MSI,MSI Z890 GAMING PLUS WIFI,,,,1204,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI Z890 GAMING PLUS WIFI,GRAPHICS CARD,MSI,MSI Z890 GAMING PLUS WIFI,,,,829,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI Z890 GAMING PLUS WIFI,GRAPHICS CARD,MSI,MSI Z890 GAMING PLUS WIFI,,,,844,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI Z890 GAMING PLUS WIFI,GRAPHICS CARD,MSI,MSI Z890 GAMING PLUS WIFI,,,,1226,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte H510M H V2 + 10105F,GRAPHICS CARD,Gigabyte,Gigabyte H510M H V2,,10105F,,254,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte H510M H V2 + 10105,GRAPHICS CARD,Gigabyte,Gigabyte H510M H V2,,10105,,282,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte H510M H V2 + 11400,GRAPHICS CARD,Gigabyte,Gigabyte H510M H V2,,11400,,381,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte H510M H V2 + 11500,GRAPHICS CARD,Gigabyte,Gigabyte H510M H V2,,11500,,422,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte H510M H V2 + 11600kf,GRAPHICS CARD,Gigabyte,Gigabyte H510M H V2,,11600kf,,445,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte H510M H V2 + 11600k,GRAPHICS CARD,Gigabyte,Gigabyte H510M H V2,,11600k,,470,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ASROCK A620I LIGHTNING WIFI ITX + 8500G,GRAPHICS CARD,ASROCK,ASROCK A620I LIGHTNING WIFI ITX,,8500G,,443,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ASROCK A620I LIGHTNING WIFI ITX + 8600G,GRAPHICS CARD,ASROCK,ASROCK A620I LIGHTNING WIFI ITX,,8600G,,502,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ASROCK A620I LIGHTNING WIFI ITX + 8700G,GRAPHICS CARD,ASROCK,ASROCK A620I LIGHTNING WIFI ITX,,8700G,,625,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ASROCK A620I LIGHTNING WIFI ITX + 7600,GRAPHICS CARD,ASROCK,ASROCK A620I LIGHTNING WIFI ITX,,7600,,510,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ASROCK A620I LIGHTNING WIFI ITX + 7600x,GRAPHICS CARD,ASROCK,ASROCK A620I LIGHTNING WIFI ITX,,7600x,,559,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ASROCK A620I LIGHTNING WIFI ITX + 7700,GRAPHICS CARD,ASROCK,ASROCK A620I LIGHTNING WIFI ITX,,7700,,678,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ASROCK A620I LIGHTNING WIFI ITX + 7800,GRAPHICS CARD,ASROCK,ASROCK A620I LIGHTNING WIFI ITX,,7800,,832,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ASROCK A620I LIGHTNING WIFI ITX + 9800,GRAPHICS CARD,ASROCK,ASROCK A620I LIGHTNING WIFI ITX,,9800,,980,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ASROCK A620I LIGHTNING WIFI ITX + 9950,GRAPHICS CARD,ASROCK,ASROCK A620I LIGHTNING WIFI ITX,,9950,,1351,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,W D Black SN850 X 1TB,HARD DISK 3.5”,WD,W D Black SN850 X,1TB,,,135,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,W D Black SN850 X 2TB,HARD DISK 3.5”,WD,W D Black SN850 X,2TB,,,235,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,W D Black SN850 X 3TB,HARD DISK 3.5”,WD,W D Black SN850 X,3TB,,,459,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ASROCK B650M PG Lighting WIFI AX,HARD DISK 3.5”,ASRock,ASROCK B650M PG Lighting WIFI AX,,,,427,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,W D SN5000 1TB,HARD DISK 3.5”,WD,W D SN5000,1TB,,,106,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,W D SN5000 2TB,HARD DISK 3.5”,WD,W D SN5000,2TB,,,178,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,W D SN5000 3TB,HARD DISK 3.5”,WD,W D SN5000,3TB,,,379,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ASROCK B850 PRO-A WiFi,HARD DISK 3.5”,ASRock,ASROCK B850 PRO-A WiFi,,,,509,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ASUS PRIME B840M-A WiFi CSM,HARD DISK 3.5”,ASUS,ASUS PRIME B840M-A WiFi CSM,,,,525,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,WD Black SN850 X 1TB,HARD DISK 3.5”,WD,WD Black SN850 X,1TB,,,133,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,WD Black SN850 X 2TB,HARD DISK 3.5”,WD,WD Black SN850 X,2TB,,,235,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,WD Black SN850 X 3TB,HARD DISK 3.5”,WD,WD Black SN850 X,3TB,,,468,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ASUS TUF GAMING B650M-PLUS WIFI,HARD DISK 3.5”,ASUS,ASUS TUF GAMING B650M-PLUS WIFI,,,,568,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,SAPPHIRE PULSE RX 7600 GAMIN O/C 8GB,HARD DISK 3.5”,Sapphire,SAPPHIRE PULSE RX 7600 GAMIN O/C,8GB,,,408,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ASUS PRIME B650M-A WIFI,HARD DISK 3.5”,ASUS,ASUS PRIME B650M-A WIFI,,,,494,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,SAPPHIRE PULSE RX 7600XT GAMIN O/C 16GB,HARD DISK 3.5”,Sapphire,SAPPHIRE PULSE RX 7600XT GAMIN O/C,16GB,,,519,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ASUS PRIME B650-PLUS,HARD DISK 3.5”,ASUS,ASUS PRIME B650-PLUS,,,,536,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,SAPPHIRE PULSE RX 7700XT 12GB,HARD DISK 3.5”,Sapphire,SAPPHIRE PULSE RX 7700XT,12GB,,,579,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ASUS PRIME B840M-A WIFI-CSM,HARD DISK 3.5”,ASUS,ASUS PRIME B840M-A WIFI-CSM,,,,525,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,SAPPHIRE RX 7800 XT OC NITRO+ 16GB,HARD DISK 3.5”,Sapphire,SAPPHIRE RX 7800 XT OC NITRO+,16GB,,,719,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B850M GAMING X WF6E,M.2 2230/2240 NVME,Gigabyte,Gigabyte B850M GAMING X WF6E,,,,536,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,SAPPHIRE RX 9070 PULSE GAMING 16GB,M.2 2230/2240 NVME,Sapphire,SAPPHIRE RX 9070 PULSE GAMING,16GB,,,939,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Transcend 400s 2242 M.2 500G,M.2 2230/2240 NVME,Transcend,Transcend 400s 2242 M.2,500G,,,72,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Transcend 400s 2242 M.2 1TB,M.2 2230/2240 NVME,Transcend,Transcend 400s 2242 M.2,1TB,,,118,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B650M DS3H,M.2 2230/2240 NVME,Gigabyte,Gigabyte B650M DS3H,,,,514,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Corsair MP600 Core Mini 2230 1TB,M.2 2230/2240 NVME,Corsair,Corsair MP600 Core Mini 2230,1TB,,,165,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B850 AORUS ELITE WF6E,M.2 2230/2240 NVME,Gigabyte,Gigabyte B850 AORUS ELITE WF6E,,,,639,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,PNY 2230 Nvme Gen 4 1TB,M.2 2230/2240 NVME,PNY,PNY 2230 Nvme Gen 4,1TB,,5yrs,128,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B840M Eagle wifi 6,M.2 2230/2240 NVME,Gigabyte,Gigabyte B840M Eagle wifi 6,,,,426,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,W D SN770M Black 500G,M.2 2230/2240 NVME,WD,W D SN770M Black,500G,,,106,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,W D SN770M Black 1TB,M.2 2230/2240 NVME,WD,W D SN770M Black,1TB,,,136,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,W D SN770M Black 2TB,M.2 2230/2240 NVME,WD,W D SN770M Black,2TB,,,263,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte X870 GAMING X WIFI7,M.2 2230/2240 NVME,Gigabyte,Gigabyte X870 GAMING X WIFI7,,,,618,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,GIGABYTE X870 Aorus Elite WIFI7 ICE,,GIGABYTE,GIGABYTE X870 Aorus Elite WIFI7 ICE,,,,722,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,PCIe Gen 4 x 16 To M.2 Expansion Card,,,PCIe Gen 4 x 16 To M.2 Expansion Card,,,,15,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Zotac GT710 2GB ddr3,,Zotac,Zotac GT710 2GB ddr3,,,,83,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Crucial X10 Pro 1TB,PORTABLE SSD,Crucial,Crucial X10 Pro,1TB,,,138,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Crucial X10 Pro 2TB,PORTABLE SSD,Crucial,Crucial X10 Pro,2TB,,,229,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Crucial X10 Pro 4TB,PORTABLE SSD,Crucial,Crucial X10 Pro,4TB,,,409,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Samsung T5 EVO 2TB,PORTABLE SSD,Samsung,Samsung T5 EVO,2TB,,,228,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Samsung T5 EVO 4TB,PORTABLE SSD,Samsung,Samsung T5 EVO,4TB,,,359,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Samsung T 7 1TB,PORTABLE SSD,Samsung,Samsung T 7,1TB,,,149,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Samsung T 7 2TB,PORTABLE SSD,Samsung,Samsung T 7,2TB,,,239,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Samsung T 7 4TB,PORTABLE SSD,Samsung,Samsung T 7,4TB,,,439,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Samsung T 9 portable 1TB,PORTABLE SSD,Samsung,Samsung T 9 portable,1TB,,,179,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Samsung T 9 portable 2TB,PORTABLE SSD,Samsung,Samsung T 9 portable,2TB,,,269,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Samsung T 9 portable 4TB,PORTABLE SSD,Samsung,Samsung T 9 portable,4TB,,,549,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Toshiba Canvio Advance 2TB,PORTABLE Hard Disk,Toshiba,Toshiba Canvio Advance,2TB,,,105,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Toshiba Canvio Flex 1TB,PORTABLE Hard Disk,Toshiba,Toshiba Canvio Flex,1TB,,,118,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Seagate Expansion Drive 2TB,PORTABLE Hard Disk,Seagate,Seagate Expansion Drive,2TB,,,105,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Seagate Expansion Drive 4TB,PORTABLE Hard Disk,Seagate,Seagate Expansion Drive,4TB,,,162,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Seagate Expansion Drive 5TB,PORTABLE Hard Disk,Seagate,Seagate Expansion Drive,5TB,,,195,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus PRIME AP201 type C 3.2 G2 MTX,ATX / MATX / ITX Computer Case,Asus,Asus PRIME AP201 type C 3.2 G2,MTX,,,116,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Cooler Master NR200(white/Black) iTX,ATX / MATX / ITX Computer Case,Cooler Master,Cooler Master NR200(white/Black),iTX,,,97,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Cooler Master NR200P(white/Black) iTX,ATX / MATX / ITX Computer Case,Cooler Master,Cooler Master NR200P(white/Black),iTX,,,119,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Cooler Master NR400 w.TG mTX,ATX / MATX / ITX Computer Case,Cooler Master,Cooler Master NR400 w.TG,mTX,,,85,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MasterBox MB400L with TG mTX,ATX / MATX / ITX Computer Case,Cooler Master,MasterBox MB400L with TG,mTX,,,59,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Corsair 480T TG 3x RGB fan ATX,ATX / MATX / ITX Computer Case,Corsair,Corsair 480T TG 3x RGB fan,ATX,,,115,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI PRO A620M-E + 3000G,,MSI,MSI PRO A620M-E,,3000G,,376,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI PRO A620M-E + 5500,,MSI,MSI PRO A620M-E,,5500,,436,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI PRO A620M-E + 5600,,MSI,MSI PRO A620M-E,,5600,,559,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI PRO A620M-E + 5600G,,MSI,MSI PRO A620M-E,,5600G,,444,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI PRO A620M-E + 5700,,MSI,MSI PRO A620M-E,,5700,,493,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI PRO A620M-E + 5600X,,MSI,MSI PRO A620M-E,,5600X,,611,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI PRO A620M-E + 5800X3d,,MSI,MSI PRO A620M-E,,5800X3d,,765,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI PRO A620M-E + 5900x,,MSI,MSI PRO A620M-E,,5900x,,913,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI PRO A620M-E + 5950X,,MSI,MSI PRO A620M-E,,5950X,,1284,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Zotac GT 1030 Low Profile 2GB GDR5,,Zotac,Zotac GT 1030 Low Profile 2GB GDR5,,,,123,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI PRO B650M-A WIFI + 3000G,,MSI,MSI PRO B650M-A WIFI,,3000G,,473,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI PRO B650M-A WIFI + 5500,,MSI,MSI PRO B650M-A WIFI,,5500,,533,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI PRO B650M-A WIFI + 5600,,MSI,MSI PRO B650M-A WIFI,,5600,,656,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI PRO B650M-A WIFI + 5600G,,MSI,MSI PRO B650M-A WIFI,,5600G,,541,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI PRO B650M-A WIFI + 5700,,MSI,MSI PRO B650M-A WIFI,,5700,,590,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI PRO B650M-A WIFI + 5600X,,MSI,MSI PRO B650M-A WIFI,,5600X,,709,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI PRO B650M-A WIFI + 5800X3d,,MSI,MSI PRO B650M-A WIFI,,5800X3d,,862,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI PRO B650M-A WIFI + 5900x,,MSI,MSI PRO B650M-A WIFI,,5900x,,1010,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI PRO B650M-A WIFI + 5950X,,MSI,MSI PRO B650M-A WIFI,,5950X,,1381,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI PRO B650-S WIFI + 3000G,,MSI,MSI PRO B650-S WIFI,,3000G,,511,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI PRO B650-S WIFI + 5500,,MSI,MSI PRO B650-S WIFI,,5500,,571,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI PRO B650-S WIFI + 5600,,MSI,MSI PRO B650-S WIFI,,5600,,694,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI PRO B650-S WIFI + 5600G,,MSI,MSI PRO B650-S WIFI,,5600G,,579,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI PRO B650-S WIFI + 5700,,MSI,MSI PRO B650-S WIFI,,5700,,628,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI PRO B650-S WIFI + 5600X,,MSI,MSI PRO B650-S WIFI,,5600X,,747,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI PRO B650-S WIFI + 5800X3d,,MSI,MSI PRO B650-S WIFI,,5800X3d,,900,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI PRO B650-S WIFI + 5900x,,MSI,MSI PRO B650-S WIFI,,5900x,,1049,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI PRO B650-S WIFI + 5950X,,MSI,MSI PRO B650-S WIFI,,5950X,,1419,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Zotac RTX 3050 6GB LP ZTA30510L-10L,,Zotac,Zotac RTX 3050 6GB LP ZTA30510L-10L,,,,278,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI B850 GAMING PLUS WIFI + 3000G,,MSI,MSI B850 GAMING PLUS WIFI,,3000G,,558,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI B850 GAMING PLUS WIFI + 5500,,MSI,MSI B850 GAMING PLUS WIFI,,5500,,618,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI B850 GAMING PLUS WIFI + 5600,,MSI,MSI B850 GAMING PLUS WIFI,,5600,,741,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI B850 GAMING PLUS WIFI + 5600G,,MSI,MSI B850 GAMING PLUS WIFI,,5600G,,626,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI B850 GAMING PLUS WIFI + 5700,,MSI,MSI B850 GAMING PLUS WIFI,,5700,,675,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI B850 GAMING PLUS WIFI + 5600X,,MSI,MSI B850 GAMING PLUS WIFI,,5600X,,794,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI B850 GAMING PLUS WIFI + 5800X3d,,MSI,MSI B850 GAMING PLUS WIFI,,5800X3d,,947,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI B850 GAMING PLUS WIFI + 5900x,,MSI,MSI B850 GAMING PLUS WIFI,,5900x,,1095,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI B850 GAMING PLUS WIFI + 5950X,,MSI,MSI B850 GAMING PLUS WIFI,,5950X,,1466,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Zotac RTX 4060 8G Twin Edge Black,,Zotac,Zotac RTX 4060 8G Twin Edge Black,,,,435,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Zotac RTX 4060 8G Twin Edge White,,Zotac,Zotac RTX 4060 8G Twin Edge White,,,,449,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI PRO X870-P WIFI + 3000G,,MSI,MSI PRO X870-P WIFI,,3000G,,730,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI PRO X870-P WIFI + 5500,,MSI,MSI PRO X870-P WIFI,,5500,,790,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI PRO X870-P WIFI + 5600,,MSI,MSI PRO X870-P WIFI,,5600,,913,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI PRO X870-P WIFI + 5600G,,MSI,MSI PRO X870-P WIFI,,5600G,,798,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI PRO X870-P WIFI + 5700,,MSI,MSI PRO X870-P WIFI,,5700,,847,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI PRO X870-P WIFI + 5600X,,MSI,MSI PRO X870-P WIFI,,5600X,,966,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI PRO X870-P WIFI + 5800X3d,,MSI,MSI PRO X870-P WIFI,,5800X3d,,1119,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI PRO X870-P WIFI + 5900x,,MSI,MSI PRO X870-P WIFI,,5900x,,1268,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI PRO X870-P WIFI + 5950X,,MSI,MSI PRO X870-P WIFI,,5950X,,1638,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Zotac RTX 4060Ti 8G Twin Edge OC (WHITE),,Zotac,Zotac RTX 4060Ti 8G Twin Edge OC (WHITE),,,,559,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus Prime B550M-A (Wi-Fi) II + 3000G,,Asus,Asus Prime B550M-A (Wi-Fi) II,,3000G,,330,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus Prime B550M-A (Wi-Fi) II + 5500,,Asus,Asus Prime B550M-A (Wi-Fi) II,,5500,,375,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus Prime B550M-A (Wi-Fi) II + 5600,,Asus,Asus Prime B550M-A (Wi-Fi) II,,5600,,411,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus Prime B550M-A (Wi-Fi) II + 5600G,,Asus,Asus Prime B550M-A (Wi-Fi) II,,5600G,,408,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus Prime B550M-A (Wi-Fi) II + 5700,,Asus,Asus Prime B550M-A (Wi-Fi) II,,5700,,436,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus Prime B550M-A (Wi-Fi) II + 5600X,,Asus,Asus Prime B550M-A (Wi-Fi) II,,5600X,,693,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus Prime B550M-A (Wi-Fi) II + 5800X3d,,Asus,Asus Prime B550M-A (Wi-Fi) II,,5800X3d,,735,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Asus Prime B550M-A (Wi-Fi) II + 5900x,,Asus,Asus Prime B550M-A (Wi-Fi) II,,5900x,,919,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B550M DS3H AC + 3000G,,Gigabyte,Gigabyte B550M DS3H AC,,3000G,,320,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B550M DS3H AC + 5500,,Gigabyte,Gigabyte B550M DS3H AC,,5500,,365,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B550M DS3H AC + 5600,,Gigabyte,Gigabyte B550M DS3H AC,,5600,,401,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B550M DS3H AC + 5600G,,Gigabyte,Gigabyte B550M DS3H AC,,5600G,,398,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B550M DS3H AC + 5700,,Gigabyte,Gigabyte B550M DS3H AC,,5700,,426,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B550M DS3H AC + 5600X,,Gigabyte,Gigabyte B550M DS3H AC,,5600X,,683,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B550M DS3H AC + 5800X3d,,Gigabyte,Gigabyte B550M DS3H AC,,5800X3d,,725,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B550M DS3H AC + 5900x,,Gigabyte,Gigabyte B550M DS3H AC,,5900x,,909,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B550i Aorus Pro AX GAMING + 3000G,,Gigabyte,Gigabyte B550i Aorus Pro AX GAMING,,3000G,,444,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B550i Aorus Pro AX GAMING + 5500,,Gigabyte,Gigabyte B550i Aorus Pro AX GAMING,,5500,,488,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B550i Aorus Pro AX GAMING + 5600,,Gigabyte,Gigabyte B550i Aorus Pro AX GAMING,,5600,,524,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B550i Aorus Pro AX GAMING + 5600G,,Gigabyte,Gigabyte B550i Aorus Pro AX GAMING,,5600G,,521,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B550i Aorus Pro AX GAMING + 5700,,Gigabyte,Gigabyte B550i Aorus Pro AX GAMING,,5700,,549,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B550i Aorus Pro AX GAMING + 5600X,,Gigabyte,Gigabyte B550i Aorus Pro AX GAMING,,5600X,,807,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B550i Aorus Pro AX GAMING + 5800X3d,,Gigabyte,Gigabyte B550i Aorus Pro AX GAMING,,5800X3d,,848,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B550i Aorus Pro AX GAMING + 5900x,,Gigabyte,Gigabyte B550i Aorus Pro AX GAMING,,5900x,,1032,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B550 Aorus Elite V2 GAMING + 3000G,,Gigabyte,Gigabyte B550 Aorus Elite V2 GAMING,,3000G,,386,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B550 Aorus Elite V2 GAMING + 5500,,Gigabyte,Gigabyte B550 Aorus Elite V2 GAMING,,5500,,431,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B550 Aorus Elite V2 GAMING + 5600,,Gigabyte,Gigabyte B550 Aorus Elite V2 GAMING,,5600,,467,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B550 Aorus Elite V2 GAMING + 5600G,,Gigabyte,Gigabyte B550 Aorus Elite V2 GAMING,,5600G,,463,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B550 Aorus Elite V2 GAMING + 5700,,Gigabyte,Gigabyte B550 Aorus Elite V2 GAMING,,5700,,492,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B550 Aorus Elite V2 GAMING + 5600X,,Gigabyte,Gigabyte B550 Aorus Elite V2 GAMING,,5600X,,749,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B550 Aorus Elite V2 GAMING + 5800X3d,,Gigabyte,Gigabyte B550 Aorus Elite V2 GAMING,,5800X3d,,790,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte B550 Aorus Elite V2 GAMING + 5900x,,Gigabyte,Gigabyte B550 Aorus Elite V2 GAMING,,5900x,,974,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI B520M-A PRO + 3000G,,MSI,MSI B520M-A PRO,,3000G,,245,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI B520M-A PRO + 5500,,MSI,MSI B520M-A PRO,,5500,,290,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI B520M-A PRO + 5600,,MSI,MSI B520M-A PRO,,5600,,326,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI B520M-A PRO + 5600G,,MSI,MSI B520M-A PRO,,5600G,,323,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI B520M-A PRO + 5700,,MSI,MSI B520M-A PRO,,5700,,351,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI B520M-A PRO + 5600X,,MSI,MSI B520M-A PRO,,5600X,,608,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI B520M-A PRO + 5800X3d,,MSI,MSI B520M-A PRO,,5800X3d,,650,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI B520M-A PRO + 5900x,,MSI,MSI B520M-A PRO,,5900x,,834,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI MAG B550 TOMAHAWK + 3000G,,MSI,MSI MAG B550 TOMAHAWK,,3000G,,436,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI MAG B550 TOMAHAWK + 5500,,MSI,MSI MAG B550 TOMAHAWK,,5500,,481,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI MAG B550 TOMAHAWK + 5600,,MSI,MSI MAG B550 TOMAHAWK,,5600,,517,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI MAG B550 TOMAHAWK + 5600G,,MSI,MSI MAG B550 TOMAHAWK,,5600G,,513,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI MAG B550 TOMAHAWK + 5700,,MSI,MSI MAG B550 TOMAHAWK,,5700,,542,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI MAG B550 TOMAHAWK + 5600X,,MSI,MSI MAG B550 TOMAHAWK,,5600X,,799,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI MAG B550 TOMAHAWK + 5800X3d,,MSI,MSI MAG B550 TOMAHAWK,,5800X3d,,840,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI MAG B550 TOMAHAWK + 5900x,,MSI,MSI MAG B550 TOMAHAWK,,5900x,,1025,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI B550M Pro -VDH WIFI + 3000G,,MSI,MSI B550M Pro -VDH WIFI,,3000G,,288,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI B550M Pro -VDH WIFI + 5500,,MSI,MSI B550M Pro -VDH WIFI,,5500,,332,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI B550M Pro -VDH WIFI + 5600,,MSI,MSI B550M Pro -VDH WIFI,,5600,,368,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI B550M Pro -VDH WIFI + 5600G,,MSI,MSI B550M Pro -VDH WIFI,,5600G,,365,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI B550M Pro -VDH WIFI + 5700,,MSI,MSI B550M Pro -VDH WIFI,,5700,,303,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI B550M Pro -VDH WIFI + 5600X,,MSI,MSI B550M Pro -VDH WIFI,,5600X,,541,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI B550M Pro -VDH WIFI + 5800X3d,,MSI,MSI B550M Pro -VDH WIFI,,5800X3d,,692,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI B550M Pro -VDH WIFI + 5900x,,MSI,MSI B550M Pro -VDH WIFI,,5900x,,876,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Intel Arc B580 Challenger 12GB OC,,Intel,Intel Arc B580 Challenger 12GB OC,,,,399,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Intel Arc B580 STEEL LEGEND 12GB OC,,Intel,Intel Arc B580 STEEL LEGEND 12GB OC,,,,439,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Corsair Frame 4000D RS 3xFan ATX,,Corsair,Corsair Frame 4000D RS 3xFan,ATX,,,149,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,DeepCool CH270 Digital black Matx,,DeepCool,DeepCool CH270 Digital black,Matx,,,105,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,DeepCool CH160 ITX,,DeepCool,DeepCool CH160,ITX,,,75,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,DeepCool CH160 White ITX,,DeepCool,DeepCool CH160 White,ITX,,,85,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,DeepCool CH260 White ITX,,DeepCool,DeepCool CH260 White,ITX,,,95,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,DeepCool CH260 Black Matx,,DeepCool,DeepCool CH260 Black,Matx,,,85,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,DeepCool CG580 W ATX,,DeepCool,DeepCool CG580 W,ATX,,,118,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Jonsbo D31 Mesh White C Matx,,Jonsbo,Jonsbo D31 Mesh White C,Matx,,,78,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Jonsbo D41 Mesh Black C ATX,,Jonsbo,Jonsbo D41 Mesh Black C,ATX,,,85,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Montech Air 100 ARGB White MTX,,Montech,Montech Air 100 ARGB White,MTX,,,79,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Montech Air 1000 Lite Black ATX,,Montech,Montech Air 1000 Lite Black,ATX,,,79,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Montech Air 1000 Premium Black ATX,,Montech,Montech Air 1000 Premium Black,ATX,,,99,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Montech Sky 2 GX Black 4 x ARGB ATX,,Montech,Montech Sky 2 GX Black 4 x ARGB,ATX,,,125,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Montech Sky 1 Lite Black TG ATX,,Montech,Montech Sky 1 Lite Black TG,ATX,,,89,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,NZXT H210 ITX Case ITX,,NZXT,NZXT H210 ITX Case,ITX,,,119,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Tecware Core Mini 250watts Matx,,Tecware,Tecware Core Mini 250watts,Matx,,,60,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Tecware Fusion 2 Air Matx,,Tecware,Tecware Fusion 2 Air,Matx,,,60,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Tecware Neo M2 TG Matx,,Tecware,Tecware Neo M2 TG,Matx,,,46,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Tecware Nexus Air M TG ARGB MTX,,Tecware,Tecware Nexus Air M TG ARGB,MTX,,,75,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Tecware Infinity M ARGB x3 - Black MTX,,Tecware,Tecware Infinity M ARGB x3 - Black,MTX,,,79,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Tecware Fusion Hybrid SFF no fan mTX,,Tecware,Tecware Fusion Hybrid SFF no fan,mTX,,,79,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Tecware Core Mini mTX,,Tecware,Tecware Core Mini,mTX,,,59,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Thermaltake S300 ATX,,Thermaltake,Thermaltake S300,ATX,,,99,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,ATX CASE 8 3.5” Drive Bay ATX,,,ATX CASE 8 3.5” Drive Bay,ATX,,,85,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI MPG B550 GAMING PLUS OC,,MSI,MSI MPG B550 GAMING PLUS OC,,,,358,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI MPG B550 GAMING PLUS OC,,MSI,MSI MPG B550 GAMING PLUS OC,,,,402,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI MPG B550 GAMING PLUS OC,,MSI,MSI MPG B550 GAMING PLUS OC,,,,438,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI MPG B550 GAMING PLUS OC,,MSI,MSI MPG B550 GAMING PLUS OC,,,,435,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI MPG B550 GAMING PLUS OC,,MSI,MSI MPG B550 GAMING PLUS OC,,,,388,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI MPG B550 GAMING PLUS OC,,MSI,MSI MPG B550 GAMING PLUS OC,,,,655,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI MPG B550 GAMING PLUS OC,,MSI,MSI MPG B550 GAMING PLUS OC,,,,762,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,MSI MPG B550 GAMING PLUS OC,,MSI,MSI MPG B550 GAMING PLUS OC,,,,946,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Crucial DDR4 3200 8GB,D D R 4 UDIMM RAM SINGLE RAM,Crucial,Crucial DDR4 3200,8GB,,,25,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Crucial DDR4 3200 16GB,D D R 4 UDIMM RAM SINGLE RAM,Crucial,Crucial DDR4 3200,16GB,,,43,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Crucial DDR4 3200 32GB,D D R 4 UDIMM RAM SINGLE RAM,Crucial,Crucial DDR4 3200,32GB,,,82,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,KLEVV DDR 3200 Performance 8GB,D D R 4 UDIMM RAM SINGLE RAM,KLEVV,KLEVV DDR 3200 Performance,8GB,,,22,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,KLEVV DDR 3200 Performance 16GB,D D R 4 UDIMM RAM SINGLE RAM,KLEVV,KLEVV DDR 3200 Performance,16GB,,,43,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,KLEVV DDR 3200 Performance 32GB,D D R 4 UDIMM RAM SINGLE RAM,KLEVV,KLEVV DDR 3200 Performance,32GB,,,82,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,LEXAR DDR4 3200 8GB,D D R 4 UDIMM RAM SINGLE RAM,LEXAR,LEXAR DDR4 3200,8GB,,,22,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,LEXAR DDR4 3200 16GB,D D R 4 UDIMM RAM SINGLE RAM,LEXAR,LEXAR DDR4 3200,16GB,,,42,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,LEXAR DDR4 3200 32GB,D D R 4 UDIMM RAM SINGLE RAM,LEXAR,LEXAR DDR4 3200,32GB,,,79,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Corsair Vengeance LPX 3200 kit 16GK,DDR 4 RAM KIT (DESKTOP),Corsair,Corsair Vengeance LPX 3200 kit,16GK,,,112,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Corsair Vengeance LPX 3600 kit 16GK,DDR 4 RAM KIT (DESKTOP),Corsair,Corsair Vengeance LPX 3600 kit,16GK,,,70,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Corsair Vengeance LPX 3600 kit 32GK,DDR 4 RAM KIT (DESKTOP),Corsair,Corsair Vengeance LPX 3600 kit,32GK,,,122,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Corsair Vengeance LPX 3600 kit 64GK,DDR 4 RAM KIT (DESKTOP),Corsair,Corsair Vengeance LPX 3600 kit,64GK,,,208,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Corsair Vengeance RGB PRO 3600 16GK,DDR 4 RAM KIT (DESKTOP),Corsair,Corsair Vengeance RGB PRO 3600,16GK,,,85,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Corsair Vengeance RGB PRO 3600 32GK,DDR 4 RAM KIT (DESKTOP),Corsair,Corsair Vengeance RGB PRO 3600,32GK,,,123,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,GSKILL TRIDENT Z NEO 3200 64GK,DDR 4 RAM KIT (DESKTOP),GSKILL,GSKILL TRIDENT Z NEO 3200,64GK,,,218,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Crucial PRO 3200 KIT 32GK,DDR 4 RAM KIT (DESKTOP),Crucial,Crucial PRO 3200 KIT,32GK,,,175,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Klevv Bolt X 3600 16GK,DDR 4 RAM KIT (DESKTOP),Klevv,Klevv Bolt X 3600,16GK,,,49,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Klevv Bolt X 3600 32GK,DDR 4 RAM KIT (DESKTOP),Klevv,Klevv Bolt X 3600,32GK,,,93,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Crucial DDR5 4800 Desktop 8G,DDR 5 RAM SINGLE (DESKTOP),Crucial,Crucial DDR5 4800 Desktop,8G,,,33,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Crucial DDR5 4800 Desktop 16G,DDR 5 RAM SINGLE (DESKTOP),Crucial,Crucial DDR5 4800 Desktop,16G,,,56,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Crucial DDR5 4800 Desktop 32G,DDR 5 RAM SINGLE (DESKTOP),Crucial,Crucial DDR5 4800 Desktop,32G,,,105,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Crucial DDR5 5600 Desktop 8G,DDR 5 RAM SINGLE (DESKTOP),Crucial,Crucial DDR5 5600 Desktop,8G,,,34,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Crucial DDR5 5600 Desktop 16G,DDR 5 RAM SINGLE (DESKTOP),Crucial,Crucial DDR5 5600 Desktop,16G,,,58,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Crucial DDR5 5600 Desktop 32G,DDR 5 RAM SINGLE (DESKTOP),Crucial,Crucial DDR5 5600 Desktop,32G,,,108,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Lexar DDR 5 5600 8G,DDR 5 RAM SINGLE (DESKTOP),Lexar,Lexar DDR 5 5600,8G,,,33,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Lexar DDR 5 5600 16G,DDR 5 RAM SINGLE (DESKTOP),Lexar,Lexar DDR 5 5600,16G,,,58,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Crucial Pro DDR5 6400 (2x 32) 64GB,DDR 5 RAM KIT (DESKTOP),Crucial,Crucial Pro DDR5 6400 (2x 32),64GB,,,278,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Corsair Vengeance DDR5 6000 32GB,DDR 5 RAM KIT (DESKTOP),Corsair,Corsair Vengeance DDR5 6000,32GB,,,199,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Corsair Vengeance DDR5 6000 64GB,DDR 5 RAM KIT (DESKTOP),Corsair,Corsair Vengeance DDR5 6000,64GB,,,329,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Corsair V RGB DDR5 5600(White) 32GB,DDR 5 RAM KIT (DESKTOP),Corsair,Corsair V RGB DDR5 5600(White),32GB,,,179,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,KLEVV FIT V 6000 DDR5 (2 x 16G) 32GB,DDR 5 RAM KIT (DESKTOP),KLEVV,KLEVV FIT V 6000 DDR5 (2 x 16G),32GB,,,138,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,KLEVV CRAS V RGB 7200 CL34 (2x24G) 48Gb,DDR 5 RAM KIT (DESKTOP),KLEVV,KLEVV CRAS V RGB 7200 CL34 (2x24G),48Gb,,,225,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,KLEVV CRAS V RGB 6400 CL34 (2x24) 48Gb,DDR 5 RAM KIT (DESKTOP),KLEVV,KLEVV CRAS V RGB 6400 CL34 (2x24),48Gb,,,218,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,KLEVV CRAS V RGB 6400 CL32 (2x32G) 64GB,DDR 5 RAM KIT (DESKTOP),KLEVV,KLEVV CRAS V RGB 6400 CL32 (2x32G),64GB,,,339,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Crucial DDR4 3200 16G,S O DIMM DDR4 / DDR5,Crucial,Crucial DDR4 3200,16G,,,43,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Klevv (Sk Hynix) DDR4 3200 8GB,S O DIMM DDR4 / DDR5,Klevv,Klevv (Sk Hynix) DDR4 3200,8GB,,,25,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Klevv (Sk Hynix) DDR4 3200 16G,S O DIMM DDR4 / DDR5,Klevv,Klevv (Sk Hynix) DDR4 3200,16G,,,43,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Klevv (Sk Hynix) DDR4 3200 32GB,S O DIMM DDR4 / DDR5,Klevv,Klevv (Sk Hynix) DDR4 3200,32GB,,,82,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Crucial DDR5 4800 8GB,S O DIMM DDR4 / DDR5,Crucial,Crucial DDR5 4800,8GB,,,33,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Crucial DDR5 4800 16G,S O DIMM DDR4 / DDR5,Crucial,Crucial DDR5 4800,16G,,,56,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Crucial DDR5 4800 32GB,S O DIMM DDR4 / DDR5,Crucial,Crucial DDR5 4800,32GB,,,108,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Crucial DDR5 5600 8GB,S O DIMM DDR4 / DDR5,Crucial,Crucial DDR5 5600,8GB,,,34,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Crucial DDR5 5600 16G,S O DIMM DDR4 / DDR5,Crucial,Crucial DDR5 5600,16G,,,58,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Crucial DDR5 5600 32GB,S O DIMM DDR4 / DDR5,Crucial,Crucial DDR5 5600,32GB,,,108,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Crucial DDR5 5600 48G,S O DIMM DDR4 / DDR5,Crucial,Crucial DDR5 5600,48G,,,152,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,CM MasterWatt 550w Bronze 80+,POWER SUPPLY,Cooler Master,CM MasterWatt 550w Bronze 80+,,,,89,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,CM MasterWatt 650w Bronze 80+,POWER SUPPLY,Cooler Master,CM MasterWatt 650w Bronze 80+,,,,99,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,CM MasterWatt 750w Bronze 80+,POWER SUPPLY,Cooler Master,CM MasterWatt 750w Bronze 80+,,,,115,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,CM G800 800W Gold n/m,POWER SUPPLY,Cooler Master,CM G800 800W Gold n/m,,,5Y,105,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,CM MWE 550W 80+GOLD,POWER SUPPLY,Cooler Master,CM MWE 550W 80+GOLD,,,5Y,112,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,CM MWE 650W 80+GOLD,POWER SUPPLY,Cooler Master,CM MWE 650W 80+GOLD,,,5Y,136,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,CM MWE 750W 80+GOLD Full/M,POWER SUPPLY,Cooler Master,CM MWE 750W 80+GOLD Full/M,,,,148,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,CM MWE 850W 80+GOLD Full/M,POWER SUPPLY,Cooler Master,CM MWE 850W 80+GOLD Full/M,,,,170,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,CM V650 Gold V2 80+ black,POWER SUPPLY,Cooler Master,CM V650 Gold V2 80+ black,,,10Y,149,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,CM V750 Gold V2 80+ Black,POWER SUPPLY,Cooler Master,CM V750 Gold V2 80+ Black,,,10Y,159,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,CM V750 Gold V2 80+ WHITE,POWER SUPPLY,Cooler Master,CM V750 Gold V2 80+ WHITE,,,10Y,175,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,CM V850 Gold V2 80+ Black,POWER SUPPLY,Cooler Master,CM V850 Gold V2 80+ Black,,,10Y,185,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Corsair SF850L PCIe 5.0 Gold,POWER SUPPLY,Corsair,Corsair SF850L PCIe 5.0 Gold,,,10Y,215,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Corsair RM750e ATX3.0 & PCIe 5.0,POWER SUPPLY,Corsair,Corsair RM750e ATX3.0 & PCIe 5.0,,,,179,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Corsair RM850e ATX3.0 & PCIe 5.0,POWER SUPPLY,Corsair,Corsair RM850e ATX3.0 & PCIe 5.0,,,,206,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Corsair RM1000e ATX3.0&PCIe 5.0,POWER SUPPLY,Corsair,Corsair RM1000e ATX3.0&PCIe 5.0,,,,279,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,FSP 550 Watts Bronze HV 85+ Pro,POWER SUPPLY,FSP,FSP 550 Watts Bronze HV 85+ Pro,,,,62,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,FSP 650 Watts Bronze HV 85+ Pro,POWER SUPPLY,FSP,FSP 650 Watts Bronze HV 85+ Pro,,,,75,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,CM V SFX Gold 750 Full Modular,POWER SUPPLY,Cooler Master,CM V SFX Gold 750 Full Modular,,,,168,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Gigabyte UD1000GM PG5,POWER SUPPLY,Gigabyte,Gigabyte UD1000GM PG5,,,,229,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Super Flower 550w Zillion 80+ Bronze,POWER SUPPLY,Super Flower,Super Flower 550w Zillion 80+ Bronze,,,,59,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Super Flower 650w Zillion 80+ Bronze,POWER SUPPLY,Super Flower,Super Flower 650w Zillion 80+ Bronze,,,,72,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,FSP SFX 300W (60GHS),POWER SUPPLY,FSP,FSP SFX 300W (60GHS),,,,62,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,FSP SFX Pro 450watts Bronze,POWER SUPPLY,FSP,FSP SFX Pro 450watts Bronze,,,,89,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,FSP DAGGER PRO 850W 80+ Gold,POWER SUPPLY,FSP,FSP DAGGER PRO 850W 80+ Gold,,,,210,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,FSP SFX Flex 300 Watts FSP300-50FCC,POWER SUPPLY,FSP,FSP SFX Flex 300 Watts FSP300-50FCC,,,,72,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,SFX 650 Watts Gold White Thermalright,POWER SUPPLY,Thermalright,SFX 650 Watts Gold White Thermalright,,,,139,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,SFX 650 Watts Gold Black Thermalright,POWER SUPPLY,Thermalright,SFX 650 Watts Gold Black Thermalright,,,,135,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,SFX 850 Watts Gold Black Thermalright,POWER SUPPLY,Thermalright,SFX 850 Watts Gold Black Thermalright,,,,168,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,SFX 850 Watts Gold White Thermalright,POWER SUPPLY,Thermalright,SFX 850 Watts Gold White Thermalright,,,,172,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,SuperFlower 850w Platinium Leadex VI,POWER SUPPLY,SuperFlower,SuperFlower 850w Platinium Leadex VI,,,,149,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,SuperFlower 1200w Platinium se,POWER SUPPLY,SuperFlower,SuperFlower 1200w Platinium se,,,,275,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Thermalright TG Gold 750W (Non Modular,POWER SUPPLY,Thermalright,Thermalright TG Gold 750W (Non Modular,,,,99,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Thermalright TG 650W Gold Full Mod,POWER SUPPLY,Thermalright,Thermalright TG 650W Gold Full Mod,,,,108,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,1,Thermalright TG850-White Full Modular,POWER SUPPLY,Thermalright,Thermalright TG850-White Full Modular,,,,145,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Arctic Freezer 36 Black Dual Fan,,,Arctic Freezer 36 Black Dual Fan,,,,46,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Windows 11 Home 64 bit,ASK,,Windows 11 Home 64 bit,,,,172,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,TP Link TAPO C100,IP CAMERA,,TP Link TAPO C100,,,,20,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Arctic Liquid Freezer II 120,,,Arctic Liquid Freezer II 120,,,,39,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,ASUS XG27UCG-W,ASUS MB166C Type-C Portble mon 15.6”,,ASUS XG27UCG-W,,,,629,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Windows 11 Pro 64 bit,ASK,,Windows 11 Pro 64 bit,,,,218,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,TP Link TAPO C110,IP CAMERA,,TP Link TAPO C110,,,,29,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Artic Liquid Freezer II 240 ARGB,,,Artic Liquid Freezer II 240 ARGB,,,,119,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,AOC E1659FWU,MONITORS,,AOC E1659FWU,,,,145,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Ms Office Home & Business 2024,ASK,,Ms Office Home & Business 2024,,,,335,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,TP Link TAPO TC 71,IP CAMERA,,TP Link TAPO TC 71,,,,28,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,AOC 24B36H,ASUS MB166C Type-C Portble mon 15.6”,,AOC 24B36H,,,,117,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,TP Link TAPO TC 72,IP CAMERA,,TP Link TAPO TC 72,,,,36,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,AOC 27B36H 100Hz/4Ms/ VGA/ HDMI,ASUS MB166C Type-C Portble mon 15.6”,,AOC 27B36H 100Hz/4Ms/ VGA/ HDMI,,,,145,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,TP Link TAPO TC 74,IP CAMERA,,TP Link TAPO TC 74,,,,39,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,AOC 24G4 180HZ/HDMI/DP,ASUS MB166C Type-C Portble mon 15.6”,,AOC 24G4 180HZ/HDMI/DP,,,,178,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,TP Link TAPO TC 82 Wired Free,IP CAMERA,,TP Link TAPO TC 82 Wired Free,,,,72,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,AOC 27G4 180HZ/HDMI/DP,ASUS MB166C Type-C Portble mon 15.6”,,AOC 27G4 180HZ/HDMI/DP,,,,203,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,TP Link TAPO TC 82 Kit WithSolar Power,IP CAMERA,,TP Link TAPO TC 82 Kit WithSolar Power,,,,117,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,C.M 620S ARGB,,,C.M 620S ARGB,,,,45,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,AOC Q27B2S2/69 2K QHD,ASUS MB166C Type-C Portble mon 15.6”,,AOC Q27B2S2/69 2K QHD,,,,179,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,TP Link TAPO TC 85,IP CAMERA,,TP Link TAPO TC 85,,,,95,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,C.M MasterLiquid 240L ARGB Black,,,C.M MasterLiquid 240L ARGB Black,,,,85,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,AOC Q27G4 180Hz/HDMI2/DP1.4,ASUS MB166C Type-C Portble mon 15.6”,,AOC Q27G4 180Hz/HDMI2/DP1.4,,,,285,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,HP Presenter,PRESENTATION REMOTE CONTROL,,HP Presenter,,,,20,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,TP Link TAPO C200C,IP CAMERA,,TP Link TAPO C200C,,,,25,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,C.M MasterLiquid 240L White,,,C.M MasterLiquid 240L White,,,,95,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,TP Link TAPO C210 /C211,IP CAMERA,,TP Link TAPO C210 /C211,,,,33,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,C.M Masterliquid ML360L V2 ARGB,,,C.M Masterliquid ML360L V2 ARGB,,,,119,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,AOC 27G11ZE2 240Hz IPS,MONITORS,,AOC 27G11ZE2 240Hz IPS,,,,177,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,TP Link TAPO C220,IP CAMERA,,TP Link TAPO C220,,,,42,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Cryorig C1 Top Flow CPU Heat Sink,,,Cryorig C1 Top Flow CPU Heat Sink,,,,89,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,AOC AM400W,MONITORS,,AOC AM400W,,,,58,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,TP Link TAPO C225,IP CAMERA,,TP Link TAPO C225,,,,55,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Deepcool ASSASSIN IVS WH / BLK,,,Deepcool ASSASSIN IVS WH / BLK,,,,118,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Tp Link TAPO C120,ASK,,Tp Link TAPO C120,,,,43,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Deepcool ASSASSIN IV Blk,,,Deepcool ASSASSIN IV Blk,,,,146,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Refurb,Targus AMP 20 AP,,Refurb,,,,45,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Tp Link TAPO C125,ASK,,Tp Link TAPO C125,,,,52,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Deepcool AK620 Digital,,,Deepcool AK620 Digital,,,,88,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,TP Link Tapo C510W Outdoor WiFi Cam,IP CAMERA,,TP Link Tapo C510W Outdoor WiFi Cam,,,,88,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,A4Tech FBK25 Wireless & Bluetooth Kbd,Targus AMP 20 AP,,A4Tech FBK25 Wireless & Bluetooth Kbd,,,,29,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,TP Link Tapo TD21 Video Door Bell,IP CAMERA,,TP Link Tapo TD21 Video Door Bell,,,,68,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,ID Cooling DK 09i LGA1200/1150/1151/1155,Deepcool Castle 360EX A-RGB WHITE 139,,ID Cooling DK 09i LGA1200/1150/1151/1155,,,,6,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Blue Switch,Logitech R400 Presenter,,Blue Switch,,,,89,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,TP Link Tapo D235 Video Door Bell,IP CAMERA,,TP Link Tapo D235 Video Door Bell,,,,109,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,109 BENQ MA270U,HEAT Sink,,109 BENQ MA270U,,,,709,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,TP Link VIGI C230i-Mini (2.8mm),IP CAMERA,,TP Link VIGI C230i-Mini (2.8mm),,,,95,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,119 BQNQ MA320U,HEAT Sink,,119 BQNQ MA320U,,,,899,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Cooler Master SK622 RGB Mechanical Blue,KEYBOARD,,Cooler Master SK622 RGB Mechanical Blue,,,,68,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,TP Link VIGI C240 (2.8mm),IP CAMERA,,TP Link VIGI C240 (2.8mm),,,,79,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Thermalright AXP-90 x36,EVGA 280mm AIO 400-HY-CL28-V1,,Thermalright AXP-90 x36,,,,36,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Screen Bar PRO,Single Monitor Arm,,Screen Bar PRO,,,,198,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,TP Link VIGI C340(2.8mm) Outdoor Cam,IP CAMERA,,TP Link VIGI C340(2.8mm) Outdoor Cam,,,,56,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Thermalright AXP-90 x 47,EVGA 280mm AIO 400-HY-CL28-V1,,Thermalright AXP-90 x 47,,,,38,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Thermalright Burst Assassin 120,EVGA 280mm AIO 400-HY-CL28-V1,,Thermalright Burst Assassin 120,,,,35,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,TP-Link VIGI C430(2.8mm),IP CAMERA,,TP-Link VIGI C430(2.8mm),,,,58,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Thermalright Assassin Spirit 120 Vision,EVGA 280mm AIO 400-HY-CL28-V1,,Thermalright Assassin Spirit 120 Vision,,,,49,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,BENQ GW2790QT 2K,EYE CARE Solution,,BENQ GW2790QT 2K,,,,449,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,TP Link VIGI C440(4mm),IP CAMERA,,TP Link VIGI C440(4mm),,,,60,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Thermalright Assassin X 120 R Digital,EVGA 280mm AIO 400-HY-CL28-V1,,Thermalright Assassin X 120 R Digital,,,,30,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,BENQ EW2880U 4K IPS PD 60w,EYE CARE Solution,,BENQ EW2880U 4K IPS PD 60w,,,,479,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Logitech G512 CARBON GX Brown,Android & Windows,,Logitech G512 CARBON GX Brown,,,,105,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,TP Link VIGI C440-W,IP CAMERA,,TP Link VIGI C440-W,,,,76,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Thermalright M.2 2280 Type A heatsink,EVGA 280mm AIO 400-HY-CL28-V1,,Thermalright M.2 2280 Type A heatsink,,,,8,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,BENQ XL2411K ZOWIE,EYE CARE Solution,,BENQ XL2411K ZOWIE,,,,285,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Logitech MX S Keys Wireless Keyboard,Android & Windows,,Logitech MX S Keys Wireless Keyboard,,,,149,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Logitech MX Keys Mini,Android & Windows,,Logitech MX Keys Mini,,,,109,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,TP Link VIGI C540 4G Outdoor WiFi Cam,IP CAMERA,,TP Link VIGI C540 4G Outdoor WiFi Cam,,,,115,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Aerocool Shark 14 Cm LED,EVGA 280mm AIO 400-HY-CL28-V1,,Aerocool Shark 14 Cm LED,,,,15,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Dlink DCS-6500LH Full HD Pan Tilt WIFI Cam,IP CAMERA,,Dlink DCS-6500LH Full HD Pan Tilt WIFI Cam,,,,39,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Artic F8 8 cm PWM PST Fan,EVGA 280mm AIO 400-HY-CL28-V1,,Artic F8 8 cm PWM PST Fan,,,,9,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,MEETION BKT001 Bluetooth kdyboard,Android & Windows,,MEETION BKT001 Bluetooth kdyboard,,,,23,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Dlink DCS-8302LH Full HD Outdoor cam,IP CAMERA,,Dlink DCS-8302LH Full HD Outdoor cam,,,,49,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Artic P8 8 cm PWM PST Fan,EVGA 280mm AIO 400-HY-CL28-V1,,Artic P8 8 cm PWM PST Fan,,,,10,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,TARGUS Foldable Bluetooth Keybd AKF0003,Android & Windows,,TARGUS Foldable Bluetooth Keybd AKF0003,,,,55,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Dlink DCS F4704 4MP Bullet IP cam,IP CAMERA,,Dlink DCS F4704 4MP Bullet IP cam,,,,139,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Artic F9 9cm Fan,EVGA 280mm AIO 400-HY-CL28-V1,,Artic F9 9cm Fan,,,,10,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Tecware B68+ Wireless Mechanical,Android & Windows,,Tecware B68+ Wireless Mechanical,,,,39,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Dlink DCS F4334 4MP Mini Dome,IP CAMERA,,Dlink DCS F4334 4MP Mini Dome,,,,195,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Arctic F12 PWM 4 Pin Fan,EVGA 280mm AIO 400-HY-CL28-V1,,Arctic F12 PWM 4 Pin Fan,,,,12,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Keychron Q1,Android & Windows,,Keychron Q1,,,,119,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Samsung EVO Plus Micro SD 512GB,IP CAMERA,,Samsung EVO Plus Micro SD 512GB,,,,55,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Arctic F14 PWM 4 Pin acfan00078a,EVGA 280mm AIO 400-HY-CL28-V1,,Arctic F14 PWM 4 Pin acfan00078a,,,,16,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Samsung EVO Plus Micro SD 256GB,IP CAMERA,,Samsung EVO Plus Micro SD 256GB,,,,32,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Artic P12 PWM PST 4 Pin Fan,EVGA 280mm AIO 400-HY-CL28-V1,,Artic P12 PWM PST 4 Pin Fan,,,,13,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,LG 24GN65R ULTRA GEAR,Single Monitor Arm,,LG 24GN65R ULTRA GEAR,,,,179,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Sandisk Ultra Micros SD 64 GB,IP CAMERA,,Sandisk Ultra Micros SD 64 GB,,,,10,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Artic P12 SLIM PWM PST 4 Pin,EVGA 280mm AIO 400-HY-CL28-V1,,Artic P12 SLIM PWM PST 4 Pin,,,,14,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Sandisk Ultra MicroSD SDSQUA 128GB,IP CAMERA,,Sandisk Ultra MicroSD SDSQUA 128GB,,,,19,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Artic P12 Max PWM 4 Pin Fan,EVGA 280mm AIO 400-HY-CL28-V1,,Artic P12 Max PWM 4 Pin Fan,,,,15,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Sandisk Ultra MicroSD SDSQUA 256GB,IP CAMERA,,Sandisk Ultra MicroSD SDSQUA 256GB,,,,30,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Artic P14 Max 4 Pin Fan,EVGA 280mm AIO 400-HY-CL28-V1,,Artic P14 Max 4 Pin Fan,,,,18,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Lenovo T23d-10 HDMI DP VGA,144Hz AMD FreeSync Premium IPS/Hr,,Lenovo T23d-10 HDMI DP VGA,,,,129,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Sandisk Ultra MicroSD SDSQUA 512GB,IP CAMERA,,Sandisk Ultra MicroSD SDSQUA 512GB,,,,59,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Artic P14 PWM 4 Pin Fan pst,EVGA 280mm AIO 400-HY-CL28-V1,,Artic P14 PWM 4 Pin Fan pst,,,,15,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Sandisk Ultra MicroSD SDSQUN 128GB,IP CAMERA,,Sandisk Ultra MicroSD SDSQUN 128GB,,,,15,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Artic P14 Slim PWM 4 Pin Pst,EVGA 280mm AIO 400-HY-CL28-V1,,Artic P14 Slim PWM 4 Pin Pst,,,,16,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Cherry DW2300 Keyboard+Mouse,EYE CARE Solution,,Cherry DW2300 Keyboard+Mouse,,,,29,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Sandisk Ultra MicroSD SDSQUN 256GB,IP CAMERA,,Sandisk Ultra MicroSD SDSQUN 256GB,,,,26,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,ASUS ROG STRIX XF 120 120MM FAN,EVGA 280mm AIO 400-HY-CL28-V1,,ASUS ROG STRIX XF 120 120MM FAN,,,,32,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Logitech MK120 Wired Keyboard+Mouse,EYE CARE Solution,,Logitech MK120 Wired Keyboard+Mouse,,,,21,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Lenovo M15 Portable Mon TypC 15.6”,EYE CARE Solution,,Lenovo M15 Portable Mon TypC 15.6”,,,,225,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Logitech MK270r Wireless Combo,KEYBOARD + MOUSE ( Combo ),,Logitech MK270r Wireless Combo,,,,34,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,H.265 8 Channel Recorder,NVR1008H,,H.265 8 Channel Recorder,,,,109,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,NVR1108H-W 8 Ch WiFi NV Recorder,NVR1008H,,NVR1108H-W 8 Ch WiFi NV Recorder,,,,165,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,H.265 16 Channel Recorder,NVR1016H,,H.265 16 Channel Recorder,,,,149,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,CM 80MM Fan (80*80*15),MagLev Bearing,,CM 80MM Fan (80*80*15),,,,7,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,NVR1004H-4P,NVR1016H,,NVR1004H-4P,,,,115,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,CM SickleFlow 80mm PWM,MagLev Bearing,,CM SickleFlow 80mm PWM,,,,10,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,CM SickleFlow 92mm PWM,MagLev Bearing,,CM SickleFlow 92mm PWM,,,,11,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Philips 24E1N1200A,144Hz AMD FreeSync Premium IPS/Hr,,Philips 24E1N1200A,,,,130,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,NVR1008H-8MP,NVR1016H,,NVR1008H-8MP,,,,172,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,CM SickleFlow 120mm PWM black,MagLev Bearing,,CM SickleFlow 120mm PWM black,,,,12,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Philips 27E1N1200A,144Hz AMD FreeSync Premium IPS/Hr,,Philips 27E1N1200A,,,,149,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,CM SickleFlow 12 cm ARGB Fan,MagLev Bearing,,CM SickleFlow 12 cm ARGB Fan,,,,15,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Philips 223V7QH5B,144Hz AMD FreeSync Premium IPS/Hr,,Philips 223V7QH5B,,,,99,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,HP KM100 Keyboard and Mouse wired,KEYBOARD + MOUSE ( Combo ),,HP KM100 Keyboard and Mouse wired,,,,15,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,CM SickleFlow 14 cm ARGB Fan,MagLev Bearing,,CM SickleFlow 14 cm ARGB Fan,,,,19,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,HP CS500 Keyboard and Mouse wireless,EYE CARE Solution,,HP CS500 Keyboard and Mouse wireless,,,,25,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,CM SickleFlow 120 PWM RGB Fan,MagLev Bearing,,CM SickleFlow 120 PWM RGB Fan,,,,17,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Thermaltake TT Ring Quad RGB,MagLev Bearing,,Thermaltake TT Ring Quad RGB,,,,68,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,QHD 120Hz,EYE CARE Solution,,QHD 120Hz,,,,175,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,J5Create JVCU100 Webcam FHD,NVR1016H,,J5Create JVCU100 Webcam FHD,,,,55,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Philips 275B1,Philips 27E2N1500,,Philips 275B1,,,,295,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,A4Tech FB12 Wireless & Bluetooth Mouse,EYE CARE Solution,,A4Tech FB12 Wireless & Bluetooth Mouse,,,,18,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,J5Create JVCU133 Webcam 4K,NVR1016H,,J5Create JVCU133 Webcam 4K,,,,138,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Thermalright C12C ARGB 3 Fan Pack,with Controller and 3 RGB FAN,,Thermalright C12C ARGB 3 Fan Pack,,,,25,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Philips 276B1,Philips 27E2N1500,,Philips 276B1,,,,365,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,ASUS Gaming Mouse CERBERUS,EYE CARE Solution,,ASUS Gaming Mouse CERBERUS,,,,19,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,J5Create JVCU360S,NVR1016H,,J5Create JVCU360S,,,,165,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,10 Port Fan Hub with Sata power,with Controller and 3 RGB FAN,,10 Port Fan Hub with Sata power,,,,18,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,PHILIPS 223V7QHSB,Philips 27E2N1500,,PHILIPS 223V7QHSB,,,,112,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,ASUS TUF GAMING M3 GEN II,EYE CARE Solution,,ASUS TUF GAMING M3 GEN II,,,,27,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Logitech C505E HD WebCam,NVR1016H,,Logitech C505E HD WebCam,,,,48,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,ARGB SPLITTER 5 in 1 Cooler Master,with Controller and 3 RGB FAN,,ARGB SPLITTER 5 in 1 Cooler Master,,,,9,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,ASUS TUF GAMING M4 Wireless RF/BT,EYE CARE Solution,,ASUS TUF GAMING M4 Wireless RF/BT,,,,59,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,EVGA X12 GAMING MOUSE White,EYE CARE Solution,,EVGA X12 GAMING MOUSE White,,,,48,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Logitech C922 PRO Webcam,NVR1016H,,Logitech C922 PRO Webcam,,,,129,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Cooler Master MasterGel Regular,Thermal Grease / Heat Paste,,Cooler Master MasterGel Regular,,,,8.9,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,"Galax SLIDER 05 Gaming Mouse 10,000 dpi",SPEAKERS,,"Galax SLIDER 05 Gaming Mouse 10,000 dpi",,,,27,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Logitech C925e webcam,NVR1016H,,Logitech C925e webcam,,,,132,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Arctic Cooling MX 4 (4G),Thermal Grease / Heat Paste,,Arctic Cooling MX 4 (4G),,,,9,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Edifier R19BT USB Powered Speakers,SPEAKERS,,Edifier R19BT USB Powered Speakers,,,,39,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,LENOVO Essential Wireless Compact Mouse,SPEAKERS,,LENOVO Essential Wireless Compact Mouse,,,,17,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Logitech C930E Webcam,PC WEBCAM / Video Conference,,Logitech C930E Webcam,,,,143,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Arctic Cooling MX 4 (8G),Thermal Grease / Heat Paste,,Arctic Cooling MX 4 (8G),,,,12,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Edifier BookShelf R1010 BT,SPEAKERS,,Edifier BookShelf R1010 BT,,,,78,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Logitech G502 HERO Gamong Mse,SPEAKERS,,Logitech G502 HERO Gamong Mse,,,,55,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Logitech Brio 105 Webcam,NVR1016H,,Logitech Brio 105 Webcam,,,,45,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Arctic Cooling MX 6 thermal 2g,Thermal Grease / Heat Paste,,Arctic Cooling MX 6 thermal 2g,,,,8,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Edifier Studio R1280DBS,SPEAKERS,,Edifier Studio R1280DBS,,,,129,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Logitech Brio 500 Webcam,NVR1016H,,Logitech Brio 500 Webcam,,,,157,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Arctic Cooling MX 6 thermal 4g,Thermal Grease / Heat Paste,,Arctic Cooling MX 6 thermal 4g,,,,12,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Edifier BOOKSHELF R1700 BT,SPEAKERS,,Edifier BOOKSHELF R1700 BT,,,,149,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Logitech Brio 505 USB C Webcam,NVR1016H,,Logitech Brio 505 USB C Webcam,,,,155,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Grizly Kryonaut Extreme,Thermal Grease / Heat Paste,,Grizly Kryonaut Extreme,,,,25,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Edifier BOOKSHELF R1855DB BT,SPEAKERS,,Edifier BOOKSHELF R1855DB BT,,,,169,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Logitech Brio 4K Webcam,NVR1016H,,Logitech Brio 4K Webcam,,,,259,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Articlean x 2 30ml compound cleaner,Thermal Grease / Heat Paste,,Articlean x 2 30ml compound cleaner,,,,16,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Lecoo DS105,SPEAKERS,,Lecoo DS105,,,,15,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Polar Term X8 2G,Thermal Grease / Heat Paste,,Polar Term X8 2G,,,,7,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,HP DHE6002S Sound Bar,SPEAKERS,,HP DHE6002S Sound Bar,,,,39,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Targus Web Cam Pro USB Camera,NVR1016H,,Targus Web Cam Pro USB Camera,,,,48,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Logitech S150,SPEAKERS,,Logitech S150,,,,18,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Logitech G560 2.1 Speakers,SPEAKERS,,Logitech G560 2.1 Speakers,,,,219,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Logitech G604 Wireless mouse,Logitech G502 Lightspeed Wireless mse,,Logitech G604 Wireless mouse,,,,92,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Jabra SPEAK 510 USB conference solution,NVR1016H,,Jabra SPEAK 510 USB conference solution,,,,198,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Logitech G705 Wireless Gaming Mouse,Logitech G502 Lightspeed Wireless mse,,Logitech G705 Wireless Gaming Mouse,,,,119,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,APC BVX 700LUI-MS 700VA,UNINTERRUPTIBLE POWER SUPPLY,,APC BVX 700LUI-MS 700VA,,,,90,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Logitech M240 Blue tooth Wireless mse,Logitech G502 Lightspeed Wireless mse,,Logitech M240 Blue tooth Wireless mse,,,,26,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Jabra SPEAK 510+,NVR1016H,,Jabra SPEAK 510+,,,,223,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,APC BVX900Li-MS,UNINTERRUPTIBLE POWER SUPPLY,,APC BVX900Li-MS,,,,145,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Logitech M650 Wireless BT mse,Logitech G502 Lightspeed Wireless mse,,Logitech M650 Wireless BT mse,,,,45,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,USB/BT,Speaker Phone,,USB/BT,,,,339,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,APC BK650AS BACK UPS CS650VA,UNINTERRUPTIBLE POWER SUPPLY,,APC BK650AS BACK UPS CS650VA,,,,199,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Logitech MX Anywhere 2 S,Logitech G502 Lightspeed Wireless mse,,Logitech MX Anywhere 2 S,,,,68,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,USB/BT 7700-309,Speaker Phone,,USB/BT 7700-309,,,,429,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,APC BVX1200Li-MS 1200VA,UNINTERRUPTIBLE POWER SUPPLY,,APC BVX1200Li-MS 1200VA,,,,199,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Logitech MX Anywhere 3 S,Logitech G502 Lightspeed Wireless mse,,Logitech MX Anywhere 3 S,,,,105,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Jabra Evlv 20 Mono UC Hd Audio,Jabra SPEAK 750,,Jabra Evlv 20 Mono UC Hd Audio,,,,58,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,APC BX625Ci- 625VA,UNINTERRUPTIBLE POWER SUPPLY,,APC BX625Ci- 625VA,,,,108,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Logitech MX Master 2S WL mose,Logitech G502 Lightspeed Wireless mse,,Logitech MX Master 2S WL mose,,,,89,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Jabra Evlv 20 Stereo UC Hd Audio,Jabra SPEAK 750,,Jabra Evlv 20 Stereo UC Hd Audio,,,,65,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,APC BX750MI-MS,UNINTERRUPTIBLE POWER SUPPLY,,APC BX750MI-MS,,,,215,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Asus TUF Gaming H3 3.5mm/7.1,SPEAKERS,,Asus TUF Gaming H3 3.5mm/7.1,,,,45,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Logitech MX Master 3 S,Logitech G502 Lightspeed Wireless mse,,Logitech MX Master 3 S,,,,139,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Jabra Evolve 20 SE Stereo,Jabra SPEAK 750,,Jabra Evolve 20 SE Stereo,,,,78,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,APC BX 1200 MI-MS,UNINTERRUPTIBLE POWER SUPPLY,,APC BX 1200 MI-MS,,,,319,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Logitech MX Master 3 – Mac,Logitech G502 Lightspeed Wireless mse,,Logitech MX Master 3 – Mac,,,,136,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Jabra Evolve 30 II UC Stereo 5399829309,Jabra SPEAK 750,,Jabra Evolve 30 II UC Stereo 5399829309,,,,99,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,APC BX 1600 MI-LS,UNINTERRUPTIBLE POWER SUPPLY,,APC BX 1600 MI-LS,,,,375,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Edifier W820NB Wireless headset,Edifier GM3 Bluetooth gaming earbuds 45,,Edifier W820NB Wireless headset,,,,109,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Logitech MX Vertical Mouse,Logitech G502 Lightspeed Wireless mse,,Logitech MX Vertical Mouse,,,,145,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Jabra Evolve 30 II MS Stereo 5399823309,Jabra SPEAK 750,,Jabra Evolve 30 II MS Stereo 5399823309,,,,99,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Logitech H110,Edifier GM3 Bluetooth gaming earbuds 45,,Logitech H110,,,,16,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Jabra Evolv 30 ii Ms Mono 5393823309,Jabra SPEAK 750,,Jabra Evolv 30 ii Ms Mono 5393823309,,,,78,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,APC BR1500Gi,UNINTERRUPTIBLE POWER SUPPLY,,APC BR1500Gi,,,,759,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Logitech H111,Edifier GM3 Bluetooth gaming earbuds 45,,Logitech H111,,,,15,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Kensington Orbit Trackball,Logitech G502 Lightspeed Wireless mse,,Kensington Orbit Trackball,,,,52,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,LOGITECH P170E Speaker Phone,Jabra SPEAK 750,,LOGITECH P170E Speaker Phone,,,,168,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,APC SMC1500IC,UNINTERRUPTIBLE POWER SUPPLY,,APC SMC1500IC,,,,945,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,HY TE HG10,Jabra SPEAK 750,,HY TE HG10,,,,59,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,APC SRV1KI Easy UPS SRV 1000VA,UNINTERRUPTIBLE POWER SUPPLY,,APC SRV1KI Easy UPS SRV 1000VA,,,,479,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Logitech H151,Logitech H150,,Logitech H151,,,,22,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Targus B582 Muti Device BT & 2.4ghz,Logitech G502 Lightspeed Wireless mse,,Targus B582 Muti Device BT & 2.4ghz,,,,32,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Lenovo Wireless VoIP Speakerphone,Jabra SPEAK 750,,Lenovo Wireless VoIP Speakerphone,,,,189,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,APC SRV2KI Easy UPS SRV 2000VA,UNINTERRUPTIBLE POWER SUPPLY,,APC SRV2KI Easy UPS SRV 2000VA,,,,899,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Logitech H390,Logitech H150,,Logitech H390,,,,53,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,1315 Logitech G435 Gaming Wireless,ARTIC,,1315 Logitech G435 Gaming Wireless,,,,70,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Orico 2.5” 2577 Sata USB 3.0 Case,HARD DISK ENCLOSURE AND DOCK,,Orico 2.5” 2577 Sata USB 3.0 Case,,,,10,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,APC SMT 2200 ic,APC SRV3KI Easy UPS SRV 3000VA,,APC SMT 2200 ic,,,,1895,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Logitech H570e USB Headset,Logitech H150,,Logitech H570e USB Headset,,,,72,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Orico 2.5” 2139C3 type C USB 10Gbp2.5”,HARD DISK ENCLOSURE AND DOCK,,Orico 2.5” 2139C3 type C USB 10Gbp2.5”,,,,23,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,1375 HYTE Eclipse HG10 Wireless,ARTIC,,1375 HYTE Eclipse HG10 Wireless,,,,45,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Orico 3.5” Enclosure Sata USB 3.0,HARD DISK ENCLOSURE AND DOCK,,Orico 3.5” Enclosure Sata USB 3.0,,,,29,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Vertiv Libert PSA 720 SOHO LITE,APC SMT 1500 ic,,Vertiv Libert PSA 720 SOHO LITE,,,,75,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Orico USB C Sata hdd/ssd adapter UTS-3C,HARD DISK ENCLOSURE AND DOCK,,Orico USB C Sata hdd/ssd adapter UTS-3C,,,,17,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,EATON 5E2200UI,APC SMT 1500 ic,,EATON 5E2200UI,,,,379,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,EATON 5A 2200,APC SMT 1500 ic,,EATON 5A 2200,,,,259,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,ASUS XONAR U5,Logitech H150,,ASUS XONAR U5,,,,49,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,BPE UPS BPI 650,APC SMT 1500 ic,,BPE UPS BPI 650,,,,55,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Elgato Cam Link 4K,Jabra SPEAK 750,,Elgato Cam Link 4K,,,,182,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,ORICO USB Sund Card,5.1 SOUND Card and Headphone Amplifier,,ORICO USB Sund Card,,,,15,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Elgato WAVE 1,Jabra SPEAK 750,,Elgato WAVE 1,,,,158,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,NZXT USB MICROPHONE,Jabra SPEAK 750,,NZXT USB MICROPHONE,,,,119,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Orico 6518 2.5”&3.5” Single Docking Station,HARD DISK ENCLOSURE AND DOCK,,Orico 6518 2.5”&3.5” Single Docking Station,,,,29.9,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,UG CM489 USB Video Capure Card,Game Stick/Pad/ CAPTURE Devices,,UG CM489 USB Video Capure Card,,,,29,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,HP mouse pad 350x240x3 mm,MOUSE PAD,,HP mouse pad 350x240x3 mm,,,,7,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Orico 6228US3-C 2Bay Dock,HARD DISK ENCLOSURE AND DOCK,,Orico 6228US3-C 2Bay Dock,,,,39,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,j5Create JVA02,Jabra SPEAK 750,,j5Create JVA02,,,,149,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,HP mouse pad 700x350x3 mm,MOUSE PAD,,HP mouse pad 700x350x3 mm,,,,12,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Orico 6648US3C 1 to 3 HD Clone Dock,HARD DISK ENCLOSURE AND DOCK,,Orico 6648US3C 1 to 3 HD Clone Dock,,,,129,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,j5Create JVA04 game capture,Jabra SPEAK 750,,j5Create JVA04 game capture,,,,245,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Cooler Master MP 510-M,MOUSE PAD,,Cooler Master MP 510-M,,,,22,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Orico PWDM2-G2 m.2 NVMe+sata,HARD DISK ENCLOSURE AND DOCK,,Orico PWDM2-G2 m.2 NVMe+sata,,,,24,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,* Cooler Master MP 511XL 900x400x,MOUSE PAD,,* Cooler Master MP 511XL 900x400x,,,,42,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Orico M2PV C3 NVME M.2 SSD Enclosure,HARD DISK ENCLOSURE AND DOCK,,Orico M2PV C3 NVME M.2 SSD Enclosure,,,,30,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Orico TCM2-C3 NVME M.2 SSD Enclosure,HARD DISK ENCLOSURE AND DOCK,,Orico TCM2-C3 NVME M.2 SSD Enclosure,,,,29,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Asus PCI Express USB 3.1 Type A,Jabra SPEAK 750,,Asus PCI Express USB 3.1 Type A,,,,39,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Tecware Haste XL RGB Mouse Mat,MOUSE PAD,,Tecware Haste XL RGB Mouse Mat,,,,16,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Orico PCIE USB 3.0 4 port card,Jabra SPEAK 750,,Orico PCIE USB 3.0 4 port card,,,,29,text_layer,,
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,2,Tool Free,Logitech R400 Presenter,,Tool Free,,,,35,text_layer,,
 c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,7,Omada EAP773 | BE11000,Wi-Fi 7 Access Point,TP-Link,Omada EAP773 | BE11000,,,5 Years,339,vision_llm,gemini,gemini-3.8-flash
 c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,7,Omada EAP723 | BE5000,Wi-Fi 7 Access Point,TP-Link,Omada EAP723 | BE5000,,,5 Years,179,vision_llm,gemini,gemini-3.8-flash
 c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,8,BE7200 Mesh 10G Wi-Fi 7 Router (DPN-BE7212GR) LAUNCH SPECIAL,,,BE7200 Mesh 10G Wi-Fi 7 Router (DPN-BE7212GR),LAUNCH SPECIAL,,,199,text_layer_llm,gemini,gemini-3.5-flash-lite

@@ -12,14 +12,14 @@
       "product": "GMKtec NucBox G9 W/INTEL N150 PROCESSOR",
       "variant": null,
       "bundle_cpu": null,
-      "warranty": "3 Years",
+      "warranty": null,
       "price_sgd": 519.0
     },
     {
       "category": "MINI PCS & BareBone Kit",
       "brand": "GMKtec",
       "product": "MINI PC, GMKtec K7 Plus INTEL Core i7-13620H",
-      "variant": "32GB RAM / 1TB SSD",
+      "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 959.0
@@ -27,6 +27,6 @@
   ],
   "numeric_tokens_in_source": 9,
   "status": "quarantined",
-  "quarantine_reason": "numeric_recall: 2/9 = 0.22",
-  "raw_response": "{\"rows\": [\n  {\n    \"category\": \"MINI PCS & BareBone Kit\",\n    \"brand\": \"GMKtec\",\n    \"product\": \"GMKtec NucBox G9 W/INTEL N150 PROCESSOR\",\n    \"warranty\": \"3 Years\",\n    \"price_sgd\": 519\n  },\n  {\n    \"category\": \"MINI PCS & BareBone Kit\",\n    \"brand\": \"GMKtec\",\n    \"product\": \"MINI PC, GMKtec K7 Plus INTEL Core i7-13620H\",\n    \"variant\": \"32GB RAM / 1TB SSD\",\n    \"price_sgd\": 959\n  }\n]}"
+  "quarantine_reason": "numeric_recall: 2/9 = 0.22; prices_covered: 0/3 source prices covered",
+  "raw_response": "{\"rows\": [\n  {\n    \"category\": \"MINI PCS & BareBone Kit\",\n    \"brand\": \"GMKtec\",\n    \"product\": \"GMKtec NucBox G9 W/INTEL N150 PROCESSOR\",\n    \"price_sgd\": 519\n  },\n  {\n    \"category\": \"MINI PCS & BareBone Kit\",\n    \"brand\": \"GMKtec\",\n    \"product\": \"MINI PC, GMKtec K7 Plus INTEL Core i7-13620H\",\n    \"price_sgd\": 959\n  }\n]}"
 }

@@ -1,8 +1,8 @@
 {"rows": [
-  {"brand": "ViewSonic", "product": "ViewSonic 220H 22” Monitor", "price_sgd": 99},
+  {"brand": "ViewSonic", "product": "VIEWSONIC 220H 22” Monitor", "variant": "Full HD 1080P HDMI / VGA", "price_sgd": 99},
   {"brand": "Philips", "product": "Philips 24E1N1200A 23.8” Monitor", "price_sgd": 128},
-  {"brand": "Philips", "product": "Philips 27E1N1200A 27” Monitor", "warranty": "3 Years", "price_sgd": 145},
-  {"brand": "AOC", "product": "AOC 27G4 27” IPS Gaming", "price_sgd": 199},
-  {"brand": "BenQ", "product": "BENQ PD2706U 4K Designer Monitor", "warranty": "3 yrs", "price_sgd": 729},
-  {"brand": "BenQ", "product": "BENQ SCREEN BAR PRO", "price_sgd": 199}
+  {"brand": "Philips", "product": "Philips 27E1N1200A 27” Monitor", "variant": "1920 x1080, IPS 178/178 View Angles HDMI / DP / VGA Low Blue Light, Flicker Free anti-glare Built In Speaker 2Watts x 2 3 Years Warranty", "price_sgd": 145},
+  {"brand": "AOC", "product": "AOC 27G4 27” IPS Gaming", "variant": "Fast IPS, 180Hz, 1ms Response, FHD Low Blue Light, Flicker Free , Vesa Certified Display HDR10 , 0.5MS, 3 Sided framless Low Input Lag Display Port & HDMI", "price_sgd": 199},
+  {"brand": "Benq", "product": "BENQ PD2706U 4K Designer Monitor", "variant": "27-inch 4K UHD P3 DisplayHDR 400 USB-C DCI-P3 Delta E < 3 Color Mode for designer", "warranty": "3 yrs", "price_sgd": 729},
+  {"brand": "Benq", "product": "BENQ SCREEN BAR PRO", "variant": "Monitor Light Bar Series", "price_sgd": 199}
 ]}

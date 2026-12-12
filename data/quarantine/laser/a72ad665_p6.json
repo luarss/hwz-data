@@ -9,8 +9,8 @@
     {
       "category": "Mini PC",
       "brand": "AMD",
-      "product": "EVO -X1AI Ryzen AI 9 HX 370 Mini PC",
-      "variant": "32GB / 1TB",
+      "product": "EVO -X1AI Mini PC",
+      "variant": "Ryzen AI 9 HX 370 / 32GB / 1TB",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 1399.0
@@ -18,8 +18,8 @@
     {
       "category": "Mini PC",
       "brand": "AMD",
-      "product": "NucBox M6 Ultra AMD Ryzen 5 7640HS Mini PC",
-      "variant": "32GB / 1TB",
+      "product": "NucBox M6 Ultra",
+      "variant": "Ryzen 5 7640HS / 32GB / 1TB",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 1029.0
@@ -28,5 +28,5 @@
   "numeric_tokens_in_source": 13,
   "status": "quarantined",
   "quarantine_reason": "numeric_recall: 2/13 = 0.15",
-  "raw_response": "{\"rows\": [\n  {\"category\": \"Mini PC\", \"brand\": \"AMD\", \"product\": \"EVO -X1AI Ryzen AI 9 HX 370 Mini PC\", \"variant\": \"32GB / 1TB\", \"price_sgd\": 1399},\n  {\"category\": \"Mini PC\", \"brand\": \"AMD\", \"product\": \"NucBox M6 Ultra AMD Ryzen 5 7640HS Mini PC\", \"variant\": \"32GB / 1TB\", \"price_sgd\": 1029}\n]}"
+  "raw_response": "{\"rows\": [\n  {\"category\": \"Mini PC\", \"brand\": \"AMD\", \"product\": \"EVO -X1AI Mini PC\", \"variant\": \"Ryzen AI 9 HX 370 / 32GB / 1TB\", \"price_sgd\": 1399},\n  {\"category\": \"Mini PC\", \"brand\": \"AMD\", \"product\": \"NucBox M6 Ultra\", \"variant\": \"Ryzen 5 7640HS / 32GB / 1TB\", \"price_sgd\": 1029}\n]}"
 }

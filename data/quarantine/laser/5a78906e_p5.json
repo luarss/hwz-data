@@ -10,37 +10,46 @@
       "category": null,
       "brand": "Philips",
       "product": "Philips 24E1N1200A 23.8” IPS Monitor",
-      "variant": null,
+      "variant": "23.8\"",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 129.0
     },
     {
       "category": null,
+      "brand": "Philips",
+      "product": "Philips 24E1N1200A 23.8” IPS Monitor",
+      "variant": "23.8\" Alt",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 158.0
+    },
+    {
+      "category": "PORTABLE MONITOR",
       "brand": "Lenovo",
-      "product": "ThinkVision M15 15.6” Portable Monitor",
+      "product": "ThinkVision M15 Portable Monitor",
       "variant": "15.6”",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 225.0
     },
     {
+      "category": "PORTABLE MONITOR",
+      "brand": "ASUS",
+      "product": "ASUS Zen Screen MB166C Portable Monitor",
+      "variant": "15.6\"",
+      "bundle_cpu": null,
+      "warranty": "3 Years Local Warranty",
+      "price_sgd": 228.0
+    },
+    {
       "category": null,
       "brand": "Philips",
-      "product": "PHILIPS 27E1N12 27” Monitor",
+      "product": "PHILIPS 27E1N12 Monitor",
       "variant": "27”",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 155.0
-    },
-    {
-      "category": null,
-      "brand": "ASUS",
-      "product": "ASUS Zen Screen MB166C Portable Monitor",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": "3 Years Local Warranty",
-      "price_sgd": 228.0
     },
     {
       "category": null,
@@ -63,8 +72,8 @@
     {
       "category": null,
       "brand": "AOC",
-      "product": "AOC Q27G4 QHD 2560 x 1440",
-      "variant": "QHD",
+      "product": "AOC Q27G4 QHD Monitor",
+      "variant": "QHD 2560 x 1440",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 325.0
@@ -72,15 +81,15 @@
     {
       "category": null,
       "brand": "Lenovo",
-      "product": "ThinkVision T23d-10 22.5” 16:10 WUXGA Display",
+      "product": "ThinkVision T23d-10 Display",
       "variant": "22.5”",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 129.0
     }
   ],
-  "numeric_tokens_in_source": 0,
+  "numeric_tokens_in_source": 13,
   "status": "quarantined",
-  "quarantine_reason": "requalify: fails current gates (rows_grounded+prices_covered)",
-  "raw_response": null
+  "quarantine_reason": "rows_grounded: 3/9 not found in source: Philips 24E1N1200A 23.8” IPS Monitor 23.8\" Alt = 158, AOC 24/27G4 Gaming Monitor 24G4 = 208, AOC 24/27G4 Gaming Monitor 27G4 = 235; prices_covered: 5/6 source prices covered",
+  "raw_response": "{\n  \"rows\": [\n    {\n      \"brand\": \"Philips\",\n      \"product\": \"Philips 24E1N1200A 23.8” IPS Monitor\",\n      \"variant\": \"23.8\\\"\",\n      \"price_sgd\": 129\n    },\n    {\n      \"brand\": \"Philips\",\n      \"product\": \"Philips 24E1N1200A 23.8” IPS Monitor\",\n      \"variant\": \"23.8\\\" Alt\",\n      \"price_sgd\": 158\n    },\n    {\n      \"category\": \"PORTABLE MONITOR\",\n      \"brand\": \"Lenovo\",\n      \"product\": \"ThinkVision M15 Portable Monitor\",\n      \"variant\": \"15.6”\",\n      \"price_sgd\": 225\n    },\n    {\n      \"category\": \"PORTABLE MONITOR\",\n      \"brand\": \"ASUS\",\n      \"product\": \"ASUS Zen Screen MB166C Portable Monitor\",\n      \"variant\": \"15.6\\\"\",\n      \"warranty\": \"3 Years Local Warranty\",\n      \"price_sgd\": 228\n    },\n    {\n      \"brand\": \"Philips\",\n      \"product\": \"PHILIPS 27E1N12 Monitor\",\n      \"variant\": \"27”\",\n      \"price_sgd\": 155\n    },\n    {\n      \"brand\": \"AOC\",\n      \"product\": \"AOC 24/27G4 Gaming Monitor\",\n      \"variant\": \"24G4\",\n      \"price_sgd\": 208\n    },\n    {\n      \"brand\": \"AOC\",\n      \"product\": \"AOC 24/27G4 Gaming Monitor\",\n      \"variant\": \"27G4\",\n      \"price_sgd\": 235\n    },\n    {\n      \"brand\": \"AOC\",\n      \"product\": \"AOC Q27G4 QHD Monitor\",\n      \"variant\": \"QHD 2560 x 1440\",\n      \"price_sgd\": 325\n    },\n    {\n      \"brand\": \"Lenovo\",\n      \"product\": \"ThinkVision T23d-10 Display\",\n      \"variant\": \"22.5”\",\n      \"price_sgd\": 129\n    }\n  ]\n}"
 }

@@ -27,6 +27,6 @@
   ],
   "numeric_tokens_in_source": 9,
   "status": "quarantined",
-  "quarantine_reason": "numeric_recall: 2/9 = 0.22",
+  "quarantine_reason": "numeric_recall: 2/9 = 0.22; prices_covered: 0/3 source prices covered",
   "raw_response": "{\n  \"rows\": [\n    {\n      \"category\": \"MINI PCS & BareBone Kit\",\n      \"brand\": \"GMKtec\",\n      \"product\": \"GMKtec NucBox G9 W/INTEL N150 PROCESSOR\",\n      \"price_sgd\": 519\n    },\n    {\n      \"category\": \"MINI PCS & BareBone Kit\",\n      \"brand\": \"GMKtec\",\n      \"product\": \"MINI PC, GMKtec K7 Plus INTEL Core i7-13620H\",\n      \"price_sgd\": 929\n    }\n  ]\n}"
 }

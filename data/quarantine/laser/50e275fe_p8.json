@@ -9,8 +9,8 @@
     {
       "category": null,
       "brand": "ViewSonic",
-      "product": "VIEWSONIC 220H",
-      "variant": "22”",
+      "product": "VIEWSONIC 220H 22” Monitor",
+      "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 99.0
@@ -18,8 +18,8 @@
     {
       "category": null,
       "brand": "Philips",
-      "product": "Philips 24E1N1200A",
-      "variant": "23.8”",
+      "product": "Philips 24E1N1200A 23.8” Monitor",
+      "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 128.0
@@ -27,8 +27,8 @@
     {
       "category": null,
       "brand": "Philips",
-      "product": "Philips 27E1N1200A",
-      "variant": "27”",
+      "product": "Philips 27E1N1200A 27” Monitor",
+      "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 145.0
@@ -36,8 +36,8 @@
     {
       "category": null,
       "brand": "AOC",
-      "product": "AOC 27G4",
-      "variant": "27”",
+      "product": "AOC 27G4 27” IPS Gaming",
+      "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 199.0
@@ -46,13 +46,13 @@
       "category": null,
       "brand": "BenQ",
       "product": "BENQ PD2706U 4K Designer Monitor",
-      "variant": "27-inch",
+      "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 679.0
     },
     {
-      "category": "Monitor Light Bar Series",
+      "category": null,
       "brand": "BenQ",
       "product": "BENQ SCREEN BAR PRO",
       "variant": null,
@@ -64,5 +64,5 @@
   "numeric_tokens_in_source": 12,
   "status": "quarantined",
   "quarantine_reason": "numeric_recall: 6/12 = 0.50",
-  "raw_response": "{\n  \"rows\": [\n    {\n      \"brand\": \"ViewSonic\",\n      \"product\": \"VIEWSONIC 220H\",\n      \"variant\": \"22\\u201d\",\n      \"price_sgd\": 99\n    },\n    {\n      \"brand\": \"Philips\",\n      \"product\": \"Philips 24E1N1200A\",\n      \"variant\": \"23.8\\u201d\",\n      \"price_sgd\": 128\n    },\n    {\n      \"brand\": \"Philips\",\n      \"product\": \"Philips 27E1N1200A\",\n      \"variant\": \"27\\u201d\",\n      \"price_sgd\": 145\n    },\n    {\n      \"brand\": \"AOC\",\n      \"product\": \"AOC 27G4\",\n      \"variant\": \"27\\u201d\",\n      \"price_sgd\": 199\n    },\n    {\n      \"brand\": \"BenQ\",\n      \"product\": \"BENQ PD2706U 4K Designer Monitor\",\n      \"variant\": \"27-inch\",\n      \"price_sgd\": 679\n    },\n    {\n      \"category\": \"Monitor Light Bar Series\",\n      \"brand\": \"BenQ\",\n      \"product\": \"BENQ SCREEN BAR PRO\",\n      \"price_sgd\": 199\n    }\n  ]\n}"
+  "raw_response": "{\"rows\": [\n  {\"brand\": \"ViewSonic\", \"product\": \"VIEWSONIC 220H 22\\u201d Monitor\", \"price_sgd\": 99},\n  {\"brand\": \"Philips\", \"product\": \"Philips 24E1N1200A 23.8\\u201d Monitor\", \"price_sgd\": 128},\n  {\"brand\": \"Philips\", \"product\": \"Philips 27E1N1200A 27\\u201d Monitor\", \"price_sgd\": 145},\n  {\"brand\": \"AOC\", \"product\": \"AOC 27G4 27\\u201d IPS Gaming\", \"price_sgd\": 199},\n  {\"brand\": \"BenQ\", \"product\": \"BENQ PD2706U 4K Designer Monitor\", \"price_sgd\": 679},\n  {\"brand\": \"BenQ\", \"product\": \"BENQ SCREEN BAR PRO\", \"price_sgd\": 199}\n]}"
 }

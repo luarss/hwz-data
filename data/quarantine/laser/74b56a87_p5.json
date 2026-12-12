@@ -26,16 +26,16 @@
     },
     {
       "category": "PORTABLE MONITOR",
-      "brand": null,
-      "product": "ThinkVision M15 15.6”",
-      "variant": null,
+      "brand": "Lenovo",
+      "product": "ThinkVision M15 Portable Monitor",
+      "variant": "15.6”",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 225.0
     },
     {
       "category": null,
-      "brand": "PHILIPS",
+      "brand": "Philips",
       "product": "PHILIPS 27E1N12 27” Monitor",
       "variant": null,
       "bundle_cpu": null,
@@ -80,7 +80,7 @@
     },
     {
       "category": null,
-      "brand": "BENQ",
+      "brand": "BenQ",
       "product": "BENQ EX240N",
       "variant": null,
       "bundle_cpu": null,
@@ -89,7 +89,7 @@
     },
     {
       "category": null,
-      "brand": null,
+      "brand": "Lenovo",
       "product": "ThinkVision T23d-10",
       "variant": null,
       "bundle_cpu": null,
@@ -97,8 +97,8 @@
       "price_sgd": 129.0
     }
   ],
-  "numeric_tokens_in_source": 0,
+  "numeric_tokens_in_source": 14,
   "status": "quarantined",
-  "quarantine_reason": "requalify: fails current gates (rows_grounded+prices_covered)",
-  "raw_response": null
+  "quarantine_reason": "rows_grounded: 2/10 not found in source: AOC 24/27G4 Gaming Monitor 24G4 = 208, AOC 24/27G4 Gaming Monitor 27G4 = 235; prices_covered: 6/7 source prices covered",
+  "raw_response": "{\n  \"rows\": [\n    {\n      \"category\": null,\n      \"brand\": \"NZXT\",\n      \"product\": \"NZXT MIKE\",\n      \"price_sgd\": 139\n    },\n    {\n      \"category\": null,\n      \"brand\": \"Philips\",\n      \"product\": \"Philips 241V8 B 23.8” IPS Monitor\",\n      \"price_sgd\": 108\n    },\n    {\n      \"category\": \"PORTABLE MONITOR\",\n      \"brand\": \"Lenovo\",\n      \"product\": \"ThinkVision M15 Portable Monitor\",\n      \"variant\": \"15.6”\",\n      \"price_sgd\": 225\n    },\n    {\n      \"category\": null,\n      \"brand\": \"Philips\",\n      \"product\": \"PHILIPS 27E1N12 27” Monitor\",\n      \"price_sgd\": 155\n    },\n    {\n      \"category\": null,\n      \"brand\": \"ASUS\",\n      \"product\": \"ASUS Zen Screen MB166C Portable Monitor\",\n      \"warranty\": \"3 Years Local Warranty\",\n      \"price_sgd\": 228\n    },\n    {\n      \"category\": null,\n      \"brand\": \"AOC\",\n      \"product\": \"AOC 24/27G4 Gaming Monitor\",\n      \"variant\": \"24G4\",\n      \"price_sgd\": 208\n    },\n    {\n      \"category\": null,\n      \"brand\": \"AOC\",\n      \"product\": \"AOC 24/27G4 Gaming Monitor\",\n      \"variant\": \"27G4\",\n      \"price_sgd\": 235\n    },\n    {\n      \"category\": null,\n      \"brand\": \"AOC\",\n      \"product\": \"AOC Q27G4 QHD 2560 x 1440\",\n      \"price_sgd\": 325\n    },\n    {\n      \"category\": null,\n      \"brand\": \"BenQ\",\n      \"product\": \"BENQ EX240N\",\n      \"price_sgd\": 229\n    },\n    {\n      \"category\": null,\n      \"brand\": \"Lenovo\",\n      \"product\": \"ThinkVision T23d-10\",\n      \"price_sgd\": 129\n    }\n  ]\n}"
 }
