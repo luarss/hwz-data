@@ -20,6 +20,8 @@ CURRENCY_SYMBOL = "$"
 FOOTNOTE_MARKER = "*"
 INNER_WHITESPACE = re.compile(r"\s+")
 DASH_PATTERN = re.compile(r"^[-–—]+$")
+PRICE_PAIR_PATTERN = re.compile(r"^(\S+?)\s*/\s*(\S+)$")
+NAME_ALTERNATIVE_PATTERN = re.compile(r"([A-Za-z-]*)(\d+)/(\d+)([A-Za-z]*)")
 MIN_PRODUCT_LETTERS = 3
 MAX_HEADER_WORDS = 6
 HEADER_COLUMN_SLACK = 4
@@ -185,6 +187,42 @@ def drop_spec_cells(values: list[Cell]) -> list[Cell]:
     return [value for value in values if is_numeric_cell(value.text)]
 
 
+def split_price_pair(text: str) -> tuple[float, float] | None:
+    match = PRICE_PAIR_PATTERN.match(text)
+    if not match:
+        return None
+    first, second = parse_price(match.group(1)), parse_price(match.group(2))
+    if first is None or second is None:
+        return None
+    return first, second
+
+
+def split_name_alternatives(name: str) -> tuple[str, str] | None:
+    """'Quadro T1000 4/8GB' -> ('Quadro T1000 4GB', 'Quadro T1000 8GB'); None without one 'a/b' pair."""
+    matches = list(NAME_ALTERNATIVE_PATTERN.finditer(name))
+    if len(matches) != 1:
+        return None
+    match = matches[0]
+    prefix, first, second, suffix = match.groups()
+    start, end = match.span()
+    return (
+        name[:start] + prefix + first + suffix + name[end:],
+        name[:start] + prefix + second + suffix + name[end:],
+    )
+
+
+def rows_from_price_pair(name: Cell, text: str, category: str | None) -> list[PriceRow]:
+    """A paired 'a/b' price maps onto the matching 'x/y' name alternatives, in order."""
+    prices = split_price_pair(text)
+    names = split_name_alternatives(name.text)
+    if prices is None or names is None:
+        return []
+    return [
+        PriceRow(category=category, product=product, price_sgd=price)
+        for product, price in zip(names, prices, strict=True)
+    ]
+
+
 def row_from_group(name: Cell, values: list[Cell], category: str | None) -> PriceRow | None:
     values = drop_spec_cells(values)
     if len(values) != 1:
@@ -202,9 +240,12 @@ def parse_line(line: str, headers: dict[int, str]) -> list[PriceRow]:
             if is_header_like(name):
                 remember_header(headers, name)
             continue
-        row = row_from_group(name, values, category_for(headers, name.column))
+        category = category_for(headers, name.column)
+        row = row_from_group(name, values, category)
         if row is not None:
             rows.append(row)
+        elif len(values) == 1:
+            rows.extend(rows_from_price_pair(name, values[0].text, category))
     return rows
 
 

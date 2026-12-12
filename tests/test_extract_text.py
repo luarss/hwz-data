@@ -126,3 +126,19 @@ def test_parse_rows_strips_footnote_asterisk_from_price():
         ("Logitech MX Anywhere 3 Mouse", 119.0),
         ("Asus ROG Chakram", 149.0),
     ]
+
+
+def test_paired_price_maps_onto_name_alternatives():
+    from hwz_ocr.extract_text import parse_line
+
+    rows = parse_line("Leadtek Quadro T1000 4/8GB GDDR6     689/849", {})
+    assert [(row.product, row.price_sgd) for row in rows] == [
+        ("Leadtek Quadro T1000 4GB GDDR6", 689),
+        ("Leadtek Quadro T1000 8GB GDDR6", 849),
+    ]
+
+
+def test_paired_price_without_name_alternatives_is_dropped():
+    from hwz_ocr.extract_text import parse_line
+
+    assert parse_line("Asus Monitor Black/White     689/849", {}) == []
