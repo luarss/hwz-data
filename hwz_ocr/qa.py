@@ -24,6 +24,7 @@ GROUNDING_GATED_VENDORS = frozenset(
 )
 COVERAGE_GATED_VENDORS = frozenset({"fuwell", "infinity", "laser", "techdeals", "bizgram"})
 PRICE_COVERAGE_THRESHOLD = 0.95
+MIN_COVERED_PRICE = 10  # smaller numbers are cable lengths, quantities and sizes, not prices
 
 MONTH_NAMES = (
     r"(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|jun(?:e)?|jul(?:y)?|aug(?:ust)?"
@@ -288,13 +289,17 @@ def check_prices_covered(result: PageResult, layout_text: str | None) -> QaCheck
     """Flags pages where source price cells have no matching extracted row (dropped rows)."""
     if not result.rows or not layout_text or result.vendor not in COVERAGE_GATED_VENDORS:
         return QaCheck(name="prices_covered", passed=True, detail="not checked")
-    blocks = [block for block in SourceLayout(layout_text).blocks if block.owned_prices]
+    blocks = []
+    for block in SourceLayout(layout_text).blocks:
+        prices = [price for price in block.owned_prices if price >= MIN_COVERED_PRICE]
+        if prices:
+            blocks.append(prices)
     if not blocks:
         return QaCheck(name="prices_covered", passed=True, detail="no price cells in source")
     available = Counter(round(row.price_sgd, 2) for row in result.rows)
     covered = 0
     for block in blocks:
-        for price in block.owned_prices:
+        for price in block:
             key = round(price, 2)
             if available[key] > 0:
                 available[key] -= 1

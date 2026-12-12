@@ -475,3 +475,16 @@ def test_apply_qa_still_quarantines_when_dropping_rows_breaks_another_check():
     result = result.model_copy(update={"numeric_tokens_in_source": count_numeric_tokens(layout)})
     checked = apply_qa(result, PageSource(layout_text=layout))
     assert checked.status == PageStatus.QUARANTINED
+
+
+def test_prices_covered_ignores_numbers_below_the_price_floor():
+    layout = "\n".join(
+        [
+            "   DisplayPort Cable V2.1        2",
+            "   Aerocool Shark 14 Cm LED      15",
+            "   Artic P8 8 cm PWM PST Fan     12",
+        ]
+    )
+    rows = [make_row("Aerocool Shark 14 Cm LED", 15), make_row("Artic P8 8 cm PWM PST Fan", 12)]
+    result = grounded_vendor_result(rows)
+    assert check_named(check_page(result, layout, None), "prices_covered").passed
