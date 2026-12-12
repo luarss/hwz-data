@@ -5,9 +5,2017 @@
   "method": "text_layer_llm",
   "provider": "openrouter",
   "model": "nvidia/nemotron-3.5-lightning:free",
-  "rows": [],
+  "rows": [
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti ER-10X-EU EdgeRouter 10X",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 148.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti POE-48-24W-G POE48V, .5A,",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 21.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Edimax",
+      "product": "Edimax MG-10GAMA 10GBase-SX LX SFP",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 74.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Lian Li",
+      "product": "LIAN LI UNI FAN TL 120-1pc Pack Bl",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 45.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti LBE-M5-23-U LiteBeam M5,",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 64.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti AF-2G24-S45 airFiber Dish",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 260.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti ER-12 EdgeRouter 12",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 321.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti POE-48-24W-G EU POE48V, . .",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 21.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Edimax",
+      "product": "Edimax MG-10GAS1 10GBase-SX LX SFP",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 151.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Lian Li",
+      "product": "LIAN LI UNI FAN TL 120-1pc White /",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 45.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti Loco5AC NanoStation 5AC L",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 65.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti AF-3G26-S45 airFiber Dish",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 345.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti ER-12-EU EdgeRouter 12 EU",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 321.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti POE-48-24W-WH POE 48V, wh",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 17.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Lian Li",
+      "product": "LIAN LI UNI FAN Reverse TL 120-1pc",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 45.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti Loco5AC-5 NanoStation 5AC",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 312.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti AF-5G23-S45 airFiber Dish",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 131.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti ER-12-U EdgeRouter 12 U",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 321.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti POE-48-24W-WH-EU POE 48V,",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 17.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Edimax",
+      "product": "Edimax ES-3305P 5P 10/100Mbps SOH",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 11.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti LocoM5 NanoLocoM5 MIMO CP",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 87.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti ER-12P EdgeRouter 12P",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 414.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Edimax",
+      "product": "Edimax ES-3308P 8P 10/100Mbps SOH",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 13.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Lian Li",
+      "product": "LIAN LI UNI FAN TL 120-3 with cont",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 137.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti LocoM5-U Loco5N CPE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 87.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti AF-5G30-S45 airFiber Dish",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 155.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti ER-4 EdgeRouter 4-port",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 252.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti POE-48-24W(EU) POE 48V, E",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 17.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Edimax",
+      "product": "Edimax ES-1008P V2 8-Port Fast Eth",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 162.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti LocoM5(EU) NanoLocoM5 MIM",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 87.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti AF-5G34-S45 airFiber Dish",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 416.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti ER-4-EU EdgeRouter 4-port",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 252.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti POE-54V-80W 54v, 1.5A Gig",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 40.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Lian Li",
+      "product": "LIAN LI UNI FAN Reverse TL 120-3 w",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 137.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti NBE-5AC-Gen2 NanoBeam 5AC",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 127.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti AM-2G15-120 2GHz AirMax B",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 172.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti ER-4-U EdgeRouter 4-port,",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 252.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti POE-54V-80W-EU 54v, 1.5A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 40.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Edimax",
+      "product": "Edimax ES-5500G V3 Gigabit 5 Ports",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 29.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti NBE-5AC-Gen2-EU NanoBeam",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 127.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti AM-2G16-90 2GHz AirMax Ba",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 172.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti ER-6P EdgeRouter 6-port",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 309.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Edimax",
+      "product": "Edimax ES-5800G V3 Gigabit 8 Ports",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 41.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Lian Li",
+      "product": "LIAN LI UNI FAN TL 140-1pc Pack Bl",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 48.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti NBE-5AC-Gen2-U NanoBeam 5",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 127.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti AM-3G18-120 3GHz AirMax B",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 242.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti ER-6P-EU EdgeRouter 6-por",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 309.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Edimax",
+      "product": "Edimax GS-5008E 8-Port Gigabit Web",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 48.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Lian Li",
+      "product": "LIAN LI UNI FAN TL 140-1pc Pack Wh",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 48.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti NBE-M5-16 NanoBeam M5, 16",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 87.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti AM-5AC21-60 5GHz AirMax B",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 252.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti ER-6P-U EdgeRouter 6-port",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 309.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti EP-24V-72W EdgePower 24V-",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 226.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Edimax",
+      "product": "Edimax GS-1016 V2 16P 10/100/1000M",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 105.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Lian Li",
+      "product": "LIAN LI UNI Reverse TL 140mm-1pc P",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 48.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti NBE-M5-16 EU NanoBeam M5,",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 87.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti AM-5AC22-45 5GHz AirMax B",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 252.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti EP-24V-72W-EU EdgePower 2",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 226.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Edimax",
+      "product": "Edimax GS-1024 24P 10/100/1000M R",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 142.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti NBE-M5-16 U NanoBeam M5,",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 87.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti AM-5G16-120 5GHz AirMax B",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 101.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti ER-8-XG 10-Gigabit SFP+ E",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2139.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti EP-24V-72W-U EdgePower 24",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 226.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Edimax",
+      "product": "Edimax GS-1026 V3 24P 10/100/1000M",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 150.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Lian Li",
+      "product": "LIAN LI UNI FAN TL LCD 120-3 with",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 216.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti AM-5G17-90 5GHz AirMax Ba",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 101.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti ER-8-XG-EU 10-Gigabit SFP",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2139.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti EP-54V-150W EdgePower, 54",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 260.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Edimax",
+      "product": "Edimax GS-5424G 24-Port Gigabit Po",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 216.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti NS-5AC NanoStation-5AC",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 166.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti AM-5G19-120 5GHz AirMax B",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 172.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti ER-8-XG-U 10-Gigabit SFP+",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2139.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti EP-54V-150W-AC EdgePower,",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 101.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Edimax",
+      "product": "Edimax GS-1105PE 5P Gigabit Switch",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 73.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Lian Li",
+      "product": "LIAN LI UNI FAN Reverse TL LCD 120",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 216.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti NS-5AC-EU NanoStation-5AC",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 166.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti AM-5G20-90 5GHz AirMax Ba",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 172.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti ER-X EdgeRouter X, 5-port",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 68.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti EP-54V-150W-AC-EU EdgePow",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 101.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Edimax",
+      "product": "Edimax GS-1008P V2 8-Port Gigabit",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 167.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti NS-5AC-U NanoStation-5AC",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 166.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti AM-9M13-120 900MHz AirMax",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 345.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti ER-X-EU EdgeRouter X, 5-p",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 68.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti EP-54V-150W-DC EdgePower,",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 101.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Edimax",
+      "product": "Edimax GS-1008PL V2 8-port Gigabit",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 131.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Lian Li",
+      "product": "LIAN LI UNI FAN TL LCD 120-1 Black",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 72.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti NSM5 NanoStation5 MIMO CP",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 113.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti AM-M-V5G-Ti 5GHz AirMax B",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 218.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti ER-X-SFP EdgeRouter X, 6-",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 103.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti EP-54V-150W-EU EdgePower,",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 260.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Edimax",
+      "product": "Edimax GS-3005P 5-Port Gigabit Web",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 105.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Lian Li",
+      "product": "LIAN LI UNI FAN TL LCD 120-1 White",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 72.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti NSM5-U NanoStation5 MIMO",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 113.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti AM-V2G-Ti 2.4GHz AirMax B",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 345.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti ER-X-SFP-EU EdgeRouter X,",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 103.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti EP-54V-72W EdgePower 54V-",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 226.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Edimax",
+      "product": "Edimax GS-3008P 8-Port Gigabit Web",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 139.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Lian Li",
+      "product": "LIAN LI UNI FAN Reverse TL LCD 120",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 72.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti NSM5(EU) NanoStation5 MIM",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 113.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti AMO-2G10 2.4GHz AirMax Om",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 218.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti ER-X-SFP-U EdgeRouter Loc",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 103.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti EP-54V-72W-EU EdgePower 5",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 226.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Edimax",
+      "product": "Edimax MG-1000AT 1000Base-T miniGB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 63.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti PBE-5AC-500 PowerBeam 5AC",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 206.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti AMO-2G13 2.4GHz AirMax Om",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 312.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti ER-X-U EdgeRouter X, 5-po",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 68.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Edimax",
+      "product": "Edimax MG-1000AMA V2 1000Base-SX m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 33.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Lian Li",
+      "product": "LIAN LI UNI FAN TL LCD 140-1 black",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 78.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti PBE-5AC-500-EU PowerBeam",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 206.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti AMO-3G12 3GHz AirMax Omni",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 201.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti RPS-AC-100W Redundant Pow",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 91.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Edimax",
+      "product": "Edimax MG-1000AMB V2 1000Base-SX+",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 44.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Lian Li",
+      "product": "LIAN LI UNI FAN TL LCD 140-1 White",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 78.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti PBE-5AC-500-U PowerBeam 5",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 206.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti AMO-5G10 5GHz AirMax Omni",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 157.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti RPS-AC-100W-EU Redundant",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 91.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Edimax",
+      "product": "Edimax MG-1000AS1 V2 1000Base-LX m",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 41.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Lian Li",
+      "product": "LIAN LI UNI FAN Reverse TL LCD 140",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 78.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti PBE-5AC-620 PowerBeam 5AC",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 276.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti AMO-5G13 5GHz AirMax Omni",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 209.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti ES-10X Edgeswitch 10X",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 148.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti SM-SP-40 SunMax SolarPoin",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 277.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Edimax",
+      "product": "Edimax MG-1000AS3 V2 1000Base-LHX",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 46.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti PBE-5AC-620-EU PowerBeam",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 276.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti AMY-9M16x2 AirMax Dual Ya",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 252.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti ES-10X-EU Edgeswitch 10X,",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 148.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti SM-SW-40 Solar Switch",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 277.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Edimax",
+      "product": "Edimax MG-1000PU1 V2 1000Base-BX10",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 49.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Lian Li",
+      "product": "Lian Li Uni Fan P28 3pc PacK - Bla",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 93.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti PBE-5AC-620-U PowerBeam 5",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 276.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti AP-5AC-90-HD airPRISM 5GH",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 572.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti ES-10X-U Edgeswitch 10X,",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 148.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Edimax",
+      "product": "Edimax MG-1000PD1 V2 1000Base-BX10",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 62.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Lian Li",
+      "product": "Lian Li Uni Fan P28 3pc PacK - Whi",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 93.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti PBE-5AC-Gen2 PowerBeam 5A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 154.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti ES-10XP Edgeswitch 10XP",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 166.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti UACC-Adapter- PT-120W 120",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 44.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Edimax",
+      "product": "Edimax MG-1000ATI 1000Base-T miniG",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 82.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Lian Li",
+      "product": "Lian Li Uni Fan P28 1pc Pack - Bla",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 35.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti PBE-5AC-Gen2-5 PowerBeam",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 746.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti Horn-5-30 Horn 5GHz, 30 d",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 101.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti ES-10XP-EU Edgeswitch 10X",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 166.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti UACC-Adapter- PT-120W-EU",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 44.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Edimax",
+      "product": "Edimax MG-1000PU1I 1000Base-BX10-U",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 58.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Lian Li",
+      "product": "LIAN LI UNI FAN SL-INF 120 RGB 1pc",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti PBE-5AC-Gen2-U PowerBeam",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 154.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti NB-OD9 offsetdish, 900MHz",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 35.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti ES-12F-U EdgeSwitch 12, F",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 277.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti UACC-Dual-Power-Injector",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 113.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Edimax",
+      "product": "Edimax MG-1000PD1I 1000Base-BX10-D",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 69.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti PBE-5AC-ISO-Gen2 PowerBea",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 172.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti RD-2G24 2.4GHz RocketDish",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 201.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti ES-16-150W EdgeSwitch, 16",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 408.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Lian Li",
+      "product": "LIAN LI UNI FAN SL-INF 120 Single",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti PBE-5AC-ISO-Gen2-EU Power",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 172.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti RD-5G30 5GHz RocketDish,",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 172.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti ES-16-150W-EU EdgeSwitch,",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 408.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti UACC-UF-AC-100W-EU 100W A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 91.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Edimax",
+      "product": "Edimax EW-7722UTn V3 300M 2T2R 802",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 18.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti PBE-5AC-ISO-Gen2-U PowerB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 172.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti RD-5G30-LW RocketDish 5G",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 125.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti ES-16-150W-U EdgeSwitch,",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 408.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Edimax",
+      "product": "Edimax EW-7811Un V2 11n 150M 1T1R",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 11.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Lian Li",
+      "product": "LIAN LI UNI FAN SL-INF 140 Single",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 42.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti PBE-M5-300 PowerBeam M5,",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 101.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti RD-5G31-AC 5GHz RocketDis",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 434.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti ES-16-XG EdgeSwitch, 16 p",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 771.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti AF60LR-Radome Snap-on sno",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 42.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Edimax",
+      "product": "Edimax EW-7611ULB N150 Wi-Fi BT 4.",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 14.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti PBE-M5-300-EU PowerBeam M",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 101.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti RD-5G34 5GHz RocketDish,",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 381.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti ES-16-XG-EU EdgeSwitch, 1",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 771.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti ISO-BEAM-16 NanoBeam Isol",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 14.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Edimax",
+      "product": "Edimax EW-7611ULB V2 N150 Wi-Fi BT",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 13.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Lian Li",
+      "product": "Lian Li Uni Fan SL 140 2pcs Pack w",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 96.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti PBE-M5-300-ISO PowerBeam",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 121.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti UISP-Dish 6GHz 1m dish wi",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 235.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti ES-16-XG-U EdgeSwitch, 16",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 771.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti ISO-Beam-620 Isolator Rin",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 101.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Edimax",
+      "product": "Edimax BT-8500 Bluetooth 5.0 Nano",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 22.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti PBE-M5-300-ISO-EU PowerBe",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 121.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti UISP-Horn 5-7GHz 45deg hi",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 258.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti RAD-RD2 Radome for Rocket",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 74.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Edimax",
+      "product": "Edimax EW-7612PIn V2 11n 300M 2T2R",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 19.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Lian Li",
+      "product": "LIAN-LI USB 2.0 1 to 3 Port (Type",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 29.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti PBE-M5-300-ISO-U PowerBea",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 121.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti ES-16XP EdgeSwitch 16XP",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 547.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Lian Li",
+      "product": "Lian Li RB-001 Radiator Offset Mou",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 15.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti PBE-M5-300-U PowerBeam M5",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 101.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti NB-OD3 offsetdish, 3GHz",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 35.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti ES-16XP-EU EdgeSwitch 16X",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 547.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti FC-SM-100 Fiber Cable, Si",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 87.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Edimax",
+      "product": "Edimax EW-7833AXP Wi-Fi 6 AX3000 P",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 72.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Lian Li",
+      "product": "Lian Li GB-001X Anti-Sag Bracket f",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 19.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti PBE-M5-400 PowerBeam M5,",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 120.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti NBM3 NanoBridgeM3",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 201.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti ES-16XP-U EdgeSwitch 16XP",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 547.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti FC-SM-200 Fiber Cable, Si",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 125.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Edimax",
+      "product": "Edimax EW-7833UAC AC1750 Wireless",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 52.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Lian Li",
+      "product": "Lian Li A3 left glass panel Black",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 29.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti PBE-M5-400-EU PowerBeam M",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 120.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti NBM3-U NanoBridgeM3",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 201.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti ES-18X Edgeswitch 18X",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 235.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti FC-SM-300 Fiber Cable, Si",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 172.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Edimax",
+      "product": "Edimax EW-7822UMX AX1800 Wireless",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 55.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Lian Li",
+      "product": "Lian Li A3 left glass panel White",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 29.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti PBE-M5-400-ISO PowerBeam",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 139.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti NBM3(EU) NanoBridgeM3(EU)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 201.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti ES-18X-EU Edgeswitch 18X",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 235.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti IP67CA-RPSMA IP67CA-RPSMA",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 8.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Edimax",
+      "product": "Edimax EW-7822UAD AC1200 Wireless",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 30.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Lian Li",
+      "product": "LIAN LI ADDRESSABLE RGB STRIMER PL",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 99.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti PBE-M5-400-ISO-EU PowerBe",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 139.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti NBM365 NanoBridgeM365",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 201.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti ES-24-250W Edge Switch, 2",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 554.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti PC-12 PowerCable, 12AWG",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 893.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Edimax",
+      "product": "Edimax EW-7822UAC AC1200 Wireless",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Lian Li",
+      "product": "LIAN LI ADDRESSABLE RGB STRIMER PL",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 69.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti PBE-M5-400-ISO-U PowerBea",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 139.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti NBM365-U NanoBridgeM365",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 201.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti ES-24-250W-EU Edge Switch",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 554.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Ubiquiti",
+      "product": "Ubiquiti TC-Con Tough Cable Connec",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1558.0
+    },
+    {
+      "category": "Lian Li Fans and Accessories",
+      "brand": "Edimax",
+      "product": "Edimax EW-7822UTC AC1200 Dual-Band",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 27.0
+    }
+  ],
   "numeric_tokens_in_source": 725,
   "status": "quarantined",
   "quarantine_reason": "invalid_response: no JSON value found",
-  "raw_response": ""
+  "raw_response": "{\n  \"rows\": [\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti ER-10X-EU EdgeRouter 10X\",\n      \"price_sgd\": 148\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti POE-48-24W-G POE48V, .5A,\",\n      \"price_sgd\": 21\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Edimax\",\n      \"product\": \"Edimax MG-10GAMA 10GBase-SX LX SFP\",\n      \"price_sgd\": 74\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Lian Li\",\n      \"product\": \"LIAN LI UNI FAN TL 120-1pc Pack Bl\",\n      \"price_sgd\": 45\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti LBE-M5-23-U LiteBeam M5,\",\n      \"price_sgd\": 64\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti AF-2G24-S45 airFiber Dish\",\n      \"price_sgd\": 260\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti ER-12 EdgeRouter 12\",\n      \"price_sgd\": 321\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti POE-48-24W-G EU POE48V, . .\",\n      \"price_sgd\": 21\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Edimax\",\n      \"product\": \"Edimax MG-10GAS1 10GBase-SX LX SFP\",\n      \"price_sgd\": 151\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Lian Li\",\n      \"product\": \"LIAN LI UNI FAN TL 120-1pc White /\",\n      \"price_sgd\": 45\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti Loco5AC NanoStation 5AC L\",\n      \"price_sgd\": 65\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti AF-3G26-S45 airFiber Dish\",\n      \"price_sgd\": 345\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti ER-12-EU EdgeRouter 12 EU\",\n      \"price_sgd\": 321\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti POE-48-24W-WH POE 48V, wh\",\n      \"price_sgd\": 17\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Edimax\",\n      \"product\": \"Edimax 10/100Mbps Ethernet Switche\",\n      \"price_sgd\": 0\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Lian Li\",\n      \"product\": \"LIAN LI UNI FAN Reverse TL 120-1pc\",\n      \"price_sgd\": 45\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti Loco5AC-5 NanoStation 5AC\",\n      \"price_sgd\": 312\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti AF-5G23-S45 airFiber Dish\",\n      \"price_sgd\": 131\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti ER-12-U EdgeRouter 12 U\",\n      \"price_sgd\": 321\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti POE-48-24W-WH-EU POE 48V,\",\n      \"price_sgd\": 17\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Edimax\",\n      \"product\": \"Edimax ES-3305P 5P 10/100Mbps SOH\",\n      \"price_sgd\": 11\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Lian Li\",\n      \"product\": \"LIAN LI UNI FAN Reverse TL 120-1pc\",\n      \"price_sgd\": 45\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti LocoM5 NanoLocoM5 MIMO CP\",\n      \"price_sgd\": 87\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti ER-12P EdgeRouter 12P\",\n      \"price_sgd\": 414\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Edimax\",\n      \"product\": \"Edimax ES-3308P 8P 10/100Mbps SOH\",\n      \"price_sgd\": 13\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Lian Li\",\n      \"product\": \"LIAN LI UNI FAN TL 120-3 with cont\",\n      \"price_sgd\": 137\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti LocoM5-U Loco5N CPE\",\n      \"price_sgd\": 87\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti AF-5G30-S45 airFiber Dish\",\n      \"price_sgd\": 155\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti ER-4 EdgeRouter 4-port\",\n      \"price_sgd\": 252\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti POE-48-24W(EU) POE 48V, E\",\n      \"price_sgd\": 17\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Edimax\",\n      \"product\": \"Edimax ES-1008P V2 8-Port Fast Eth\",\n      \"price_sgd\": 162\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Lian Li\",\n      \"product\": \"LIAN LI UNI FAN TL 120-3 with cont\",\n      \"price_sgd\": 137\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti LocoM5(EU) NanoLocoM5 MIM\",\n      \"price_sgd\": 87\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti AF-5G34-S45 airFiber Dish\",\n      \"price_sgd\": 416\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti ER-4-EU EdgeRouter 4-port\",\n      \"price_sgd\": 252\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti POE-54V-80W 54v, 1.5A Gig\",\n      \"price_sgd\": 40\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Edimax\",\n      \"product\": \"Edimax Gigabit Switches\",\n      \"price_sgd\": 0\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Lian Li\",\n      \"product\": \"LIAN LI UNI FAN Reverse TL 120-3 w\",\n      \"price_sgd\": 137\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti NBE-5AC-Gen2 NanoBeam 5AC\",\n      \"price_sgd\": 127\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti AM-2G15-120 2GHz AirMax B\",\n      \"price_sgd\": 172\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti ER-4-U EdgeRouter 4-port,\",\n      \"price_sgd\": 252\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti POE-54V-80W-EU 54v, 1.5A\",\n      \"price_sgd\": 40\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Edimax\",\n      \"product\": \"Edimax ES-5500G V3 Gigabit 5 Ports\",\n      \"price_sgd\": 29\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Lian Li\",\n      \"product\": \"LIAN LI UNI FAN Reverse TL 120-3 w\",\n      \"price_sgd\": 137\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti NBE-5AC-Gen2-EU NanoBeam\",\n      \"price_sgd\": 127\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti AM-2G16-90 2GHz AirMax Ba\",\n      \"price_sgd\": 172\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti ER-6P EdgeRouter 6-port\",\n      \"price_sgd\": 309\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti Power Solutions\",\n      \"price_sgd\": 0\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Edimax\",\n      \"product\": \"Edimax ES-5800G V3 Gigabit 8 Ports\",\n      \"price_sgd\": 41\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Lian Li\",\n      \"product\": \"LIAN LI UNI FAN TL 140-1pc Pack Bl\",\n      \"price_sgd\": 48\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti NBE-5AC-Gen2-U NanoBeam 5\",\n      \"price_sgd\": 127\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti AM-3G18-120 3GHz AirMax B\",\n      \"price_sgd\": 242\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti ER-6P-EU EdgeRouter 6-por\",\n      \"price_sgd\": 309\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Edimax\",\n      \"product\": \"Edimax GS-5008E 8-Port Gigabit Web\",\n      \"price_sgd\": 48\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Lian Li\",\n      \"product\": \"LIAN LI UNI FAN TL 140-1pc Pack Wh\",\n      \"price_sgd\": 48\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti NBE-M5-16 NanoBeam M5, 16\",\n      \"price_sgd\": 87\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti AM-5AC21-60 5GHz AirMax B\",\n      \"price_sgd\": 252\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti ER-6P-U EdgeRouter 6-port\",\n      \"price_sgd\": 309\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti EP-24V-72W EdgePower 24V-\",\n      \"price_sgd\": 226\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Edimax\",\n      \"product\": \"Edimax GS-1016 V2 16P 10/100/1000M\",\n      \"price_sgd\": 105\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Lian Li\",\n      \"product\": \"LIAN LI UNI Reverse TL 140mm-1pc P\",\n      \"price_sgd\": 48\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti NBE-M5-16 EU NanoBeam M5,\",\n      \"price_sgd\": 87\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti AM-5AC22-45 5GHz AirMax B\",\n      \"price_sgd\": 252\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti EP-24V-72W-EU EdgePower 2\",\n      \"price_sgd\": 226\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Edimax\",\n      \"product\": \"Edimax GS-1024 24P 10/100/1000M R\",\n      \"price_sgd\": 142\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Lian Li\",\n      \"product\": \"LIAN LI UNI Reverse TL 140mm-1pc P\",\n      \"price_sgd\": 48\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti NBE-M5-16 U NanoBeam M5,\",\n      \"price_sgd\": 87\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti AM-5G16-120 5GHz AirMax B\",\n      \"price_sgd\": 101\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti ER-8-XG 10-Gigabit SFP+ E\",\n      \"price_sgd\": 2139\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti EP-24V-72W-U EdgePower 24\",\n      \"price_sgd\": 226\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Edimax\",\n      \"product\": \"Edimax GS-1026 V3 24P 10/100/1000M\",\n      \"price_sgd\": 150\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Lian Li\",\n      \"product\": \"LIAN LI UNI FAN TL LCD 120-3 with\",\n      \"price_sgd\": 216\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti AM-5G17-90 5GHz AirMax Ba\",\n      \"price_sgd\": 101\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti ER-8-XG-EU 10-Gigabit SFP\",\n      \"price_sgd\": 2139\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti EP-54V-150W EdgePower, 54\",\n      \"price_sgd\": 260\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Edimax\",\n      \"product\": \"Edimax GS-5424G 24-Port Gigabit Po\",\n      \"price_sgd\": 216\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Lian Li\",\n      \"product\": \"LIAN LI UNI FAN TL LCD 120-3 with\",\n      \"price_sgd\": 216\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti NS-5AC NanoStation-5AC\",\n      \"price_sgd\": 166\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti AM-5G19-120 5GHz AirMax B\",\n      \"price_sgd\": 172\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti ER-8-XG-U 10-Gigabit SFP+\",\n      \"price_sgd\": 2139\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti EP-54V-150W-AC EdgePower,\",\n      \"price_sgd\": 101\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Edimax\",\n      \"product\": \"Edimax GS-1105PE 5P Gigabit Switch\",\n      \"price_sgd\": 73\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Lian Li\",\n      \"product\": \"LIAN LI UNI FAN Reverse TL LCD 120\",\n      \"price_sgd\": 216\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti NS-5AC-EU NanoStation-5AC\",\n      \"price_sgd\": 166\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti AM-5G20-90 5GHz AirMax Ba\",\n      \"price_sgd\": 172\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti ER-X EdgeRouter X, 5-port\",\n      \"price_sgd\": 68\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti EP-54V-150W-AC-EU EdgePow\",\n      \"price_sgd\": 101\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Edimax\",\n      \"product\": \"Edimax GS-1008P V2 8-Port Gigabit\",\n      \"price_sgd\": 167\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Lian Li\",\n      \"product\": \"LIAN LI UNI FAN Reverse TL LCD 120\",\n      \"price_sgd\": 216\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti NS-5AC-U NanoStation-5AC\",\n      \"price_sgd\": 166\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti AM-9M13-120 900MHz AirMax\",\n      \"price_sgd\": 345\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti ER-X-EU EdgeRouter X, 5-p\",\n      \"price_sgd\": 68\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti EP-54V-150W-DC EdgePower,\",\n      \"price_sgd\": 101\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Edimax\",\n      \"product\": \"Edimax GS-1008PL V2 8-port Gigabit\",\n      \"price_sgd\": 131\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Lian Li\",\n      \"product\": \"LIAN LI UNI FAN TL LCD 120-1 Black\",\n      \"price_sgd\": 72\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti NSM5 NanoStation5 MIMO CP\",\n      \"price_sgd\": 113\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti AM-M-V5G-Ti 5GHz AirMax B\",\n      \"price_sgd\": 218\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti ER-X-SFP EdgeRouter X, 6-\",\n      \"price_sgd\": 103\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti EP-54V-150W-EU EdgePower,\",\n      \"price_sgd\": 260\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Edimax\",\n      \"product\": \"Edimax GS-3005P 5-Port Gigabit Web\",\n      \"price_sgd\": 105\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Lian Li\",\n      \"product\": \"LIAN LI UNI FAN TL LCD 120-1 White\",\n      \"price_sgd\": 72\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti NSM5-U NanoStation5 MIMO\",\n      \"price_sgd\": 113\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti AM-V2G-Ti 2.4GHz AirMax B\",\n      \"price_sgd\": 345\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti ER-X-SFP-EU EdgeRouter X,\",\n      \"price_sgd\": 103\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti EP-54V-72W EdgePower 54V-\",\n      \"price_sgd\": 226\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Edimax\",\n      \"product\": \"Edimax GS-3008P 8-Port Gigabit Web\",\n      \"price_sgd\": 139\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Edimax\",\n      \"product\": \"Edimax SFP, mini GBIC module\",\n      \"price_sgd\": 0\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Lian Li\",\n      \"product\": \"LIAN LI UNI FAN Reverse TL LCD 120\",\n      \"price_sgd\": 72\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti NSM5(EU) NanoStation5 MIM\",\n      \"price_sgd\": 113\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti AMO-2G10 2.4GHz AirMax Om\",\n      \"price_sgd\": 218\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti ER-X-SFP-U EdgeRouter Loc\",\n      \"price_sgd\": 103\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti EP-54V-72W-EU EdgePower 5\",\n      \"price_sgd\": 226\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Edimax\",\n      \"product\": \"Edimax MG-1000AT 1000Base-T miniGB\",\n      \"price_sgd\": 63\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Lian Li\",\n      \"product\": \"LIAN LI UNI FAN Reverse TL LCD 120\",\n      \"price_sgd\": 72\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti PBE-5AC-500 PowerBeam 5AC\",\n      \"price_sgd\": 206\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti AMO-2G13 2.4GHz AirMax Om\",\n      \"price_sgd\": 312\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti ER-X-U EdgeRouter X, 5-po\",\n      \"price_sgd\": 68\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Edimax\",\n      \"product\": \"Edimax MG-1000AMA V2 1000Base-SX m\",\n      \"price_sgd\": 33\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Lian Li\",\n      \"product\": \"LIAN LI UNI FAN TL LCD 140-1 black\",\n      \"price_sgd\": 78\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti PBE-5AC-500-EU PowerBeam\",\n      \"price_sgd\": 206\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti AMO-3G12 3GHz AirMax Omni\",\n      \"price_sgd\": 201\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti EdgeMAX Switching\",\n      \"price_sgd\": 0\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti RPS-AC-100W Redundant Pow\",\n      \"price_sgd\": 91\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Edimax\",\n      \"product\": \"Edimax MG-1000AMB V2 1000Base-SX+\",\n      \"price_sgd\": 44\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Lian Li\",\n      \"product\": \"LIAN LI UNI FAN TL LCD 140-1 White\",\n      \"price_sgd\": 78\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti PBE-5AC-500-U PowerBeam 5\",\n      \"price_sgd\": 206\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti AMO-5G10 5GHz AirMax Omni\",\n      \"price_sgd\": 157\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti RPS-AC-100W-EU Redundant\",\n      \"price_sgd\": 91\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Edimax\",\n      \"product\": \"Edimax MG-1000AS1 V2 1000Base-LX m\",\n      \"price_sgd\": 41\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Lian Li\",\n      \"product\": \"LIAN LI UNI FAN Reverse TL LCD 140\",\n      \"price_sgd\": 78\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti PBE-5AC-620 PowerBeam 5AC\",\n      \"price_sgd\": 276\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti AMO-5G13 5GHz AirMax Omni\",\n      \"price_sgd\": 209\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti ES-10X Edgeswitch 10X\",\n      \"price_sgd\": 148\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti SM-SP-40 SunMax SolarPoin\",\n      \"price_sgd\": 277\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Edimax\",\n      \"product\": \"Edimax MG-1000AS3 V2 1000Base-LHX\",\n      \"price_sgd\": 46\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Lian Li\",\n      \"product\": \"LIAN LI UNI FAN Reverse TL LCD 140\",\n      \"price_sgd\": 78\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti PBE-5AC-620-EU PowerBeam\",\n      \"price_sgd\": 276\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti AMY-9M16x2 AirMax Dual Ya\",\n      \"price_sgd\": 252\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti ES-10X-EU Edgeswitch 10X,\",\n      \"price_sgd\": 148\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti SM-SW-40 Solar Switch\",\n      \"price_sgd\": 277\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Edimax\",\n      \"product\": \"Edimax MG-1000PU1 V2 1000Base-BX10\",\n      \"price_sgd\": 49\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Lian Li\",\n      \"product\": \"Lian Li Uni Fan P28 3pc PacK - Bla\",\n      \"price_sgd\": 93\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti PBE-5AC-620-U PowerBeam 5\",\n      \"price_sgd\": 276\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti AP-5AC-90-HD airPRISM 5GH\",\n      \"price_sgd\": 572\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti ES-10X-U Edgeswitch 10X,\",\n      \"price_sgd\": 148\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Edimax\",\n      \"product\": \"Edimax MG-1000PD1 V2 1000Base-BX10\",\n      \"price_sgd\": 62\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Lian Li\",\n      \"product\": \"Lian Li Uni Fan P28 3pc PacK - Whi\",\n      \"price_sgd\": 93\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti PBE-5AC-Gen2 PowerBeam 5A\",\n      \"price_sgd\": 154\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti ES-10XP Edgeswitch 10XP\",\n      \"price_sgd\": 166\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti UACC-Adapter- PT-120W 120\",\n      \"price_sgd\": 44\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Edimax\",\n      \"product\": \"Edimax MG-1000ATI 1000Base-T miniG\",\n      \"price_sgd\": 82\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Lian Li\",\n      \"product\": \"Lian Li Uni Fan P28 1pc Pack - Bla\",\n      \"price_sgd\": 35\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti PBE-5AC-Gen2-5 PowerBeam\",\n      \"price_sgd\": 746\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti Horn-5-30 Horn 5GHz, 30 d\",\n      \"price_sgd\": 101\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti ES-10XP-EU Edgeswitch 10X\",\n      \"price_sgd\": 166\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti UACC-Adapter- PT-120W-EU\",\n      \"price_sgd\": 44\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Edimax\",\n      \"product\": \"Edimax MG-1000PU1I 1000Base-BX10-U\",\n      \"price_sgd\": 58\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Lian Li\",\n      \"product\": \"LIAN LI UNI FAN SL-INF 120 RGB 1pc\",\n      \"price_sgd\": 39\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti PBE-5AC-Gen2-U PowerBeam\",\n      \"price_sgd\": 154\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti NB-OD9 offsetdish, 900MHz\",\n      \"price_sgd\": 35\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti ES-12F-U EdgeSwitch 12, F\",\n      \"price_sgd\": 277\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti UACC-Dual-Power-Injector\",\n      \"price_sgd\": 113\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Edimax\",\n      \"product\": \"Edimax MG-1000PD1I 1000Base-BX10-D\",\n      \"price_sgd\": 69\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Lian Li\",\n      \"product\": \"LIAN LI UNI FAN SL-INF 120 RGB 1pc\",\n      \"price_sgd\": 39\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti PBE-5AC-ISO-Gen2 PowerBea\",\n      \"price_sgd\": 172\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti RD-2G24 2.4GHz RocketDish\",\n      \"price_sgd\": 201\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti ES-16-150W EdgeSwitch, 16\",\n      \"price_sgd\": 408\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Edimax\",\n      \"product\": \"Edimax Wireless LAN 802.11n USB, P\",\n      \"price_sgd\": 0\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Lian Li\",\n      \"product\": \"LIAN LI UNI FAN SL-INF 120 Single\",\n      \"price_sgd\": 39\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti PBE-5AC-ISO-Gen2-EU Power\",\n      \"price_sgd\": 172\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti RD-5G30 5GHz RocketDish,\",\n      \"price_sgd\": 172\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti ES-16-150W-EU EdgeSwitch,\",\n      \"price_sgd\": 408\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti UACC-UF-AC-100W-EU 100W A\",\n      \"price_sgd\": 91\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Edimax\",\n      \"product\": \"Edimax EW-7722UTn V3 300M 2T2R 802\",\n      \"price_sgd\": 18\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Lian Li\",\n      \"product\": \"LIAN LI UNI FAN SL-INF 120 Single\",\n      \"price_sgd\": 39\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti PBE-5AC-ISO-Gen2-U PowerB\",\n      \"price_sgd\": 172\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti RD-5G30-LW RocketDish 5G\",\n      \"price_sgd\": 125\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti ES-16-150W-U EdgeSwitch, \",\n      \"price_sgd\": 408\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti RF Shielding\",\n      \"price_sgd\": 0\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Edimax\",\n      \"product\": \"Edimax EW-7811Un V2 11n 150M 1T1R\",\n      \"price_sgd\": 11\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Lian Li\",\n      \"product\": \"LIAN LI UNI FAN SL-INF 140 Single\",\n      \"price_sgd\": 42\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti PBE-M5-300 PowerBeam M5,\",\n      \"price_sgd\": 101\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti RD-5G31-AC 5GHz RocketDis\",\n      \"price_sgd\": 434\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti ES-16-XG EdgeSwitch, 16 p\",\n      \"price_sgd\": 771\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti AF60LR-Radome Snap-on sno\",\n      \"price_sgd\": 42\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Edimax\",\n      \"product\": \"Edimax EW-7611ULB N150 Wi-Fi BT 4.\",\n      \"price_sgd\": 14\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Lian Li\",\n      \"product\": \"LIAN LI UNI FAN SL-INF 140 Single\",\n      \"price_sgd\": 42\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti PBE-M5-300-EU PowerBeam M\",\n      \"price_sgd\": 101\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti RD-5G34 5GHz RocketDish,\",\n      \"price_sgd\": 381\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti ES-16-XG-EU EdgeSwitch, 1 \",\n      \"price_sgd\": 771\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti ISO-BEAM-16 NanoBeam Isol\",\n      \"price_sgd\": 14\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Edimax\",\n      \"product\": \"Edimax EW-7611ULB V2 N150 Wi-Fi BT\",\n      \"price_sgd\": 13\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Lian Li\",\n      \"product\": \"Lian Li Uni Fan SL 140 2pcs Pack w\",\n      \"price_sgd\": 96\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti PBE-M5-300-ISO PowerBeam\",\n      \"price_sgd\": 121\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti UISP-Dish 6GHz 1m dish wi\",\n      \"price_sgd\": 235\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti ES-16-XG-U EdgeSwitch, 16\",\n      \"price_sgd\": 771\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti ISO-Beam-620 Isolator Rin\",\n      \"price_sgd\": 101\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Edimax\",\n      \"product\": \"Edimax BT-8500 Bluetooth 5.0 Nano\",\n      \"price_sgd\": 22\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Lian Li\",\n      \"product\": \"Lian Li Uni Fan SL 140 2pcs Pack w\",\n      \"price_sgd\": 96\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti PBE-M5-300-ISO-EU PowerBe\",\n      \"price_sgd\": 121\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti UISP-Horn 5-7GHz 45deg hi\",\n      \"price_sgd\": 258\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti RAD-RD2 Radome for Rocket\",\n      \"price_sgd\": 74\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Edimax\",\n      \"product\": \"Edimax EW-7612PIn V2 11n 300M 2T2R\",\n      \"price_sgd\": 19\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Lian Li\",\n      \"product\": \"LIAN-LI USB 2.0 1 to 3 Port (Type\",\n      \"price_sgd\": 29\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti PBE-M5-300-ISO-U PowerBea\",\n      \"price_sgd\": 121\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti Other\",\n      \"price_sgd\": 0\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti ES-16XP EdgeSwitch 16XP\",\n      \"price_sgd\": 547\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti Cabling\",\n      \"price_sgd\": 0\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Edimax\",\n      \"product\": \"Edimax Wireless LAN Solution 802.1\",\n      \"price_sgd\": 0\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Lian Li\",\n      \"product\": \"Lian Li RB-001 Radiator Offset Mou\",\n      \"price_sgd\": 15\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti PBE-M5-300-U PowerBeam M5\",\n      \"price_sgd\": 101\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti NB-OD3 offsetdish, 3GHz\",\n      \"price_sgd\": 35\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti ES-16XP-EU EdgeSwitch 16X\",\n      \"price_sgd\": 547\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti FC-SM-100 Fiber Cable, Si\",\n      \"price_sgd\": 87\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Edimax\",\n      \"product\": \"Edimax EW-7833AXP Wi-Fi 6 AX3000 P\",\n      \"price_sgd\": 72\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Lian Li\",\n      \"product\": \"Lian Li GB-001X Anti-Sag Bracket f\",\n      \"price_sgd\": 19\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti PBE-M5-400 PowerBeam M5,\",\n      \"price_sgd\": 120\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti NBM3 NanoBridgeM3\",\n      \"price_sgd\": 201\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti ES-16XP-U EdgeSwitch 16XP\",\n      \"price_sgd\": 547\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti FC-SM-200 Fiber Cable, Si\",\n      \"price_sgd\": 125\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Edimax\",\n      \"product\": \"Edimax EW-7833UAC AC1750 Wireless\",\n      \"price_sgd\": 52\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Lian Li\",\n      \"product\": \"Lian Li A3 left glass panel Black\",\n      \"price_sgd\": 29\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti PBE-M5-400-EU PowerBeam M\",\n      \"price_sgd\": 120\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti NBM3-U NanoBridgeM3\",\n      \"price_sgd\": 201\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti ES-18X Edgeswitch 18X\",\n      \"price_sgd\": 235\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti FC-SM-300 Fiber Cable, Si\",\n      \"price_sgd\": 172\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Edimax\",\n      \"product\": \"Edimax EW-7822UMX AX1800 Wireless\",\n      \"price_sgd\": 55\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Lian Li\",\n      \"product\": \"Lian Li A3 left glass panel White\",\n      \"price_sgd\": 29\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti PBE-M5-400-ISO PowerBeam\",\n      \"price_sgd\": 139\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti NBM3(EU) NanoBridgeM3(EU)\",\n      \"price_sgd\": 201\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti ES-18X-EU Edgeswitch 18X\",\n      \"price_sgd\": 235\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti IP67CA-RPSMA IP67CA-RPSMA\",\n      \"price_sgd\": 8\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Edimax\",\n      \"product\": \"Edimax EW-7822UAD AC1200 Wireless\",\n      \"price_sgd\": 30\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Lian Li\",\n      \"product\": \"LIAN LI ADDRESSABLE RGB STRIMER PL\",\n      \"price_sgd\": 99\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti PBE-M5-400-ISO-EU PowerBe\",\n      \"price_sgd\": 139\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti NBM365 NanoBridgeM365\",\n      \"price_sgd\": 201\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti ES-24-250W Edge Switch, 2\",\n      \"price_sgd\": 554\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti PC-12 PowerCable, 12AWG\",\n      \"price_sgd\": 893\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Edimax\",\n      \"product\": \"Edimax EW-7822UAC AC1200 Wireless\",\n      \"price_sgd\": 39\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Lian Li\",\n      \"product\": \"LIAN LI ADDRESSABLE RGB STRIMER PL\",\n      \"price_sgd\": 69\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti PBE-M5-400-ISO-U PowerBea\",\n      \"price_sgd\": 139\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti NBM365-U NanoBridgeM365\",\n      \"price_sgd\": 201\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti ES-24-250W-EU Edge Switch\",\n      \"price_sgd\": 554\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Ubiquiti\",\n      \"product\": \"Ubiquiti TC-Con Tough Cable Connec\",\n      \"price_sgd\": 1558\n    },\n    {\n      \"category\": \"Lian Li Fans and Accessories\",\n      \"brand\": \"Edimax\",\n      \"product\": \"Edimax EW-7822UTC AC1200 Dual-Band\",\n      \"price_sgd\": 27\n    }\n  ]\n}\n"
 }
