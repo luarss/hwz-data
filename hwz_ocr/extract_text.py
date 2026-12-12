@@ -17,6 +17,7 @@ MIN_COLUMN_GAP = 2
 CELL_PATTERN = re.compile(r"\S+(?: \S+)*")
 PRICE_PATTERN = re.compile(r"^\$?(\d{1,3}(?:,\d{3})+|\d{1,5})(\.\d{1,2})?$")
 CURRENCY_SYMBOL = "$"
+FOOTNOTE_MARKER = "*"
 INNER_WHITESPACE = re.compile(r"\s+")
 DASH_PATTERN = re.compile(r"^[-–—]+$")
 MIN_PRODUCT_LETTERS = 3
@@ -124,6 +125,7 @@ def merge_currency_cells(cells: list[Cell]) -> list[Cell]:
 
 
 def compact_price_text(text: str) -> str:
+    text = text.rstrip(FOOTNOTE_MARKER)
     if text.startswith(CURRENCY_SYMBOL):
         return INNER_WHITESPACE.sub("", text)
     return text

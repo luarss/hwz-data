@@ -117,3 +117,12 @@ def test_parse_rows_ignores_size_and_model_code_cells_before_price():
         ("AOC 27G4 180HZ/HDMI/DP", 203.0),
         ("USB 3 to SATA III Dual Bay", 46.0),
     ]
+
+
+def test_parse_rows_strips_footnote_asterisk_from_price():
+    layout = "  Logitech MX Anywhere 3 Mouse   119*\n  Asus ROG Chakram   149"
+    rows = parse_rows(layout, "infinity")
+    assert [(row.product, row.price_sgd) for row in rows] == [
+        ("Logitech MX Anywhere 3 Mouse", 119.0),
+        ("Asus ROG Chakram", 149.0),
+    ]
