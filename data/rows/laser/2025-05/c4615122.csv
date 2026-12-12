@@ -1,3 +1,5 @@
 sha256,vendor,month,page_number,item,category,brand,product,variant,bundle_cpu,warranty,price_sgd,method,provider,model
 c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,7,Omada EAP773 | BE11000,Wi-Fi 7 Access Point,TP-Link,Omada EAP773 | BE11000,,,5 Years,339,vision_llm,gemini,gemini-3.8-flash
 c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,7,Omada EAP723 | BE5000,Wi-Fi 7 Access Point,TP-Link,Omada EAP723 | BE5000,,,5 Years,179,vision_llm,gemini,gemini-3.8-flash
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,8,BE7200 Mesh 10G Wi-Fi 7 Router (DPN-BE7212GR) LAUNCH SPECIAL,,,BE7200 Mesh 10G Wi-Fi 7 Router (DPN-BE7212GR),LAUNCH SPECIAL,,,199,text_layer_llm,gemini,gemini-3.5-flash-lite
+c46151224828873f00b04e08913bb4e67187fa70077a2e5f3a401a84c0517c41,laser,2025-05,8,BE7200 Mesh 10G Wi-Fi 7 Router (DPN-BE7212GR) Limited Sets,,,BE7200 Mesh 10G Wi-Fi 7 Router (DPN-BE7212GR),Limited Sets,,,299,text_layer_llm,gemini,gemini-3.5-flash-lite
