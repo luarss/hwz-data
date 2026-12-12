@@ -18,6 +18,7 @@ INLINE_NUMBER = re.compile(r"[$=]\s?(\d{1,3}(?:,\d{3})+|\d+)(\.\d{1,2})?")
 SPLIT_DOLLAR = re.compile(r"\$ +(\d{1,2}) (\d{1,2}\.\d{2})\b")
 SPACED_DOLLAR = re.compile(r"\$ +(?=\d)")
 DOT_LEADER = re.compile(r"\.{3,}|…+")
+SHORT_LEADER = re.compile(r"(?<=[A-Za-z)\]\s])\.{1,2}(?=\d{2,}(?:\.\d{1,2})?(?:\s|$))")
 PUNCTUATION_TABLE = str.maketrans({character: " " for character in string.punctuation + "“”″’"})
 
 NEARBY_LINES = 3
@@ -55,7 +56,8 @@ def prepare_line(line: str) -> str:
         lambda match: right_aligned(f"${match.group(1)}{match.group(2)}", match.group()), line
     )
     spaced = SPACED_DOLLAR.sub(lambda match: right_aligned("$", match.group()), joined)
-    return DOT_LEADER.sub(lambda match: " " * len(match.group()), spaced)
+    leaderless = DOT_LEADER.sub(lambda match: " " * len(match.group()), spaced)
+    return SHORT_LEADER.sub(lambda match: " " * len(match.group()), leaderless)
 
 
 @dataclass
