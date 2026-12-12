@@ -3,11 +3,11 @@
   "vendor": "bizgram",
   "page_number": 7,
   "method": "text_layer_llm",
-  "provider": "requesty",
-  "model": "google/gemma-4-31b-it",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
   "rows": [],
   "numeric_tokens_in_source": 132,
   "status": "quarantined",
-  "quarantine_reason": "invalid_response: no rows returned for a page with numbers",
-  "raw_response": "{\"rows\": []}"
+  "quarantine_reason": "invalid_response: all 6 rows failed validation",
+  "raw_response": "{\"rows\": [\n  {\"category\": \"HALO 1 Gaming\", \"brand\": \"Bizgram\", \"product\": \"Bizgram KPAC-N1\", \"price_sgd\": null},\n  {\"category\": \"HALO 2 Gaming\", \"brand\": \"Bizgram\", \"product\": \"Bizgram KAPC-N2\", \"price_sgd\": null},\n  {\"category\": \"HALO 3 Gaming\", \"brand\": \"Bizgram\", \"product\": \"Bizgram KPAC-N3\", \"price_sgd\": null},\n  {\"category\": \"Nvidia HALO 4 Gaming\", \"brand\": \"Bizgram\", \"product\": \"Bizgram KPCA-N4\", \"price_sgd\": null},\n  {\"category\": \"HALO 5 Gaming\", \"brand\": \"Bizgram\", \"product\": \"Bizgram KAPC-N5\", \"price_sgd\": null},\n  {\"category\": \"Zotac HALO 6 Gaming\", \"brand\": \"Bizgram\", \"product\": \"Bizgram KPCA-N6\", \"price_sgd\": null}\n]}"
 }
