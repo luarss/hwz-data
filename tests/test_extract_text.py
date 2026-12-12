@@ -104,3 +104,16 @@ def test_dynacore_hidden_numbers_present_without_vendor():
 
 def test_fuwell_layout_unchanged_by_vendor(fuwell_layout):
     assert extract_layout(FUWELL_PDF, 2, vendor="fuwell") == fuwell_layout
+
+
+def test_parse_rows_ignores_size_and_model_code_cells_before_price():
+    layout = (
+        "  AOC 27G4 180HZ/HDMI/DP       27”  203\n"
+        "  USB 3 to SATA III Dual Bay  Y3026     46\n"
+        "  Micro SD  256G  na"
+    )
+    rows = parse_rows(layout, "laser")
+    assert [(row.product, row.price_sgd) for row in rows] == [
+        ("AOC 27G4 180HZ/HDMI/DP", 203.0),
+        ("USB 3 to SATA III Dual Bay", 46.0),
+    ]

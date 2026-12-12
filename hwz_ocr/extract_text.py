@@ -178,7 +178,13 @@ def category_for(headers: dict[int, str], column: int) -> str | None:
     return headers[max(candidates)]
 
 
+def drop_spec_cells(values: list[Cell]) -> list[Cell]:
+    """Remove model codes and sizes (27", Y3026, 30M) that sit between a name and its price."""
+    return [value for value in values if is_numeric_cell(value.text)]
+
+
 def row_from_group(name: Cell, values: list[Cell], category: str | None) -> PriceRow | None:
+    values = drop_spec_cells(values)
     if len(values) != 1:
         return None
     price = parse_price(values[0].text)
