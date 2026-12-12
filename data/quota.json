@@ -1,9 +1,10 @@
 {
   "date": "2026-12-12",
   "counts": {
-    "gemini": 659,
-    "zai": 91,
-    "runcrate": 72,
-    "openrouter": 54
+    "gemini": 705,
+    "zai": 115,
+    "runcrate": 84,
+    "openrouter": 60,
+    "groq": 1
   }
 }
