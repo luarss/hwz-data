@@ -3,11 +3,11 @@
   "vendor": "laser",
   "page_number": 3,
   "method": "text_layer_llm",
-  "provider": "zai",
-  "model": "glm-4.7-flash",
+  "provider": "gemini",
+  "model": "gemini-3.8-flash",
   "rows": [
     {
-      "category": "Network @ ASUS",
+      "category": "NETWORK @ ASUS",
       "brand": "ASUS",
       "product": "RT-AX 53U AX1800 Dual Band",
       "variant": null,
@@ -16,7 +16,7 @@
       "price_sgd": 93.0
     },
     {
-      "category": "Network @ ASUS",
+      "category": "NETWORK @ ASUS",
       "brand": "ASUS",
       "product": "RT-AX 1800 HP",
       "variant": null,
@@ -25,7 +25,7 @@
       "price_sgd": 98.0
     },
     {
-      "category": "Network @ ASUS",
+      "category": "NETWORK @ ASUS",
       "brand": "ASUS",
       "product": "RT-AX 57 Gigabit Router",
       "variant": null,
@@ -34,7 +34,7 @@
       "price_sgd": 145.0
     },
     {
-      "category": "Network @ ASUS",
+      "category": "NETWORK @ ASUS",
       "brand": "ASUS",
       "product": "RT-AX5400 Router",
       "variant": null,
@@ -43,7 +43,7 @@
       "price_sgd": 243.0
     },
     {
-      "category": "Network @ ASUS",
+      "category": "NETWORK @ ASUS",
       "brand": "ASUS",
       "product": "TUF-AX4200 Router",
       "variant": null,
@@ -52,7 +52,7 @@
       "price_sgd": 208.0
     },
     {
-      "category": "Network @ ASUS",
+      "category": "NETWORK @ ASUS",
       "brand": "ASUS",
       "product": "TUF-AX5400 Gamg Router AX5400",
       "variant": null,
@@ -61,7 +61,7 @@
       "price_sgd": 270.0
     },
     {
-      "category": "Network @ ASUS",
+      "category": "NETWORK @ ASUS",
       "brand": "ASUS",
       "product": "TUF-AX6000 Gamg Router AX5400",
       "variant": null,
@@ -70,7 +70,7 @@
       "price_sgd": 268.0
     },
     {
-      "category": "Network @ ASUS",
+      "category": "NETWORK @ ASUS",
       "brand": "ASUS",
       "product": "ROG Rapture GT-AX6000 WIFI6 Router",
       "variant": null,
@@ -79,130 +79,625 @@
       "price_sgd": 449.0
     },
     {
-      "category": "TP LINK WIFI MESH",
-      "brand": "TP LINK",
-      "product": "Deco BE85(1-pack)",
+      "category": "NETWORK @ ASUS",
+      "brand": "ASUS",
+      "product": "Zen Wi FI XD4S AX1800",
+      "variant": "2 pack",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 149.0
+    },
+    {
+      "category": "NETWORK @ ASUS",
+      "brand": "ASUS",
+      "product": "Zen Wi FI XD4S AX1800",
+      "variant": "3 pack",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 272.0
+    },
+    {
+      "category": "NETWORK @ ASUS",
+      "brand": "ASUS",
+      "product": "Zen Wi FI XD5 AX 3000",
+      "variant": "1 pack",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 152.0
+    },
+    {
+      "category": "NETWORK @ ASUS",
+      "brand": "ASUS",
+      "product": "Zen Wi FI XD5 AX 3000",
+      "variant": "2 pack",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 268.0
+    },
+    {
+      "category": "NETWORK @ ASUS",
+      "brand": "ASUS",
+      "product": "Zen Wi FI XD5 AX 3000",
+      "variant": "3 pack",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 359.0
+    },
+    {
+      "category": "NETWORK @ ASUS",
+      "brand": "ASUS",
+      "product": "Zen Wi FI XT 8 AX6600",
+      "variant": "1 pc pack",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 283.0
+    },
+    {
+      "category": "NETWORK @ ASUS",
+      "brand": "ASUS",
+      "product": "Zen Wi FI XT 8 AX6600",
+      "variant": "2 pc pack",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 508.0
+    },
+    {
+      "category": "NETWORK @ ASUS",
+      "brand": "ASUS",
+      "product": "Zen WIFI 7 BD4 2.5Gbps",
+      "variant": "2 Pack",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 278.0
+    },
+    {
+      "category": "NETWORK @ ASUS",
+      "brand": "ASUS",
+      "product": "Zen WIFI 7 BD4 2.5Gbps",
+      "variant": "3 Pack",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 388.0
+    },
+    {
+      "category": "NETWORK @ ASUS",
+      "brand": "ASUS",
+      "product": "4G-AX56 LTE Router AX1800",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 93.0
+      "price_sgd": 275.0
+    },
+    {
+      "category": "NETWORK @ ASUS",
+      "brand": "ASUS",
+      "product": "USB AX56 AX1800 Wifi",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 88.0
+    },
+    {
+      "category": "NETWORK @ ASUS",
+      "brand": "ASUS",
+      "product": "GT BE98",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 939.0
+    },
+    {
+      "category": "NETWORK @ ASUS",
+      "brand": "ASUS",
+      "product": "BQ1 6",
+      "variant": "W-1-PK",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 749.0
+    },
+    {
+      "category": "NETWORK @ ASUS",
+      "brand": "ASUS",
+      "product": "BQ1 6",
+      "variant": "W-2-PK",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1409.0
+    },
+    {
+      "category": "NETWORK @ ASUS",
+      "brand": "ASUS",
+      "product": "BT10",
+      "variant": "W-2-PK",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1080.0
+    },
+    {
+      "category": "NETWORK @ ASUS",
+      "brand": "ASUS",
+      "product": "RT- BE58U WiFi7 10G DUALBAND RTR",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 185.0
+    },
+    {
+      "category": "NETWORK @ ASUS",
+      "brand": "ASUS",
+      "product": "RT -BE86U WiFi7 10G DUALBAND RTR",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 468.0
+    },
+    {
+      "category": "NETWORK @ ASUS",
+      "brand": "ASUS",
+      "product": "RT-BE88U",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 528.0
+    },
+    {
+      "category": "NETWORK @ ASUS",
+      "brand": "ASUS",
+      "product": "RT-BE92U WiFi7 1x10G,4X2.5G SMART RTR",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 332.0
+    },
+    {
+      "category": "NETWORK @ ASUS",
+      "brand": "ASUS",
+      "product": "TUF BE 6500 Wifi 7 4 x 2.5Gbps",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 275.0
+    },
+    {
+      "category": "NETWORK @ ASUS",
+      "brand": "ASUS",
+      "product": "XG C100C 10- GIGABIT",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 103.0
+    },
+    {
+      "category": "NETWORK @ ASUS",
+      "brand": "ASUS",
+      "product": "PCIe BE92BT-WiFi 7 CARD",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 109.0
+    },
+    {
+      "category": "NETWORK @ ASUS",
+      "brand": "ASUS",
+      "product": "PCE-AX3000 PCIE WiFi 6 with Bluetooth",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.0
+    },
+    {
+      "category": "NETWORK @ ASUS",
+      "brand": "Intel",
+      "product": "Intel MT7921 WiFi 6 + M.2 KIT",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 27.0
+    },
+    {
+      "category": "NETWORK @ ASUS",
+      "brand": "ASUS",
+      "product": "ASUS PCE-AX3000 Pcie with Bluetooth",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.0
     },
     {
       "category": "TP LINK WIFI MESH",
-      "brand": "TP LINK",
-      "product": "Deco BE85(2-pack)",
+      "brand": "TP-Link",
+      "product": "Deco BE85",
+      "variant": "1-pack",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 639.0
+    },
+    {
+      "category": "TP LINK WIFI MESH",
+      "brand": "TP-Link",
+      "product": "Deco BE85",
+      "variant": "2-pack",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1020.0
+    },
+    {
+      "category": "TP LINK WIFI MESH",
+      "brand": "TP-Link",
+      "product": "Deco BE85",
+      "variant": "3-pack",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1465.0
+    },
+    {
+      "category": "TP LINK WIFI MESH",
+      "brand": "TP-Link",
+      "product": "Deco BE65",
+      "variant": "1 Pack",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 449.0
+    },
+    {
+      "category": "TP LINK WIFI MESH",
+      "brand": "TP-Link",
+      "product": "Deco BE65",
+      "variant": "2 Pack",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 659.0
+    },
+    {
+      "category": "TP LINK WIFI MESH",
+      "brand": "TP-Link",
+      "product": "Deco BE65",
+      "variant": "3 Pack",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 895.0
+    },
+    {
+      "category": "TP LINK WIFI MESH",
+      "brand": "TP-Link",
+      "product": "Deco BE25",
+      "variant": "1-pack",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 139.0
+    },
+    {
+      "category": "TP LINK WIFI MESH",
+      "brand": "TP-Link",
+      "product": "Deco BE25",
+      "variant": "2-pack",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 270.0
+    },
+    {
+      "category": "TP LINK WIFI MESH",
+      "brand": "TP-Link",
+      "product": "Deco BE25",
+      "variant": "3-pack",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 375.0
+    },
+    {
+      "category": "TP LINK WIFI MESH",
+      "brand": "TP-Link",
+      "product": "Deco X80 AX6000",
+      "variant": "2 Pack",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 379.0
+    },
+    {
+      "category": "TP LINK WIFI MESH",
+      "brand": "TP-Link",
+      "product": "Deco XE75 PRO",
+      "variant": "2Pc Pack",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 293.0
+    },
+    {
+      "category": "TP LINK WIFI MESH",
+      "brand": "TP-Link",
+      "product": "Deco Xe75 pro",
+      "variant": "3 Pc Pack",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 399.0
+    },
+    {
+      "category": "TP LINK WIFI MESH",
+      "brand": "TP-Link",
+      "product": "Deco XE75",
+      "variant": "1-pack",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 219.0
+    },
+    {
+      "category": "TP LINK WIFI MESH",
+      "brand": "TP-Link",
+      "product": "Deco XE75",
+      "variant": "2-pack",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 239.0
+    },
+    {
+      "category": "TP LINK WIFI MESH",
+      "brand": "TP-Link",
+      "product": "Deco X7E5",
+      "variant": "3-pack",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 399.0
+    },
+    {
+      "category": "TP LINK WIFI MESH",
+      "brand": "TP-Link",
+      "product": "Deco X50 PRO",
+      "variant": "3 Pc Pack",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 336.0
+    },
+    {
+      "category": "TP LINK WIFI MESH",
+      "brand": "TP-Link",
+      "product": "Deco X50 PRO",
+      "variant": "2 Pc Pack",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 255.0
+    },
+    {
+      "category": "TP LINK WIFI MESH",
+      "brand": "TP-Link",
+      "product": "Deco X50 PRO",
+      "variant": "1 Pc Pack",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 138.0
+    },
+    {
+      "category": "TP LINK WIFI MESH",
+      "brand": "TP-Link",
+      "product": "Deco X50-4G LTE AX3000",
+      "variant": "1-pack",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 219.0
+    },
+    {
+      "category": "TP LINK WIFI MESH",
+      "brand": "TP-Link",
+      "product": "DECO X50-5G LTE 5G AX3000",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 325.0
+    },
+    {
+      "category": "TP LINK WIFI MESH",
+      "brand": "TP-Link",
+      "product": "Deco PX50 -Powerline Mesh",
+      "variant": "3-pack",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 439.0
+    },
+    {
+      "category": "TP LINK WIFI MESH",
+      "brand": "TP-Link",
+      "product": "Deco X50-Outdoor",
+      "variant": "1-pack",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 178.0
+    },
+    {
+      "category": "TP LINK WIFI MESH",
+      "brand": "TP-Link",
+      "product": "Deco X10",
+      "variant": "3-pack",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 205.0
+    },
+    {
+      "category": "TP LINK WIFI MESH",
+      "brand": "TP-Link",
+      "product": "Deco X10",
+      "variant": "2-pack",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 145.0
+    },
+    {
+      "category": "TP LINK WIFI ROUTER",
+      "brand": "TP-Link",
+      "product": "Archer C80 Router AX1900",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 68.0
+    },
+    {
+      "category": "TP LINK WIFI ROUTER",
+      "brand": "TP-Link",
+      "product": "Archer AX12 Router AX1500",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 79.0
+    },
+    {
+      "category": "TP LINK WIFI ROUTER",
+      "brand": "TP-Link",
+      "product": "Archer AX20 Router AX1800",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 98.0
     },
     {
-      "category": "TP LINK WIFI MESH",
-      "brand": "TP LINK",
-      "product": "Deco BE85(3-pack)",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 1020.0
-    },
-    {
-      "category": "SYNOLOGY",
-      "brand": "Synology",
-      "product": "Synology DS223J",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 639.0
-    },
-    {
-      "category": "SYNOLOGY",
-      "brand": "Synology",
-      "product": "Synology DS223",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 1465.0
-    },
-    {
-      "category": "SYNOLOGY",
-      "brand": "Synology",
-      "product": "Synology DS423",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 449.0
-    },
-    {
-      "category": "SYNOLOGY",
-      "brand": "Synology",
-      "product": "Synology DS423+",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 659.0
-    },
-    {
-      "category": "SYNOLOGY",
-      "brand": "Synology",
-      "product": "Synology DS723+",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 895.0
-    },
-    {
-      "category": "SYNOLOGY",
-      "brand": "Synology",
-      "product": "Synology DS923+",
+      "category": "TP LINK WIFI ROUTER",
+      "brand": "TP-Link",
+      "product": "Archer AX55 Pro Router AX3000",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 139.0
     },
     {
-      "category": "SYNOLOGY",
-      "brand": "Synology",
-      "product": "Synology DS1522+",
+      "category": "TP LINK WIFI ROUTER",
+      "brand": "TP-Link",
+      "product": "Archer AX72 Router AX5400",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 270.0
+      "price_sgd": 168.0
+    },
+    {
+      "category": "TP LINK WIFI ROUTER",
+      "brand": "TP-Link",
+      "product": "Archer AX73 Router AX5400",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 175.0
+    },
+    {
+      "category": "TP LINK WIFI ROUTER",
+      "brand": "TP-Link",
+      "product": "Archer AX75 AX5400 TRIBAND",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 258.0
+    },
+    {
+      "category": "TP LINK WIFI ROUTER",
+      "brand": "TP-Link",
+      "product": "Archer AX80 AX6600 2.5G WAN",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 345.0
+    },
+    {
+      "category": "WIFI 7",
+      "brand": "TP-Link",
+      "product": "Archer BE230 Router BE3600 Wifi7 Rtr",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 150.0
+    },
+    {
+      "category": "WIFI 7",
+      "brand": "TP-Link",
+      "product": "Archer GE550 BE9300 Triband WiFi 7",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 325.0
+    },
+    {
+      "category": "WIFI 7",
+      "brand": "TP-Link",
+      "product": "Archer BE550Pro Triband Wifi 7",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 335.0
     },
     {
       "category": "SYNOLOGY",
       "brand": "Synology",
-      "product": "Synology DS1618+",
-      "variant": null,
+      "product": "Synology DS223J",
+      "variant": "2 Bay",
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 375.0
+      "price_sgd": 259.0
+    },
+    {
+      "category": "SYNOLOGY",
+      "brand": "Synology",
+      "product": "Synology DS223",
+      "variant": "2 Bay",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 369.0
+    },
+    {
+      "category": "SYNOLOGY",
+      "brand": "Synology",
+      "product": "Synology DS224+",
+      "variant": "2 Bay",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 455.0
+    },
+    {
+      "category": "SYNOLOGY",
+      "brand": "Synology",
+      "product": "Synology DS423",
+      "variant": "4 Bay",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 529.0
+    },
+    {
+      "category": "SYNOLOGY",
+      "brand": "Synology",
+      "product": "Synology DS423+",
+      "variant": "4 Bay",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 668.0
+    },
+    {
+      "category": "SYNOLOGY",
+      "brand": "Synology",
+      "product": "Synology DS723+",
+      "variant": "2 Bay",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 675.0
+    },
+    {
+      "category": "SYNOLOGY",
+      "brand": "Synology",
+      "product": "Synology DS923+",
+      "variant": "4 Bay",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 809.0
+    },
+    {
+      "category": "SYNOLOGY",
+      "brand": "Synology",
+      "product": "Synology DS1522+",
+      "variant": "5 Bay",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1025.0
     },
     {
       "category": "SYNOLOGY",
       "brand": "Synology",
       "product": "Synology DS1621+",
-      "variant": null,
+      "variant": "6 Bay",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 1289.0
-    },
-    {
-      "category": "SYNOLOGY",
-      "brand": "Synology",
-      "product": "Synology D1819+",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 379.0
-    },
-    {
-      "category": "SYNOLOGY",
-      "brand": "Synology",
-      "product": "Synology 1821+",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 293.0
     },
     {
       "category": "SYNOLOGY",
@@ -211,7 +706,7 @@
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 399.0
+      "price_sgd": 395.0
     },
     {
       "category": "SYNOLOGY",
@@ -226,257 +721,77 @@
       "category": "SYNOLOGY",
       "brand": "Synology",
       "product": "Synology RS822+ 1U",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 219.0
-    },
-    {
-      "category": "SYNOLOGY",
-      "brand": "Synology",
-      "product": "Synology RS1221RP 2U",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 239.0
-    },
-    {
-      "category": "DLINK NETWORK SWITCH",
-      "brand": "D-Link",
-      "product": "DGS-105GL 5 port GB Switch (Metal)",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 259.0
-    },
-    {
-      "category": "DLINK NETWORK SWITCH",
-      "brand": "D-Link",
-      "product": "DGS-108GL 8 port GB Switch (Metal)",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 369.0
-    },
-    {
-      "category": "DLINK NETWORK SWITCH",
-      "brand": "D-Link",
-      "product": "DGS-1005A 5-port GB Switch",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 455.0
-    },
-    {
-      "category": "DLINK NETWORK SWITCH",
-      "brand": "D-Link",
-      "product": "DGS-1008A 8-port GB Switch",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 529.0
-    },
-    {
-      "category": "DLINK NETWORK SWITCH",
-      "brand": "D-Link",
-      "product": "DGS-1016S 16-Port GB Switch",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 668.0
-    },
-    {
-      "category": "DLINK NETWORK SWITCH",
-      "brand": "D-Link",
-      "product": "DMS 106XT 10G & 2.5G Gigabit Switch",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 675.0
-    },
-    {
-      "category": "DLINK NETWORK SWITCH",
-      "brand": "D-Link",
-      "product": "DMS F109XS 9 port/2.5G/10G",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 809.0
-    },
-    {
-      "category": "DLINK NETWORK SWITCH",
-      "brand": "D-Link",
-      "product": "DGS 1005P 5 Port GB POE Switch",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 1025.0
-    },
-    {
-      "category": "DLINK NETWORK SWITCH",
-      "brand": "D-Link",
-      "product": "DGS 1008P 8 port POE Switch",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 1289.0
-    },
-    {
-      "category": "DLINK NETWORK SWITCH",
-      "brand": "D-Link",
-      "product": "DGS 1008MP POE 8 port",
-      "variant": null,
+      "variant": "4 Bay",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 1579.0
     },
     {
-      "category": "DLINK NETWORK SWITCH",
-      "brand": "D-Link",
-      "product": "DGS 1005P 5 Port GB POE Switch",
-      "variant": null,
+      "category": "SYNOLOGY",
+      "brand": "Synology",
+      "product": "Synology RS1221RP 2U",
+      "variant": "8 Bay",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 2298.0
     },
     {
-      "category": "DLINK NETWORK SWITCH",
-      "brand": "D-Link",
-      "product": "DWA-192-B1 AC 1900 USB 3.0",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 395.0
-    },
-    {
-      "category": "DLINK NETWORK SWITCH",
-      "brand": "D-Link",
-      "product": "DWA-X1850 AX1800 Wi-Fi 6 USB",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 79.0
-    },
-    {
-      "category": "DLINK NETWORK SWITCH",
-      "brand": "D-Link",
-      "product": "DWA-X582/E AX3000 Wi-Fi 6 PCle with BT 5.",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 1289.0
-    },
-    {
-      "category": "DLINK NETWORK SWITCH",
-      "brand": "D-Link",
-      "product": "DCS 8330LH 2MP Wifi Camera",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 336.0
-    },
-    {
-      "category": "DLINK NETWORK SWITCH",
-      "brand": "D-Link",
-      "product": "DCS 8300LHv2120° FOV wide angle WiFi",
+      "category": "SYNOLOGY",
+      "brand": "Synology",
+      "product": "D4ES02-4g",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 129.0
     },
     {
-      "category": "DLINK NETWORK SWITCH",
-      "brand": "D-Link",
-      "product": "DCS 8302LH 135° FOV in/out door Wifi/Lan",
+      "category": "SYNOLOGY",
+      "brand": "Synology",
+      "product": "D4NESO-2666-4G",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 137.0
     },
     {
-      "category": "DLINK NETWORK SWITCH",
-      "brand": "D-Link",
-      "product": "DWR- 910M 4G LTE USB Mobile Router",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 255.0
-    },
-    {
-      "category": "DLINK NETWORK SWITCH",
-      "brand": "D-Link",
-      "product": "DWR- 930M 4G LTE Mobile Router",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 325.0
-    },
-    {
-      "category": "DLINK NETWORK SWITCH",
-      "brand": "D-Link",
-      "product": "DWR-M905 N300 4G Wireless LTE Router",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 439.0
-    },
-    {
-      "category": "DLINK NETWORK SWITCH",
-      "brand": "D-Link",
-      "product": "DWR-M 930 4G LTE N300 Router",
-      "variant": null,
+      "category": "TERRAMASTER NAS",
+      "brand": "TerraMaster",
+      "product": "Terra-Master F4-423",
+      "variant": "4 Bay",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 539.0
     },
     {
-      "category": "DLINK NETWORK SWITCH",
-      "brand": "D-Link",
-      "product": "DWR- 953 V2 4G LTE 1200 Router",
-      "variant": null,
+      "category": "TERRAMASTER NAS",
+      "brand": "TerraMaster",
+      "product": "Terra-Master F5-221",
+      "variant": "5 Bay",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 419.0
     },
     {
-      "category": "DLINK NETWORK SWITCH",
-      "brand": "D-Link",
-      "product": "DWR- U2000 5 G Mobile HotSpot",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 102.0
-    },
-    {
-      "category": "DLINK NETWORK SWITCH",
-      "brand": "D-Link",
-      "product": "M30 AX3000 Mesh Router",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 185.0
-    },
-    {
-      "category": "DLINK NETWORK SWITCH",
-      "brand": "D-Link",
-      "product": "E15 WiFi 6 Range Extender",
+      "category": "TP Link OMADA Access Point & ROUTER",
+      "brand": "TP-Link",
+      "product": "EAP773 10G Be9300 WiFi 7 AP Offer OTF",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 295.0
     },
     {
-      "category": "DLINK NETWORK SWITCH",
-      "brand": "D-Link",
-      "product": "DBT-F122 Nano BT 5.0 Dongle",
+      "category": "TP Link OMADA Access Point & ROUTER",
+      "brand": "TP-Link",
+      "product": "EAP723 2.5G BE5000 WiFi 7 AP Offer OTF",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 168.0
     },
     {
-      "category": "DLINK NETWORK SWITCH",
-      "brand": "D-Link",
+      "category": "TP Link OMADA Access Point & ROUTER",
+      "brand": "TP-Link",
       "product": "EAP772 2.5G TriBand WiFi 7 AP",
       "variant": null,
       "bundle_cpu": null,
@@ -484,54 +799,90 @@
       "price_sgd": 227.0
     },
     {
-      "category": "DLINK NETWORK SWITCH",
-      "brand": "D-Link",
+      "category": "TP Link OMADA Access Point & ROUTER",
+      "brand": "TP-Link",
       "product": "EAP670 AX5400 WiFi 6 AP",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 275.0
+      "price_sgd": 193.0
     },
     {
-      "category": "DLINK NETWORK SWITCH",
-      "brand": "D-Link",
+      "category": "TP Link OMADA Access Point & ROUTER",
+      "brand": "TP-Link",
       "product": "EAP660hd AX3600 WiFi 6 AP",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 68.0
+      "price_sgd": 356.0
     },
     {
-      "category": "DLINK NETWORK SWITCH",
-      "brand": "D-Link",
+      "category": "TP Link OMADA Access Point & ROUTER",
+      "brand": "TP-Link",
       "product": "EAP 650 AX3000 WiFi 6 AP",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 79.0
-    },
-    {
-      "category": "DLINK NETWORK SWITCH",
-      "brand": "D-Link",
-      "product": "EAP 650 DESKTOP AX3000 AP",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 149.0
     },
     {
-      "category": "DLINK NETWORK SWITCH",
-      "brand": "D-Link",
-      "product": "EAP 650wa lIN WALL AX3000 WiFi 6 AP",
+      "category": "TP Link OMADA Access Point & ROUTER",
+      "brand": "TP-Link",
+      "product": "EAP 650 DESKTOP AX3000 AP",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 189.0
     },
     {
-      "category": "DLINK NETWORK SWITCH",
-      "brand": "D-Link",
+      "category": "TP Link OMADA Access Point & ROUTER",
+      "brand": "TP-Link",
+      "product": "EAP 650wa lIN WALL AX3000 WiFi 6 AP",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 112.0
+    },
+    {
+      "category": "TP Link OMADA Access Point & ROUTER",
+      "brand": "TP-Link",
       "product": "EAP 653 AX3000",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 140.0
+    },
+    {
+      "category": "TP Link OMADA Access Point & ROUTER",
+      "brand": "TP-Link",
+      "product": "EAP620hd AX1800 WiFi 6 AP",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 205.0
+    },
+    {
+      "category": "TP Link OMADA Access Point & ROUTER",
+      "brand": "TP-Link",
+      "product": "EAP610 AX1800 WiFi 6 AP",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 118.0
+    },
+    {
+      "category": "TP Link OMADA Access Point & ROUTER",
+      "brand": "TP-Link",
+      "product": "EAP615Wal Wall AX1800 WiFi 6 AP",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 105.0
+    },
+    {
+      "category": "TP Link OMADA Access Point & ROUTER",
+      "brand": "TP-Link",
+      "product": "EAP245 AC1750 DualBand AP",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
@@ -540,185 +891,311 @@
     {
       "category": "DLINK NETWORK SWITCH",
       "brand": "D-Link",
-      "product": "EAP620hd AX1800 WiFi 6 AP",
+      "product": "DGS-105GL 5 port GB Switch (Metal)",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 168.0
+      "price_sgd": 23.0
     },
     {
       "category": "DLINK NETWORK SWITCH",
       "brand": "D-Link",
-      "product": "EAP610 AX1800 WiFi 6 AP",
+      "product": "DGS-108GL 8 port GB Switch (Metal)",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 175.0
+      "price_sgd": 30.0
     },
     {
       "category": "DLINK NETWORK SWITCH",
       "brand": "D-Link",
-      "product": "EAP615Wal Wall AX1800 WiFi 6 AP",
+      "product": "DGS-1005A 5-port GB Switch",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 258.0
+      "price_sgd": 19.0
     },
     {
       "category": "DLINK NETWORK SWITCH",
       "brand": "D-Link",
-      "product": "EAP245 AC1750 DualBand AP",
+      "product": "DGS-1008A 8-port GB Switch",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 118.0
+      "price_sgd": 27.0
     },
     {
       "category": "DLINK NETWORK SWITCH",
       "brand": "D-Link",
+      "product": "DGS-1016S 16-Port GB Switch",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 79.0
+    },
+    {
+      "category": "DLINK NETWORK SWITCH",
+      "brand": "D-Link",
+      "product": "DMS 106XT 10G & 2.5G Gigabit Switch",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 229.0
+    },
+    {
+      "category": "DLINK NETWORK SWITCH",
+      "brand": "D-Link",
+      "product": "DMS F109XS 9 port/2.5G/10G",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 179.0
+    },
+    {
+      "category": "DLINK NETWORK SWITCH",
+      "brand": "D-Link",
+      "product": "DGS 1005P 5 Port GB POE Switch",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 56.0
+    },
+    {
+      "category": "DLINK NETWORK SWITCH",
+      "brand": "D-Link",
+      "product": "DGS 1008P 8 port POE Switch",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 70.0
+    },
+    {
+      "category": "DLINK NETWORK SWITCH",
+      "brand": "D-Link",
+      "product": "DGS 1008MP POE 8 port",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 119.0
+    },
+    {
+      "category": "DLINK WiFi Networks",
+      "brand": "D-Link",
+      "product": "DWA-192-B1 AC 1900 USB 3.0",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 28.0
+    },
+    {
+      "category": "DLINK WiFi Networks",
+      "brand": "D-Link",
+      "product": "DWA-X1850 AX1800 Wi-Fi 6 USB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 47.0
+    },
+    {
+      "category": "DLINK WiFi Networks",
+      "brand": "D-Link",
+      "product": "DWA-X582/E AX3000 Wi-Fi 6 PCle with BT 5.",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 53.0
+    },
+    {
+      "category": "DLINK WiFi Networks",
+      "brand": "D-Link",
+      "product": "DCS 8330LH 2MP Wifi Camera",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 89.0
+    },
+    {
+      "category": "DLINK WiFi Networks",
+      "brand": "D-Link",
+      "product": "DCS 8300LHv2 120° FOV wide angle WiFi",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.0
+    },
+    {
+      "category": "DLINK WiFi Networks",
+      "brand": "D-Link",
+      "product": "DCS 8302LH 135° FOV in/out door Wifi/Lan",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 55.0
+    },
+    {
+      "category": "DLINK WiFi Networks",
+      "brand": "D-Link",
+      "product": "DWR- 910M 4G LTE USB Mobile Router",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 47.0
+    },
+    {
+      "category": "DLINK WiFi Networks",
+      "brand": "D-Link",
+      "product": "DWR- 930M 4G LTE Mobile Router",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 37.0
+    },
+    {
+      "category": "DLINK WiFi Networks",
+      "brand": "D-Link",
+      "product": "DWR-M905 N300 4G Wireless LTE Router",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 47.0
+    },
+    {
+      "category": "DLINK WiFi Networks",
+      "brand": "D-Link",
+      "product": "DWR-M 930 4G LTE N300 Router",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 71.0
+    },
+    {
+      "category": "DLINK WiFi Networks",
+      "brand": "D-Link",
+      "product": "DWR- 953 V2 4G LTE 1200 Router",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 99.0
+    },
+    {
+      "category": "DLINK WiFi Networks",
+      "brand": "D-Link",
+      "product": "DWR- U2000 5 G Mobile HotSpot",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 189.0
+    },
+    {
+      "category": "DLINK WiFi Networks",
+      "brand": "D-Link",
+      "product": "M30 AX3000 Mesh Router",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 102.0
+    },
+    {
+      "category": "DLINK WiFi Networks",
+      "brand": "D-Link",
+      "product": "R15 AX1500 AI E.pro Router",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 49.0
+    },
+    {
+      "category": "DLINK WiFi Networks",
+      "brand": "D-Link",
+      "product": "E15 WiFi 6 Range Extender",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 42.9
+    },
+    {
+      "category": "DLINK WiFi Networks",
+      "brand": "D-Link",
+      "product": "DBT-F122 Nano BT 5.0 Dongle",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 9.0
+    },
+    {
+      "category": "Teltonika",
+      "brand": "Teltonika",
       "product": "TWS202 managed POE + Switch",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 345.0
+      "price_sgd": 215.0
     },
     {
-      "category": "DLINK NETWORK SWITCH",
-      "brand": "D-Link",
-      "product": "Archer BE230 Router BE3600 Wifi7 Rtr",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 150.0
-    },
-    {
-      "category": "DLINK NETWORK SWITCH",
-      "brand": "D-Link",
-      "product": "Archer GE550 BE9300 Triband WiFi 7",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 325.0
-    },
-    {
-      "category": "DLINK NETWORK SWITCH",
-      "brand": "D-Link",
-      "product": "Archer BE550Pro Triband Wifi 7",
-      "variant": null,
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 335.0
-    },
-    {
-      "category": "DLINK NETWORK SWITCH",
-      "brand": "NETGEAR",
-      "product": "GS305 5 port gigabit switch",
+      "category": "Teltonika",
+      "brand": "Teltonika",
+      "product": "PR317UKA UK 2 Pin Power Supply",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 38.0
     },
     {
-      "category": "Network @ ASUS",
-      "brand": "TP-Link",
-      "product": "Archer BE800",
-      "variant": "Tri-Band Wifi 7 router",
+      "category": "NETGEAR Gigabit Unmanaged",
+      "brand": "Netgear",
+      "product": "GS305 5 port gigabit switch",
+      "variant": null,
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 600.0
+      "price_sgd": 37.0
     },
     {
-      "category": "Network @ ASUS",
+      "category": "TP LINK WIFI ADAPTER (USB & IO LAN)",
       "brand": "TP-Link",
-      "product": "Archer BE800",
-      "variant": "OC 200",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 145.0
-    },
-    {
-      "category": "Network @ ASUS",
-      "brand": "TP-Link",
-      "product": "Archer GE800",
-      "variant": "BE19000 Tri-Band Wi-Fi 7",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 629.0
-    },
-    {
-      "category": "Network @ ASUS",
-      "brand": "TP-Link",
-      "product": "Archer GE800",
-      "variant": "ER605",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 88.0
-    },
-    {
-      "category": "Network @ ASUS",
-      "brand": "TP-Link",
-      "product": "Archer BE900",
-      "variant": "TriBand Wifi 7 router",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 738.0
-    },
-    {
-      "category": "Network @ ASUS",
-      "brand": "TP-Link",
-      "product": "Archer BE900",
-      "variant": "ER7206",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 208.0
-    },
-    {
-      "category": "Network @ ASUS",
-      "brand": "TP-Link",
-      "product": "T600UB Nano",
-      "variant": "AC600 & BT 4.2 USB",
+      "product": "T600UB Nano AC600 & BT 4.2 USB",
+      "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 15.0
     },
     {
-      "category": "Network @ ASUS",
+      "category": "TP LINK WIFI ADAPTER (USB & IO LAN)",
       "brand": "TP-Link",
-      "product": "Archer TX20U",
-      "variant": "AX1800 WF6 USB",
+      "product": "Archer TX20U AX1800 WF6 USB",
+      "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 36.0
     },
     {
-      "category": "Network @ ASUS",
+      "category": "TP LINK WIFI ADAPTER (USB & IO LAN)",
       "brand": "TP-Link",
-      "product": "Archer TX20U+",
-      "variant": "AX1800 WF6 2ANTENA USB",
+      "product": "Archer TX20U+ AX1800 WF6 2ANTENA USB",
+      "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 39.0
     },
     {
-      "category": "Network @ ASUS",
+      "category": "TP LINK WIFI ADAPTER (USB & IO LAN)",
       "brand": "TP-Link",
-      "product": "Archer TX20UH",
-      "variant": "AX1800 USB",
+      "product": "Archer TX20UH AX1800 USB",
+      "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 62.0
     },
     {
-      "category": "Network @ ASUS",
+      "category": "TP LINK WIFI ADAPTER (USB & IO LAN)",
       "brand": "TP-Link",
-      "product": "Archer TX50UH",
-      "variant": "AX3000 USB Hi Gain",
+      "product": "Archer TX50UH AX3000 USB Hi Gain",
+      "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 76.0
     },
     {
-      "category": "Network @ ASUS",
+      "category": "TP LINK WIFI ADAPTER (USB & IO LAN)",
       "brand": "TP-Link",
       "product": "Archer T3U",
       "variant": null,
@@ -727,7 +1204,7 @@
       "price_sgd": 23.0
     },
     {
-      "category": "Network @ ASUS",
+      "category": "TP LINK WIFI ADAPTER (USB & IO LAN)",
       "brand": "TP-Link",
       "product": "T1300U Nano",
       "variant": null,
@@ -736,7 +1213,7 @@
       "price_sgd": 19.0
     },
     {
-      "category": "Network @ ASUS",
+      "category": "TP LINK WIFI ADAPTER (USB & IO LAN)",
       "brand": "TP-Link",
       "product": "Archer T4U",
       "variant": null,
@@ -745,7 +1222,7 @@
       "price_sgd": 28.0
     },
     {
-      "category": "Network @ ASUS",
+      "category": "TP LINK WIFI ADAPTER (USB & IO LAN)",
       "brand": "TP-Link",
       "product": "Archer T4U Plus",
       "variant": null,
@@ -754,79 +1231,52 @@
       "price_sgd": 33.0
     },
     {
-      "category": "Network @ ASUS",
+      "category": "TP LINK WIFI ADAPTER (USB & IO LAN)",
       "brand": "TP-Link",
-      "product": "Archer TBE400E",
-      "variant": "BE6500 WiFi 7 PCIe",
+      "product": "Archer TBE400E BE6500 WiFi 7 PCIe",
+      "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 70.0
     },
     {
-      "category": "Network @ ASUS",
+      "category": "TP LINK WIFI ADAPTER (USB & IO LAN)",
       "brand": "TP-Link",
-      "product": "Archer TBE550E",
-      "variant": "BE9300 WiFi 7 PCIe",
+      "product": "Archer TBE550E BE9300 WiFi 7 PCIe",
+      "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 99.0
     },
     {
-      "category": "Network @ ASUS",
+      "category": "TP LINK WIFI ADAPTER (USB & IO LAN)",
       "brand": "TP-Link",
-      "product": "TX401",
-      "variant": "10 Gigabit PCIe Network Card",
+      "product": "TX401 10 Gigabit PCIe Network Card",
+      "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 72.0
     },
     {
-      "category": "Network @ ASUS",
+      "category": "TP LINK WIFI ADAPTER (USB & IO LAN)",
       "brand": "TP-Link",
-      "product": "TX401",
-      "variant": "SG1016D",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 91.0
-    },
-    {
-      "category": "Network @ ASUS",
-      "brand": "TP-Link",
-      "product": "TX201",
-      "variant": "PCI-E 2.5G NETWORK CARD",
+      "product": "TX201 PCI-E 2.5G Network card",
+      "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 43.0
     },
     {
-      "category": "Network @ ASUS",
+      "category": "TP LINK WIFI ADAPTER (USB & IO LAN)",
       "brand": "TP-Link",
-      "product": "TX201",
-      "variant": "SG1024",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 208.0
-    },
-    {
-      "category": "Network @ ASUS",
-      "brand": "TP-Link",
-      "product": "TG 3468",
-      "variant": "PCIe Gigabit network card",
+      "product": "TG 3468 PCIe Gigabit network card",
+      "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 18.0
     },
     {
-      "category": "Network @ ASUS",
-      "brand": "TP-Link",
-      "product": "TG 3468",
-      "variant": "SG1048",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 485.0
-    },
-    {
-      "category": "Network @ ASUS",
+      "category": "TP Link Smart PLUG/",
       "brand": "TP-Link",
       "product": "Tapo P110",
       "variant": null,
@@ -835,25 +1285,25 @@
       "price_sgd": 15.0
     },
     {
-      "category": "Network @ ASUS",
+      "category": "TP Link Smart PLUG/",
       "brand": "TP-Link",
-      "product": "Tapo P110(2-pack)",
-      "variant": null,
+      "product": "Tapo P110",
+      "variant": "2-pack",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 29.0
     },
     {
-      "category": "Network @ ASUS",
+      "category": "TP Link Smart PLUG/",
       "brand": "TP-Link",
-      "product": "Tapo P110(4-pack)",
-      "variant": null,
+      "product": "Tapo P110",
+      "variant": "4-pack",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 53.0
     },
     {
-      "category": "Network @ ASUS",
+      "category": "TP Link Smart PLUG/",
       "brand": "TP-Link",
       "product": "Tapo P100",
       "variant": null,
@@ -862,43 +1312,43 @@
       "price_sgd": 11.0
     },
     {
-      "category": "Network @ ASUS",
+      "category": "TP Link Smart PLUG/",
       "brand": "TP-Link",
-      "product": "Tapo P100(2-pack)",
-      "variant": null,
+      "product": "Tapo P100",
+      "variant": "2-pack",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 22.0
     },
     {
-      "category": "Network @ ASUS",
+      "category": "TP Link Smart PLUG/",
       "brand": "TP-Link",
-      "product": "Tapo P100(4-pack)",
-      "variant": null,
+      "product": "Tapo P100",
+      "variant": "4-pack",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 42.0
     },
     {
-      "category": "Network @ ASUS",
+      "category": "TP Link USB Hubs",
       "brand": "TP-Link",
-      "product": "UH720",
-      "variant": "7 port USB Hub & Power",
+      "product": "UH720 7 port USB Hub & Power",
+      "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 39.0
     },
     {
-      "category": "Network @ ASUS",
+      "category": "Tranceiver",
       "brand": "TP-Link",
       "product": "MC220L",
-      "variant": "Tranceiver",
+      "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 73.0
     },
     {
-      "category": "Network @ ASUS",
+      "category": "Tranceiver",
       "brand": "TP-Link",
       "product": "MC210CS",
       "variant": null,
@@ -907,7 +1357,7 @@
       "price_sgd": 75.0
     },
     {
-      "category": "Network @ ASUS",
+      "category": "Tranceiver",
       "brand": "TP-Link",
       "product": "MCM200CM",
       "variant": null,
@@ -916,7 +1366,7 @@
       "price_sgd": 75.0
     },
     {
-      "category": "Network @ ASUS",
+      "category": "Tranceiver",
       "brand": "TP-Link",
       "product": "MC112CS",
       "variant": null,
@@ -925,7 +1375,7 @@
       "price_sgd": 42.0
     },
     {
-      "category": "Network @ ASUS",
+      "category": "Tranceiver",
       "brand": "TP-Link",
       "product": "MC111CS",
       "variant": null,
@@ -934,7 +1384,7 @@
       "price_sgd": 42.0
     },
     {
-      "category": "Network @ ASUS",
+      "category": "Tranceiver",
       "brand": "TP-Link",
       "product": "TL FC311B-20",
       "variant": null,
@@ -943,19 +1393,19 @@
       "price_sgd": 58.0
     },
     {
-      "category": "Network @ ASUS",
+      "category": "TP LINK ACCESSORIES",
       "brand": "TP-Link",
-      "product": "UB 500",
-      "variant": "Bluetooth 5.0 Adapter",
+      "product": "UB 500 Bluetooth 5.0 Adapter",
+      "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 12.0
     },
     {
-      "category": "Network @ ASUS",
+      "category": "TP LINK ACCESSORIES",
       "brand": "TP-Link",
-      "product": "US300C",
-      "variant": "Type C USB 3.0 to Lan",
+      "product": "US300C Type C USB 3.0 to Lan",
+      "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 15.0
@@ -963,122 +1413,455 @@
     {
       "category": "TP LINK WIFI MESH",
       "brand": "TP-Link",
-      "product": "Archer NX200",
-      "variant": "AX3000 5G Router",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 259.0
-    },
-    {
-      "category": "TP LINK WIFI MESH",
-      "brand": "TP-Link",
-      "product": "NX510V",
-      "variant": "5G LTE Mesh Router",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 315.0
-    },
-    {
-      "category": "TP LINK WIFI MESH",
-      "brand": "TP-Link",
-      "product": "DECO X20-4G LTE 4G",
+      "product": "Archer BE800 Tri-Band Wifi 7 router",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 139.0
+      "price_sgd": 600.0
     },
     {
       "category": "TP LINK WIFI MESH",
       "brand": "TP-Link",
-      "product": "DECO X50-4G LTE 4G AX3000",
+      "product": "Archer GE800 BE19000 Tri-Band Wi-Fi 7",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 629.0
+    },
+    {
+      "category": "TP LINK WIFI MESH",
+      "brand": "TP-Link",
+      "product": "Archer BE900 TriBand Wifi 7 router",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 738.0
+    },
+    {
+      "category": "TP- LINK NETWORK SWITCH",
+      "brand": "TP-Link",
+      "product": "SG1005D 5 port Gigabit",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 23.0
+    },
+    {
+      "category": "TP- LINK NETWORK SWITCH",
+      "brand": "TP-Link",
+      "product": "SG1008D 8 port gigabit",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 27.0
+    },
+    {
+      "category": "TP- LINK NETWORK SWITCH",
+      "brand": "TP-Link",
+      "product": "SG105 5 port Gigabit",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 26.0
+    },
+    {
+      "category": "TP- LINK NETWORK SWITCH",
+      "brand": "TP-Link",
+      "product": "SG108 8 port Gigabit",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 33.0
+    },
+    {
+      "category": "TP- LINK NETWORK SWITCH",
+      "brand": "TP-Link",
+      "product": "SG116 16 port Gigabit",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 78.0
+    },
+    {
+      "category": "TP- LINK NETWORK SWITCH",
+      "brand": "TP-Link",
+      "product": "SG1016D 16 port Gigabit",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 91.0
+    },
+    {
+      "category": "TP- LINK NETWORK SWITCH",
+      "brand": "TP-Link",
+      "product": "SG1016DE 16 port Gigabit",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 138.0
+    },
+    {
+      "category": "TP- LINK NETWORK SWITCH",
+      "brand": "TP-Link",
+      "product": "SG1024D 24 port Gigabit",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 149.0
     },
     {
-      "category": "TP LINK WIFI MESH",
+      "category": "TP- LINK NETWORK SWITCH",
       "brand": "TP-Link",
-      "product": "DECO X50-5G LTE 5G AX3000",
+      "product": "SG1024DE 24 port Gigabit",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 270.0
+      "price_sgd": 185.0
     },
     {
-      "category": "TP LINK WIFI MESH",
+      "category": "TP- LINK NETWORK SWITCH",
       "brand": "TP-Link",
-      "product": "DECO X80-5G LTE 5g AX6000",
+      "product": "SG1024 24 port Gigabit",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 689.0
+      "price_sgd": 208.0
     },
     {
-      "category": "TP LINK WIFI MESH",
+      "category": "TP- LINK NETWORK SWITCH",
       "brand": "TP-Link",
-      "product": "HALO H80X",
-      "variant": "3 Pack AX3000 WiFi Mesh",
+      "product": "SG1048 48 Port Gigabit",
+      "variant": null,
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 178.0
+      "price_sgd": 485.0
     },
     {
-      "category": "TP LINK WIFI MESH",
+      "category": "TP- LINK NETWORK SWITCH",
       "brand": "TP-Link",
-      "product": "HALO H80X",
-      "variant": "2 Pack AX3000 WiFi Mesh",
+      "product": "SG105E 5 port Gigabit",
+      "variant": null,
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 122.0
+      "price_sgd": 39.0
     },
     {
-      "category": "TP LINK WIFI MESH",
+      "category": "TP- LINK NETWORK SWITCH",
       "brand": "TP-Link",
-      "product": "HALO H70X",
-      "variant": "2PK AX 1800 WiFi Mesh",
+      "product": "SG108E 8 port Gigabit",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 43.0
+    },
+    {
+      "category": "TP- LINK NETWORK SWITCH",
+      "brand": "TP-Link",
+      "product": "SG116E 16 port Gigabit",
+      "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 105.0
     },
     {
-      "category": "TP LINK WIFI MESH",
+      "category": "TP- LINK NETWORK SWITCH",
       "brand": "TP-Link",
-      "product": "HALO H70X",
-      "variant": "3 PK AX 1800 WiFi Mesh",
+      "product": "SG1005P 5 port with 4 port POE+",
+      "variant": null,
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 145.0
+      "price_sgd": 53.0
     },
     {
-      "category": "TP LINK WIFI MESH",
+      "category": "TP- LINK NETWORK SWITCH",
       "brand": "TP-Link",
-      "product": "MR100",
-      "variant": "4G router 300mbps 2 lan port",
+      "product": "SG1005LP 5 port with 4 port POE+",
+      "variant": null,
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 62.0
+      "price_sgd": 53.0
     },
     {
-      "category": "TP LINK WIFI MESH",
+      "category": "TP- LINK NETWORK SWITCH",
       "brand": "TP-Link",
-      "product": "MR105",
-      "variant": "4G router 300mbps 2 lan port",
+      "product": "SG105PE 5 port WITH 4 port POE+",
+      "variant": null,
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 59.0
+      "price_sgd": 70.0
     },
     {
-      "category": "TP LINK WIFI MESH",
+      "category": "TP- LINK NETWORK SWITCH",
       "brand": "TP-Link",
-      "product": "MR6400",
-      "variant": "4G Rtr 3 lan port, 1 nano sim",
+      "product": "SG108PE 8 port with 4port POE",
+      "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 77.0
     },
     {
-      "category": "TP LINK WIFI MESH",
+      "category": "TP- LINK NETWORK SWITCH",
+      "brand": "TP-Link",
+      "product": "SG1008P 8 port with 4port POE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 78.0
+    },
+    {
+      "category": "TP- LINK NETWORK SWITCH",
+      "brand": "TP-Link",
+      "product": "SG1210MP 10 port with 8port POE+",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 143.0
+    },
+    {
+      "category": "TP- LINK NETWORK SWITCH",
+      "brand": "TP-Link",
+      "product": "SG1008MP 8 port with 8p POE+",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 145.0
+    },
+    {
+      "category": "TP- LINK NETWORK SWITCH",
+      "brand": "TP-Link",
+      "product": "SG1016PE 16 port with 8p POE+",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 229.0
+    },
+    {
+      "category": "TP- LINK NETWORK SWITCH",
+      "brand": "TP-Link",
+      "product": "POE150S Injector 48V.......POE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 22.0
+    },
+    {
+      "category": "TP- LINK NETWORK SWITCH",
+      "brand": "TP-Link",
+      "product": "POE160S POE+ Injector",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 33.0
+    },
+    {
+      "category": "TP- LINK NETWORK SWITCH",
+      "brand": "TP-Link",
+      "product": "POE260s POE+ Injector",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 36.0
+    },
+    {
+      "category": "TP- LINK NETWORK SWITCH",
+      "brand": "TP-Link",
+      "product": "POE380s POE+ Injector",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 145.0
+    },
+    {
+      "category": "TP- LINK NETWORK SWITCH",
+      "brand": "TP-Link",
+      "product": "SL1218P 16 Port POE+",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 185.0
+    },
+    {
+      "category": "TP- LINK NETWORK SWITCH",
+      "brand": "TP-Link",
+      "product": "SL1226P 24-Port PoE+",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 208.0
+    },
+    {
+      "category": "TP- LINK NETWORK SWITCH",
+      "brand": "TP-Link",
+      "product": "SG3428 24 port managed Switch",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 268.0
+    },
+    {
+      "category": "TP- LINK NETWORK SWITCH",
+      "brand": "TP-Link",
+      "product": "SG2210MP 10Port 8Port PoE + 150 watts 2 x SFP smart sw",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 215.0
+    },
+    {
+      "category": "TP- LINK NETWORK SWITCH",
+      "brand": "TP-Link",
+      "product": "SX1008 8-Port 10G Multi-Gigabit",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 395.0
+    },
+    {
+      "category": "TP- LINK NETWORK SWITCH",
+      "brand": "TP-Link",
+      "product": "SX105 5-Port 10G Multi-Gigabit",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 315.0
+    },
+    {
+      "category": "SYNOLOGY",
+      "brand": "TP-Link",
+      "product": "OC 200",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 145.0
+    },
+    {
+      "category": "SYNOLOGY",
+      "brand": "TP-Link",
+      "product": "ER605 Gigabit Multi-Wan VPN Router",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 88.0
+    },
+    {
+      "category": "SYNOLOGY",
+      "brand": "TP-Link",
+      "product": "ER7206 Gigabit Multi-Wan VPN Router",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 208.0
+    },
+    {
+      "category": "SYNOLOGY",
+      "brand": "TP-Link",
+      "product": "ER706W Gigabit Multi-Wan VPN Router",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 245.0
+    },
+    {
+      "category": "SYNOLOGY",
+      "brand": "TP-Link",
+      "product": "ER707-M2 Gigabit Multi-Wan VPN Router",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 237.0
+    },
+    {
+      "category": "SYNOLOGY",
+      "brand": "TP-Link",
+      "product": "ER7212PC VpnRouter+10 Port Switch+POE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 308.0
+    },
+    {
+      "category": "SYNOLOGY",
+      "brand": "TP-Link",
+      "product": "ER7217PC Gigabit Multi-Wan VPN Router",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 339.0
+    },
+    {
+      "category": "SYNOLOGY",
+      "brand": "TP-Link",
+      "product": "TX401 10 Gigabit PCIe Network Card",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 79.0
+    },
+    {
+      "category": "SYNOLOGY",
+      "brand": "TP-Link",
+      "product": "TX201 PCI-E 2.5G NETWORK CARD",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 45.0
+    },
+    {
+      "category": "TP Link Range Extender / Access Point",
+      "brand": "TP-Link",
+      "product": "RE505X AX1500 WiFi Range Extender",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 59.0
+    },
+    {
+      "category": "TP Link Range Extender / Access Point",
+      "brand": "TP-Link",
+      "product": "RE605X AX1800 WiFi Range Extender",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 78.0
+    },
+    {
+      "category": "TP Link Range Extender / Access Point",
+      "brand": "TP-Link",
+      "product": "RE705X AX 3000 WiFi Range Extender",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 109.0
+    },
+    {
+      "category": "TP LINK 4G & 5G LTE ROUTERS",
+      "brand": "TP-Link",
+      "product": "MR100 4G router 300mbps 2 lan port",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 62.0
+    },
+    {
+      "category": "TP LINK 4G & 5G LTE ROUTERS",
+      "brand": "TP-Link",
+      "product": "MR105 4G router 300mbps 2 lan port",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 59.0
+    },
+    {
+      "category": "TP LINK 4G & 5G LTE ROUTERS",
+      "brand": "TP-Link",
+      "product": "MR6400 4G Rtr 3 lan port, 1 nano sim",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 77.0
+    },
+    {
+      "category": "TP LINK 4G & 5G LTE ROUTERS",
       "brand": "TP-Link",
       "product": "MR402 LTE 4G Router Dual Band",
       "variant": null,
@@ -1087,532 +1870,487 @@
       "price_sgd": 85.0
     },
     {
-      "category": "TP LINK WIFI MESH",
+      "category": "TP LINK 4G & 5G LTE ROUTERS",
       "brand": "TP-Link",
-      "product": "MR500",
-      "variant": "Router 4G LTE CAT 6 Router",
+      "product": "MR500 Router 4G LTE CAT 6 Router",
+      "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 109.0
     },
     {
-      "category": "TP LINK WIFI MESH",
+      "category": "TP LINK 4G & 5G LTE ROUTERS",
       "brand": "TP-Link",
-      "product": "MR80X",
-      "variant": "AX3000 WiFi 6 Router",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 79.0
-    },
-    {
-      "category": "TP LINK WIFI MESH",
-      "brand": "TP-Link",
-      "product": "MR80X",
-      "variant": "AX3000 WiFi 6 Gigabit Router",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 79.0
-    },
-    {
-      "category": "TP LINK WIFI MESH",
-      "brand": "TP-Link",
-      "product": "MR 80X",
-      "variant": "AX3000 WiFi 6 Router",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 79.0
-    },
-    {
-      "category": "TP LINK WIFI MESH",
-      "brand": "TP-Link",
-      "product": "MR 70X",
-      "variant": "AX1800 WiFi 6 Router",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 58.0
-    },
-    {
-      "category": "TP LINK WIFI MESH",
-      "brand": "TP-Link",
-      "product": "MR50G",
-      "variant": "AC 1900 Dual Band Wifi Router",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 39.0
-    },
-    {
-      "category": "TP LINK WIFI MESH",
-      "brand": "TP-Link",
-      "product": "ME60X",
-      "variant": "Range Extender AX1500 WiFi 6",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 38.0
-    },
-    {
-      "category": "TP LINK WIFI MESH",
-      "brand": "TP-Link",
-      "product": "ME30",
-      "variant": "Range Extender AC1200",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 25.0
-    },
-    {
-      "category": "TP LINK WIFI MESH",
-      "brand": "TP-Link",
-      "product": "MW150US",
-      "variant": "N150 Nano WF USB Adaoter",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 9.9
-    },
-    {
-      "category": "TP LINK WIFI MESH",
-      "brand": "TP-Link",
-      "product": "MW300UM",
-      "variant": "N300 Mini WF USB Adapter",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 12.9
-    },
-    {
-      "category": "TP LINK WIFI MESH",
-      "brand": "TP-Link",
-      "product": "MU6H",
-      "variant": "AC650 Hi Gain WiFi USB Adap",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 15.9
-    },
-    {
-      "category": "TP LINK NETWORK SWITCH",
-      "brand": "TP-Link",
-      "product": "SG1005D",
-      "variant": "5 port Gigabit",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 23.0
-    },
-    {
-      "category": "TP LINK NETWORK SWITCH",
-      "brand": "TP-Link",
-      "product": "SG1008D",
-      "variant": "8 port gigabit",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 27.0
-    },
-    {
-      "category": "TP LINK NETWORK SWITCH",
-      "brand": "TP-Link",
-      "product": "SG105",
-      "variant": "5 port Gigabit",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 26.0
-    },
-    {
-      "category": "TP LINK NETWORK SWITCH",
-      "brand": "TP-Link",
-      "product": "SG108",
-      "variant": "8 port Gigabit",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 33.0
-    },
-    {
-      "category": "TP LINK NETWORK SWITCH",
-      "brand": "TP-Link",
-      "product": "SG116",
-      "variant": "16 port Gigabit",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 78.0
-    },
-    {
-      "category": "TP LINK NETWORK SWITCH",
-      "brand": "TP-Link",
-      "product": "SG1016D",
-      "variant": "16 port Gigabit",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 91.0
-    },
-    {
-      "category": "TP LINK NETWORK SWITCH",
-      "brand": "TP-Link",
-      "product": "SG1016DE",
-      "variant": "16 port Gigabit",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 138.0
-    },
-    {
-      "category": "TP LINK NETWORK SWITCH",
-      "brand": "TP-Link",
-      "product": "SG1024D",
-      "variant": "24 port Gigabit",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 149.0
-    },
-    {
-      "category": "TP LINK NETWORK SWITCH",
-      "brand": "TP-Link",
-      "product": "SG1024DE",
-      "variant": "24 port Gigabit",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 185.0
-    },
-    {
-      "category": "TP LINK NETWORK SWITCH",
-      "brand": "TP-Link",
-      "product": "SG1048",
-      "variant": "48 Port Gigabit",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 485.0
-    },
-    {
-      "category": "TP LINK NETWORK SWITCH",
-      "brand": "TP-Link",
-      "product": "SG105E",
-      "variant": "5 port Gigabit",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 39.0
-    },
-    {
-      "category": "TP LINK NETWORK SWITCH",
-      "brand": "TP-Link",
-      "product": "SG108E",
-      "variant": "8 port Gigabit",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 43.0
-    },
-    {
-      "category": "TP LINK NETWORK SWITCH",
-      "brand": "TP-Link",
-      "product": "SG116E",
-      "variant": "16 port Gigabit",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 105.0
-    },
-    {
-      "category": "TP LINK NETWORK SWITCH",
-      "brand": "TP-Link",
-      "product": "SG1005P",
-      "variant": "5 port with 4 port POE+",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 53.0
-    },
-    {
-      "category": "TP LINK NETWORK SWITCH",
-      "brand": "TP-Link",
-      "product": "SG105PE",
-      "variant": "5 port WITH 4 port POE+",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 70.0
-    },
-    {
-      "category": "TP LINK NETWORK SWITCH",
-      "brand": "TP-Link",
-      "product": "SG108PE",
-      "variant": "8 port with 4port POE",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 77.0
-    },
-    {
-      "category": "TP LINK NETWORK SWITCH",
-      "brand": "TP-Link",
-      "product": "SG1008P",
-      "variant": "8 port with 4port POE",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 78.0
-    },
-    {
-      "category": "TP LINK NETWORK SWITCH",
-      "brand": "TP-Link",
-      "product": "SG1210MP",
-      "variant": "10 port with 8port POE+",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 143.0
-    },
-    {
-      "category": "TP LINK NETWORK SWITCH",
-      "brand": "TP-Link",
-      "product": "SG1008MP",
-      "variant": "8 port with 8p POE+",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 145.0
-    },
-    {
-      "category": "TP LINK NETWORK SWITCH",
-      "brand": "TP-Link",
-      "product": "SG1016PE",
-      "variant": "16 port with 8p POE+",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 229.0
-    },
-    {
-      "category": "TP LINK NETWORK SWITCH",
-      "brand": "TP-Link",
-      "product": "POE150S",
-      "variant": "Injector 48V.......POE",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 22.0
-    },
-    {
-      "category": "TP LINK NETWORK SWITCH",
-      "brand": "TP-Link",
-      "product": "POE160S",
-      "variant": "POE+ Injector",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 33.0
-    },
-    {
-      "category": "TP LINK NETWORK SWITCH",
-      "brand": "TP-Link",
-      "product": "POE260s",
-      "variant": "POE+ Injector",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 36.0
-    },
-    {
-      "category": "TP LINK NETWORK SWITCH",
-      "brand": "TP-Link",
-      "product": "POE380s",
-      "variant": "POE+ Injector",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 145.0
-    },
-    {
-      "category": "TP LINK NETWORK SWITCH",
-      "brand": "TP-Link",
-      "product": "SL1218P",
-      "variant": "16 Port POE+",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 185.0
-    },
-    {
-      "category": "TP LINK NETWORK SWITCH",
-      "brand": "TP-Link",
-      "product": "SL1226P",
-      "variant": "24-Port PoE+",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 208.0
-    },
-    {
-      "category": "TP LINK NETWORK SWITCH",
-      "brand": "TP-Link",
-      "product": "SG3428",
-      "variant": "24 port managed Switch",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 268.0
-    },
-    {
-      "category": "TP LINK NETWORK SWITCH",
-      "brand": "TP-Link",
-      "product": "SG2210MP",
-      "variant": "10Port 8Port PoE +",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 215.0
-    },
-    {
-      "category": "TP LINK NETWORK SWITCH",
-      "brand": "TP-Link",
-      "product": "SX1008",
-      "variant": "8-Port 10G Multi-Gigabit",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 395.0
-    },
-    {
-      "category": "TP LINK NETWORK SWITCH",
-      "brand": "TP-Link",
-      "product": "SX105",
-      "variant": "5-Port 10G Multi-Gigabit",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 315.0
-    },
-    {
-      "category": "TP LINK NETWORK SWITCH",
-      "brand": "TP-Link",
-      "product": "MS108G",
-      "variant": "8 Port Gb Desktop Switch",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 20.0
-    },
-    {
-      "category": "TP LINK NETWORK SWITCH",
-      "brand": "TP-Link",
-      "product": "MS105G",
-      "variant": "5 Port GB Desktop Switch",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 17.0
-    },
-    {
-      "category": "TP LINK NETWORK SWITCH",
-      "brand": "TP-Link",
-      "product": "GS305P",
-      "variant": "5 port gigabit 4POE",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 55.0
-    },
-    {
-      "category": "TP LINK NETWORK SWITCH",
-      "brand": "TP-Link",
-      "product": "GS308",
-      "variant": "8 port gigabit",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 49.0
-    },
-    {
-      "category": "TP LINK NETWORK SWITCH",
-      "brand": "TP-Link",
-      "product": "GS308P",
-      "variant": "8 port gigabit, 4 POE",
+      "product": "DECO X20-4G LTE 4G",
+      "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 139.0
     },
     {
-      "category": "TP LINK NETWORK SWITCH",
+      "category": "TP LINK 4G & 5G LTE ROUTERS",
       "brand": "TP-Link",
-      "product": "GS316EP",
-      "variant": "16 port gigabit",
+      "product": "DECO X50-4G LTE 4G AX3000",
+      "variant": null,
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 409.0
+      "price_sgd": 149.0
     },
     {
-      "category": "TP LINK NETWORK SWITCH",
+      "category": "TP LINK 4G & 5G LTE ROUTERS",
       "brand": "TP-Link",
-      "product": "GS316EP",
-      "variant": "16 port POE+",
+      "product": "DECO X50-5G LTE 5G AX3000",
+      "variant": null,
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 180.0
+      "price_sgd": 270.0
     },
     {
-      "category": "TP LINK NETWORK SWITCH",
+      "category": "TP LINK 4G & 5G LTE ROUTERS",
       "brand": "TP-Link",
-      "product": "GS324T",
-      "variant": "26port Gigabit Smart",
+      "product": "DECO X80-5G LTE 5g AX6000",
+      "variant": null,
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 399.0
+      "price_sgd": 689.0
     },
     {
-      "category": "TP LINK NETWORK SWITCH",
+      "category": "TP LINK 4G & 5G LTE ROUTERS",
       "brand": "TP-Link",
-      "product": "GS5424G",
-      "variant": "24 Port Web Smart with 4 SFP",
+      "product": "NX510V 5G LTE Mesh Router",
+      "variant": null,
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 429.0
+      "price_sgd": 315.0
     },
     {
-      "category": "TP LINK NETWORK SWITCH",
+      "category": "TP LINK 4G & 5G LTE ROUTERS",
       "brand": "TP-Link",
-      "product": "GS108LP",
-      "variant": "8 Port X POE+ @60W",
+      "product": "Archer NX200 AX3000 5G Router",
+      "variant": null,
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 185.0
+      "price_sgd": 259.0
     },
     {
-      "category": "TP LINK NETWORK SWITCH",
+      "category": "TP LINK 4G MOBILE ROUTERS",
       "brand": "TP-Link",
-      "product": "GS116LP",
-      "variant": "16 Port x POE+ @76",
+      "product": "M7650 600Mbps LTE Advance mobil wfi",
+      "variant": null,
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 285.0
+      "price_sgd": 135.0
     },
     {
-      "category": "TP LINK NETWORK SWITCH",
+      "category": "TP LINK 4G MOBILE ROUTERS",
       "brand": "TP-Link",
-      "product": "GS116PP",
-      "variant": "16 Port x POE+ @18",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 319.0
-    },
-    {
-      "category": "TP LINK NETWORK SWITCH",
-      "brand": "NETGEAR",
-      "product": "GS316EP",
-      "variant": "16 port POE+ 180W",
-      "bundle_cpu": null,
-      "warranty": null,
-      "price_sgd": 389.0
-    },
-    {
-      "category": "TP LINK NETWORK SWITCH",
-      "brand": "NETGEAR",
-      "product": "GS308T",
-      "variant": "8 port smart managed",
+      "product": "M7450 300Mbps LTE Advanve mobil wfi",
+      "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 118.0
     },
     {
-      "category": "M.2 enclo sures",
-      "brand": "ASUS",
-      "product": "UE306",
-      "variant": "USB A to Gigabit lan",
+      "category": "TP LINK 4G MOBILE ROUTERS",
+      "brand": "TP-Link",
+      "product": "M7350 Mobile Wifi AC600 Dualbd rechrg",
+      "variant": null,
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 15.0
+      "price_sgd": 70.0
     },
     {
-      "category": "M.2 enclo sures",
-      "brand": "TP LINK",
-      "product": "SG108-M2",
-      "variant": "8 Port 2.5G Multi Gigabit",
+      "category": "TP LINK 4G MOBILE ROUTERS",
+      "brand": "TP-Link",
+      "product": "M7200 Moble Wifi rechargeable battery",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 62.0
+    },
+    {
+      "category": "TP LINK POWER LINE",
+      "brand": "TP-Link",
+      "product": "PA 7017 Kit Av 1000 PowerLine",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 61.0
+    },
+    {
+      "category": "TP LINK POWER LINE",
+      "brand": "TP-Link",
+      "product": "PA 7017P Kit Av 1000 PowerLine",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 65.0
+    },
+    {
+      "category": "TP LINK POWER LINE",
+      "brand": "TP-Link",
+      "product": "PA9020P Kit Av2000 GB Passth",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 98.0
+    },
+    {
+      "category": "TP LINK POWER LINE",
+      "brand": "TP-Link",
+      "product": "WPA 4220KIT Av600 WiFi Power Line",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 68.0
+    },
+    {
+      "category": "TP LINK POWER LINE",
+      "brand": "TP-Link",
+      "product": "WPA7517 Kit Av 1000 Gb AC Wifi",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 85.0
+    },
+    {
+      "category": "TP LINK POWER LINE",
+      "brand": "TP-Link",
+      "product": "WPA8631P KIT Av1300 GB Passthr WiFi",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 128.0
+    },
+    {
+      "category": "TP LINK POWER LINE",
+      "brand": "TP-Link",
+      "product": "WPA8631P Av1300 GB Passthr WiFi",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 87.0
+    },
+    {
+      "category": "TP LINK POWER LINE",
+      "brand": "TP-Link",
+      "product": "PA 4010KIT AV600 PowerLine",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.0
+    },
+    {
+      "category": "SURVEILLANCE TP LINK NVR VIGI (H.265)",
+      "brand": "TP-Link",
+      "product": "VIGI NVR1008H H.265 8 Channel",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 109.0
+    },
+    {
+      "category": "SURVEILLANCE TP LINK NVR VIGI (H.265)",
+      "brand": "TP-Link",
+      "product": "VIGI NVR1016H H.265 16 Channel Record",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 149.0
+    },
+    {
+      "category": "SURVEILLANCE TP LINK NVR VIGI (H.265)",
+      "brand": "TP-Link",
+      "product": "VIGI NVR1004H-4P Network Video Recorder 4 Channel with POE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 115.0
+    },
+    {
+      "category": "SURVEILLANCE TP LINK NVR VIGI (H.265)",
+      "brand": "TP-Link",
+      "product": "VIGI NVR1008H-8MP",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 172.0
+    },
+    {
+      "category": "DLINK NETWORK SWITCH",
+      "brand": "Netgear",
+      "product": "GS305P 5 port gigabit 4POE 55",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 99.0
+    },
+    {
+      "category": "DLINK NETWORK SWITCH",
+      "brand": "Netgear",
+      "product": "GS308 8 port gigabit",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 49.0
+    },
+    {
+      "category": "DLINK NETWORK SWITCH",
+      "brand": "Netgear",
+      "product": "GS308P 8 port gigabit, 4 POE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 139.0
+    },
+    {
+      "category": "DLINK NETWORK SWITCH",
+      "brand": "Netgear",
+      "product": "GS316EP 16 port gigabit",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 409.0
+    },
+    {
+      "category": "DLINK NETWORK SWITCH",
+      "brand": "Netgear",
+      "product": "JGS524 24 port gigabit",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 259.0
+    },
+    {
+      "category": "NETGEAR POE/POE+ Gigabit",
+      "brand": "Netgear",
+      "product": "GS108LP 8 Port X POE+ @60W",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 185.0
+    },
+    {
+      "category": "NETGEAR POE/POE+ Gigabit",
+      "brand": "Netgear",
+      "product": "GS116LP 16 Port x POE+ @76",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 285.0
+    },
+    {
+      "category": "NETGEAR POE/POE+ Gigabit",
+      "brand": "Netgear",
+      "product": "GS116PP 16 Port x POE+ @18",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 319.0
+    },
+    {
+      "category": "NETGEAR POE/POE+ Gigabit",
+      "brand": "Netgear",
+      "product": "GS316EP 16 port POE+ 180W",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 389.0
+    },
+    {
+      "category": "NETGEAR Smart Managed Pro Gigabit S350",
+      "brand": "Netgear",
+      "product": "GS308T 8 port smart managed",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 118.0
+    },
+    {
+      "category": "NETGEAR Smart Managed Pro Gigabit S350",
+      "brand": "Netgear",
+      "product": "GS324T 26port Gigabit Smart",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 399.0
+    },
+    {
+      "category": "NETWORK @ EDIMAX",
+      "brand": "Edimax",
+      "product": "GS 5424G 24 Port Web Smart with 4 SFP",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 429.0
+    },
+    {
+      "category": "MERCUSYS by TP-Link",
+      "brand": "Mercusys",
+      "product": "MR 80X WiFi 6 Router AX3000",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 79.0
+    },
+    {
+      "category": "MERCUSYS by TP-Link",
+      "brand": "Mercusys",
+      "product": "HALO H80X",
+      "variant": "3 Pack AX3000 WiFi Mesh",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 178.0
+    },
+    {
+      "category": "MERCUSYS by TP-Link",
+      "brand": "Mercusys",
+      "product": "HALO H80X",
+      "variant": "2 Pack AX3000 WiFi Mesh",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 122.0
+    },
+    {
+      "category": "MERCUSYS by TP-Link",
+      "brand": "Mercusys",
+      "product": "HALO H70X",
+      "variant": "2PK AX 1800 WiFi Mesh",
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 105.0
+    },
+    {
+      "category": "MERCUSYS by TP-Link",
+      "brand": "Mercusys",
+      "product": "HALO H70X",
+      "variant": "3 PK AX 1800 WiFi Mesh",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 145.0
     },
     {
-      "category": "SYNOLOGY",
-      "brand": "SYNOLOGY",
-      "product": "Network Video Recorder 8 Channel with POE",
-      "variant": "MT110",
+      "category": "MERCUSYS by TP-Link",
+      "brand": "Mercusys",
+      "product": "MR80X AX 3000 WiFi 6 Gigabit Router",
+      "variant": null,
       "bundle_cpu": null,
       "warranty": null,
-      "price_sgd": 36.0
+      "price_sgd": 79.0
+    },
+    {
+      "category": "MERCUSYS by TP-Link",
+      "brand": "Mercusys",
+      "product": "MR 70X AX1800 WiFi 6 Router",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 58.0
+    },
+    {
+      "category": "MERCUSYS by TP-Link",
+      "brand": "Mercusys",
+      "product": "MR50G AC 1900 Dual Band Wifi Router",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 39.0
+    },
+    {
+      "category": "MERCUSYS by TP-Link",
+      "brand": "Mercusys",
+      "product": "ME60X Range Extender AX1500 WiFi 6",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 38.0
+    },
+    {
+      "category": "MERCUSYS by TP-Link",
+      "brand": "Mercusys",
+      "product": "ME30 Range Extender AC1200",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 25.0
+    },
+    {
+      "category": "MERCUSYS by TP-Link",
+      "brand": "Mercusys",
+      "product": "MW150US N150 Nano WF USB Adaoter",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 9.9
+    },
+    {
+      "category": "MERCUSYS by TP-Link",
+      "brand": "Mercusys",
+      "product": "MW300UM N300 Mini WF USB Adapter",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 12.9
+    },
+    {
+      "category": "MERCUSYS by TP-Link",
+      "brand": "Mercusys",
+      "product": "MU6H AC650 Hi Gain WiFi USB Adap",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 15.9
+    },
+    {
+      "category": "MERCUSYS by TP-Link",
+      "brand": "Mercusys",
+      "product": "MS108G 8 Port Gb Desktop Switch",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 20.0
+    },
+    {
+      "category": "MERCUSYS by TP-Link",
+      "brand": "Mercusys",
+      "product": "MS105G 5 Port GB Desktop Switch",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 17.0
+    },
+    {
+      "category": "NETWORK @ ASUS",
+      "brand": "TP-Link",
+      "product": "UE306 USB A to Gigabit lan",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 15.0
+    },
+    {
+      "category": "NETWORK @ ASUS",
+      "brand": "TP-Link",
+      "product": "UE330",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 24.0
     },
     {
       "category": "TP LINK WIFI MESH",
-      "brand": "TP LINK",
-      "product": "SG105-M2",
-      "variant": "5 Port 2.5G Multi Gigabi",
+      "brand": "TP-Link",
+      "product": "SG108-M2 8 Port 2.5G Multi Gigabit",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 145.0
+    },
+    {
+      "category": "TP LINK WIFI MESH",
+      "brand": "TP-Link",
+      "product": "SG105-M2 5 Port 2.5G Multi Gigabi",
+      "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 85.0
@@ -1620,17 +2358,26 @@
     {
       "category": "SYNOLOGY",
       "brand": "VIGI",
-      "product": "VIGI NVR1108H-W",
-      "variant": "8 Channel Wi-fi Network Video recorder",
+      "product": "VIGI NVR1108H-W 8 Channel Wi-fi Network Video recorder",
+      "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 165.0
     },
     {
       "category": "DLINK NETWORK SWITCH",
-      "brand": "D-Link",
-      "product": "MB112-4G",
-      "variant": "4G Router",
+      "brand": "Mercusys",
+      "product": "MT110 Mobile Wifi Router",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 36.0
+    },
+    {
+      "category": "DLINK NETWORK SWITCH",
+      "brand": "Mercusys",
+      "product": "MB112-4G 4G Router",
+      "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 49.0
@@ -1638,6 +2385,6 @@
   ],
   "numeric_tokens_in_source": 306,
   "status": "quarantined",
-  "quarantine_reason": "numeric_recall: 181/306 = 0.59; rows_grounded: 104/181 not found in source: Deco BE85(1-pack) = 93, Deco BE85(2-pack) = 98, Deco BE85(3-pack) = 1020; prices_covered: 169/272 source prices covered",
-  "raw_response": "{\"rows\":[{\"category\":\"Network @ ASUS\",\"brand\":\"ASUS\",\"product\":\"RT-AX 53U AX1800 Dual Band\",\"price_sgd\":93},{\"category\":\"Network @ ASUS\",\"brand\":\"ASUS\",\"product\":\"RT-AX 1800 HP\",\"price_sgd\":98},{\"category\":\"Network @ ASUS\",\"brand\":\"ASUS\",\"product\":\"RT-AX 57 Gigabit Router\",\"price_sgd\":145},{\"category\":\"Network @ ASUS\",\"brand\":\"ASUS\",\"product\":\"RT-AX5400 Router\",\"price_sgd\":243},{\"category\":\"Network @ ASUS\",\"brand\":\"ASUS\",\"product\":\"TUF-AX4200 Router\",\"price_sgd\":208},{\"category\":\"Network @ ASUS\",\"brand\":\"ASUS\",\"product\":\"TUF-AX5400 Gamg Router AX5400\",\"price_sgd\":270},{\"category\":\"Network @ ASUS\",\"brand\":\"ASUS\",\"product\":\"TUF-AX6000 Gamg Router AX5400\",\"price_sgd\":268},{\"category\":\"Network @ ASUS\",\"brand\":\"ASUS\",\"product\":\"ROG Rapture GT-AX6000 WIFI6 Router\",\"price_sgd\":449},{\"category\":\"TP LINK WIFI MESH\",\"brand\":\"TP LINK\",\"product\":\"Deco BE85(1-pack)\",\"price_sgd\":93},{\"category\":\"TP LINK WIFI MESH\",\"brand\":\"TP LINK\",\"product\":\"Deco BE85(2-pack)\",\"price_sgd\":98},{\"category\":\"TP LINK WIFI MESH\",\"brand\":\"TP LINK\",\"product\":\"Deco BE85(3-pack)\",\"price_sgd\":1020},{\"category\":\"SYNOLOGY\",\"brand\":\"Synology\",\"product\":\"Synology DS223J\",\"price_sgd\":639},{\"category\":\"SYNOLOGY\",\"brand\":\"Synology\",\"product\":\"Synology DS223\",\"price_sgd\":1465},{\"category\":\"SYNOLOGY\",\"brand\":\"Synology\",\"product\":\"Synology DS423\",\"price_sgd\":449},{\"category\":\"SYNOLOGY\",\"brand\":\"Synology\",\"product\":\"Synology DS423+\",\"price_sgd\":659},{\"category\":\"SYNOLOGY\",\"brand\":\"Synology\",\"product\":\"Synology DS723+\",\"price_sgd\":895},{\"category\":\"SYNOLOGY\",\"brand\":\"Synology\",\"product\":\"Synology DS923+\",\"price_sgd\":139},{\"category\":\"SYNOLOGY\",\"brand\":\"Synology\",\"product\":\"Synology DS1522+\",\"price_sgd\":270},{\"category\":\"SYNOLOGY\",\"brand\":\"Synology\",\"product\":\"Synology DS1618+\",\"price_sgd\":375},{\"category\":\"SYNOLOGY\",\"brand\":\"Synology\",\"product\":\"Synology DS1621+\",\"price_sgd\":1289},{\"category\":\"SYNOLOGY\",\"brand\":\"Synology\",\"product\":\"Synology D1819+\",\"price_sgd\":379},{\"category\":\"SYNOLOGY\",\"brand\":\"Synology\",\"product\":\"Synology 1821+\",\"price_sgd\":293},{\"category\":\"SYNOLOGY\",\"brand\":\"Synology\",\"product\":\"Synology Bee Station 4T\",\"price_sgd\":399},{\"category\":\"SYNOLOGY\",\"brand\":\"Synology\",\"product\":\"Synology Camera Lic\",\"price_sgd\":79},{\"category\":\"SYNOLOGY\",\"brand\":\"Synology\",\"product\":\"Synology RS822+ 1U\",\"price_sgd\":219},{\"category\":\"SYNOLOGY\",\"brand\":\"Synology\",\"product\":\"Synology RS1221RP 2U\",\"price_sgd\":239},{\"category\":\"DLINK NETWORK SWITCH\",\"brand\":\"D-Link\",\"product\":\"DGS-105GL 5 port GB Switch (Metal)\",\"price_sgd\":259},{\"category\":\"DLINK NETWORK SWITCH\",\"brand\":\"D-Link\",\"product\":\"DGS-108GL 8 port GB Switch (Metal)\",\"price_sgd\":369},{\"category\":\"DLINK NETWORK SWITCH\",\"brand\":\"D-Link\",\"product\":\"DGS-1005A 5-port GB Switch\",\"price_sgd\":455},{\"category\":\"DLINK NETWORK SWITCH\",\"brand\":\"D-Link\",\"product\":\"DGS-1008A 8-port GB Switch\",\"price_sgd\":529},{\"category\":\"DLINK NETWORK SWITCH\",\"brand\":\"D-Link\",\"product\":\"DGS-1016S 16-Port GB Switch\",\"price_sgd\":668},{\"category\":\"DLINK NETWORK SWITCH\",\"brand\":\"D-Link\",\"product\":\"DMS 106XT 10G & 2.5G Gigabit Switch\",\"price_sgd\":675},{\"category\":\"DLINK NETWORK SWITCH\",\"brand\":\"D-Link\",\"product\":\"DMS F109XS 9 port/2.5G/10G\",\"price_sgd\":809},{\"category\":\"DLINK NETWORK SWITCH\",\"brand\":\"D-Link\",\"product\":\"DGS 1005P 5 Port GB POE Switch\",\"price_sgd\":1025},{\"category\":\"DLINK NETWORK SWITCH\",\"brand\":\"D-Link\",\"product\":\"DGS 1008P 8 port POE Switch\",\"price_sgd\":1289},{\"category\":\"DLINK NETWORK SWITCH\",\"brand\":\"D-Link\",\"product\":\"DGS 1008MP POE 8 port\",\"price_sgd\":1579},{\"category\":\"DLINK NETWORK SWITCH\",\"brand\":\"D-Link\",\"product\":\"DGS 1005P 5 Port GB POE Switch\",\"price_sgd\":2298},{\"category\":\"DLINK NETWORK SWITCH\",\"brand\":\"D-Link\",\"product\":\"DWA-192-B1 AC 1900 USB 3.0\",\"price_sgd\":395},{\"category\":\"DLINK NETWORK SWITCH\",\"brand\":\"D-Link\",\"product\":\"DWA-X1850 AX1800 Wi-Fi 6 USB\",\"price_sgd\":79},{\"category\":\"DLINK NETWORK SWITCH\",\"brand\":\"D-Link\",\"product\":\"DWA-X582/E AX3000 Wi-Fi 6 PCle with BT 5.\",\"price_sgd\":1289},{\"category\":\"DLINK NETWORK SWITCH\",\"brand\":\"D-Link\",\"product\":\"DCS 8330LH 2MP Wifi Camera\",\"price_sgd\":336},{\"category\":\"DLINK NETWORK SWITCH\",\"brand\":\"D-Link\",\"product\":\"DCS 8300LHv2120° FOV wide angle WiFi\",\"price_sgd\":129},{\"category\":\"DLINK NETWORK SWITCH\",\"brand\":\"D-Link\",\"product\":\"DCS 8302LH 135° FOV in/out door Wifi/Lan\",\"price_sgd\":137},{\"category\":\"DLINK NETWORK SWITCH\",\"brand\":\"D-Link\",\"product\":\"DWR- 910M 4G LTE USB Mobile Router\",\"price_sgd\":255},{\"category\":\"DLINK NETWORK SWITCH\",\"brand\":\"D-Link\",\"product\":\"DWR- 930M 4G LTE Mobile Router\",\"price_sgd\":325},{\"category\":\"DLINK NETWORK SWITCH\",\"brand\":\"D-Link\",\"product\":\"DWR-M905 N300 4G Wireless LTE Router\",\"price_sgd\":439},{\"category\":\"DLINK NETWORK SWITCH\",\"brand\":\"D-Link\",\"product\":\"DWR-M 930 4G LTE N300 Router\",\"price_sgd\":539},{\"category\":\"DLINK NETWORK SWITCH\",\"brand\":\"D-Link\",\"product\":\"DWR- 953 V2 4G LTE 1200 Router\",\"price_sgd\":419},{\"category\":\"DLINK NETWORK SWITCH\",\"brand\":\"D-Link\",\"product\":\"DWR- U2000 5 G Mobile HotSpot\",\"price_sgd\":102},{\"category\":\"DLINK NETWORK SWITCH\",\"brand\":\"D-Link\",\"product\":\"M30 AX3000 Mesh Router\",\"price_sgd\":185},{\"category\":\"DLINK NETWORK SWITCH\",\"brand\":\"D-Link\",\"product\":\"E15 WiFi 6 Range Extender\",\"price_sgd\":295},{\"category\":\"DLINK NETWORK SWITCH\",\"brand\":\"D-Link\",\"product\":\"DBT-F122 Nano BT 5.0 Dongle\",\"price_sgd\":168},{\"category\":\"DLINK NETWORK SWITCH\",\"brand\":\"D-Link\",\"product\":\"EAP772 2.5G TriBand WiFi 7 AP\",\"price_sgd\":227},{\"category\":\"DLINK NETWORK SWITCH\",\"brand\":\"D-Link\",\"product\":\"EAP670 AX5400 WiFi 6 AP\",\"price_sgd\":275},{\"category\":\"DLINK NETWORK SWITCH\",\"brand\":\"D-Link\",\"product\":\"EAP660hd AX3600 WiFi 6 AP\",\"price_sgd\":68},{\"category\":\"DLINK NETWORK SWITCH\",\"brand\":\"D-Link\",\"product\":\"EAP 650 AX3000 WiFi 6 AP\",\"price_sgd\":79},{\"category\":\"DLINK NETWORK SWITCH\",\"brand\":\"D-Link\",\"product\":\"EAP 650 DESKTOP AX3000 AP\",\"price_sgd\":149},{\"category\":\"DLINK NETWORK SWITCH\",\"brand\":\"D-Link\",\"product\":\"EAP 650wa lIN WALL AX3000 WiFi 6 AP\",\"price_sgd\":189},{\"category\":\"DLINK NETWORK SWITCH\",\"brand\":\"D-Link\",\"product\":\"EAP 653 AX3000\",\"price_sgd\":112},{\"category\":\"DLINK NETWORK SWITCH\",\"brand\":\"D-Link\",\"product\":\"EAP620hd AX1800 WiFi 6 AP\",\"price_sgd\":168},{\"category\":\"DLINK NETWORK SWITCH\",\"brand\":\"D-Link\",\"product\":\"EAP610 AX1800 WiFi 6 AP\",\"price_sgd\":175},{\"category\":\"DLINK NETWORK SWITCH\",\"brand\":\"D-Link\",\"product\":\"EAP615Wal Wall AX1800 WiFi 6 AP\",\"price_sgd\":258},{\"category\":\"DLINK NETWORK SWITCH\",\"brand\":\"D-Link\",\"product\":\"EAP245 AC1750 DualBand AP\",\"price_sgd\":118},{\"category\":\"DLINK NETWORK SWITCH\",\"brand\":\"D-Link\",\"product\":\"TWS202 managed POE + Switch\",\"price_sgd\":345},{\"category\":\"DLINK NETWORK SWITCH\",\"brand\":\"D-Link\",\"product\":\"Archer BE230 Router BE3600 Wifi7 Rtr\",\"price_sgd\":150},{\"category\":\"DLINK NETWORK SWITCH\",\"brand\":\"D-Link\",\"product\":\"Archer GE550 BE9300 Triband WiFi 7\",\"price_sgd\":325},{\"category\":\"DLINK NETWORK SWITCH\",\"brand\":\"D-Link\",\"product\":\"Archer BE550Pro Triband Wifi 7\",\"price_sgd\":335},{\"category\":\"DLINK NETWORK SWITCH\",\"brand\":\"NETGEAR\",\"product\":\"GS305 5 port gigabit switch\",\"price_sgd\":38}]}\n\n{\"rows\": [{\"category\": \"Network @ ASUS\", \"brand\": \"TP-Link\", \"product\": \"Archer BE800\", \"variant\": \"Tri-Band Wifi 7 router\", \"price_sgd\": 600}, {\"category\": \"Network @ ASUS\", \"brand\": \"TP-Link\", \"product\": \"Archer BE800\", \"variant\": \"OC 200\", \"price_sgd\": 145}, {\"category\": \"Network @ ASUS\", \"brand\": \"TP-Link\", \"product\": \"Archer GE800\", \"variant\": \"BE19000 Tri-Band Wi-Fi 7\", \"price_sgd\": 629}, {\"category\": \"Network @ ASUS\", \"brand\": \"TP-Link\", \"product\": \"Archer GE800\", \"variant\": \"ER605\", \"price_sgd\": 88}, {\"category\": \"Network @ ASUS\", \"brand\": \"TP-Link\", \"product\": \"Archer BE900\", \"variant\": \"TriBand Wifi 7 router\", \"price_sgd\": 738}, {\"category\": \"Network @ ASUS\", \"brand\": \"TP-Link\", \"product\": \"Archer BE900\", \"variant\": \"ER7206\", \"price_sgd\": 208}, {\"category\": \"Network @ ASUS\", \"brand\": \"TP-Link\", \"product\": \"T600UB Nano\", \"variant\": \"AC600 & BT 4.2 USB\", \"price_sgd\": 15}, {\"category\": \"Network @ ASUS\", \"brand\": \"TP-Link\", \"product\": \"Archer TX20U\", \"variant\": \"AX1800 WF6 USB\", \"price_sgd\": 36}, {\"category\": \"Network @ ASUS\", \"brand\": \"TP-Link\", \"product\": \"Archer TX20U+\", \"variant\": \"AX1800 WF6 2ANTENA USB\", \"price_sgd\": 39}, {\"category\": \"Network @ ASUS\", \"brand\": \"TP-Link\", \"product\": \"Archer TX20UH\", \"variant\": \"AX1800 USB\", \"price_sgd\": 62}, {\"category\": \"Network @ ASUS\", \"brand\": \"TP-Link\", \"product\": \"Archer TX50UH\", \"variant\": \"AX3000 USB Hi Gain\", \"price_sgd\": 76}, {\"category\": \"Network @ ASUS\", \"brand\": \"TP-Link\", \"product\": \"Archer T3U\", \"variant\": null, \"price_sgd\": 23}, {\"category\": \"Network @ ASUS\", \"brand\": \"TP-Link\", \"product\": \"T1300U Nano\", \"variant\": null, \"price_sgd\": 19}, {\"category\": \"Network @ ASUS\", \"brand\": \"TP-Link\", \"product\": \"Archer T4U\", \"variant\": null, \"price_sgd\": 28}, {\"category\": \"Network @ ASUS\", \"brand\": \"TP-Link\", \"product\": \"Archer T4U Plus\", \"variant\": null, \"price_sgd\": 33}, {\"category\": \"Network @ ASUS\", \"brand\": \"TP-Link\", \"product\": \"Archer TBE400E\", \"variant\": \"BE6500 WiFi 7 PCIe\", \"price_sgd\": 70}, {\"category\": \"Network @ ASUS\", \"brand\": \"TP-Link\", \"product\": \"Archer TBE550E\", \"variant\": \"BE9300 WiFi 7 PCIe\", \"price_sgd\": 99}, {\"category\": \"Network @ ASUS\", \"brand\": \"TP-Link\", \"product\": \"TX401\", \"variant\": \"10 Gigabit PCIe Network Card\", \"price_sgd\": 72}, {\"category\": \"Network @ ASUS\", \"brand\": \"TP-Link\", \"product\": \"TX401\", \"variant\": \"SG1016D\", \"price_sgd\": 91}, {\"category\": \"Network @ ASUS\", \"brand\": \"TP-Link\", \"product\": \"TX201\", \"variant\": \"PCI-E 2.5G NETWORK CARD\", \"price_sgd\": 43}, {\"category\": \"Network @ ASUS\", \"brand\": \"TP-Link\", \"product\": \"TX201\", \"variant\": \"SG1024\", \"price_sgd\": 208}, {\"category\": \"Network @ ASUS\", \"brand\": \"TP-Link\", \"product\": \"TG 3468\", \"variant\": \"PCIe Gigabit network card\", \"price_sgd\": 18}, {\"category\": \"Network @ ASUS\", \"brand\": \"TP-Link\", \"product\": \"TG 3468\", \"variant\": \"SG1048\", \"price_sgd\": 485}, {\"category\": \"Network @ ASUS\", \"brand\": \"TP-Link\", \"product\": \"Tapo P110\", \"variant\": null, \"price_sgd\": 15}, {\"category\": \"Network @ ASUS\", \"brand\": \"TP-Link\", \"product\": \"Tapo P110(2-pack)\", \"variant\": null, \"price_sgd\": 29}, {\"category\": \"Network @ ASUS\", \"brand\": \"TP-Link\", \"product\": \"Tapo P110(4-pack)\", \"variant\": null, \"price_sgd\": 53}, {\"category\": \"Network @ ASUS\", \"brand\": \"TP-Link\", \"product\": \"Tapo P100\", \"variant\": null, \"price_sgd\": 11}, {\"category\": \"Network @ ASUS\", \"brand\": \"TP-Link\", \"product\": \"Tapo P100(2-pack)\", \"variant\": null, \"price_sgd\": 22}, {\"category\": \"Network @ ASUS\", \"brand\": \"TP-Link\", \"product\": \"Tapo P100(4-pack)\", \"variant\": null, \"price_sgd\": 42}, {\"category\": \"Network @ ASUS\", \"brand\": \"TP-Link\", \"product\": \"UH720\", \"variant\": \"7 port USB Hub & Power\", \"price_sgd\": 39}, {\"category\": \"Network @ ASUS\", \"brand\": \"TP-Link\", \"product\": \"MC220L\", \"variant\": \"Tranceiver\", \"price_sgd\": 73}, {\"category\": \"Network @ ASUS\", \"brand\": \"TP-Link\", \"product\": \"MC210CS\", \"variant\": null, \"price_sgd\": 75}, {\"category\": \"Network @ ASUS\", \"brand\": \"TP-Link\", \"product\": \"MCM200CM\", \"variant\": null, \"price_sgd\": 75}, {\"category\": \"Network @ ASUS\", \"brand\": \"TP-Link\", \"product\": \"MC112CS\", \"variant\": null, \"price_sgd\": 42}, {\"category\": \"Network @ ASUS\", \"brand\": \"TP-Link\", \"product\": \"MC111CS\", \"variant\": null, \"price_sgd\": 42}, {\"category\": \"Network @ ASUS\", \"brand\": \"TP-Link\", \"product\": \"TL FC311B-20\", \"variant\": null, \"price_sgd\": 58}, {\"category\": \"Network @ ASUS\", \"brand\": \"TP-Link\", \"product\": \"UB 500\", \"variant\": \"Bluetooth 5.0 Adapter\", \"price_sgd\": 12}, {\"category\": \"Network @ ASUS\", \"brand\": \"TP-Link\", \"product\": \"US300C\", \"variant\": \"Type C USB 3.0 to Lan\", \"price_sgd\": 15}, {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"Archer NX200\", \"variant\": \"AX3000 5G Router\", \"price_sgd\": 259}, {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"NX510V\", \"variant\": \"5G LTE Mesh Router\", \"price_sgd\": 315}, {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"DECO X20-4G LTE 4G\", \"variant\": null, \"price_sgd\": 139}, {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"DECO X50-4G LTE 4G AX3000\", \"variant\": null, \"price_sgd\": 149}, {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"DECO X50-5G LTE 5G AX3000\", \"variant\": null, \"price_sgd\": 270}, {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"DECO X80-5G LTE 5g AX6000\", \"variant\": null, \"price_sgd\": 689}, {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"HALO H80X\", \"variant\": \"3 Pack AX3000 WiFi Mesh\", \"price_sgd\": 178}, {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"HALO H80X\", \"variant\": \"2 Pack AX3000 WiFi Mesh\", \"price_sgd\": 122}, {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"HALO H70X\", \"variant\": \"2PK AX 1800 WiFi Mesh\", \"price_sgd\": 105}, {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"HALO H70X\", \"variant\": \"3 PK AX 1800 WiFi Mesh\", \"price_sgd\": 145}, {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"MR100\", \"variant\": \"4G router 300mbps 2 lan port\", \"price_sgd\": 62}, {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"MR105\", \"variant\": \"4G router 300mbps 2 lan port\", \"price_sgd\": 59}, {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"MR6400\", \"variant\": \"4G Rtr 3 lan port, 1 nano sim\", \"price_sgd\": 77}, {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"MR402 LTE 4G Router Dual Band\", \"variant\": null, \"price_sgd\": 85}, {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"MR500\", \"variant\": \"Router 4G LTE CAT 6 Router\", \"price_sgd\": 109}, {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"MR80X\", \"variant\": \"AX3000 WiFi 6 Router\", \"price_sgd\": 79}, {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"MR80X\", \"variant\": \"AX3000 WiFi 6 Gigabit Router\", \"price_sgd\": 79}, {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"MR 80X\", \"variant\": \"AX3000 WiFi 6 Router\", \"price_sgd\": 79}, {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"MR 70X\", \"variant\": \"AX1800 WiFi 6 Router\", \"price_sgd\": 58}, {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"MR50G\", \"variant\": \"AC 1900 Dual Band Wifi Router\", \"price_sgd\": 39}, {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"ME60X\", \"variant\": \"Range Extender AX1500 WiFi 6\", \"price_sgd\": 38}, {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"ME30\", \"variant\": \"Range Extender AC1200\", \"price_sgd\": 25}, {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"MW150US\", \"variant\": \"N150 Nano WF USB Adaoter\", \"price_sgd\": 9.9}, {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"MW300UM\", \"variant\": \"N300 Mini WF USB Adapter\", \"price_sgd\": 12.9}, {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"MU6H\", \"variant\": \"AC650 Hi Gain WiFi USB Adap\", \"price_sgd\": 15.9}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SG1005D\", \"variant\": \"5 port Gigabit\", \"price_sgd\": 23}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SG1008D\", \"variant\": \"8 port gigabit\", \"price_sgd\": 27}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SG105\", \"variant\": \"5 port Gigabit\", \"price_sgd\": 26}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SG108\", \"variant\": \"8 port Gigabit\", \"price_sgd\": 33}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SG116\", \"variant\": \"16 port Gigabit\", \"price_sgd\": 78}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SG1016D\", \"variant\": \"16 port Gigabit\", \"price_sgd\": 91}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SG1016DE\", \"variant\": \"16 port Gigabit\", \"price_sgd\": 138}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SG1024D\", \"variant\": \"24 port Gigabit\", \"price_sgd\": 149}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SG1024DE\", \"variant\": \"24 port Gigabit\", \"price_sgd\": 185}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SG1048\", \"variant\": \"48 Port Gigabit\", \"price_sgd\": 485}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SG105E\", \"variant\": \"5 port Gigabit\", \"price_sgd\": 39}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SG108E\", \"variant\": \"8 port Gigabit\", \"price_sgd\": 43}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SG116E\", \"variant\": \"16 port Gigabit\", \"price_sgd\": 105}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SG1005P\", \"variant\": \"5 port with 4 port POE+\", \"price_sgd\": 53}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"SG1005LP\", \"variant\": \"5 port with 4 port POE+\", \"price_sgd\": 53}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SG105PE\", \"variant\": \"5 port WITH 4 port POE+\", \"price_sgd\": 70}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SG108PE\", \"variant\": \"8 port with 4port POE\", \"price_sgd\": 77}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SG1008P\", \"variant\": \"8 port with 4port POE\", \"price_sgd\": 78}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SG1210MP\", \"variant\": \"10 port with 8port POE+\", \"price_sgd\": 143}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SG1008MP\", \"variant\": \"8 port with 8p POE+\", \"price_sgd\": 145}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SG1016PE\", \"variant\": \"16 port with 8p POE+\", \"price_sgd\": 229}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"POE150S\", \"variant\": \"Injector 48V.......POE\", \"price_sgd\": 22}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"POE160S\", \"variant\": \"POE+ Injector\", \"price_sgd\": 33}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"POE260s\", \"variant\": \"POE+ Injector\", \"price_sgd\": 36}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"POE380s\", \"variant\": \"POE+ Injector\", \"price_sgd\": 145}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SL1218P\", \"variant\": \"16 Port POE+\", \"price_sgd\": 185}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SL1226P\", \"variant\": \"24-Port PoE+\", \"price_sgd\": 208}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SG3428\", \"variant\": \"24 port managed Switch\", \"price_sgd\": 268}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SG2210MP\", \"variant\": \"10Port 8Port PoE +\", \"price_sgd\": 215}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SX1008\", \"variant\": \"8-Port 10G Multi-Gigabit\", \"price_sgd\": 395}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SX105\", \"variant\": \"5-Port 10G Multi-Gigabit\", \"price_sgd\": 315}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"MS108G\", \"variant\": \"8 Port Gb Desktop Switch\", \"price_sgd\": 20}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"MS105G\", \"variant\": \"5 Port GB Desktop Switch\", \"price_sgd\": 17}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"GS305P\", \"variant\": \"5 port gigabit 4POE\", \"price_sgd\": 55}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"GS308\", \"variant\": \"8 port gigabit\", \"price_sgd\": 49}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"GS308P\", \"variant\": \"8 port gigabit, 4 POE\", \"price_sgd\": 139}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"GS308T\", \"variant\": \"8 port smart managed\", \"price_sgd\": 118}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"GS316EP\", \"variant\": \"16 port gigabit\", \"price_sgd\": 409}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"GS316EP\", \"variant\": \"16 port POE+\", \"price_sgd\": 180}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"GS324T\", \"variant\": \"26port Gigabit Smart\", \"price_sgd\": 399}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"GS324TP\", \"variant\": \"24 POE/POE+ @160\", \"price_sgd\": null}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"GS5424G\", \"variant\": \"24 Port Web Smart with 4 SFP\", \"price_sgd\": 429}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"GS108LP\", \"variant\": \"8 Port X POE+ @60W\", \"price_sgd\": 185}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"GS116LP\", \"variant\": \"16 Port x POE+ @76\", \"price_sgd\": 285}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"GS116PP\", \"variant\": \"16 Port x POE+ @18\", \"price_sgd\": 319}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"variant\": \"POE/POE+ Gigabit\", \"price_sgd\": null}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS108LP\", \"variant\": \"8 Port X POE+ @60W\", \"price_sgd\": 185}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116LP\", \"variant\": \"16 Port x POE+ @76\", \"price_sgd\": 285}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116PP\", \"variant\": \"16 Port x POE+ @18\", \"price_sgd\": 319}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS316EP\", \"variant\": \"16 port POE+ 180W\", \"price_sgd\": 389}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS308T\", \"variant\": \"8 port smart managed\", \"price_sgd\": 118}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324T\", \"variant\": \"26port Gigabit Smart\", \"price_sgd\": 399}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324TP\", \"variant\": \"24 POE/POE+ @160\", \"price_sgd\": null}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS5424G\", \"variant\": \"24 Port Web Smart with 4 SFP\", \"price_sgd\": 429}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS108LP\", \"variant\": \"8 Port X POE+ @60W\", \"price_sgd\": 185}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116LP\", \"variant\": \"16 Port x POE+ @76\", \"price_sgd\": 285}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116PP\", \"variant\": \"16 Port x POE+ @18\", \"price_sgd\": 319}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS316EP\", \"variant\": \"16 port POE+ 180W\", \"price_sgd\": 389}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS308T\", \"variant\": \"8 port smart managed\", \"price_sgd\": 118}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324T\", \"variant\": \"26port Gigabit Smart\", \"price_sgd\": 399}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324TP\", \"variant\": \"24 POE/POE+ @160\", \"price_sgd\": null}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS5424G\", \"variant\": \"24 Port Web Smart with 4 SFP\", \"price_sgd\": 429}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS108LP\", \"variant\": \"8 Port X POE+ @60W\", \"price_sgd\": 185}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116LP\", \"variant\": \"16 Port x POE+ @76\", \"price_sgd\": 285}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116PP\", \"variant\": \"16 Port x POE+ @18\", \"price_sgd\": 319}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS316EP\", \"variant\": \"16 port POE+ 180W\", \"price_sgd\": 389}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS308T\", \"variant\": \"8 port smart managed\", \"price_sgd\": 118}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324T\", \"variant\": \"26port Gigabit Smart\", \"price_sgd\": 399}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324TP\", \"variant\": \"24 POE/POE+ @160\", \"price_sgd\": null}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS5424G\", \"variant\": \"24 Port Web Smart with 4 SFP\", \"price_sgd\": 429}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS108LP\", \"variant\": \"8 Port X POE+ @60W\", \"price_sgd\": 185}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116LP\", \"variant\": \"16 Port x POE+ @76\", \"price_sgd\": 285}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116PP\", \"variant\": \"16 Port x POE+ @18\", \"price_sgd\": 319}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS316EP\", \"variant\": \"16 port POE+ 180W\", \"price_sgd\": 389}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS308T\", \"variant\": \"8 port smart managed\", \"price_sgd\": 118}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324T\", \"variant\": \"26port Gigabit Smart\", \"price_sgd\": 399}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324TP\", \"variant\": \"24 POE/POE+ @160\", \"price_sgd\": null}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS5424G\", \"variant\": \"24 Port Web Smart with 4 SFP\", \"price_sgd\": 429}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS108LP\", \"variant\": \"8 Port X POE+ @60W\", \"price_sgd\": 185}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116LP\", \"variant\": \"16 Port x POE+ @76\", \"price_sgd\": 285}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116PP\", \"variant\": \"16 Port x POE+ @18\", \"price_sgd\": 319}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS316EP\", \"variant\": \"16 port POE+ 180W\", \"price_sgd\": 389}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS308T\", \"variant\": \"8 port smart managed\", \"price_sgd\": 118}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324T\", \"variant\": \"26port Gigabit Smart\", \"price_sgd\": 399}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324TP\", \"variant\": \"24 POE/POE+ @160\", \"price_sgd\": null}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS5424G\", \"variant\": \"24 Port Web Smart with 4 SFP\", \"price_sgd\": 429}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS108LP\", \"variant\": \"8 Port X POE+ @60W\", \"price_sgd\": 185}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116LP\", \"variant\": \"16 Port x POE+ @76\", \"price_sgd\": 285}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116PP\", \"variant\": \"16 Port x POE+ @18\", \"price_sgd\": 319}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS316EP\", \"variant\": \"16 port POE+ 180W\", \"price_sgd\": 389}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS308T\", \"variant\": \"8 port smart managed\", \"price_sgd\": 118}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324T\", \"variant\": \"26port Gigabit Smart\", \"price_sgd\": 399}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324TP\", \"variant\": \"24 POE/POE+ @160\", \"price_sgd\": null}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS5424G\", \"variant\": \"24 Port Web Smart with 4 SFP\", \"price_sgd\": 429}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS108LP\", \"variant\": \"8 Port X POE+ @60W\", \"price_sgd\": 185}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116LP\", \"variant\": \"16 Port x POE+ @76\", \"price_sgd\": 285}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116PP\", \"variant\": \"16 Port x POE+ @18\", \"price_sgd\": 319}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS316EP\", \"variant\": \"16 port POE+ 180W\", \"price_sgd\": 389}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS308T\", \"variant\": \"8 port smart managed\", \"price_sgd\": 118}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324T\", \"variant\": \"26port Gigabit Smart\", \"price_sgd\": 399}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324TP\", \"variant\": \"24 POE/POE+ @160\", \"price_sgd\": null}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS5424G\", \"variant\": \"24 Port Web Smart with 4 SFP\", \"price_sgd\": 429}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS108LP\", \"variant\": \"8 Port X POE+ @60W\", \"price_sgd\": 185}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116LP\", \"variant\": \"16 Port x POE+ @76\", \"price_sgd\": 285}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116PP\", \"variant\": \"16 Port x POE+ @18\", \"price_sgd\": 319}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS316EP\", \"variant\": \"16 port POE+ 180W\", \"price_sgd\": 389}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS308T\", \"variant\": \"8 port smart managed\", \"price_sgd\": 118}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324T\", \"variant\": \"26port Gigabit Smart\", \"price_sgd\": 399}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324TP\", \"variant\": \"24 POE/POE+ @160\", \"price_sgd\": null}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS5424G\", \"variant\": \"24 Port Web Smart with 4 SFP\", \"price_sgd\": 429}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS108LP\", \"variant\": \"8 Port X POE+ @60W\", \"price_sgd\": 185}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116LP\", \"variant\": \"16 Port x POE+ @76\", \"price_sgd\": 285}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116PP\", \"variant\": \"16 Port x POE+ @18\", \"price_sgd\": 319}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS316EP\", \"variant\": \"16 port POE+ 180W\", \"price_sgd\": 389}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS308T\", \"variant\": \"8 port smart managed\", \"price_sgd\": 118}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324T\", \"variant\": \"26port Gigabit Smart\", \"price_sgd\": 399}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324TP\", \"variant\": \"24 POE/POE+ @160\", \"price_sgd\": null}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS5424G\", \"variant\": \"24 Port Web Smart with 4 SFP\", \"price_sgd\": 429}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS108LP\", \"variant\": \"8 Port X POE+ @60W\", \"price_sgd\": 185}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116LP\", \"variant\": \"16 Port x POE+ @76\", \"price_sgd\": 285}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116PP\", \"variant\": \"16 Port x POE+ @18\", \"price_sgd\": 319}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS316EP\", \"variant\": \"16 port POE+ 180W\", \"price_sgd\": 389}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS308T\", \"variant\": \"8 port smart managed\", \"price_sgd\": 118}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324T\", \"variant\": \"26port Gigabit Smart\", \"price_sgd\": 399}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324TP\", \"variant\": \"24 POE/POE+ @160\", \"price_sgd\": null}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS5424G\", \"variant\": \"24 Port Web Smart with 4 SFP\", \"price_sgd\": 429}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS108LP\", \"variant\": \"8 Port X POE+ @60W\", \"price_sgd\": 185}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116LP\", \"variant\": \"16 Port x POE+ @76\", \"price_sgd\": 285}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116PP\", \"variant\": \"16 Port x POE+ @18\", \"price_sgd\": 319}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS316EP\", \"variant\": \"16 port POE+ 180W\", \"price_sgd\": 389}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS308T\", \"variant\": \"8 port smart managed\", \"price_sgd\": 118}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324T\", \"variant\": \"26port Gigabit Smart\", \"price_sgd\": 399}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324TP\", \"variant\": \"24 POE/POE+ @160\", \"price_sgd\": null}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS5424G\", \"variant\": \"24 Port Web Smart with 4 SFP\", \"price_sgd\": 429}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS108LP\", \"variant\": \"8 Port X POE+ @60W\", \"price_sgd\": 185}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116LP\", \"variant\": \"16 Port x POE+ @76\", \"price_sgd\": 285}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116PP\", \"variant\": \"16 Port x POE+ @18\", \"price_sgd\": 319}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS316EP\", \"variant\": \"16 port POE+ 180W\", \"price_sgd\": 389}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS308T\", \"variant\": \"8 port smart managed\", \"price_sgd\": 118}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324T\", \"variant\": \"26port Gigabit Smart\", \"price_sgd\": 399}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324TP\", \"variant\": \"24 POE/POE+ @160\", \"price_sgd\": null}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS5424G\", \"variant\": \"24 Port Web Smart with 4 SFP\", \"price_sgd\": 429}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS108LP\", \"variant\": \"8 Port X POE+ @60W\", \"price_sgd\": 185}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116LP\", \"variant\": \"16 Port x POE+ @76\", \"price_sgd\": 285}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116PP\", \"variant\": \"16 Port x POE+ @18\", \"price_sgd\": 319}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS316EP\", \"variant\": \"16 port POE+ 180W\", \"price_sgd\": 389}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS308T\", \"variant\": \"8 port smart managed\", \"price_sgd\": 118}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324T\", \"variant\": \"26port Gigabit Smart\", \"price_sgd\": 399}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324TP\", \"variant\": \"24 POE/POE+ @160\", \"price_sgd\": null}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS5424G\", \"variant\": \"24 Port Web Smart with 4 SFP\", \"price_sgd\": 429}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS108LP\", \"variant\": \"8 Port X POE+ @60W\", \"price_sgd\": 185}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116LP\", \"variant\": \"16 Port x POE+ @76\", \"price_sgd\": 285}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116PP\", \"variant\": \"16 Port x POE+ @18\", \"price_sgd\": 319}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS316EP\", \"variant\": \"16 port POE+ 180W\", \"price_sgd\": 389}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS308T\", \"variant\": \"8 port smart managed\", \"price_sgd\": 118}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324T\", \"variant\": \"26port Gigabit Smart\", \"price_sgd\": 399}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324TP\", \"variant\": \"24 POE/POE+ @160\", \"price_sgd\": null}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS5424G\", \"variant\": \"24 Port Web Smart with 4 SFP\", \"price_sgd\": 429}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS108LP\", \"variant\": \"8 Port X POE+ @60W\", \"price_sgd\": 185}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116LP\", \"variant\": \"16 Port x POE+ @76\", \"price_sgd\": 285}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116PP\", \"variant\": \"16 Port x POE+ @18\", \"price_sgd\": 319}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS316EP\", \"variant\": \"16 port POE+ 180W\", \"price_sgd\": 389}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS308T\", \"variant\": \"8 port smart managed\", \"price_sgd\": 118}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324T\", \"variant\": \"26port Gigabit Smart\", \"price_sgd\": 399}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324TP\", \"variant\": \"24 POE/POE+ @160\", \"price_sgd\": null}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS5424G\", \"variant\": \"24 Port Web Smart with 4 SFP\", \"price_sgd\": 429}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS108LP\", \"variant\": \"8 Port X POE+ @60W\", \"price_sgd\": 185}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116LP\", \"variant\": \"16 Port x POE+ @76\", \"price_sgd\": 285}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116PP\", \"variant\": \"16 Port x POE+ @18\", \"price_sgd\": 319}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS316EP\", \"variant\": \"16 port POE+ 180W\", \"price_sgd\": 389}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS308T\", \"variant\": \"8 port smart managed\", \"price_sgd\": 118}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324T\", \"variant\": \"26port Gigabit Smart\", \"price_sgd\": 399}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324TP\", \"variant\": \"24 POE/POE+ @160\", \"price_sgd\": null}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS5424G\", \"variant\": \"24 Port Web Smart with 4 SFP\", \"price_sgd\": 429}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS108LP\", \"variant\": \"8 Port X POE+ @60W\", \"price_sgd\": 185}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116LP\", \"variant\": \"16 Port x POE+ @76\", \"price_sgd\": 285}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116PP\", \"variant\": \"16 Port x POE+ @18\", \"price_sgd\": 319}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS316EP\", \"variant\": \"16 port POE+ 180W\", \"price_sgd\": 389}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS308T\", \"variant\": \"8 port smart managed\", \"price_sgd\": 118}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324T\", \"variant\": \"26port Gigabit Smart\", \"price_sgd\": 399}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324TP\", \"variant\": \"24 POE/POE+ @160\", \"price_sgd\": null}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS5424G\", \"variant\": \"24 Port Web Smart with 4 SFP\", \"price_sgd\": 429}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS108LP\", \"variant\": \"8 Port X POE+ @60W\", \"price_sgd\": 185}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116LP\", \"variant\": \"16 Port x POE+ @76\", \"price_sgd\": 285}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116PP\", \"variant\": \"16 Port x POE+ @18\", \"price_sgd\": 319}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS316EP\", \"variant\": \"16 port POE+ 180W\", \"price_sgd\": 389}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS308T\", \"variant\": \"8 port smart managed\", \"price_sgd\": 118}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324T\", \"variant\": \"26port Gigabit Smart\", \"price_sgd\": 399}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324TP\", \"variant\": \"24 POE/POE+ @160\", \"price_sgd\": null}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS5424G\", \"variant\": \"24 Port Web Smart with 4 SFP\", \"price_sgd\": 429}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS108LP\", \"variant\": \"8 Port X POE+ @60W\", \"price_sgd\": 185}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116LP\", \"variant\": \"16 Port x POE+ @76\", \"price_sgd\": 285}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116PP\", \"variant\": \"16 Port x POE+ @18\", \"price_sgd\": 319}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS316EP\", \"variant\": \"16 port POE+ 180W\", \"price_sgd\": 389}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS308T\", \"variant\": \"8 port smart managed\", \"price_sgd\": 118}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324T\", \"variant\": \"26port Gigabit Smart\", \"price_sgd\": 399}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324TP\", \"variant\": \"24 POE/POE+ @160\", \"price_sgd\": null}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS5424G\", \"variant\": \"24 Port Web Smart with 4 SFP\", \"price_sgd\": 429}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS108LP\", \"variant\": \"8 Port X POE+ @60W\", \"price_sgd\": 185}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116LP\", \"variant\": \"16 Port x POE+ @76\", \"price_sgd\": 285}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116PP\", \"variant\": \"16 Port x POE+ @18\", \"price_sgd\": 319}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS316EP\", \"variant\": \"16 port POE+ 180W\", \"price_sgd\": 389}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS308T\", \"variant\": \"8 port smart managed\", \"price_sgd\": 118}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324T\", \"variant\": \"26port Gigabit Smart\", \"price_sgd\": 399}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324TP\", \"variant\": \"24 POE/POE+ @160\", \"price_sgd\": null}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS5424G\", \"variant\": \"24 Port Web Smart with 4 SFP\", \"price_sgd\": 429}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS108LP\", \"variant\": \"8 Port X POE+ @60W\", \"price_sgd\": 185}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116LP\", \"variant\": \"16 Port x POE+ @76\", \"price_sgd\": 285}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116PP\", \"variant\": \"16 Port x POE+ @18\", \"price_sgd\": 319}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS316EP\", \"variant\": \"16 port POE+ 180W\", \"price_sgd\": 389}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS308T\", \"variant\": \"8 port smart managed\", \"price_sgd\": 118}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324T\", \"variant\": \"26port Gigabit Smart\", \"price_sgd\": 399}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324TP\", \"variant\": \"24 POE/POE+ @160\", \"price_sgd\": null}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS5424G\", \"variant\": \"24 Port Web Smart with 4 SFP\", \"price_sgd\": 429}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS108LP\", \"variant\": \"8 Port X POE+ @60W\", \"price_sgd\": 185}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116LP\", \"variant\": \"16 Port x POE+ @76\", \"price_sgd\": 285}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116PP\", \"variant\": \"16 Port x POE+ @18\", \"price_sgd\": 319}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS316EP\", \"variant\": \"16 port POE+ 180W\", \"price_sgd\": 389}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS308T\", \"variant\": \"8 port smart managed\", \"price_sgd\": 118}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324T\", \"variant\": \"26port Gigabit Smart\", \"price_sgd\": 399}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324TP\", \"variant\": \"24 POE/POE+ @160\", \"price_sgd\": null}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS5424G\", \"variant\": \"24 Port Web Smart with 4 SFP\", \"price_sgd\": 429}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS108LP\", \"variant\": \"8 Port X POE+ @60W\", \"price_sgd\": 185}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116LP\", \"variant\": \"16 Port x POE+ @76\", \"price_sgd\": 285}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116PP\", \"variant\": \"16 Port x POE+ @18\", \"price_sgd\": 319}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS316EP\", \"variant\": \"16 port POE+ 180W\", \"price_sgd\": 389}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS308T\", \"variant\": \"8 port smart managed\", \"price_sgd\": 118}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324T\", \"variant\": \"26port Gigabit Smart\", \"price_sgd\": 399}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324TP\", \"variant\": \"24 POE/POE+ @160\", \"price_sgd\": null}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS5424G\", \"variant\": \"24 Port Web Smart with 4 SFP\", \"price_sgd\": 429}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS108LP\", \"variant\": \"8 Port X POE+ @60W\", \"price_sgd\": 185}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116LP\", \"variant\": \"16 Port x POE+ @76\", \"price_sgd\": 285}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116PP\", \"variant\": \"16 Port x POE+ @18\", \"price_sgd\": 319}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS316EP\", \"variant\": \"16 port POE+ 180W\", \"price_sgd\": 389}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS308T\", \"variant\": \"8 port smart managed\", \"price_sgd\": 118}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324T\", \"variant\": \"26port Gigabit Smart\", \"price_sgd\": 399}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324TP\", \"variant\": \"24 POE/POE+ @160\", \"price_sgd\": null}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS5424G\", \"variant\": \"24 Port Web Smart with 4 SFP\", \"price_sgd\": 429}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS108LP\", \"variant\": \"8 Port X POE+ @60W\", \"price_sgd\": 185}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116LP\", \"variant\": \"16 Port x POE+ @76\", \"price_sgd\": 285}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116PP\", \"variant\": \"16 Port x POE+ @18\", \"price_sgd\": 319}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS316EP\", \"variant\": \"16 port POE+ 180W\", \"price_sgd\": 389}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS308T\", \"variant\": \"8 port smart managed\", \"price_sgd\": 118}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324T\", \"variant\": \"26port Gigabit Smart\", \"price_sgd\": 399}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324TP\", \"variant\": \"24 POE/POE+ @160\", \"price_sgd\": null}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS5424G\", \"variant\": \"24 Port Web Smart with 4 SFP\", \"price_sgd\": 429}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS108LP\", \"variant\": \"8 Port X POE+ @60W\", \"price_sgd\": 185}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116LP\", \"variant\": \"16 Port x POE+ @76\", \"price_sgd\": 285}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116PP\", \"variant\": \"16 Port x POE+ @18\", \"price_sgd\": 319}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS316EP\", \"variant\": \"16 port POE+ 180W\", \"price_sgd\": 389}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS308T\", \"variant\": \"8 port smart managed\", \"price_sgd\": 118}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324T\", \"variant\": \"26port Gigabit Smart\", \"price_sgd\": 399}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324TP\", \"variant\": \"24 POE/POE+ @160\", \"price_sgd\": null}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS5424G\", \"variant\": \"24 Port Web Smart with 4 SFP\", \"price_sgd\": 429}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS108LP\", \"variant\": \"8 Port X POE+ @60W\", \"price_sgd\": 185}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116LP\", \"variant\": \"16 Port x POE+ @76\", \"price_sgd\": 285}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116PP\", \"variant\": \"16 Port x POE+ @18\", \"price_sgd\": 319}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS316EP\", \"variant\": \"16 port POE+ 180W\", \"price_sgd\": 389}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS308T\", \"variant\": \"8 port smart managed\", \"price_sgd\": 118}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324T\", \"variant\": \"26port Gigabit Smart\", \"price_sgd\": 399}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324TP\", \"variant\": \"24 POE/POE+ @160\", \"price_sgd\": null}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS5424G\", \"variant\": \"24 Port Web Smart with 4 SFP\", \"price_sgd\": 429}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS108LP\", \"variant\": \"8 Port X POE+ @60W\", \"price_sgd\": 185}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116LP\", \"variant\": \"16 Port x POE+ @76\", \"price_sgd\": 285}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116PP\", \"variant\": \"16 Port x POE+ @18\", \"price_sgd\": 319}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS316EP\", \"variant\": \"16 port POE+ 180W\", \"price_sgd\": 389}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS308T\", \"variant\": \"8 port smart managed\", \"price_sgd\": 118}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324T\", \"variant\": \"26port Gigabit Smart\", \"price_sgd\": 399}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324TP\", \"variant\": \"24 POE/POE+ @160\", \"price_sgd\": null}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS5424G\", \"variant\": \"24 Port Web Smart with 4 SFP\", \"price_sgd\": 429}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS108LP\", \"variant\": \"8 Port X POE+ @60W\", \"price_sgd\": 185}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116LP\", \"variant\": \"16 Port x POE+ @76\", \"price_sgd\": 285}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116PP\", \"variant\": \"16 Port x POE+ @18\", \"price_sgd\": 319}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS316EP\", \"variant\": \"16 port POE+ 180W\", \"price_sgd\": 389}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS308T\", \"variant\": \"8 port smart managed\", \"price_sgd\": 118}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324T\", \"variant\": \"26port Gigabit Smart\", \"price_sgd\": 399}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324TP\", \"variant\": \"24 POE/POE+ @160\", \"price_sgd\": null}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS5424G\", \"variant\": \"24 Port Web Smart with 4 SFP\", \"price_sgd\": 429}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS108LP\", \"variant\": \"8 Port X POE+ @60W\", \"price_sgd\": 185}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116LP\", \"variant\": \"16 Port x POE+ @76\", \"price_sgd\": 285}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116PP\", \"variant\": \"16 Port x POE+ @18\", \"price_sgd\": 319}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS316EP\", \"variant\": \"16 port POE+ 180W\", \"price_sgd\": 389}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS308T\", \"variant\": \"8 port smart managed\", \"price_sgd\": 118}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324T\", \"variant\": \"26port Gigabit Smart\", \"price_sgd\": 399}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324TP\", \"variant\": \"24 POE/POE+ @160\", \"price_sgd\": null}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS5424G\", \"variant\": \"24 Port Web Smart with 4 SFP\", \"price_sgd\": 429}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS108LP\", \"variant\": \"8 Port X POE+ @60W\", \"price_sgd\": 185}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116LP\", \"variant\": \"16 Port x POE+ @76\", \"price_sgd\": 285}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS116PP\", \"variant\": \"16 Port x POE+ @18\", \"price_sgd\": 319}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS316EP\", \"variant\": \"16 port POE+ 180W\", \"price_sgd\": 389}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS308T\", \"variant\": \"8 port smart managed\", \"price_sgd\": 118}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324T\", \"variant\": \"26port Gigabit Smart\", \"price_sgd\": 399}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS324TP\", \"variant\": \"24 POE/POE+ @160\", \"price_sgd\": null}, {\"category\": \"TP LINK NETWORK SWITCH\", \"brand\": \"NETGEAR\", \"product\": \"GS5424G\", \"variant\": \"24 Port\n{\"rows\":[{\"category\":\"M.2 enclo sures\",\"brand\":\"ASUS\",\"product\":\"UE306\",\"variant\":\"USB A to Gigabit lan\",\"price_sgd\":15},{\"category\":\"M.2 enclo sures\",\"brand\":\"TP LINK\",\"product\":\"SG108-M2\",\"variant\":\"8 Port 2.5G Multi Gigabit\",\"price_sgd\":145},{\"category\":\"SYNOLOGY\",\"brand\":\"SYNOLOGY\",\"product\":\"Network Video Recorder 8 Channel with POE\",\"variant\":\"MT110\",\"price_sgd\":36},{\"category\":\"TP LINK WIFI MESH\",\"brand\":\"TP LINK\",\"product\":\"SG105-M2\",\"variant\":\"5 Port 2.5G Multi Gigabi\",\"price_sgd\":85},{\"category\":\"SYNOLOGY\",\"brand\":\"VIGI\",\"product\":\"VIGI NVR1108H-W\",\"variant\":\"8 Channel Wi-fi Network Video recorder\",\"price_sgd\":165},{\"category\":\"DLINK NETWORK SWITCH\",\"brand\":\"D-Link\",\"product\":\"MB112-4G\",\"variant\":\"4G Router\",\"price_sgd\":49}]}"
+  "quarantine_reason": "rows_grounded: 55/264 not found in source: Synology DS223J 2 Bay = 259, Synology DS223 2 Bay = 369, Synology DS224+ 2 Bay = 455; prices_covered: 252/272 source prices covered",
+  "raw_response": "{\"rows\": [\n  {\"category\": \"NETWORK @ ASUS\", \"brand\": \"ASUS\", \"product\": \"RT-AX 53U AX1800 Dual Band\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 93},\n  {\"category\": \"NETWORK @ ASUS\", \"brand\": \"ASUS\", \"product\": \"RT-AX 1800 HP\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 98},\n  {\"category\": \"NETWORK @ ASUS\", \"brand\": \"ASUS\", \"product\": \"RT-AX 57 Gigabit Router\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 145},\n  {\"category\": \"NETWORK @ ASUS\", \"brand\": \"ASUS\", \"product\": \"RT-AX5400 Router\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 243},\n  {\"category\": \"NETWORK @ ASUS\", \"brand\": \"ASUS\", \"product\": \"TUF-AX4200 Router\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 208},\n  {\"category\": \"NETWORK @ ASUS\", \"brand\": \"ASUS\", \"product\": \"TUF-AX5400 Gamg Router AX5400\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 270},\n  {\"category\": \"NETWORK @ ASUS\", \"brand\": \"ASUS\", \"product\": \"TUF-AX6000 Gamg Router AX5400\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 268},\n  {\"category\": \"NETWORK @ ASUS\", \"brand\": \"ASUS\", \"product\": \"ROG Rapture GT-AX6000 WIFI6 Router\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 449},\n  {\"category\": \"NETWORK @ ASUS\", \"brand\": \"ASUS\", \"product\": \"Zen Wi FI XD4S AX1800\", \"variant\": \"2 pack\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 149},\n  {\"category\": \"NETWORK @ ASUS\", \"brand\": \"ASUS\", \"product\": \"Zen Wi FI XD4S AX1800\", \"variant\": \"3 pack\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 272},\n  {\"category\": \"NETWORK @ ASUS\", \"brand\": \"ASUS\", \"product\": \"Zen Wi FI XD5 AX 3000\", \"variant\": \"1 pack\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 152},\n  {\"category\": \"NETWORK @ ASUS\", \"brand\": \"ASUS\", \"product\": \"Zen Wi FI XD5 AX 3000\", \"variant\": \"2 pack\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 268},\n  {\"category\": \"NETWORK @ ASUS\", \"brand\": \"ASUS\", \"product\": \"Zen Wi FI XD5 AX 3000\", \"variant\": \"3 pack\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 359},\n  {\"category\": \"NETWORK @ ASUS\", \"brand\": \"ASUS\", \"product\": \"Zen Wi FI XT 8 AX6600\", \"variant\": \"1 pc pack\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 283},\n  {\"category\": \"NETWORK @ ASUS\", \"brand\": \"ASUS\", \"product\": \"Zen Wi FI XT 8 AX6600\", \"variant\": \"2 pc pack\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 508},\n  {\"category\": \"NETWORK @ ASUS\", \"brand\": \"ASUS\", \"product\": \"Zen WIFI 7 BD4 2.5Gbps\", \"variant\": \"2 Pack\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 278},\n  {\"category\": \"NETWORK @ ASUS\", \"brand\": \"ASUS\", \"product\": \"Zen WIFI 7 BD4 2.5Gbps\", \"variant\": \"3 Pack\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 388},\n  {\"category\": \"NETWORK @ ASUS\", \"brand\": \"ASUS\", \"product\": \"4G-AX56 LTE Router AX1800\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 275},\n  {\"category\": \"NETWORK @ ASUS\", \"brand\": \"ASUS\", \"product\": \"USB AX56 AX1800 Wifi\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 88},\n  {\"category\": \"NETWORK @ ASUS\", \"brand\": \"ASUS\", \"product\": \"GT BE98\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 939},\n  {\"category\": \"NETWORK @ ASUS\", \"brand\": \"ASUS\", \"product\": \"BQ1 6\", \"variant\": \"W-1-PK\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 749},\n  {\"category\": \"NETWORK @ ASUS\", \"brand\": \"ASUS\", \"product\": \"BQ1 6\", \"variant\": \"W-2-PK\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 1409},\n  {\"category\": \"NETWORK @ ASUS\", \"brand\": \"ASUS\", \"product\": \"BT10\", \"variant\": \"W-2-PK\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 1080},\n  {\"category\": \"NETWORK @ ASUS\", \"brand\": \"ASUS\", \"product\": \"RT- BE58U WiFi7 10G DUALBAND RTR\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 185},\n  {\"category\": \"NETWORK @ ASUS\", \"brand\": \"ASUS\", \"product\": \"RT -BE86U WiFi7 10G DUALBAND RTR\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 468},\n  {\"category\": \"NETWORK @ ASUS\", \"brand\": \"ASUS\", \"product\": \"RT-BE88U\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 528},\n  {\"category\": \"NETWORK @ ASUS\", \"brand\": \"ASUS\", \"product\": \"RT-BE92U WiFi7 1x10G,4X2.5G SMART RTR\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 332},\n  {\"category\": \"NETWORK @ ASUS\", \"brand\": \"ASUS\", \"product\": \"TUF BE 6500 Wifi 7 4 x 2.5Gbps\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 275},\n  {\"category\": \"NETWORK @ ASUS\", \"brand\": \"ASUS\", \"product\": \"XG C100C 10- GIGABIT\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 103},\n  {\"category\": \"NETWORK @ ASUS\", \"brand\": \"ASUS\", \"product\": \"PCIe BE92BT-WiFi 7 CARD\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 109},\n  {\"category\": \"NETWORK @ ASUS\", \"brand\": \"ASUS\", \"product\": \"PCE-AX3000 PCIE WiFi 6 with Bluetooth\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 39},\n  {\"category\": \"NETWORK @ ASUS\", \"brand\": \"Intel\", \"product\": \"Intel MT7921 WiFi 6 + M.2 KIT\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 27},\n  {\"category\": \"NETWORK @ ASUS\", \"brand\": \"ASUS\", \"product\": \"ASUS PCE-AX3000 Pcie with Bluetooth\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 39},\n  {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"Deco BE85\", \"variant\": \"1-pack\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 639},\n  {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"Deco BE85\", \"variant\": \"2-pack\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 1020},\n  {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"Deco BE85\", \"variant\": \"3-pack\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 1465},\n  {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"Deco BE65\", \"variant\": \"1 Pack\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 449},\n  {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"Deco BE65\", \"variant\": \"2 Pack\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 659},\n  {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"Deco BE65\", \"variant\": \"3 Pack\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 895},\n  {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"Deco BE25\", \"variant\": \"1-pack\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 139},\n  {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"Deco BE25\", \"variant\": \"2-pack\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 270},\n  {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"Deco BE25\", \"variant\": \"3-pack\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 375},\n  {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"Deco X80 AX6000\", \"variant\": \"2 Pack\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 379},\n  {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"Deco XE75 PRO\", \"variant\": \"2Pc Pack\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 293},\n  {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"Deco Xe75 pro\", \"variant\": \"3 Pc Pack\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 399},\n  {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"Deco XE75\", \"variant\": \"1-pack\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 219},\n  {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"Deco XE75\", \"variant\": \"2-pack\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 239},\n  {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"Deco X7E5\", \"variant\": \"3-pack\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 399},\n  {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"Deco X50 PRO\", \"variant\": \"3 Pc Pack\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 336},\n  {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"Deco X50 PRO\", \"variant\": \"2 Pc Pack\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 255},\n  {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"Deco X50 PRO\", \"variant\": \"1 Pc Pack\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 138},\n  {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"Deco X50-4G LTE AX3000\", \"variant\": \"1-pack\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 219},\n  {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"DECO X50-5G LTE 5G AX3000\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 325},\n  {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"Deco PX50 -Powerline Mesh\", \"variant\": \"3-pack\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 439},\n  {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"Deco X50-Outdoor\", \"variant\": \"1-pack\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 178},\n  {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"Deco X10\", \"variant\": \"3-pack\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 205},\n  {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"Deco X10\", \"variant\": \"2-pack\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 145},\n  {\"category\": \"TP LINK WIFI ROUTER\", \"brand\": \"TP-Link\", \"product\": \"Archer C80 Router AX1900\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 68},\n  {\"category\": \"TP LINK WIFI ROUTER\", \"brand\": \"TP-Link\", \"product\": \"Archer AX12 Router AX1500\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 79},\n  {\"category\": \"TP LINK WIFI ROUTER\", \"brand\": \"TP-Link\", \"product\": \"Archer AX20 Router AX1800\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 98},\n  {\"category\": \"TP LINK WIFI ROUTER\", \"brand\": \"TP-Link\", \"product\": \"Archer AX55 Pro Router AX3000\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 139},\n  {\"category\": \"TP LINK WIFI ROUTER\", \"brand\": \"TP-Link\", \"product\": \"Archer AX72 Router AX5400\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 168},\n  {\"category\": \"TP LINK WIFI ROUTER\", \"brand\": \"TP-Link\", \"product\": \"Archer AX73 Router AX5400\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 175},\n  {\"category\": \"TP LINK WIFI ROUTER\", \"brand\": \"TP-Link\", \"product\": \"Archer AX75 AX5400 TRIBAND\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 258},\n  {\"category\": \"TP LINK WIFI ROUTER\", \"brand\": \"TP-Link\", \"product\": \"Archer AX80 AX6600 2.5G WAN\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 345},\n  {\"category\": \"WIFI 7\", \"brand\": \"TP-Link\", \"product\": \"Archer BE230 Router BE3600 Wifi7 Rtr\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 150},\n  {\"category\": \"WIFI 7\", \"brand\": \"TP-Link\", \"product\": \"Archer GE550 BE9300 Triband WiFi 7\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 325},\n  {\"category\": \"WIFI 7\", \"brand\": \"TP-Link\", \"product\": \"Archer BE550Pro Triband Wifi 7\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 335},\n  {\"category\": \"SYNOLOGY\", \"brand\": \"Synology\", \"product\": \"Synology DS223J\", \"variant\": \"2 Bay\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 259},\n  {\"category\": \"SYNOLOGY\", \"brand\": \"Synology\", \"product\": \"Synology DS223\", \"variant\": \"2 Bay\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 369},\n  {\"category\": \"SYNOLOGY\", \"brand\": \"Synology\", \"product\": \"Synology DS224+\", \"variant\": \"2 Bay\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 455},\n  {\"category\": \"SYNOLOGY\", \"brand\": \"Synology\", \"product\": \"Synology DS423\", \"variant\": \"4 Bay\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 529},\n  {\"category\": \"SYNOLOGY\", \"brand\": \"Synology\", \"product\": \"Synology DS423+\", \"variant\": \"4 Bay\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 668},\n  {\"category\": \"SYNOLOGY\", \"brand\": \"Synology\", \"product\": \"Synology DS723+\", \"variant\": \"2 Bay\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 675},\n  {\"category\": \"SYNOLOGY\", \"brand\": \"Synology\", \"product\": \"Synology DS923+\", \"variant\": \"4 Bay\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 809},\n  {\"category\": \"SYNOLOGY\", \"brand\": \"Synology\", \"product\": \"Synology DS1522+\", \"variant\": \"5 Bay\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 1025},\n  {\"category\": \"SYNOLOGY\", \"brand\": \"Synology\", \"product\": \"Synology DS1621+\", \"variant\": \"6 Bay\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 1289},\n  {\"category\": \"SYNOLOGY\", \"brand\": \"Synology\", \"product\": \"Synology Bee Station 4T\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 395},\n  {\"category\": \"SYNOLOGY\", \"brand\": \"Synology\", \"product\": \"Synology Camera Lic\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 79},\n  {\"category\": \"SYNOLOGY\", \"brand\": \"Synology\", \"product\": \"Synology RS822+ 1U\", \"variant\": \"4 Bay\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 1579},\n  {\"category\": \"SYNOLOGY\", \"brand\": \"Synology\", \"product\": \"Synology RS1221RP 2U\", \"variant\": \"8 Bay\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 2298},\n  {\"category\": \"SYNOLOGY\", \"brand\": \"Synology\", \"product\": \"D4ES02-4g\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 129},\n  {\"category\": \"SYNOLOGY\", \"brand\": \"Synology\", \"product\": \"D4NESO-2666-4G\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 137},\n  {\"category\": \"TERRAMASTER NAS\", \"brand\": \"TerraMaster\", \"product\": \"Terra-Master F4-423\", \"variant\": \"4 Bay\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 539},\n  {\"category\": \"TERRAMASTER NAS\", \"brand\": \"TerraMaster\", \"product\": \"Terra-Master F5-221\", \"variant\": \"5 Bay\", \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 419},\n  {\"category\": \"TP Link OMADA Access Point & ROUTER\", \"brand\": \"TP-Link\", \"product\": \"EAP773 10G Be9300 WiFi 7 AP Offer OTF\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 295},\n  {\"category\": \"TP Link OMADA Access Point & ROUTER\", \"brand\": \"TP-Link\", \"product\": \"EAP723 2.5G BE5000 WiFi 7 AP Offer OTF\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 168},\n  {\"category\": \"TP Link OMADA Access Point & ROUTER\", \"brand\": \"TP-Link\", \"product\": \"EAP772 2.5G TriBand WiFi 7 AP\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 227},\n  {\"category\": \"TP Link OMADA Access Point & ROUTER\", \"brand\": \"TP-Link\", \"product\": \"EAP670 AX5400 WiFi 6 AP\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 193},\n  {\"category\": \"TP Link OMADA Access Point & ROUTER\", \"brand\": \"TP-Link\", \"product\": \"EAP660hd AX3600 WiFi 6 AP\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 356},\n  {\"category\": \"TP Link OMADA Access Point & ROUTER\", \"brand\": \"TP-Link\", \"product\": \"EAP 650 AX3000 WiFi 6 AP\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 149},\n  {\"category\": \"TP Link OMADA Access Point & ROUTER\", \"brand\": \"TP-Link\", \"product\": \"EAP 650 DESKTOP AX3000 AP\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 189},\n  {\"category\": \"TP Link OMADA Access Point & ROUTER\", \"brand\": \"TP-Link\", \"product\": \"EAP 650wa lIN WALL AX3000 WiFi 6 AP\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 112},\n  {\"category\": \"TP Link OMADA Access Point & ROUTER\", \"brand\": \"TP-Link\", \"product\": \"EAP 653 AX3000\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 140},\n  {\"category\": \"TP Link OMADA Access Point & ROUTER\", \"brand\": \"TP-Link\", \"product\": \"EAP620hd AX1800 WiFi 6 AP\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 205},\n  {\"category\": \"TP Link OMADA Access Point & ROUTER\", \"brand\": \"TP-Link\", \"product\": \"EAP610 AX1800 WiFi 6 AP\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 118},\n  {\"category\": \"TP Link OMADA Access Point & ROUTER\", \"brand\": \"TP-Link\", \"product\": \"EAP615Wal Wall AX1800 WiFi 6 AP\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 105},\n  {\"category\": \"TP Link OMADA Access Point & ROUTER\", \"brand\": \"TP-Link\", \"product\": \"EAP245 AC1750 DualBand AP\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 112},\n  {\"category\": \"DLINK NETWORK SWITCH\", \"brand\": \"D-Link\", \"product\": \"DGS-105GL 5 port GB Switch (Metal)\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 23},\n  {\"category\": \"DLINK NETWORK SWITCH\", \"brand\": \"D-Link\", \"product\": \"DGS-108GL 8 port GB Switch (Metal)\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 30},\n  {\"category\": \"DLINK NETWORK SWITCH\", \"brand\": \"D-Link\", \"product\": \"DGS-1005A 5-port GB Switch\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 19},\n  {\"category\": \"DLINK NETWORK SWITCH\", \"brand\": \"D-Link\", \"product\": \"DGS-1008A 8-port GB Switch\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 27},\n  {\"category\": \"DLINK NETWORK SWITCH\", \"brand\": \"D-Link\", \"product\": \"DGS-1016S 16-Port GB Switch\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 79},\n  {\"category\": \"DLINK NETWORK SWITCH\", \"brand\": \"D-Link\", \"product\": \"DMS 106XT 10G & 2.5G Gigabit Switch\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 229},\n  {\"category\": \"DLINK NETWORK SWITCH\", \"brand\": \"D-Link\", \"product\": \"DMS F109XS 9 port/2.5G/10G\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 179},\n  {\"category\": \"DLINK NETWORK SWITCH\", \"brand\": \"D-Link\", \"product\": \"DGS 1005P 5 Port GB POE Switch\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 56},\n  {\"category\": \"DLINK NETWORK SWITCH\", \"brand\": \"D-Link\", \"product\": \"DGS 1008P 8 port POE Switch\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 70},\n  {\"category\": \"DLINK NETWORK SWITCH\", \"brand\": \"D-Link\", \"product\": \"DGS 1008MP POE 8 port\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 119},\n  {\"category\": \"DLINK WiFi Networks\", \"brand\": \"D-Link\", \"product\": \"DWA-192-B1 AC 1900 USB 3.0\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 28},\n  {\"category\": \"DLINK WiFi Networks\", \"brand\": \"D-Link\", \"product\": \"DWA-X1850 AX1800 Wi-Fi 6 USB\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 47},\n  {\"category\": \"DLINK WiFi Networks\", \"brand\": \"D-Link\", \"product\": \"DWA-X582/E AX3000 Wi-Fi 6 PCle with BT 5.\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 53},\n  {\"category\": \"DLINK WiFi Networks\", \"brand\": \"D-Link\", \"product\": \"DCS 8330LH 2MP Wifi Camera\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 89},\n  {\"category\": \"DLINK WiFi Networks\", \"brand\": \"D-Link\", \"product\": \"DCS 8300LHv2 120° FOV wide angle WiFi\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 39},\n  {\"category\": \"DLINK WiFi Networks\", \"brand\": \"D-Link\", \"product\": \"DCS 8302LH 135° FOV in/out door Wifi/Lan\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 55},\n  {\"category\": \"DLINK WiFi Networks\", \"brand\": \"D-Link\", \"product\": \"DWR- 910M 4G LTE USB Mobile Router\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 47},\n  {\"category\": \"DLINK WiFi Networks\", \"brand\": \"D-Link\", \"product\": \"DWR- 930M 4G LTE Mobile Router\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 37},\n  {\"category\": \"DLINK WiFi Networks\", \"brand\": \"D-Link\", \"product\": \"DWR-M905 N300 4G Wireless LTE Router\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 47},\n  {\"category\": \"DLINK WiFi Networks\", \"brand\": \"D-Link\", \"product\": \"DWR-M 930 4G LTE N300 Router\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 71},\n  {\"category\": \"DLINK WiFi Networks\", \"brand\": \"D-Link\", \"product\": \"DWR- 953 V2 4G LTE 1200 Router\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 99},\n  {\"category\": \"DLINK WiFi Networks\", \"brand\": \"D-Link\", \"product\": \"DWR- U2000 5 G Mobile HotSpot\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 189},\n  {\"category\": \"DLINK WiFi Networks\", \"brand\": \"D-Link\", \"product\": \"M30 AX3000 Mesh Router\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 102},\n  {\"category\": \"DLINK WiFi Networks\", \"brand\": \"D-Link\", \"product\": \"R15 AX1500 AI E.pro Router\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 49},\n  {\"category\": \"DLINK WiFi Networks\", \"brand\": \"D-Link\", \"product\": \"E15 WiFi 6 Range Extender\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 42.9},\n  {\"category\": \"DLINK WiFi Networks\", \"brand\": \"D-Link\", \"product\": \"DBT-F122 Nano BT 5.0 Dongle\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 9},\n  {\"category\": \"Teltonika\", \"brand\": \"Teltonika\", \"product\": \"TWS202 managed POE + Switch\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 215},\n  {\"category\": \"Teltonika\", \"brand\": \"Teltonika\", \"product\": \"PR317UKA UK 2 Pin Power Supply\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 38},\n  {\"category\": \"NETGEAR Gigabit Unmanaged\", \"brand\": \"Netgear\", \"product\": \"GS305 5 port gigabit switch\", \"variant\": null, \"bundle_cpu\": null, \"warranty\": null, \"price_sgd\": 37}\n]}\n{\"rows\": [\n {\"category\": \"TP LINK WIFI ADAPTER (USB & IO LAN)\", \"brand\": \"TP-Link\", \"product\": \"T600UB Nano AC600 & BT 4.2 USB\", \"price_sgd\": 15},\n {\"category\": \"TP LINK WIFI ADAPTER (USB & IO LAN)\", \"brand\": \"TP-Link\", \"product\": \"Archer TX20U AX1800 WF6 USB\", \"price_sgd\": 36},\n {\"category\": \"TP LINK WIFI ADAPTER (USB & IO LAN)\", \"brand\": \"TP-Link\", \"product\": \"Archer TX20U+ AX1800 WF6 2ANTENA USB\", \"price_sgd\": 39},\n {\"category\": \"TP LINK WIFI ADAPTER (USB & IO LAN)\", \"brand\": \"TP-Link\", \"product\": \"Archer TX20UH AX1800 USB\", \"price_sgd\": 62},\n {\"category\": \"TP LINK WIFI ADAPTER (USB & IO LAN)\", \"brand\": \"TP-Link\", \"product\": \"Archer TX50UH AX3000 USB Hi Gain\", \"price_sgd\": 76},\n {\"category\": \"TP LINK WIFI ADAPTER (USB & IO LAN)\", \"brand\": \"TP-Link\", \"product\": \"Archer T3U\", \"price_sgd\": 23},\n {\"category\": \"TP LINK WIFI ADAPTER (USB & IO LAN)\", \"brand\": \"TP-Link\", \"product\": \"T1300U Nano\", \"price_sgd\": 19},\n {\"category\": \"TP LINK WIFI ADAPTER (USB & IO LAN)\", \"brand\": \"TP-Link\", \"product\": \"Archer T4U\", \"price_sgd\": 28},\n {\"category\": \"TP LINK WIFI ADAPTER (USB & IO LAN)\", \"brand\": \"TP-Link\", \"product\": \"Archer T4U Plus\", \"price_sgd\": 33},\n {\"category\": \"TP LINK WIFI ADAPTER (USB & IO LAN)\", \"brand\": \"TP-Link\", \"product\": \"Archer TBE400E BE6500 WiFi 7 PCIe\", \"price_sgd\": 70},\n {\"category\": \"TP LINK WIFI ADAPTER (USB & IO LAN)\", \"brand\": \"TP-Link\", \"product\": \"Archer TBE550E BE9300 WiFi 7 PCIe\", \"price_sgd\": 99},\n {\"category\": \"TP LINK WIFI ADAPTER (USB & IO LAN)\", \"brand\": \"TP-Link\", \"product\": \"TX401 10 Gigabit PCIe Network Card\", \"price_sgd\": 72},\n {\"category\": \"TP LINK WIFI ADAPTER (USB & IO LAN)\", \"brand\": \"TP-Link\", \"product\": \"TX201 PCI-E 2.5G Network card\", \"price_sgd\": 43},\n {\"category\": \"TP LINK WIFI ADAPTER (USB & IO LAN)\", \"brand\": \"TP-Link\", \"product\": \"TG 3468 PCIe Gigabit network card\", \"price_sgd\": 18},\n {\"category\": \"TP Link Smart PLUG/\", \"brand\": \"TP-Link\", \"product\": \"Tapo P110\", \"price_sgd\": 15},\n {\"category\": \"TP Link Smart PLUG/\", \"brand\": \"TP-Link\", \"product\": \"Tapo P110\", \"variant\": \"2-pack\", \"price_sgd\": 29},\n {\"category\": \"TP Link Smart PLUG/\", \"brand\": \"TP-Link\", \"product\": \"Tapo P110\", \"variant\": \"4-pack\", \"price_sgd\": 53},\n {\"category\": \"TP Link Smart PLUG/\", \"brand\": \"TP-Link\", \"product\": \"Tapo P100\", \"price_sgd\": 11},\n {\"category\": \"TP Link Smart PLUG/\", \"brand\": \"TP-Link\", \"product\": \"Tapo P100\", \"variant\": \"2-pack\", \"price_sgd\": 22},\n {\"category\": \"TP Link Smart PLUG/\", \"brand\": \"TP-Link\", \"product\": \"Tapo P100\", \"variant\": \"4-pack\", \"price_sgd\": 42},\n {\"category\": \"TP Link USB Hubs\", \"brand\": \"TP-Link\", \"product\": \"UH720 7 port USB Hub & Power\", \"price_sgd\": 39},\n {\"category\": \"Tranceiver\", \"brand\": \"TP-Link\", \"product\": \"MC220L\", \"price_sgd\": 73},\n {\"category\": \"Tranceiver\", \"brand\": \"TP-Link\", \"product\": \"MC210CS\", \"price_sgd\": 75},\n {\"category\": \"Tranceiver\", \"brand\": \"TP-Link\", \"product\": \"MCM200CM\", \"price_sgd\": 75},\n {\"category\": \"Tranceiver\", \"brand\": \"TP-Link\", \"product\": \"MC112CS\", \"price_sgd\": 42},\n {\"category\": \"Tranceiver\", \"brand\": \"TP-Link\", \"product\": \"MC111CS\", \"price_sgd\": 42},\n {\"category\": \"Tranceiver\", \"brand\": \"TP-Link\", \"product\": \"TL FC311B-20\", \"price_sgd\": 58},\n {\"category\": \"TP LINK ACCESSORIES\", \"brand\": \"TP-Link\", \"product\": \"UB 500 Bluetooth 5.0 Adapter\", \"price_sgd\": 12},\n {\"category\": \"TP LINK ACCESSORIES\", \"brand\": \"TP-Link\", \"product\": \"US300C Type C USB 3.0 to Lan\", \"price_sgd\": 15},\n {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"Archer BE800 Tri-Band Wifi 7 router\", \"price_sgd\": 600},\n {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"Archer GE800 BE19000 Tri-Band Wi-Fi 7\", \"price_sgd\": 629},\n {\"category\": \"TP LINK WIFI MESH\", \"brand\": \"TP-Link\", \"product\": \"Archer BE900 TriBand Wifi 7 router\", \"price_sgd\": 738},\n {\"category\": \"TP- LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SG1005D 5 port Gigabit\", \"price_sgd\": 23},\n {\"category\": \"TP- LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SG1008D 8 port gigabit\", \"price_sgd\": 27},\n {\"category\": \"TP- LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SG105 5 port Gigabit\", \"price_sgd\": 26},\n {\"category\": \"TP- LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SG108 8 port Gigabit\", \"price_sgd\": 33},\n {\"category\": \"TP- LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SG116 16 port Gigabit\", \"price_sgd\": 78},\n {\"category\": \"TP- LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SG1016D 16 port Gigabit\", \"price_sgd\": 91},\n {\"category\": \"TP- LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SG1016DE 16 port Gigabit\", \"price_sgd\": 138},\n {\"category\": \"TP- LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SG1024D 24 port Gigabit\", \"price_sgd\": 149},\n {\"category\": \"TP- LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SG1024DE 24 port Gigabit\", \"price_sgd\": 185},\n {\"category\": \"TP- LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SG1024 24 port Gigabit\", \"price_sgd\": 208},\n {\"category\": \"TP- LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SG1048 48 Port Gigabit\", \"price_sgd\": 485},\n {\"category\": \"TP- LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SG105E 5 port Gigabit\", \"price_sgd\": 39},\n {\"category\": \"TP- LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SG108E 8 port Gigabit\", \"price_sgd\": 43},\n {\"category\": \"TP- LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SG116E 16 port Gigabit\", \"price_sgd\": 105},\n {\"category\": \"TP- LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SG1005P 5 port with 4 port POE+\", \"price_sgd\": 53},\n {\"category\": \"TP- LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SG1005LP 5 port with 4 port POE+\", \"price_sgd\": 53},\n {\"category\": \"TP- LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SG105PE 5 port WITH 4 port POE+\", \"price_sgd\": 70},\n {\"category\": \"TP- LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SG108PE 8 port with 4port POE\", \"price_sgd\": 77},\n {\"category\": \"TP- LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SG1008P 8 port with 4port POE\", \"price_sgd\": 78},\n {\"category\": \"TP- LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SG1210MP 10 port with 8port POE+\", \"price_sgd\": 143},\n {\"category\": \"TP- LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SG1008MP 8 port with 8p POE+\", \"price_sgd\": 145},\n {\"category\": \"TP- LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SG1016PE 16 port with 8p POE+\", \"price_sgd\": 229},\n {\"category\": \"TP- LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"POE150S Injector 48V.......POE\", \"price_sgd\": 22},\n {\"category\": \"TP- LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"POE160S POE+ Injector\", \"price_sgd\": 33},\n {\"category\": \"TP- LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"POE260s POE+ Injector\", \"price_sgd\": 36},\n {\"category\": \"TP- LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"POE380s POE+ Injector\", \"price_sgd\": 145},\n {\"category\": \"TP- LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SL1218P 16 Port POE+\", \"price_sgd\": 185},\n {\"category\": \"TP- LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SL1226P 24-Port PoE+\", \"price_sgd\": 208},\n {\"category\": \"TP- LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SG3428 24 port managed Switch\", \"price_sgd\": 268},\n {\"category\": \"TP- LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SG2210MP 10Port 8Port PoE + 150 watts 2 x SFP smart sw\", \"price_sgd\": 215},\n {\"category\": \"TP- LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SX1008 8-Port 10G Multi-Gigabit\", \"price_sgd\": 395},\n {\"category\": \"TP- LINK NETWORK SWITCH\", \"brand\": \"TP-Link\", \"product\": \"SX105 5-Port 10G Multi-Gigabit\", \"price_sgd\": 315},\n {\"category\": \"SYNOLOGY\", \"brand\": \"TP-Link\", \"product\": \"OC 200\", \"price_sgd\": 145},\n {\"category\": \"SYNOLOGY\", \"brand\": \"TP-Link\", \"product\": \"ER605 Gigabit Multi-Wan VPN Router\", \"price_sgd\": 88},\n {\"category\": \"SYNOLOGY\", \"brand\": \"TP-Link\", \"product\": \"ER7206 Gigabit Multi-Wan VPN Router\", \"price_sgd\": 208},\n {\"category\": \"SYNOLOGY\", \"brand\": \"TP-Link\", \"product\": \"ER706W Gigabit Multi-Wan VPN Router\", \"price_sgd\": 245},\n {\"category\": \"SYNOLOGY\", \"brand\": \"TP-Link\", \"product\": \"ER707-M2 Gigabit Multi-Wan VPN Router\", \"price_sgd\": 237},\n {\"category\": \"SYNOLOGY\", \"brand\": \"TP-Link\", \"product\": \"ER7212PC VpnRouter+10 Port Switch+POE\", \"price_sgd\": 308},\n {\"category\": \"SYNOLOGY\", \"brand\": \"TP-Link\", \"product\": \"ER7217PC Gigabit Multi-Wan VPN Router\", \"price_sgd\": 339},\n {\"category\": \"SYNOLOGY\", \"brand\": \"TP-Link\", \"product\": \"TX401 10 Gigabit PCIe Network Card\", \"price_sgd\": 79},\n {\"category\": \"SYNOLOGY\", \"brand\": \"TP-Link\", \"product\": \"TX201 PCI-E 2.5G NETWORK CARD\", \"price_sgd\": 45},\n {\"category\": \"TP Link Range Extender / Access Point\", \"brand\": \"TP-Link\", \"product\": \"RE505X AX1500 WiFi Range Extender\", \"price_sgd\": 59},\n {\"category\": \"TP Link Range Extender / Access Point\", \"brand\": \"TP-Link\", \"product\": \"RE605X AX1800 WiFi Range Extender\", \"price_sgd\": 78},\n {\"category\": \"TP Link Range Extender / Access Point\", \"brand\": \"TP-Link\", \"product\": \"RE705X AX 3000 WiFi Range Extender\", \"price_sgd\": 109},\n {\"category\": \"TP LINK 4G & 5G LTE ROUTERS\", \"brand\": \"TP-Link\", \"product\": \"MR100 4G router 300mbps 2 lan port\", \"price_sgd\": 62},\n {\"category\": \"TP LINK 4G & 5G LTE ROUTERS\", \"brand\": \"TP-Link\", \"product\": \"MR105 4G router 300mbps 2 lan port\", \"price_sgd\": 59},\n {\"category\": \"TP LINK 4G & 5G LTE ROUTERS\", \"brand\": \"TP-Link\", \"product\": \"MR6400 4G Rtr 3 lan port, 1 nano sim\", \"price_sgd\": 77},\n {\"category\": \"TP LINK 4G & 5G LTE ROUTERS\", \"brand\": \"TP-Link\", \"product\": \"MR402 LTE 4G Router Dual Band\", \"price_sgd\": 85},\n {\"category\": \"TP LINK 4G & 5G LTE ROUTERS\", \"brand\": \"TP-Link\", \"product\": \"MR500 Router 4G LTE CAT 6 Router\", \"price_sgd\": 109},\n {\"category\": \"TP LINK 4G & 5G LTE ROUTERS\", \"brand\": \"TP-Link\", \"product\": \"DECO X20-4G LTE 4G\", \"price_sgd\": 139},\n {\"category\": \"TP LINK 4G & 5G LTE ROUTERS\", \"brand\": \"TP-Link\", \"product\": \"DECO X50-4G LTE 4G AX3000\", \"price_sgd\": 149},\n {\"category\": \"TP LINK 4G & 5G LTE ROUTERS\", \"brand\": \"TP-Link\", \"product\": \"DECO X50-5G LTE 5G AX3000\", \"price_sgd\": 270},\n {\"category\": \"TP LINK 4G & 5G LTE ROUTERS\", \"brand\": \"TP-Link\", \"product\": \"DECO X80-5G LTE 5g AX6000\", \"price_sgd\": 689},\n {\"category\": \"TP LINK 4G & 5G LTE ROUTERS\", \"brand\": \"TP-Link\", \"product\": \"NX510V 5G LTE Mesh Router\", \"price_sgd\": 315},\n {\"category\": \"TP LINK 4G & 5G LTE ROUTERS\", \"brand\": \"TP-Link\", \"product\": \"Archer NX200 AX3000 5G Router\", \"price_sgd\": 259},\n {\"category\": \"TP LINK 4G MOBILE ROUTERS\", \"brand\": \"TP-Link\", \"product\": \"M7650 600Mbps LTE Advance mobil wfi\", \"price_sgd\": 135},\n {\"category\": \"TP LINK 4G MOBILE ROUTERS\", \"brand\": \"TP-Link\", \"product\": \"M7450 300Mbps LTE Advanve mobil wfi\", \"price_sgd\": 118},\n {\"category\": \"TP LINK 4G MOBILE ROUTERS\", \"brand\": \"TP-Link\", \"product\": \"M7350 Mobile Wifi AC600 Dualbd rechrg\", \"price_sgd\": 70},\n {\"category\": \"TP LINK 4G MOBILE ROUTERS\", \"brand\": \"TP-Link\", \"product\": \"M7200 Moble Wifi rechargeable battery\", \"price_sgd\": 62},\n {\"category\": \"TP LINK POWER LINE\", \"brand\": \"TP-Link\", \"product\": \"PA 7017 Kit Av 1000 PowerLine\", \"price_sgd\": 61},\n {\"category\": \"TP LINK POWER LINE\", \"brand\": \"TP-Link\", \"product\": \"PA 7017P Kit Av 1000 PowerLine\", \"price_sgd\": 65},\n {\"category\": \"TP LINK POWER LINE\", \"brand\": \"TP-Link\", \"product\": \"PA9020P Kit Av2000 GB Passth\", \"price_sgd\": 98},\n {\"category\": \"TP LINK POWER LINE\", \"brand\": \"TP-Link\", \"product\": \"WPA 4220KIT Av600 WiFi Power Line\", \"price_sgd\": 68},\n {\"category\": \"TP LINK POWER LINE\", \"brand\": \"TP-Link\", \"product\": \"WPA7517 Kit Av 1000 Gb AC Wifi\", \"price_sgd\": 85},\n {\"category\": \"TP LINK POWER LINE\", \"brand\": \"TP-Link\", \"product\": \"WPA8631P KIT Av1300 GB Passthr WiFi\", \"price_sgd\": 128},\n {\"category\": \"TP LINK POWER LINE\", \"brand\": \"TP-Link\", \"product\": \"WPA8631P Av1300 GB Passthr WiFi\", \"price_sgd\": 87},\n {\"category\": \"TP LINK POWER LINE\", \"brand\": \"TP-Link\", \"product\": \"PA 4010KIT AV600 PowerLine\", \"price_sgd\": 39},\n {\"category\": \"SURVEILLANCE TP LINK NVR VIGI (H.265)\", \"brand\": \"TP-Link\", \"product\": \"VIGI NVR1008H H.265 8 Channel\", \"price_sgd\": 109},\n {\"category\": \"SURVEILLANCE TP LINK NVR VIGI (H.265)\", \"brand\": \"TP-Link\", \"product\": \"VIGI NVR1016H H.265 16 Channel Record\", \"price_sgd\": 149},\n {\"category\": \"SURVEILLANCE TP LINK NVR VIGI (H.265)\", \"brand\": \"TP-Link\", \"product\": \"VIGI NVR1004H-4P Network Video Recorder 4 Channel with POE\", \"price_sgd\": 115},\n {\"category\": \"SURVEILLANCE TP LINK NVR VIGI (H.265)\", \"brand\": \"TP-Link\", \"product\": \"VIGI NVR1008H-8MP\", \"price_sgd\": 172},\n {\"category\": \"DLINK NETWORK SWITCH\", \"brand\": \"Netgear\", \"product\": \"GS305P 5 port gigabit 4POE 55\", \"price_sgd\": 99},\n {\"category\": \"DLINK NETWORK SWITCH\", \"brand\": \"Netgear\", \"product\": \"GS308 8 port gigabit\", \"price_sgd\": 49},\n {\"category\": \"DLINK NETWORK SWITCH\", \"brand\": \"Netgear\", \"product\": \"GS308P 8 port gigabit, 4 POE\", \"price_sgd\": 139},\n {\"category\": \"DLINK NETWORK SWITCH\", \"brand\": \"Netgear\", \"product\": \"GS316EP 16 port gigabit\", \"price_sgd\": 409},\n {\"category\": \"DLINK NETWORK SWITCH\", \"brand\": \"Netgear\", \"product\": \"JGS524 24 port gigabit\", \"price_sgd\": 259},\n {\"category\": \"NETGEAR POE/POE+ Gigabit\", \"brand\": \"Netgear\", \"product\": \"GS108LP 8 Port X POE+ @60W\", \"price_sgd\": 185},\n {\"category\": \"NETGEAR POE/POE+ Gigabit\", \"brand\": \"Netgear\", \"product\": \"GS116LP 16 Port x POE+ @76\", \"price_sgd\": 285},\n {\"category\": \"NETGEAR POE/POE+ Gigabit\", \"brand\": \"Netgear\", \"product\": \"GS116PP 16 Port x POE+ @18\", \"price_sgd\": 319},\n {\"category\": \"NETGEAR POE/POE+ Gigabit\", \"brand\": \"Netgear\", \"product\": \"GS316EP 16 port POE+ 180W\", \"price_sgd\": 389},\n {\"category\": \"NETGEAR Smart Managed Pro Gigabit S350\", \"brand\": \"Netgear\", \"product\": \"GS308T 8 port smart managed\", \"price_sgd\": 118},\n {\"category\": \"NETGEAR Smart Managed Pro Gigabit S350\", \"brand\": \"Netgear\", \"product\": \"GS324T 26port Gigabit Smart\", \"price_sgd\": 399},\n {\"category\": \"NETWORK @ EDIMAX\", \"brand\": \"Edimax\", \"product\": \"GS 5424G 24 Port Web Smart with 4 SFP\", \"price_sgd\": 429},\n {\"category\": \"MERCUSYS by TP-Link\", \"brand\": \"Mercusys\", \"product\": \"MR 80X WiFi 6 Router AX3000\", \"price_sgd\": 79},\n {\"category\": \"MERCUSYS by TP-Link\", \"brand\": \"Mercusys\", \"product\": \"HALO H80X\", \"variant\": \"3 Pack AX3000 WiFi Mesh\", \"price_sgd\": 178},\n {\"category\": \"MERCUSYS by TP-Link\", \"brand\": \"Mercusys\", \"product\": \"HALO H80X\", \"variant\": \"2 Pack AX3000 WiFi Mesh\", \"price_sgd\": 122},\n {\"category\": \"MERCUSYS by TP-Link\", \"brand\": \"Mercusys\", \"product\": \"HALO H70X\", \"variant\": \"2PK AX 1800 WiFi Mesh\", \"price_sgd\": 105},\n {\"category\": \"MERCUSYS by TP-Link\", \"brand\": \"Mercusys\", \"product\": \"HALO H70X\", \"variant\": \"3 PK AX 1800 WiFi Mesh\", \"price_sgd\": 145},\n {\"category\": \"MERCUSYS by TP-Link\", \"brand\": \"Mercusys\", \"product\": \"MR80X AX 3000 WiFi 6 Gigabit Router\", \"price_sgd\": 79},\n {\"category\": \"MERCUSYS by TP-Link\", \"brand\": \"Mercusys\", \"product\": \"MR 70X AX1800 WiFi 6 Router\", \"price_sgd\": 58},\n {\"category\": \"MERCUSYS by TP-Link\", \"brand\": \"Mercusys\", \"product\": \"MR50G AC 1900 Dual Band Wifi Router\", \"price_sgd\": 39},\n {\"category\": \"MERCUSYS by TP-Link\", \"brand\": \"Mercusys\", \"product\": \"ME60X Range Extender AX1500 WiFi 6\", \"price_sgd\": 38},\n {\"category\": \"MERCUSYS by TP-Link\", \"brand\": \"Mercusys\", \"product\": \"ME30 Range Extender AC1200\", \"price_sgd\": 25},\n {\"category\": \"MERCUSYS by TP-Link\", \"brand\": \"Mercusys\", \"product\": \"MW150US N150 Nano WF USB Adaoter\", \"price_sgd\": 9.9},\n {\"category\": \"MERCUSYS by TP-Link\", \"brand\": \"Mercusys\", \"product\": \"MW300UM N300 Mini WF USB Adapter\", \"price_sgd\": 12.9},\n {\"category\": \"MERCUSYS by TP-Link\", \"brand\": \"Mercusys\", \"product\": \"MU6H AC650 Hi Gain WiFi USB Adap\", \"price_sgd\": 15.9},\n {\"category\": \"MERCUSYS by TP-Link\", \"brand\": \"Mercusys\", \"product\": \"MS108G 8 Port Gb Desktop Switch\", \"price_sgd\": 20},\n {\"category\": \"MERCUSYS by TP-Link\", \"brand\": \"Mercusys\", \"product\": \"MS105G 5 Port GB Desktop Switch\", \"price_sgd\": 17}\n]}\n{\n  \"rows\": [\n    {\n      \"category\": \"NETWORK @ ASUS\",\n      \"brand\": \"TP-Link\",\n      \"product\": \"UE306 USB A to Gigabit lan\",\n      \"variant\": null,\n      \"bundle_cpu\": null,\n      \"warranty\": null,\n      \"price_sgd\": 15\n    },\n    {\n      \"category\": \"NETWORK @ ASUS\",\n      \"brand\": \"TP-Link\",\n      \"product\": \"UE330\",\n      \"variant\": null,\n      \"bundle_cpu\": null,\n      \"warranty\": null,\n      \"price_sgd\": 24\n    },\n    {\n      \"category\": \"TP LINK WIFI MESH\",\n      \"brand\": \"TP-Link\",\n      \"product\": \"SG108-M2 8 Port 2.5G Multi Gigabit\",\n      \"variant\": null,\n      \"bundle_cpu\": null,\n      \"warranty\": null,\n      \"price_sgd\": 145\n    },\n    {\n      \"category\": \"TP LINK WIFI MESH\",\n      \"brand\": \"TP-Link\",\n      \"product\": \"SG105-M2 5 Port 2.5G Multi Gigabi\",\n      \"variant\": null,\n      \"bundle_cpu\": null,\n      \"warranty\": null,\n      \"price_sgd\": 85\n    },\n    {\n      \"category\": \"SYNOLOGY\",\n      \"brand\": \"VIGI\",\n      \"product\": \"VIGI NVR1108H-W 8 Channel Wi-fi Network Video recorder\",\n      \"variant\": null,\n      \"bundle_cpu\": null,\n      \"warranty\": null,\n      \"price_sgd\": 165\n    },\n    {\n      \"category\": \"DLINK NETWORK SWITCH\",\n      \"brand\": \"Mercusys\",\n      \"product\": \"MT110 Mobile Wifi Router\",\n      \"variant\": null,\n      \"bundle_cpu\": null,\n      \"warranty\": null,\n      \"price_sgd\": 36\n    },\n    {\n      \"category\": \"DLINK NETWORK SWITCH\",\n      \"brand\": \"Mercusys\",\n      \"product\": \"MB112-4G 4G Router\",\n      \"variant\": null,\n      \"bundle_cpu\": null,\n      \"warranty\": null,\n      \"price_sgd\": 49\n    }\n  ]\n}"
 }

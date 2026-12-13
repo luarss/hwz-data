@@ -88,7 +88,7 @@
       "price_sgd": 49.0
     },
     {
-      "category": null,
+      "category": "BELKIN SURGE PROTECTOR & power strip",
       "brand": "Targus",
       "product": "TARGUS SMART Surge Plus APS2001AP",
       "variant": "2m 4 Socket, 2 USB Type A and C PD42W",
@@ -97,7 +97,7 @@
       "price_sgd": 43.0
     },
     {
-      "category": null,
+      "category": "BELKIN SURGE PROTECTOR & power strip",
       "brand": "Targus",
       "product": "TARGUS SMART Surge 6",
       "variant": "2m 6 Socket, 4 USB Type A 4.8A",
@@ -315,8 +315,8 @@
     {
       "category": "UNITEK",
       "brand": "Unitek",
-      "product": "Y-C136M HDMI Cable 2.0 4K",
-      "variant": "1 M",
+      "product": "HDMI Cable 2.0 4K",
+      "variant": "Y-C136M 1 M",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 8.0
@@ -324,8 +324,8 @@
     {
       "category": "UNITEK",
       "brand": "Unitek",
-      "product": "Y-C138M HDMI Cable 2.0 4K",
-      "variant": "2 M",
+      "product": "HDMI Cable 2.0 4K",
+      "variant": "Y-C138M 2 M",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 10.0
@@ -333,8 +333,8 @@
     {
       "category": "UNITEK",
       "brand": "Unitek",
-      "product": "Y-C139M HDMI Cable 2.0 4K",
-      "variant": "3 M",
+      "product": "HDMI Cable 2.0 4K",
+      "variant": "Y-C139M 3 M",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 12.0
@@ -342,8 +342,8 @@
     {
       "category": "UNITEK",
       "brand": "Unitek",
-      "product": "C11041BK HDMI Cable 2.0 4K",
-      "variant": "5 M",
+      "product": "HDMI Cable 2.0 4K",
+      "variant": "C11041BK 5 M",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 14.0
@@ -351,8 +351,8 @@
     {
       "category": "UNITEK",
       "brand": "Unitek",
-      "product": "C11043BK HDMI Cable 2.0 4K",
-      "variant": "10 M",
+      "product": "HDMI Cable 2.0 4K",
+      "variant": "C11043BK 10 M",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 31.0
@@ -360,8 +360,8 @@
     {
       "category": "UNITEK",
       "brand": "Unitek",
-      "product": "C11045BK HDMI Cable 2.0 4K",
-      "variant": "15 M",
+      "product": "HDMI Cable 2.0 4K",
+      "variant": "C11045BK 15 M",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 61.0
@@ -369,8 +369,8 @@
     {
       "category": "UNITEK",
       "brand": "Unitek",
-      "product": "V1109A HDMI 4K Splitter 1 In 4 Out",
-      "variant": null,
+      "product": "HDMI 4K Splitter 1 In 4 Out",
+      "variant": "V1109A",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 48.0
@@ -378,8 +378,8 @@
     {
       "category": "UNITEK",
       "brand": "Unitek",
-      "product": "Y-9313D USB Card Reader Micro SD/SD/CF",
-      "variant": null,
+      "product": "USB Card Reader Micro SD/SD/CF",
+      "variant": "Y-9313D",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 15.0
@@ -387,8 +387,8 @@
     {
       "category": "UNITEK",
       "brand": "Unitek",
-      "product": "Y9313 USB A Card Reader Micro SD/SD/CF",
-      "variant": null,
+      "product": "USB A Card Reader Micro SD/SD/CF",
+      "variant": "Y9313",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 14.0
@@ -396,8 +396,8 @@
     {
       "category": "UNITEK",
       "brand": "Unitek",
-      "product": "Y3026 USB 3 to SATA III Dual Bay HDD/SSD UASP Docking Station & Offline Clone",
-      "variant": null,
+      "product": "USB 3 to SATA III Dual Bay HDD/SSD UASP Docking Station & Offline Clone",
+      "variant": "Y3026",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 46.0
@@ -405,8 +405,8 @@
     {
       "category": "UNITEK",
       "brand": "Unitek",
-      "product": "Y3032 USB 3 to SATA III Dual Bay HDD/SSD UASP Docking Station + Offline Clone",
-      "variant": null,
+      "product": "USB 3 to SATA III Dual Bay HDD/SSD UASP Docking Station + Offline Clone",
+      "variant": "Y3032",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 42.0
@@ -414,8 +414,8 @@
     {
       "category": "UNITEK",
       "brand": "Unitek",
-      "product": "Y-6332 DisplayPort to HDMI 1.4 Adapter 4K",
-      "variant": null,
+      "product": "DisplayPort to HDMI 1.4 Adapter 4K",
+      "variant": "Y-6332",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 16.0
@@ -423,8 +423,8 @@
     {
       "category": "UNITEK",
       "brand": "Unitek",
-      "product": "P1108AWH 3 Ports 66W Charger & PD with QC 3.1 USB PD and QC 3.1 White",
-      "variant": null,
+      "product": "3 Ports 66W Charger & PD with QC 3.1 USB PD and QC 3.1 White",
+      "variant": "P1108AWH",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 45.0
@@ -432,8 +432,8 @@
     {
       "category": "UNITEK",
       "brand": "Unitek",
-      "product": "P1112AWH 4 Ports 66W Charger & PD with QC 3.1 USB PD and QC 3.1 White",
-      "variant": null,
+      "product": "4 Ports 66W Charger & PD with QC 3.1 USB PD and QC 3.1 White",
+      "variant": "P1112AWH",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 68.0
@@ -441,8 +441,8 @@
     {
       "category": "UNITEK",
       "brand": "Unitek",
-      "product": "V1109A 4 K HDMI 1.4B Splitter 1 in 4 out",
-      "variant": null,
+      "product": "4 K HDMI 1.4B Splitter 1 in 4 out",
+      "variant": "V1109A",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 48.0
@@ -450,15 +450,15 @@
     {
       "category": "UNITEK",
       "brand": "Unitek",
-      "product": "UG15376 HDMI Switch 4K 60Hz 3 in 1 out HDR Switch via button/remote",
-      "variant": null,
+      "product": "HDMI Switch 4K 60Hz 3 in 1 out HDR Switch via button/remote",
+      "variant": "UG15376",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 30.0
     },
     {
       "category": "IOGER USB – C Docking Station",
-      "brand": "IOGEAR",
+      "brand": "Iogear",
       "product": "GUD3C02 USB-C Slim Dock Station w/ power",
       "variant": null,
       "bundle_cpu": null,
@@ -467,312 +467,312 @@
     },
     {
       "category": "IOGER USB – C Docking Station",
-      "brand": "IOGEAR",
-      "product": "GUD3C02 USB-C Slim Dock Station w/ power",
+      "brand": "Iogear",
+      "product": "GUD3C03 Compact USB-C Docking Station with Pass Thru",
       "variant": null,
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 119.0
     },
     {
-      "category": null,
+      "category": "J5 CREATE",
       "brand": "j5create",
-      "product": "JCA140 USB Type -C to 4K Display adapter",
-      "variant": null,
+      "product": "USB Type -C to 4K Display adapter",
+      "variant": "JCA140",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 23.0
     },
     {
-      "category": null,
+      "category": "J5 CREATE",
       "brand": "j5create",
-      "product": "JCA153 USB Type-C to 4K HDMI Cable",
-      "variant": "1.5M",
+      "product": "USB Type-C to 4K HDMI Cable 1.5M",
+      "variant": "JCA153",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 35.0
     },
     {
-      "category": null,
+      "category": "J5 CREATE",
       "brand": "j5create",
-      "product": "JCA174 USB Type-C to HDMI & VGA Multi",
-      "variant": null,
+      "product": "USB Type-C to HDMI & VGA Multi",
+      "variant": "JCA174",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 36.0
     },
     {
-      "category": null,
+      "category": "J5 CREATE",
       "brand": "j5create",
-      "product": "JCA378 USB Type-C to VGA +USB3.0 & PD",
-      "variant": null,
+      "product": "USB Type-C to VGA +USB3.0 & PD",
+      "variant": "JCA378",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 32.0
     },
     {
-      "category": null,
+      "category": "J5 CREATE",
       "brand": "j5create",
-      "product": "JCA379 USB Type-C to HDMI & USB 3.0 Hub with Power Delivery 2.0",
-      "variant": null,
+      "product": "USB Type-C to HDMI & USB 3.0 Hub with Power Delivery 2.0",
+      "variant": "JCA379",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 43.0
     },
     {
-      "category": null,
+      "category": "J5 CREATE",
       "brand": "j5create",
-      "product": "JCC111 USB Type-C to VGA Cable",
-      "variant": "1.8M",
+      "product": "USB Type-C to VGA Cable 1.8M",
+      "variant": "JCC111",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 26.0
     },
     {
-      "category": null,
+      "category": "J5 CREATE",
       "brand": "j5create",
-      "product": "JCD376 Type-C Fully Functional Mini Dock",
-      "variant": null,
+      "product": "Type-C Fully Functional Mini Dock",
+      "variant": "JCD376",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 65.0
     },
     {
-      "category": null,
+      "category": "J5 CREATE",
       "brand": "j5create",
-      "product": "JCD387ESK UltraDrive Kit USB C Modular Dock 8 in 1",
-      "variant": null,
+      "product": "UltraDrive Kit USB C Modular Dock 8 in 1",
+      "variant": "JCD387ESK",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 65.0
     },
     {
-      "category": null,
+      "category": "J5 CREATE",
       "brand": "j5create",
-      "product": "JCD388 Type C to USB 3.1, Card Reader, PD",
-      "variant": null,
+      "product": "Type C to USB 3.1, Card Reader, PD",
+      "variant": "JCD388",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 39.0
     },
     {
-      "category": null,
+      "category": "J5 CREATE",
       "brand": "j5create",
-      "product": "JCD397 Type C to triple monitor 10gbps mini dk",
-      "variant": null,
+      "product": "Type C to triple monitor 10gbps mini dk",
+      "variant": "JCD397",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 110.0
     },
     {
-      "category": null,
+      "category": "J5 CREATE",
       "brand": "j5create",
-      "product": "JCD392 10Gbps Travel Dock HDMI, RJ45, USB C",
-      "variant": null,
+      "product": "10Gbps Travel Dock HDMI, RJ45, USB C",
+      "variant": "JCD392",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 85.0
     },
     {
-      "category": null,
+      "category": "J5 CREATE",
       "brand": "j5create",
-      "product": "JCD533 Type C to Multi port",
-      "variant": null,
+      "product": "Type C to Multi port",
+      "variant": "JCD533",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 95.0
     },
     {
-      "category": null,
+      "category": "J5 CREATE",
       "brand": "j5create",
-      "product": "JCD543P Type C to Triple Display Docking w/power",
-      "variant": null,
+      "product": "Type C to Triple Display Docking w/power",
+      "variant": "JCD543P",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 199.0
     },
     {
-      "category": null,
+      "category": "J5 CREATE",
       "brand": "j5create",
-      "product": "JCH347 Type-C USB 3.0 Hub/Card Reader",
-      "variant": null,
+      "product": "Type-C USB 3.0 Hub/Card Reader",
+      "variant": "JCH347",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 33.0
     },
     {
-      "category": null,
+      "category": "J5 CREATE",
       "brand": "j5create",
-      "product": "JCH411 USB 3.1 Type-C 3-Port HUB with VGA",
-      "variant": null,
+      "product": "USB 3.1 Type-C 3-Port HUB with VGA",
+      "variant": "JCH411",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 32.0
     },
     {
-      "category": null,
+      "category": "J5 CREATE",
       "brand": "j5create",
-      "product": "JCH471 USB Type-C Gigabit Ethernet & Hub",
-      "variant": null,
+      "product": "USB Type-C Gigabit Ethernet & Hub",
+      "variant": "JCH471",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 36.0
     },
     {
-      "category": null,
+      "category": "J5 CREATE",
       "brand": "j5create",
-      "product": "JDA112 Mini Display port to Vga Adapter",
-      "variant": null,
+      "product": "Mini Display port to Vga Adapter",
+      "variant": "JDA112",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 15.0
     },
     {
-      "category": null,
+      "category": "J5 CREATE",
       "brand": "j5create",
-      "product": "JDA214 VGA TO HDMI Adapter + Audio",
-      "variant": null,
+      "product": "VGA TO HDMI Adapter + Audio",
+      "variant": "JDA214",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 36.0
     },
     {
-      "category": null,
+      "category": "J5 CREATE",
       "brand": "j5create",
-      "product": "JDC158 DisplayPort to 4K HDMI Cable",
-      "variant": "1.8M",
+      "product": "DisplayPort to 4K HDMI Cable",
+      "variant": "JDC158 1.8M",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 29.0
     },
     {
-      "category": null,
+      "category": "J5 CREATE",
       "brand": "j5create",
-      "product": "JDC42 4K DisplayPort 1.2 Cable",
-      "variant": "1.8M",
+      "product": "4K DisplayPort 1.2 Cable",
+      "variant": "JDC42 1.8M",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 23.0
     },
     {
-      "category": null,
+      "category": "J5 CREATE",
       "brand": "j5create",
-      "product": "JLA160B Lightning to Headphone adapter w/amp",
-      "variant": null,
+      "product": "Lightning to Headphone adapter w/amp",
+      "variant": "JLA160B",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 23.0
     },
     {
-      "category": null,
+      "category": "J5 CREATE",
       "brand": "j5create",
-      "product": "JUA165C USB OTG Android HDMI adapter",
-      "variant": null,
+      "product": "USB OTG Android HDMI adapter",
+      "variant": "JUA165C",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 43.0
     },
     {
-      "category": null,
+      "category": "J5 CREATE",
       "brand": "j5create",
-      "product": "JUCX10 Type C To Mini Mini B Cable",
-      "variant": null,
+      "product": "Type C To Mini Mini B Cable",
+      "variant": "JUCX10",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 10.0
     },
     {
-      "category": null,
+      "category": "J5 CREATE",
       "brand": "j5create",
-      "product": "JUCX12RL Type C to USB A cable",
-      "variant": null,
+      "product": "Type C to USB A cable",
+      "variant": "JUCX12RL",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 8.8
     },
     {
-      "category": null,
+      "category": "J5 CREATE",
       "brand": "j5create",
-      "product": "JUE130 USB 3.0 Gigabit Ethernet Adapter",
-      "variant": null,
+      "product": "USB 3.0 Gigabit Ethernet Adapter",
+      "variant": "JUE130",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 28.0
     },
     {
-      "category": null,
+      "category": "J5 CREATE",
       "brand": "j5create",
-      "product": "JUH340 USB 3.0 4-Port Hub with AC Power",
-      "variant": null,
+      "product": "USB 3.0 4-Port Hub with AC Power",
+      "variant": "JUH340",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 35.0
     },
     {
-      "category": null,
+      "category": "J5 CREATE",
       "brand": "j5create",
-      "product": "JUH377 USB 3.0 7-Port Hub with AC Power",
-      "variant": null,
+      "product": "USB 3.0 7-Port Hub with AC Power",
+      "variant": "JUH377",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 48.0
     },
     {
-      "category": null,
+      "category": "J5 CREATE",
       "brand": "j5create",
-      "product": "JVCU100 USB HD WEBCAM",
-      "variant": null,
+      "product": "USB HD WEBCAM",
+      "variant": "JVCU100",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 55.0
     },
     {
-      "category": null,
+      "category": "Lenovo",
       "brand": "Lenovo",
-      "product": "USB C To Ethernet Adapter 4x90s91831",
-      "variant": null,
+      "product": "USB C To Ethernet Adapter",
+      "variant": "4x90s91831",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 20.0
     },
     {
-      "category": null,
+      "category": "Belkin",
       "brand": "Belkin",
-      "product": "Belkin NC014btSGY Connect 11-in-1 Universal USB-C Pro Dock w/ 3-Monitor Support, 100W PD with 10Gbps Transfer Speeds & 2.5Gbps Ethernet",
-      "variant": null,
+      "product": "Connect 11-in-1 Universal USB-C Pro Dock w/ 3-Monitor Support, 100W PD with 10Gbps Transfer Speeds & 2.5Gbps Ethernet",
+      "variant": "NC014btSGY",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 195.0
     },
     {
-      "category": null,
+      "category": "Belkin",
       "brand": "Belkin",
-      "product": "USB 4.0, 0.8M (USB C-C ) INZ001BT0.8MBK Transfer Speed 40Gbps for Thunderbolt and USB-C 4.0, 100W/5A Power Output, 4K (3840x2160) 60Hz for Thunderbolt and USB-C Monitor",
-      "variant": null,
+      "product": "USB 4.0 Transfer Speed 40Gbps for Thunderbolt and USB-C 4.0, 100W/5A Power Output, 4K (3840x2160) 60Hz for Thunderbolt and USB-C Monitor",
+      "variant": "INZ001BT0.8MBK 0.8M (USB C-C)",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 33.0
     },
     {
-      "category": null,
+      "category": "Belkin",
       "brand": "Belkin",
-      "product": "8 K Ultra High Speed HDMI 2.1 Braided Cable HDMI 2.1 certified , support Dolby Vision Built in eARC technology P/N AV10176BT2M",
-      "variant": null,
+      "product": "8 K Ultra High Speed HDMI 2.1 Braided Cable HDMI 2.1 certified , support Dolby Vision",
+      "variant": "AV10176BT2M 2M",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 45.0
     },
     {
-      "category": null,
+      "category": "Belkin",
       "brand": "Belkin",
-      "product": "BoostCharge PRO Flex Bradied USB-A–C 1M, magnetic cable CAB010BT1MBL",
-      "variant": null,
+      "product": "BoostCharge PRO Flex Bradied USB-A–C",
+      "variant": "CAB010BT1MBL 1M",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 22.0
     },
     {
-      "category": null,
+      "category": "Belkin",
       "brand": "Belkin",
       "product": "Power Bank BoostCharge PRO 10K 15w",
       "variant": null,
@@ -781,98 +781,98 @@
       "price_sgd": 85.0
     },
     {
-      "category": null,
+      "category": "Belkin",
       "brand": "Belkin",
-      "product": "USB-C HUB 7-in-1 SD 3.5 mm audio, USB-C, 2x USB-A, 4K HDMI P/N AVC009btSGY",
-      "variant": null,
+      "product": "USB-C HUB 7-in-1 SD 3.5 mm audio, USB-C, 2x USB-A, 4K HDMI",
+      "variant": "AVC009btSGY",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 78.0
     },
     {
-      "category": null,
-      "brand": null,
-      "product": "Ethernet Lan Cable CAT.6 Gigabit Network Cable",
+      "category": "Belkin",
+      "brand": "Belkin",
+      "product": "CAT.6 Gigabit Network Cable",
       "variant": "0.5M",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 3.0
     },
     {
-      "category": null,
-      "brand": null,
-      "product": "Ethernet Lan Cable CAT.6 Gigabit Network Cable",
+      "category": "Belkin",
+      "brand": "Belkin",
+      "product": "CAT.6 Gigabit Network Cable",
       "variant": "1M",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 4.0
     },
     {
-      "category": null,
-      "brand": null,
-      "product": "Ethernet Lan Cable CAT.6 Gigabit Network Cable",
+      "category": "Belkin",
+      "brand": "Belkin",
+      "product": "CAT.6 Gigabit Network Cable",
       "variant": "2M",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 5.0
     },
     {
-      "category": null,
-      "brand": null,
-      "product": "Ethernet Lan Cable CAT.6 Gigabit Network Cable",
+      "category": "Belkin",
+      "brand": "Belkin",
+      "product": "CAT.6 Gigabit Network Cable",
       "variant": "3M",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 6.0
     },
     {
-      "category": null,
-      "brand": null,
-      "product": "Ethernet Lan Cable CAT.6 Gigabit Network Cable",
+      "category": "Belkin",
+      "brand": "Belkin",
+      "product": "CAT.6 Gigabit Network Cable",
       "variant": "5M",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 9.0
     },
     {
-      "category": null,
-      "brand": null,
-      "product": "Ethernet Lan Cable CAT.6 Gigabit Network Cable",
+      "category": "Belkin",
+      "brand": "Belkin",
+      "product": "CAT.6 Gigabit Network Cable",
       "variant": "10M",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 15.0
     },
     {
-      "category": null,
-      "brand": null,
-      "product": "Ethernet Lan Cable CAT.6 Gigabit Network Cable",
+      "category": "Belkin",
+      "brand": "Belkin",
+      "product": "CAT.6 Gigabit Network Cable",
       "variant": "15M",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 19.0
     },
     {
-      "category": null,
-      "brand": null,
-      "product": "Ethernet Lan Cable CAT.6 Gigabit Network Cable",
+      "category": "Belkin",
+      "brand": "Belkin",
+      "product": "CAT.6 Gigabit Network Cable",
       "variant": "20M",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 24.0
     },
     {
-      "category": null,
-      "brand": null,
-      "product": "Ethernet Lan Cable CAT.6 Gigabit Network Cable",
+      "category": "Belkin",
+      "brand": "Belkin",
+      "product": "CAT.6 Gigabit Network Cable",
       "variant": "30M",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 38.0
     },
     {
-      "category": null,
-      "brand": null,
+      "category": "Belkin",
+      "brand": "Belkin",
       "product": "Cat 6A UTP Round& Slim Ethernet",
       "variant": "0.5M",
       "bundle_cpu": null,
@@ -880,8 +880,8 @@
       "price_sgd": 3.5
     },
     {
-      "category": null,
-      "brand": null,
+      "category": "Belkin",
+      "brand": "Belkin",
       "product": "Cat 6A UTP Round& Slim Ethernet",
       "variant": "1M",
       "bundle_cpu": null,
@@ -889,8 +889,8 @@
       "price_sgd": 3.6
     },
     {
-      "category": null,
-      "brand": null,
+      "category": "Belkin",
+      "brand": "Belkin",
       "product": "Cat 6A UTP Round& Slim Ethernet",
       "variant": "2M",
       "bundle_cpu": null,
@@ -898,8 +898,8 @@
       "price_sgd": 4.5
     },
     {
-      "category": null,
-      "brand": null,
+      "category": "Belkin",
+      "brand": "Belkin",
       "product": "Cat 6A UTP Round& Slim Ethernet",
       "variant": "3M",
       "bundle_cpu": null,
@@ -907,8 +907,8 @@
       "price_sgd": 5.5
     },
     {
-      "category": null,
-      "brand": null,
+      "category": "Belkin",
+      "brand": "Belkin",
       "product": "Cat 6A UTP Round& Slim Ethernet",
       "variant": "5M",
       "bundle_cpu": null,
@@ -916,8 +916,8 @@
       "price_sgd": 8.0
     },
     {
-      "category": null,
-      "brand": null,
+      "category": "Belkin",
+      "brand": "Belkin",
       "product": "Cat 6A UTP Round& Slim Ethernet",
       "variant": "10M",
       "bundle_cpu": null,
@@ -925,8 +925,8 @@
       "price_sgd": 12.0
     },
     {
-      "category": null,
-      "brand": null,
+      "category": "Belkin",
+      "brand": "Belkin",
       "product": "CAT 5 Network Cable",
       "variant": "5M",
       "bundle_cpu": null,
@@ -934,8 +934,8 @@
       "price_sgd": 3.0
     },
     {
-      "category": null,
-      "brand": null,
+      "category": "Belkin",
+      "brand": "Belkin",
       "product": "CAT.7 F/FTP Ethernet RJ45 Cable",
       "variant": "0.5M",
       "bundle_cpu": null,
@@ -943,8 +943,8 @@
       "price_sgd": 5.0
     },
     {
-      "category": null,
-      "brand": null,
+      "category": "Belkin",
+      "brand": "Belkin",
       "product": "CAT.7 F/FTP Ethernet RJ45 Cable",
       "variant": "1 M",
       "bundle_cpu": null,
@@ -952,8 +952,8 @@
       "price_sgd": 6.0
     },
     {
-      "category": null,
-      "brand": null,
+      "category": "Belkin",
+      "brand": "Belkin",
       "product": "CAT.7 F/FTP Ethernet RJ45 Cable",
       "variant": "2M",
       "bundle_cpu": null,
@@ -961,8 +961,8 @@
       "price_sgd": 7.0
     },
     {
-      "category": null,
-      "brand": null,
+      "category": "Belkin",
+      "brand": "Belkin",
       "product": "CAT.7 F/FTP Ethernet RJ45 Cable",
       "variant": "3M",
       "bundle_cpu": null,
@@ -970,8 +970,8 @@
       "price_sgd": 8.0
     },
     {
-      "category": null,
-      "brand": null,
+      "category": "Belkin",
+      "brand": "Belkin",
       "product": "CAT.7 F/FTP Ethernet RJ45 Cable",
       "variant": "5M",
       "bundle_cpu": null,
@@ -979,8 +979,8 @@
       "price_sgd": 12.0
     },
     {
-      "category": null,
-      "brand": null,
+      "category": "Belkin",
+      "brand": "Belkin",
       "product": "CAT.7 F/FTP Ethernet RJ45 Cable",
       "variant": "10M",
       "bundle_cpu": null,
@@ -988,8 +988,8 @@
       "price_sgd": 17.0
     },
     {
-      "category": null,
-      "brand": null,
+      "category": "Belkin",
+      "brand": "Belkin",
       "product": "CAT.7 F/FTP Ethernet RJ45 Cable",
       "variant": "15M",
       "bundle_cpu": null,
@@ -997,8 +997,8 @@
       "price_sgd": 23.0
     },
     {
-      "category": null,
-      "brand": null,
+      "category": "Belkin",
+      "brand": "Belkin",
       "product": "CAT.7 F/FTP Ethernet RJ45 Cable",
       "variant": "20M",
       "bundle_cpu": null,
@@ -1006,8 +1006,8 @@
       "price_sgd": 29.0
     },
     {
-      "category": null,
-      "brand": null,
+      "category": "Belkin",
+      "brand": "Belkin",
       "product": "CAT.7 F/FTP Ethernet RJ45 Cable",
       "variant": "30M",
       "bundle_cpu": null,
@@ -1017,8 +1017,8 @@
     {
       "category": "KIOXIA",
       "brand": "Kioxia",
-      "product": "Kioxia Micro SD EXCERIA CL10 LMEX1L064GG2",
-      "variant": "64G",
+      "product": "Kioxia Micro SD EXCERIA CL10",
+      "variant": "LMEX1L064GG2 64G",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 6.0
@@ -1026,8 +1026,8 @@
     {
       "category": "KIOXIA",
       "brand": "Kioxia",
-      "product": "Kioxia Micro SD EXCERIA CL10 LMEX2L128GG2",
-      "variant": "128G",
+      "product": "Kioxia Micro SD EXCERIA CL10",
+      "variant": "LMEX2L128GG2 128G",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 12.0
@@ -1035,8 +1035,8 @@
     {
       "category": "KIOXIA",
       "brand": "Kioxia",
-      "product": "Kioxia Micro SD EXCERIA CL10 LMEX2L256GG2",
-      "variant": "256G",
+      "product": "Kioxia Micro SD EXCERIA CL10",
+      "variant": "LMEX2L256GG2 256G",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 24.0
@@ -1044,8 +1044,8 @@
     {
       "category": "KIOXIA",
       "brand": "Kioxia",
-      "product": "Kioxia Micro SD EXCERIA CL10 LMEX2L512GG2",
-      "variant": "512G",
+      "product": "Kioxia Micro SD EXCERIA CL10",
+      "variant": "LMEX2L512GG2 512G",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 65.0
@@ -1053,8 +1053,8 @@
     {
       "category": "KIOXIA",
       "brand": "Kioxia",
-      "product": "LMPL2M128GG2",
-      "variant": "128G",
+      "product": "Kioxia Micro SD",
+      "variant": "LMPL2M128GG2 128G",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 23.0
@@ -1062,8 +1062,8 @@
     {
       "category": "KIOXIA",
       "brand": "Kioxia",
-      "product": "LMPL2M256GG2",
-      "variant": "256G",
+      "product": "Kioxia Micro SD",
+      "variant": "LMPL2M256GG2 256G",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 42.0
@@ -1071,8 +1071,8 @@
     {
       "category": "KIOXIA",
       "brand": "Kioxia",
-      "product": "LMPL2M512GG2",
-      "variant": "512G",
+      "product": "Kioxia Micro SD",
+      "variant": "LMPL2M512GG2 512G",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 82.0
@@ -1080,8 +1080,8 @@
     {
       "category": "KIOXIA",
       "brand": "Kioxia",
-      "product": "LMPL2M001TG2",
-      "variant": "1TB",
+      "product": "Kioxia Micro SD",
+      "variant": "LMPL2M001TG2 1TB",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 168.0
@@ -1089,8 +1089,8 @@
     {
       "category": "KIOXIA",
       "brand": "Kioxia",
-      "product": "LMHE1G032GG2 High Endurance U3 V30 A1",
-      "variant": "32G",
+      "product": "High Endurance U3 V30 A1",
+      "variant": "LMHE1G032GG2 32G",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 13.0
@@ -1098,8 +1098,8 @@
     {
       "category": "KIOXIA",
       "brand": "Kioxia",
-      "product": "LMHE1G064GG2 High Endurance U3 V30 A1",
-      "variant": "64G",
+      "product": "High Endurance U3 V30 A1",
+      "variant": "LMHE1G064GG2 64G",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 19.0
@@ -1107,8 +1107,8 @@
     {
       "category": "KIOXIA",
       "brand": "Kioxia",
-      "product": "LMHE1G128GG2 High Endurance U3 V30 A1",
-      "variant": "128G",
+      "product": "High Endurance U3 V30 A1",
+      "variant": "LMHE1G128GG2 128G",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 26.0
@@ -1116,8 +1116,8 @@
     {
       "category": "KIOXIA",
       "brand": "Kioxia",
-      "product": "LMHE1G256GG2 High Endurance U3 V30 A1",
-      "variant": "256G",
+      "product": "High Endurance U3 V30 A1",
+      "variant": "LMHE1G256GG2 256G",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 42.0
@@ -1125,80 +1125,80 @@
     {
       "category": "KIOXIA",
       "brand": "Kioxia",
-      "product": "LMHE1G512GG2 High Endurance U3 V30 A1",
-      "variant": "512G",
+      "product": "High Endurance U3 V30 A1",
+      "variant": "LMHE1G512GG2 512G",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 78.0
     },
     {
-      "category": "KIOXIA",
+      "category": "Kioxia USB TransMemory Drive",
       "brand": "Kioxia",
-      "product": "Kioxia USB TransMemory Drive LU301-064GG4 U301 USB3.2 Gen 1",
-      "variant": "64G",
+      "product": "U301 USB3.2 Gen 1",
+      "variant": "LU301-064GG4 64G",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 7.0
     },
     {
-      "category": "KIOXIA",
+      "category": "Kioxia USB TransMemory Drive",
       "brand": "Kioxia",
-      "product": "Kioxia USB TransMemory Drive LU301-128GG4 U301 USB3.2 Gen 1",
-      "variant": "128G",
+      "product": "U301 USB3.2 Gen 1",
+      "variant": "LU301-128GG4 128G",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 12.0
     },
     {
-      "category": "KIOXIA",
+      "category": "Kioxia USB TransMemory Drive",
       "brand": "Kioxia",
-      "product": "Kioxia USB TransMemory Drive LU301-256GG4 U301 USB3.2 Gen 1",
-      "variant": "256G",
+      "product": "U301 USB3.2 Gen 1",
+      "variant": "LU301-256GG4 256G",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 20.0
     },
     {
-      "category": "KIOXIA",
+      "category": "Kioxia USB TransMemory Drive",
       "brand": "Kioxia",
-      "product": "Kioxia USB TransMemory Drive LU365-064GG4 U365 USB3.2 Gen 1",
-      "variant": "64G",
+      "product": "U365 USB3.2 Gen 1",
+      "variant": "LU365-064GG4 64G",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 9.0
     },
     {
-      "category": "KIOXIA",
+      "category": "Kioxia USB TransMemory Drive",
       "brand": "Kioxia",
-      "product": "Kioxia USB TransMemory Drive LU365-128GG4 U365 USB3.2 Gen 1",
-      "variant": "128G",
+      "product": "U365 USB3.2 Gen 1",
+      "variant": "LU365-128GG4 128G",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 14.0
     },
     {
-      "category": "KIOXIA",
+      "category": "Kioxia USB TransMemory Drive",
       "brand": "Kioxia",
-      "product": "Kioxia USB TransMemory Drive LU365-256GG4 U365 USB3.2 Gen 1",
-      "variant": "256G",
+      "product": "U365 USB3.2 Gen 1",
+      "variant": "LU365-256GG4 256G",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 24.0
     },
     {
-      "category": "KIOXIA",
+      "category": "Kioxia USB TransMemory Drive",
       "brand": "Kioxia",
-      "product": "Kioxia USB TransMemory Drive LU366-064GG4 U366 USB3.2 Gen",
-      "variant": "64G",
+      "product": "U366 USB3.2 Gen",
+      "variant": "LU366-064GG4 64G",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 10.0
     },
     {
-      "category": "KIOXIA",
+      "category": "Kioxia USB TransMemory Drive",
       "brand": "Kioxia",
-      "product": "Kioxia USB TransMemory Drive LU366-128GG4 U366 USB3.2 Gen",
-      "variant": "128G",
+      "product": "U366 USB3.2 Gen",
+      "variant": "LU366-128GG4 128G",
       "bundle_cpu": null,
       "warranty": null,
       "price_sgd": 13.9
@@ -1206,7 +1206,7 @@
     {
       "category": "FLASH DRIVE SANDISK",
       "brand": "SanDisk",
-      "product": "Dual Drive Go USB3.2 Gen 1 Type C / A,Swivel Design",
+      "product": "Dual Drive Go USB3.2 Gen 1 Type C / A, Swivel Design",
       "variant": "64 GB",
       "bundle_cpu": null,
       "warranty": null,
@@ -1215,7 +1215,7 @@
     {
       "category": "FLASH DRIVE SANDISK",
       "brand": "SanDisk",
-      "product": "Dual Drive Go USB3.2 Gen 1 Type C / A,Swivel Design",
+      "product": "Dual Drive Go USB3.2 Gen 1 Type C / A, Swivel Design",
       "variant": "128 GB",
       "bundle_cpu": null,
       "warranty": null,
@@ -1224,7 +1224,7 @@
     {
       "category": "FLASH DRIVE SANDISK",
       "brand": "SanDisk",
-      "product": "Dual Drive Go USB3.2 Gen 1 Type C / A,Swivel Design",
+      "product": "Dual Drive Go USB3.2 Gen 1 Type C / A, Swivel Design",
       "variant": "256 GB",
       "bundle_cpu": null,
       "warranty": null,
@@ -1233,7 +1233,7 @@
     {
       "category": "FLASH DRIVE SANDISK",
       "brand": "SanDisk",
-      "product": "Dual Drive Go USB3.2 Gen 1 Type C / A,Swivel Design",
+      "product": "Dual Drive Go USB3.2 Gen 1 Type C / A, Swivel Design",
       "variant": "512 GB",
       "bundle_cpu": null,
       "warranty": null,
@@ -1287,6 +1287,6 @@
   ],
   "numeric_tokens_in_source": 144,
   "status": "quarantined",
-  "quarantine_reason": "prices_covered: 95/113 source prices covered",
-  "raw_response": "{\"rows\": [\n  {\"category\": \"BELKIN SURGE PROTECTOR & power strip\", \"brand\": \"Belkin\", \"product\": \"F9E400sa3M\", \"variant\": \"3M 4 socket Surge Protect\", \"price_sgd\": 28},\n  {\"category\": \"BELKIN SURGE PROTECTOR & power strip\", \"brand\": \"Belkin\", \"product\": \"F9E600sa3M\", \"variant\": \"3M 6 socket\", \"price_sgd\": 32},\n  {\"category\": \"BELKIN SURGE PROTECTOR & power strip\", \"brand\": \"Belkin\", \"product\": \"BSV401sa2M\", \"price_sgd\": 36},\n  {\"category\": \"BELKIN SURGE PROTECTOR & power strip\", \"brand\": \"Belkin\", \"product\": \"BSV604SA2M\", \"variant\": \"2m 6 socket 2xusb 2.4a\", \"price_sgd\": 45},\n  {\"category\": \"BELKIN SURGE PROTECTOR & power strip\", \"brand\": \"Belkin\", \"product\": \"BSV804SA2M\", \"variant\": \"2M 8 socket 2xusb 2.4a\", \"price_sgd\": 52},\n  {\"category\": \"BELKIN SURGE PROTECTOR & power strip\", \"brand\": \"Belkin\", \"product\": \"BSV400af2M-MY\", \"variant\": \"4 Outlet 2M Surge Protect Strip\", \"price_sgd\": 30},\n  {\"category\": \"BELKIN SURGE PROTECTOR & power strip\", \"brand\": \"Belkin\", \"product\": \"BSV603af2M-MY\", \"variant\": \"6 outlet 2M Surge Protect Strip\", \"price_sgd\": 36},\n  {\"category\": \"BELKIN SURGE PROTECTOR & power strip\", \"brand\": \"Belkin\", \"product\": \"BoostCharge Pro 140W 4 Port GaN Wall Charger\", \"price_sgd\": 148},\n  {\"category\": \"BELKIN SURGE PROTECTOR & power strip\", \"brand\": \"Belkin\", \"product\": \"SRB002af2M-MY\", \"variant\": \"6 Outlet Surge P W/USB A + C\", \"price_sgd\": 49},\n  {\"category\": null, \"brand\": \"Targus\", \"product\": \"TARGUS SMART Surge Plus APS2001AP\", \"variant\": \"2m 4 Socket, 2 USB Type A and C PD42W\", \"price_sgd\": 43},\n  {\"category\": null, \"brand\": \"Targus\", \"product\": \"TARGUS SMART Surge 6\", \"variant\": \"2m 6 Socket, 4 USB Type A 4.8A\", \"price_sgd\": 37},\n  {\"category\": \"HDMI & Display Port Cable\", \"product\": \"HDMI V2.0 w/Gold Plated\", \"variant\": \"0.5M\", \"price_sgd\": 7},\n  {\"category\": \"HDMI & Display Port Cable\", \"product\": \"HDMI V2.0 w/Gold Plated\", \"variant\": \"1M\", \"price_sgd\": 8},\n  {\"category\": \"HDMI & Display Port Cable\", \"product\": \"HDMI V2.0 w/Gold Plated\", \"variant\": \"2M\", \"price_sgd\": 10},\n  {\"category\": \"HDMI & Display Port Cable\", \"product\": \"HDMI V2.0 w/Gold Plated\", \"variant\": \"3M\", \"price_sgd\": 12},\n  {\"category\": \"HDMI & Display Port Cable\", \"product\": \"HDMI V2.0 w/Gold Plated\", \"variant\": \"5M\", \"price_sgd\": 18},\n  {\"category\": \"HDMI & Display Port Cable\", \"product\": \"Display Port Cable Male To Male\", \"variant\": \"1.8M\", \"price_sgd\": 12},\n  {\"category\": \"HDMI & Display Port Cable\", \"product\": \"Display Port to HDMI 4K\", \"variant\": \"2M\", \"price_sgd\": 20},\n  {\"category\": \"HDMI & Display Port Cable\", \"product\": \"Mini Display to HDMI 4K Gold\", \"variant\": \"2M\", \"price_sgd\": 20},\n  {\"category\": \"ADAPTOR AND CABLES For Display Media\", \"product\": \"Display port To HDMI Adaptor 10cm\", \"price_sgd\": 12},\n  {\"category\": \"ADAPTOR AND CABLES For Display Media\", \"product\": \"Display port To DVI Adaptor 10cm\", \"price_sgd\": 12},\n  {\"category\": \"ADAPTOR AND CABLES For Display Media\", \"product\": \"Mini Display port To VGA Adaptor 10cm\", \"price_sgd\": 18},\n  {\"category\": \"ADAPTOR AND CABLES For Display Media\", \"product\": \"Mini Display port To DVI Adaptor 10cm\", \"price_sgd\": 13},\n  {\"category\": \"ADAPTOR AND CABLES For Display Media\", \"product\": \"Mini Display port To HDMI Adaptor 10cm\", \"price_sgd\": 13},\n  {\"category\": \"ADAPTOR AND CABLES For Display Media\", \"product\": \"HDMI to VGA (F) 10 cm\", \"price_sgd\": 25},\n  {\"category\": \"ADAPTOR AND CABLES For Display Media\", \"product\": \"Mini HDMI To VGA Adaptor 10Cm\", \"price_sgd\": 18},\n  {\"category\": \"ADAPTOR AND CABLES For Display Media\", \"product\": \"DVI(MI ( M ) to VGA ( F) Adapter Cable\", \"price_sgd\": 24},\n  {\"category\": \"ADAPTOR AND CABLES For Display Media\", \"product\": \"DVIM-VGA15F Adaptor\", \"price_sgd\": 6},\n  {\"category\": \"ADAPTOR AND CABLES For Display Media\", \"product\": \"HDMI(A/Male) to Micro HDMI(D/Male) cable\", \"variant\": \"1.5m\", \"price_sgd\": 10},\n  {\"category\": \"ADAPTOR AND CABLES For Display Media\", \"product\": \"HDMI(A/Male) to Mini HDMI(C/Male) cable\", \"variant\": \"1.5m\", \"price_sgd\": 12},\n  {\"category\": \"ADAPTOR AND CABLES For Display Media\", \"product\": \"Micro HDMI to Vga Adaptor\", \"variant\": \"10cm\", \"price_sgd\": 18},\n  {\"category\": \"ADAPTOR AND CABLES For Display Media\", \"product\": \"Mini HDMI to Vga Adaptor\", \"variant\": \"10cm\", \"price_sgd\": 18},\n  {\"category\": \"ADAPTOR AND CABLES For Display Media\", \"product\": \"Display Port To Display Port Cable\", \"variant\": \"2M\", \"price_sgd\": 12},\n  {\"category\": \"ADAPTOR AND CABLES For Display Media\", \"product\": \"Display Port To Display Port Cable\", \"variant\": \"3M\", \"price_sgd\": 15},\n  {\"category\": \"UNITEK\", \"brand\": \"Unitek\", \"product\": \"Y-C136M HDMI Cable 2.0 4K\", \"variant\": \"1 M\", \"price_sgd\": 8},\n  {\"category\": \"UNITEK\", \"brand\": \"Unitek\", \"product\": \"Y-C138M HDMI Cable 2.0 4K\", \"variant\": \"2 M\", \"price_sgd\": 10},\n  {\"category\": \"UNITEK\", \"brand\": \"Unitek\", \"product\": \"Y-C139M HDMI Cable 2.0 4K\", \"variant\": \"3 M\", \"price_sgd\": 12},\n  {\"category\": \"UNITEK\", \"brand\": \"Unitek\", \"product\": \"C11041BK HDMI Cable 2.0 4K\", \"variant\": \"5 M\", \"price_sgd\": 14},\n  {\"category\": \"UNITEK\", \"brand\": \"Unitek\", \"product\": \"C11043BK HDMI Cable 2.0 4K\", \"variant\": \"10 M\", \"price_sgd\": 31},\n  {\"category\": \"UNITEK\", \"brand\": \"Unitek\", \"product\": \"C11045BK HDMI Cable 2.0 4K\", \"variant\": \"15 M\", \"price_sgd\": 61},\n  {\"category\": \"UNITEK\", \"brand\": \"Unitek\", \"product\": \"V1109A HDMI 4K Splitter 1 In 4 Out\", \"price_sgd\": 48},\n  {\"category\": \"UNITEK\", \"brand\": \"Unitek\", \"product\": \"Y-9313D USB Card Reader Micro SD/SD/CF\", \"price_sgd\": 15},\n  {\"category\": \"UNITEK\", \"brand\": \"Unitek\", \"product\": \"Y9313 USB A Card Reader Micro SD/SD/CF\", \"price_sgd\": 14},\n  {\"category\": \"UNITEK\", \"brand\": \"Unitek\", \"product\": \"Y3026 USB 3 to SATA III Dual Bay HDD/SSD UASP Docking Station & Offline Clone\", \"price_sgd\": 46},\n  {\"category\": \"UNITEK\", \"brand\": \"Unitek\", \"product\": \"Y3032 USB 3 to SATA III Dual Bay HDD/SSD UASP Docking Station + Offline Clone\", \"price_sgd\": 42},\n  {\"category\": \"UNITEK\", \"brand\": \"Unitek\", \"product\": \"Y-6332 DisplayPort to HDMI 1.4 Adapter 4K\", \"price_sgd\": 16},\n  {\"category\": \"UNITEK\", \"brand\": \"Unitek\", \"product\": \"P1108AWH 3 Ports 66W Charger & PD with QC 3.1 USB PD and QC 3.1 White\", \"price_sgd\": 45},\n  {\"category\": \"UNITEK\", \"brand\": \"Unitek\", \"product\": \"P1112AWH 4 Ports 66W Charger & PD with QC 3.1 USB PD and QC 3.1 White\", \"price_sgd\": 68},\n  {\"category\": \"UNITEK\", \"brand\": \"Unitek\", \"product\": \"V1109A 4 K HDMI 1.4B Splitter 1 in 4 out\", \"price_sgd\": 48},\n  {\"category\": \"UNITEK\", \"brand\": \"Unitek\", \"product\": \"UG15376 HDMI Switch 4K 60Hz 3 in 1 out HDR Switch via button/remote\", \"price_sgd\": 30},\n  {\"category\": \"IOGER USB – C Docking Station\", \"brand\": \"IOGEAR\", \"product\": \"GUD3C02 USB-C Slim Dock Station w/ power\", \"price_sgd\": 179},\n  {\"category\": \"IOGER USB – C Docking Station\", \"brand\": \"IOGEAR\", \"product\": \"GUD3C02 USB-C Slim Dock Station w/ power\", \"price_sgd\": 119},\n  {\"category\": \"IOGER USB – C Docking Station\", \"brand\": \"IOGEAR\", \"product\": \"GUD3C03 Compact USB-C Docking Station with Pass Thru\", \"price_sgd\": null},\n  {\"category\": \"IOGER USB – C Docking Station\", \"brand\": \"IOGEAR\", \"product\": \"GUD3C02 USB-C Docking Station to 7 devices\", \"price_sgd\": null},\n  {\"category\": null, \"brand\": \"j5create\", \"product\": \"JCA140 USB Type -C to 4K Display adapter\", \"price_sgd\": 23},\n  {\"category\": null, \"brand\": \"j5create\", \"product\": \"JCA153 USB Type-C to 4K HDMI Cable\", \"variant\": \"1.5M\", \"price_sgd\": 35},\n  {\"category\": null, \"brand\": \"j5create\", \"product\": \"JCA174 USB Type-C to HDMI & VGA Multi\", \"price_sgd\": 36},\n  {\"category\": null, \"brand\": \"j5create\", \"product\": \"JCA378 USB Type-C to VGA +USB3.0 & PD\", \"price_sgd\": 32},\n  {\"category\": null, \"brand\": \"j5create\", \"product\": \"JCA379 USB Type-C to HDMI & USB 3.0 Hub with Power Delivery 2.0\", \"price_sgd\": 43},\n  {\"category\": null, \"brand\": \"j5create\", \"product\": \"JCC111 USB Type-C to VGA Cable\", \"variant\": \"1.8M\", \"price_sgd\": 26},\n  {\"category\": null, \"brand\": \"j5create\", \"product\": \"JCD376 Type-C Fully Functional Mini Dock\", \"price_sgd\": 65},\n  {\"category\": null, \"brand\": \"j5create\", \"product\": \"JCD387ESK UltraDrive Kit USB C Modular Dock 8 in 1\", \"price_sgd\": 65},\n  {\"category\": null, \"brand\": \"j5create\", \"product\": \"JCD388 Type C to USB 3.1, Card Reader, PD\", \"price_sgd\": 39},\n  {\"category\": null, \"brand\": \"j5create\", \"product\": \"JCD397 Type C to triple monitor 10gbps mini dk\", \"price_sgd\": 110},\n  {\"category\": null, \"brand\": \"j5create\", \"product\": \"JCD392 10Gbps Travel Dock HDMI, RJ45, USB C\", \"price_sgd\": 85},\n  {\"category\": null, \"brand\": \"j5create\", \"product\": \"JCD533 Type C to Multi port\", \"price_sgd\": 95},\n  {\"category\": null, \"brand\": \"j5create\", \"product\": \"JCD543P Type C to Triple Display Docking w/power\", \"price_sgd\": 199},\n  {\"category\": null, \"brand\": \"j5create\", \"product\": \"JCH347 Type-C USB 3.0 Hub/Card Reader\", \"price_sgd\": 33},\n  {\"category\": null, \"brand\": \"j5create\", \"product\": \"JCH411 USB 3.1 Type-C 3-Port HUB with VGA\", \"price_sgd\": 32},\n  {\"category\": null, \"brand\": \"j5create\", \"product\": \"JCH471 USB Type-C Gigabit Ethernet & Hub\", \"price_sgd\": 36},\n  {\"category\": null, \"brand\": \"j5create\", \"product\": \"JDA112 Mini Display port to Vga Adapter\", \"price_sgd\": 15},\n  {\"category\": null, \"brand\": \"j5create\", \"product\": \"JDA214 VGA TO HDMI Adapter + Audio\", \"price_sgd\": 36},\n  {\"category\": null, \"brand\": \"j5create\", \"product\": \"JDC158 DisplayPort to 4K HDMI Cable\", \"variant\": \"1.8M\", \"price_sgd\": 29},\n  {\"category\": null, \"brand\": \"j5create\", \"product\": \"JDC42 4K DisplayPort 1.2 Cable\", \"variant\": \"1.8M\", \"price_sgd\": 23},\n  {\"category\": null, \"brand\": \"j5create\", \"product\": \"JLA160B Lightning to Headphone adapter w/amp\", \"price_sgd\": 23},\n  {\"category\": null, \"brand\": \"j5create\", \"product\": \"JUA165C USB OTG Android HDMI adapter\", \"price_sgd\": 43},\n  {\"category\": null, \"brand\": \"j5create\", \"product\": \"JUCX10 Type C To Mini Mini B Cable\", \"price_sgd\": 10},\n  {\"category\": null, \"brand\": \"j5create\", \"product\": \"JUCX12RL Type C to USB A cable\", \"price_sgd\": 8.8},\n  {\"category\": null, \"brand\": \"j5create\", \"product\": \"JUE130 USB 3.0 Gigabit Ethernet Adapter\", \"price_sgd\": 28},\n  {\"category\": null, \"brand\": \"j5create\", \"product\": \"JUH340 USB 3.0 4-Port Hub with AC Power\", \"price_sgd\": 35},\n  {\"category\": null, \"brand\": \"j5create\", \"product\": \"JUH377 USB 3.0 7-Port Hub with AC Power\", \"price_sgd\": 48},\n  {\"category\": null, \"brand\": \"j5create\", \"product\": \"JVCU100 USB HD WEBCAM\", \"price_sgd\": 55},\n  {\"category\": null, \"brand\": \"Lenovo\", \"product\": \"USB C To Ethernet Adapter 4x90s91831\", \"price_sgd\": 20},\n  {\"category\": null, \"brand\": \"Belkin\", \"product\": \"Belkin NC014btSGY Connect 11-in-1 Universal USB-C Pro Dock w/ 3-Monitor Support, 100W PD with 10Gbps Transfer Speeds & 2.5Gbps Ethernet\", \"price_sgd\": 195},\n  {\"category\": null, \"brand\": \"Belkin\", \"product\": \"USB 4.0, 0.8M (USB C-C ) INZ001BT0.8MBK Transfer Speed 40Gbps for Thunderbolt and USB-C 4.0, 100W/5A Power Output, 4K (3840x2160) 60Hz for Thunderbolt and USB-C Monitor\", \"price_sgd\": 33},\n  {\"category\": null, \"brand\": \"Belkin\", \"product\": \"8 K Ultra High Speed HDMI 2.1 Braided Cable HDMI 2.1 certified , support Dolby Vision Built in eARC technology P/N AV10176BT2M\", \"price_sgd\": 45},\n  {\"category\": null, \"brand\": \"Belkin\", \"product\": \"BoostCharge PRO Flex Bradied USB-A–C 1M, magnetic cable CAB010BT1MBL\", \"price_sgd\": 22},\n  {\"category\": null, \"brand\": \"Belkin\", \"product\": \"Power Bank BoostCharge PRO 10K 15w\", \"price_sgd\": 85},\n  {\"category\": null, \"brand\": \"Belkin\", \"product\": \"USB-C HUB 7-in-1 SD 3.5 mm audio, USB-C, 2x USB-A, 4K HDMI P/N AVC009btSGY\", \"price_sgd\": 78},\n  {\"category\": null, \"product\": \"Ethernet Lan Cable CAT.6 Gigabit Network Cable\", \"variant\": \"0.5M\", \"price_sgd\": 3},\n  {\"category\": null, \"product\": \"Ethernet Lan Cable CAT.6 Gigabit Network Cable\", \"variant\": \"1M\", \"price_sgd\": 4},\n  {\"category\": null, \"product\": \"Ethernet Lan Cable CAT.6 Gigabit Network Cable\", \"variant\": \"2M\", \"price_sgd\": 5},\n  {\"category\": null, \"product\": \"Ethernet Lan Cable CAT.6 Gigabit Network Cable\", \"variant\": \"3M\", \"price_sgd\": 6},\n  {\"category\": null, \"product\": \"Ethernet Lan Cable CAT.6 Gigabit Network Cable\", \"variant\": \"5M\", \"price_sgd\": 9},\n  {\"category\": null, \"product\": \"Ethernet Lan Cable CAT.6 Gigabit Network Cable\", \"variant\": \"10M\", \"price_sgd\": 15},\n  {\"category\": null, \"product\": \"Ethernet Lan Cable CAT.6 Gigabit Network Cable\", \"variant\": \"15M\", \"price_sgd\": 19},\n  {\"category\": null, \"product\": \"Ethernet Lan Cable CAT.6 Gigabit Network Cable\", \"variant\": \"20M\", \"price_sgd\": 24},\n  {\"category\": null, \"product\": \"Ethernet Lan Cable CAT.6 Gigabit Network Cable\", \"variant\": \"30M\", \"price_sgd\": 38},\n  {\"category\": null, \"product\": \"Cat 6A UTP Round& Slim Ethernet\", \"variant\": \"0.5M\", \"price_sgd\": 3.5},\n  {\"category\": null, \"product\": \"Cat 6A UTP Round& Slim Ethernet\", \"variant\": \"1M\", \"price_sgd\": 3.6},\n  {\"category\": null, \"product\": \"Cat 6A UTP Round& Slim Ethernet\", \"variant\": \"2M\", \"price_sgd\": 4.5},\n  {\"category\": null, \"product\": \"Cat 6A UTP Round& Slim Ethernet\", \"variant\": \"3M\", \"price_sgd\": 5.5},\n  {\"category\": null, \"product\": \"Cat 6A UTP Round& Slim Ethernet\", \"variant\": \"5M\", \"price_sgd\": 8},\n  {\"category\": null, \"product\": \"Cat 6A UTP Round& Slim Ethernet\", \"variant\": \"10M\", \"price_sgd\": 12},\n  {\"category\": null, \"product\": \"CAT 5 Network Cable\", \"variant\": \"5M\", \"price_sgd\": 3},\n  {\"category\": null, \"product\": \"CAT.7 F/FTP Ethernet RJ45 Cable\", \"variant\": \"0.5M\", \"price_sgd\": 5},\n  {\"category\": null, \"product\": \"CAT.7 F/FTP Ethernet RJ45 Cable\", \"variant\": \"1 M\", \"price_sgd\": 6},\n  {\"category\": null, \"product\": \"CAT.7 F/FTP Ethernet RJ45 Cable\", \"variant\": \"2M\", \"price_sgd\": 7},\n  {\"category\": null, \"product\": \"CAT.7 F/FTP Ethernet RJ45 Cable\", \"variant\": \"3M\", \"price_sgd\": 8},\n  {\"category\": null, \"product\": \"CAT.7 F/FTP Ethernet RJ45 Cable\", \"variant\": \"5M\", \"price_sgd\": 12},\n  {\"category\": null, \"product\": \"CAT.7 F/FTP Ethernet RJ45 Cable\", \"variant\": \"10M\", \"price_sgd\": 17},\n  {\"category\": null, \"product\": \"CAT.7 F/FTP Ethernet RJ45 Cable\", \"variant\": \"15M\", \"price_sgd\": 23},\n  {\"category\": null, \"product\": \"CAT.7 F/FTP Ethernet RJ45 Cable\", \"variant\": \"20M\", \"price_sgd\": 29},\n  {\"category\": null, \"product\": \"CAT.7 F/FTP Ethernet RJ45 Cable\", \"variant\": \"30M\", \"price_sgd\": 35},\n  {\"category\": \"KIOXIA\", \"brand\": \"Kioxia\", \"product\": \"Kioxia Micro SD EXCERIA CL10 LMEX1L064GG2\", \"variant\": \"64G\", \"price_sgd\": 6},\n  {\"category\": \"KIOXIA\", \"brand\": \"Kioxia\", \"product\": \"Kioxia Micro SD EXCERIA CL10 LMEX2L128GG2\", \"variant\": \"128G\", \"price_sgd\": 12},\n  {\"category\": \"KIOXIA\", \"brand\": \"Kioxia\", \"product\": \"Kioxia Micro SD EXCERIA CL10 LMEX2L256GG2\", \"variant\": \"256G\", \"price_sgd\": 24},\n  {\"category\": \"KIOXIA\", \"brand\": \"Kioxia\", \"product\": \"Kioxia Micro SD EXCERIA CL10 LMEX2L512GG2\", \"variant\": \"512G\", \"price_sgd\": 65},\n  {\"category\": \"KIOXIA\", \"brand\": \"Kioxia\", \"product\": \"LMPL2M128GG2\", \"variant\": \"128G\", \"price_sgd\": 23},\n  {\"category\": \"KIOXIA\", \"brand\": \"Kioxia\", \"product\": \"LMPL2M256GG2\", \"variant\": \"256G\", \"price_sgd\": 42},\n  {\"category\": \"KIOXIA\", \"brand\": \"Kioxia\", \"product\": \"LMPL2M512GG2\", \"variant\": \"512G\", \"price_sgd\": 82},\n  {\"category\": \"KIOXIA\", \"brand\": \"Kioxia\", \"product\": \"LMPL2M001TG2\", \"variant\": \"1TB\", \"price_sgd\": 168},\n  {\"category\": \"KIOXIA\", \"brand\": \"Kioxia\", \"product\": \"LMHE1G032GG2 High Endurance U3 V30 A1\", \"variant\": \"32G\", \"price_sgd\": 13},\n  {\"category\": \"KIOXIA\", \"brand\": \"Kioxia\", \"product\": \"LMHE1G064GG2 High Endurance U3 V30 A1\", \"variant\": \"64G\", \"price_sgd\": 19},\n  {\"category\": \"KIOXIA\", \"brand\": \"Kioxia\", \"product\": \"LMHE1G128GG2 High Endurance U3 V30 A1\", \"variant\": \"128G\", \"price_sgd\": 26},\n  {\"category\": \"KIOXIA\", \"brand\": \"Kioxia\", \"product\": \"LMHE1G256GG2 High Endurance U3 V30 A1\", \"variant\": \"256G\", \"price_sgd\": 42},\n  {\"category\": \"KIOXIA\", \"brand\": \"Kioxia\", \"product\": \"LMHE1G512GG2 High Endurance U3 V30 A1\", \"variant\": \"512G\", \"price_sgd\": 78},\n  {\"category\": \"KIOXIA\", \"brand\": \"Kioxia\", \"product\": \"Kioxia USB TransMemory Drive LU301-064GG4 U301 USB3.2 Gen 1\", \"variant\": \"64G\", \"price_sgd\": 7},\n  {\"category\": \"KIOXIA\", \"brand\": \"Kioxia\", \"product\": \"Kioxia USB TransMemory Drive LU301-128GG4 U301 USB3.2 Gen 1\", \"variant\": \"128G\", \"price_sgd\": 12},\n  {\"category\": \"KIOXIA\", \"brand\": \"Kioxia\", \"product\": \"Kioxia USB TransMemory Drive LU301-256GG4 U301 USB3.2 Gen 1\", \"variant\": \"256G\", \"price_sgd\": 20},\n  {\"category\": \"KIOXIA\", \"brand\": \"Kioxia\", \"product\": \"Kioxia USB TransMemory Drive LU365-064GG4 U365 USB3.2 Gen 1\", \"variant\": \"64G\", \"price_sgd\": 9},\n  {\"category\": \"KIOXIA\", \"brand\": \"Kioxia\", \"product\": \"Kioxia USB TransMemory Drive LU365-128GG4 U365 USB3.2 Gen 1\", \"variant\": \"128G\", \"price_sgd\": 14},\n  {\"category\": \"KIOXIA\", \"brand\": \"Kioxia\", \"product\": \"Kioxia USB TransMemory Drive LU365-256GG4 U365 USB3.2 Gen 1\", \"variant\": \"256G\", \"price_sgd\": 24},\n  {\"category\": \"KIOXIA\", \"brand\": \"Kioxia\", \"product\": \"Kioxia USB TransMemory Drive LU366-064GG4 U366 USB3.2 Gen\", \"variant\": \"64G\", \"price_sgd\": 10},\n  {\"category\": \"KIOXIA\", \"brand\": \"Kioxia\", \"product\": \"Kioxia USB TransMemory Drive LU366-128GG4 U366 USB3.2 Gen\", \"variant\": \"128G\", \"price_sgd\": 13.9},\n  {\"category\": \"FLASH DRIVE SANDISK\", \"brand\": \"SanDisk\", \"product\": \"Dual Drive Go USB3.2 Gen 1 Type C / A,Swivel Design\", \"variant\": \"64 GB\", \"price_sgd\": 13},\n  {\"category\": \"FLASH DRIVE SANDISK\", \"brand\": \"SanDisk\", \"product\": \"Dual Drive Go USB3.2 Gen 1 Type C / A,Swivel Design\", \"variant\": \"128 GB\", \"price_sgd\": 19},\n  {\"category\": \"FLASH DRIVE SANDISK\", \"brand\": \"SanDisk\", \"product\": \"Dual Drive Go USB3.2 Gen 1 Type C / A,Swivel Design\", \"variant\": \"256 GB\", \"price_sgd\": 30},\n  {\"category\": \"FLASH DRIVE SANDISK\", \"brand\": \"SanDisk\", \"product\": \"Dual Drive Go USB3.2 Gen 1 Type C / A,Swivel Design\", \"variant\": \"512 GB\", \"price_sgd\": 55},\n  {\"category\": \"FLASH DRIVE SANDISK\", \"brand\": \"SanDisk\", \"product\": \"Dual Drive Luxe USB3.2 Gen1 Type C / Type A, Metal, Swivel Design\", \"warranty\": \"5Y\", \"variant\": \"64GB\", \"price_sgd\": 13.9},\n  {\"category\": \"FLASH DRIVE SANDISK\", \"brand\": \"SanDisk\", \"product\": \"Dual Drive Luxe USB3.2 Gen1 Type C / Type A, Metal, Swivel Design\", \"warranty\": \"5Y\", \"variant\": \"128 GB\", \"price_sgd\": 22},\n  {\"category\": \"FLASH DRIVE SANDISK\", \"brand\": \"SanDisk\", \"product\": \"Dual Drive Luxe USB3.2 Gen1 Type C / Type A, Metal, Swivel Design\", \"warranty\": \"5Y\", \"variant\": \"256 GB\", \"price_sgd\": 36},\n  {\"category\": \"FLASH DRIVE SANDISK\", \"brand\": \"SanDisk\", \"product\": \"Dual Drive Luxe USB3.2 Gen1 Type C / Type A, Metal, Swivel Design\", \"warranty\": \"5Y\", \"variant\": \"512 GB\", \"price_sgd\": 65},\n  {\"category\": \"FLASH DRIVE SANDISK\", \"brand\": \"SanDisk\", \"product\": \"Dual Drive Luxe USB3.2 Gen1 Type C / Type A, Metal, Swivel Design\", \"warranty\": \"5Y\", \"variant\": \"1 TB\", \"price_sgd\": 132}\n]}"
+  "quarantine_reason": "prices_covered: 101/113 source prices covered",
+  "raw_response": "{\"rows\": [\n  {\"category\": \"BELKIN SURGE PROTECTOR & power strip\", \"brand\": \"Belkin\", \"product\": \"F9E400sa3M\", \"variant\": \"3M 4 socket Surge Protect\", \"price_sgd\": 28},\n  {\"category\": \"BELKIN SURGE PROTECTOR & power strip\", \"brand\": \"Belkin\", \"product\": \"F9E600sa3M\", \"variant\": \"3M 6 socket\", \"price_sgd\": 32},\n  {\"category\": \"BELKIN SURGE PROTECTOR & power strip\", \"brand\": \"Belkin\", \"product\": \"BSV401sa2M\", \"price_sgd\": 36},\n  {\"category\": \"BELKIN SURGE PROTECTOR & power strip\", \"brand\": \"Belkin\", \"product\": \"BSV604SA2M\", \"variant\": \"2m 6 socket 2xusb 2.4a\", \"price_sgd\": 45},\n  {\"category\": \"BELKIN SURGE PROTECTOR & power strip\", \"brand\": \"Belkin\", \"product\": \"BSV804SA2M\", \"variant\": \"2M 8 socket 2xusb 2.4a\", \"price_sgd\": 52},\n  {\"category\": \"BELKIN SURGE PROTECTOR & power strip\", \"brand\": \"Belkin\", \"product\": \"BSV400af2M-MY\", \"variant\": \"4 Outlet 2M Surge Protect Strip\", \"price_sgd\": 30},\n  {\"category\": \"BELKIN SURGE PROTECTOR & power strip\", \"brand\": \"Belkin\", \"product\": \"BSV603af2M-MY\", \"variant\": \"6 outlet 2M Surge Protect Strip\", \"price_sgd\": 36},\n  {\"category\": \"BELKIN SURGE PROTECTOR & power strip\", \"brand\": \"Belkin\", \"product\": \"BoostCharge Pro 140W 4 Port GaN Wall Charger\", \"price_sgd\": 148},\n  {\"category\": \"BELKIN SURGE PROTECTOR & power strip\", \"brand\": \"Belkin\", \"product\": \"SRB002af2M-MY\", \"variant\": \"6 Outlet Surge P W/USB A + C\", \"price_sgd\": 49},\n  {\"category\": \"BELKIN SURGE PROTECTOR & power strip\", \"brand\": \"Targus\", \"product\": \"TARGUS SMART Surge Plus APS2001AP\", \"variant\": \"2m 4 Socket, 2 USB Type A and C PD42W\", \"price_sgd\": 43},\n  {\"category\": \"BELKIN SURGE PROTECTOR & power strip\", \"brand\": \"Targus\", \"product\": \"TARGUS SMART Surge 6\", \"variant\": \"2m 6 Socket, 4 USB Type A 4.8A\", \"price_sgd\": 37},\n  {\"category\": \"HDMI & Display Port Cable\", \"product\": \"HDMI V2.0 w/Gold Plated\", \"variant\": \"0.5M\", \"price_sgd\": 7},\n  {\"category\": \"HDMI & Display Port Cable\", \"product\": \"HDMI V2.0 w/Gold Plated\", \"variant\": \"1M\", \"price_sgd\": 8},\n  {\"category\": \"HDMI & Display Port Cable\", \"product\": \"HDMI V2.0 w/Gold Plated\", \"variant\": \"2M\", \"price_sgd\": 10},\n  {\"category\": \"HDMI & Display Port Cable\", \"product\": \"HDMI V2.0 w/Gold Plated\", \"variant\": \"3M\", \"price_sgd\": 12},\n  {\"category\": \"HDMI & Display Port Cable\", \"product\": \"HDMI V2.0 w/Gold Plated\", \"variant\": \"5M\", \"price_sgd\": 18},\n  {\"category\": \"HDMI & Display Port Cable\", \"product\": \"Display Port Cable Male To Male\", \"variant\": \"1.8M\", \"price_sgd\": 12},\n  {\"category\": \"HDMI & Display Port Cable\", \"product\": \"Display Port to HDMI 4K\", \"variant\": \"2M\", \"price_sgd\": 20},\n  {\"category\": \"HDMI & Display Port Cable\", \"product\": \"Mini Display to HDMI 4K Gold\", \"variant\": \"2M\", \"price_sgd\": 20},\n  {\"category\": \"ADAPTOR AND CABLES For Display Media\", \"product\": \"Display port To HDMI Adaptor 10cm\", \"price_sgd\": 12},\n  {\"category\": \"ADAPTOR AND CABLES For Display Media\", \"product\": \"Display port To DVI Adaptor 10cm\", \"price_sgd\": 12},\n  {\"category\": \"ADAPTOR AND CABLES For Display Media\", \"product\": \"Mini Display port To VGA Adaptor 10cm\", \"price_sgd\": 18},\n  {\"category\": \"ADAPTOR AND CABLES For Display Media\", \"product\": \"Mini Display port To DVI Adaptor 10cm\", \"price_sgd\": 13},\n  {\"category\": \"ADAPTOR AND CABLES For Display Media\", \"product\": \"Mini Display port To HDMI Adaptor 10cm\", \"price_sgd\": 13},\n  {\"category\": \"ADAPTOR AND CABLES For Display Media\", \"product\": \"HDMI to VGA (F) 10 cm\", \"price_sgd\": 25},\n  {\"category\": \"ADAPTOR AND CABLES For Display Media\", \"product\": \"Mini HDMI To VGA Adaptor 10Cm\", \"price_sgd\": 18},\n  {\"category\": \"ADAPTOR AND CABLES For Display Media\", \"product\": \"DVI(MI ( M ) to VGA ( F) Adapter Cable\", \"price_sgd\": 24},\n  {\"category\": \"ADAPTOR AND CABLES For Display Media\", \"product\": \"DVIM-VGA15F Adaptor\", \"price_sgd\": 6},\n  {\"category\": \"ADAPTOR AND CABLES For Display Media\", \"product\": \"HDMI(A/Male) to Micro HDMI(D/Male) cable\", \"variant\": \"1.5m\", \"price_sgd\": 10},\n  {\"category\": \"ADAPTOR AND CABLES For Display Media\", \"product\": \"HDMI(A/Male) to Mini HDMI(C/Male) cable\", \"variant\": \"1.5m\", \"price_sgd\": 12},\n  {\"category\": \"ADAPTOR AND CABLES For Display Media\", \"product\": \"Micro HDMI to Vga Adaptor\", \"variant\": \"10cm\", \"price_sgd\": 18},\n  {\"category\": \"ADAPTOR AND CABLES For Display Media\", \"product\": \"Mini HDMI to Vga Adaptor\", \"variant\": \"10cm\", \"price_sgd\": 18},\n  {\"category\": \"ADAPTOR AND CABLES For Display Media\", \"product\": \"Display Port To Display Port Cable\", \"variant\": \"2M\", \"price_sgd\": 12},\n  {\"category\": \"ADAPTOR AND CABLES For Display Media\", \"product\": \"Display Port To Display Port Cable\", \"variant\": \"3M\", \"price_sgd\": 15},\n  {\"category\": \"UNITEK\", \"brand\": \"Unitek\", \"product\": \"HDMI Cable 2.0 4K\", \"variant\": \"Y-C136M 1 M\", \"price_sgd\": 8},\n  {\"category\": \"UNITEK\", \"brand\": \"Unitek\", \"product\": \"HDMI Cable 2.0 4K\", \"variant\": \"Y-C138M 2 M\", \"price_sgd\": 10},\n  {\"category\": \"UNITEK\", \"brand\": \"Unitek\", \"product\": \"HDMI Cable 2.0 4K\", \"variant\": \"Y-C139M 3 M\", \"price_sgd\": 12},\n  {\"category\": \"UNITEK\", \"brand\": \"Unitek\", \"product\": \"HDMI Cable 2.0 4K\", \"variant\": \"C11041BK 5 M\", \"price_sgd\": 14},\n  {\"category\": \"UNITEK\", \"brand\": \"Unitek\", \"product\": \"HDMI Cable 2.0 4K\", \"variant\": \"C11043BK 10 M\", \"price_sgd\": 31},\n  {\"category\": \"UNITEK\", \"brand\": \"Unitek\", \"product\": \"HDMI Cable 2.0 4K\", \"variant\": \"C11045BK 15 M\", \"price_sgd\": 61},\n  {\"category\": \"UNITEK\", \"brand\": \"Unitek\", \"product\": \"HDMI 4K Splitter 1 In 4 Out\", \"variant\": \"V1109A\", \"price_sgd\": 48},\n  {\"category\": \"UNITEK\", \"brand\": \"Unitek\", \"product\": \"USB Card Reader Micro SD/SD/CF\", \"variant\": \"Y-9313D\", \"price_sgd\": 15},\n  {\"category\": \"UNITEK\", \"brand\": \"Unitek\", \"product\": \"USB A Card Reader Micro SD/SD/CF\", \"variant\": \"Y9313\", \"price_sgd\": 14},\n  {\"category\": \"UNITEK\", \"brand\": \"Unitek\", \"product\": \"USB 3 to SATA III Dual Bay HDD/SSD UASP Docking Station & Offline Clone\", \"variant\": \"Y3026\", \"price_sgd\": 46},\n  {\"category\": \"UNITEK\", \"brand\": \"Unitek\", \"product\": \"USB 3 to SATA III Dual Bay HDD/SSD UASP Docking Station + Offline Clone\", \"variant\": \"Y3032\", \"price_sgd\": 42},\n  {\"category\": \"UNITEK\", \"brand\": \"Unitek\", \"product\": \"DisplayPort to HDMI 1.4 Adapter 4K\", \"variant\": \"Y-6332\", \"price_sgd\": 16},\n  {\"category\": \"UNITEK\", \"brand\": \"Unitek\", \"product\": \"3 Ports 66W Charger & PD with QC 3.1 USB PD and QC 3.1 White\", \"variant\": \"P1108AWH\", \"price_sgd\": 45},\n  {\"category\": \"UNITEK\", \"brand\": \"Unitek\", \"product\": \"4 Ports 66W Charger & PD with QC 3.1 USB PD and QC 3.1 White\", \"variant\": \"P1112AWH\", \"price_sgd\": 68},\n  {\"category\": \"UNITEK\", \"brand\": \"Unitek\", \"product\": \"4 K HDMI 1.4B Splitter 1 in 4 out\", \"variant\": \"V1109A\", \"price_sgd\": 48},\n  {\"category\": \"UNITEK\", \"brand\": \"Unitek\", \"product\": \"HDMI Switch 4K 60Hz 3 in 1 out HDR Switch via button/remote\", \"variant\": \"UG15376\", \"price_sgd\": 30},\n  {\"category\": \"IOGER USB – C Docking Station\", \"brand\": \"Iogear\", \"product\": \"GUD3C02 USB-C Slim Dock Station w/ power\", \"price_sgd\": 179},\n  {\"category\": \"IOGER USB – C Docking Station\", \"brand\": \"Iogear\", \"product\": \"GUD3C03 Compact USB-C Docking Station with Pass Thru\", \"price_sgd\": 119},\n  {\"category\": \"J5 CREATE\", \"brand\": \"j5create\", \"product\": \"USB Type -C to 4K Display adapter\", \"variant\": \"JCA140\", \"price_sgd\": 23},\n  {\"category\": \"J5 CREATE\", \"brand\": \"j5create\", \"product\": \"USB Type-C to 4K HDMI Cable 1.5M\", \"variant\": \"JCA153\", \"price_sgd\": 35},\n  {\"category\": \"J5 CREATE\", \"brand\": \"j5create\", \"product\": \"USB Type-C to HDMI & VGA Multi\", \"variant\": \"JCA174\", \"price_sgd\": 36},\n  {\"category\": \"J5 CREATE\", \"brand\": \"j5create\", \"product\": \"USB Type-C to VGA +USB3.0 & PD\", \"variant\": \"JCA378\", \"price_sgd\": 32},\n  {\"category\": \"J5 CREATE\", \"brand\": \"j5create\", \"product\": \"USB Type-C to HDMI & USB 3.0 Hub with Power Delivery 2.0\", \"variant\": \"JCA379\", \"price_sgd\": 43},\n  {\"category\": \"J5 CREATE\", \"brand\": \"j5create\", \"product\": \"USB Type-C to VGA Cable 1.8M\", \"variant\": \"JCC111\", \"price_sgd\": 26},\n  {\"category\": \"J5 CREATE\", \"brand\": \"j5create\", \"product\": \"Type-C Fully Functional Mini Dock\", \"variant\": \"JCD376\", \"price_sgd\": 65},\n  {\"category\": \"J5 CREATE\", \"brand\": \"j5create\", \"product\": \"UltraDrive Kit USB C Modular Dock 8 in 1\", \"variant\": \"JCD387ESK\", \"price_sgd\": 65},\n  {\"category\": \"J5 CREATE\", \"brand\": \"j5create\", \"product\": \"Type C to USB 3.1, Card Reader, PD\", \"variant\": \"JCD388\", \"price_sgd\": 39},\n  {\"category\": \"J5 CREATE\", \"brand\": \"j5create\", \"product\": \"Type C to triple monitor 10gbps mini dk\", \"variant\": \"JCD397\", \"price_sgd\": 110},\n  {\"category\": \"J5 CREATE\", \"brand\": \"j5create\", \"product\": \"10Gbps Travel Dock HDMI, RJ45, USB C\", \"variant\": \"JCD392\", \"price_sgd\": 85},\n  {\"category\": \"J5 CREATE\", \"brand\": \"j5create\", \"product\": \"Type C to Multi port\", \"variant\": \"JCD533\", \"price_sgd\": 95},\n  {\"category\": \"J5 CREATE\", \"brand\": \"j5create\", \"product\": \"Type C to Triple Display Docking w/power\", \"variant\": \"JCD543P\", \"price_sgd\": 199},\n  {\"category\": \"J5 CREATE\", \"brand\": \"j5create\", \"product\": \"Type-C USB 3.0 Hub/Card Reader\", \"variant\": \"JCH347\", \"price_sgd\": 33},\n  {\"category\": \"J5 CREATE\", \"brand\": \"j5create\", \"product\": \"USB 3.1 Type-C 3-Port HUB with VGA\", \"variant\": \"JCH411\", \"price_sgd\": 32},\n  {\"category\": \"J5 CREATE\", \"brand\": \"j5create\", \"product\": \"USB Type-C Gigabit Ethernet & Hub\", \"variant\": \"JCH471\", \"price_sgd\": 36},\n  {\"category\": \"J5 CREATE\", \"brand\": \"j5create\", \"product\": \"Mini Display port to Vga Adapter\", \"variant\": \"JDA112\", \"price_sgd\": 15},\n  {\"category\": \"J5 CREATE\", \"brand\": \"j5create\", \"product\": \"VGA TO HDMI Adapter + Audio\", \"variant\": \"JDA214\", \"price_sgd\": 36},\n  {\"category\": \"J5 CREATE\", \"brand\": \"j5create\", \"product\": \"DisplayPort to 4K HDMI Cable\", \"variant\": \"JDC158 1.8M\", \"price_sgd\": 29},\n  {\"category\": \"J5 CREATE\", \"brand\": \"j5create\", \"product\": \"4K DisplayPort 1.2 Cable\", \"variant\": \"JDC42 1.8M\", \"price_sgd\": 23},\n  {\"category\": \"J5 CREATE\", \"brand\": \"j5create\", \"product\": \"Lightning to Headphone adapter w/amp\", \"variant\": \"JLA160B\", \"price_sgd\": 23},\n  {\"category\": \"J5 CREATE\", \"brand\": \"j5create\", \"product\": \"USB OTG Android HDMI adapter\", \"variant\": \"JUA165C\", \"price_sgd\": 43},\n  {\"category\": \"J5 CREATE\", \"brand\": \"j5create\", \"product\": \"Type C To Mini Mini B Cable\", \"variant\": \"JUCX10\", \"price_sgd\": 10},\n  {\"category\": \"J5 CREATE\", \"brand\": \"j5create\", \"product\": \"Type C to USB A cable\", \"variant\": \"JUCX12RL\", \"price_sgd\": 8.8},\n  {\"category\": \"J5 CREATE\", \"brand\": \"j5create\", \"product\": \"USB 3.0 Gigabit Ethernet Adapter\", \"variant\": \"JUE130\", \"price_sgd\": 28},\n  {\"category\": \"J5 CREATE\", \"brand\": \"j5create\", \"product\": \"USB 3.0 4-Port Hub with AC Power\", \"variant\": \"JUH340\", \"price_sgd\": 35},\n  {\"category\": \"J5 CREATE\", \"brand\": \"j5create\", \"product\": \"USB 3.0 7-Port Hub with AC Power\", \"variant\": \"JUH377\", \"price_sgd\": 48},\n  {\"category\": \"J5 CREATE\", \"brand\": \"j5create\", \"product\": \"USB HD WEBCAM\", \"variant\": \"JVCU100\", \"price_sgd\": 55},\n  {\"category\": \"Lenovo\", \"brand\": \"Lenovo\", \"product\": \"USB C To Ethernet Adapter\", \"variant\": \"4x90s91831\", \"price_sgd\": 20},\n  {\"category\": \"Belkin\", \"brand\": \"Belkin\", \"product\": \"Connect 11-in-1 Universal USB-C Pro Dock w/ 3-Monitor Support, 100W PD with 10Gbps Transfer Speeds & 2.5Gbps Ethernet\", \"variant\": \"NC014btSGY\", \"price_sgd\": 195},\n  {\"category\": \"Belkin\", \"brand\": \"Belkin\", \"product\": \"USB 4.0 Transfer Speed 40Gbps for Thunderbolt and USB-C 4.0, 100W/5A Power Output, 4K (3840x2160) 60Hz for Thunderbolt and USB-C Monitor\", \"variant\": \"INZ001BT0.8MBK 0.8M (USB C-C)\", \"price_sgd\": 33},\n  {\"category\": \"Belkin\", \"brand\": \"Belkin\", \"product\": \"8 K Ultra High Speed HDMI 2.1 Braided Cable HDMI 2.1 certified , support Dolby Vision\", \"variant\": \"AV10176BT2M 2M\", \"price_sgd\": 45},\n  {\"category\": \"Belkin\", \"brand\": \"Belkin\", \"product\": \"BoostCharge PRO Flex Bradied USB-A–C\", \"variant\": \"CAB010BT1MBL 1M\", \"price_sgd\": 22},\n  {\"category\": \"Belkin\", \"brand\": \"Belkin\", \"product\": \"Power Bank BoostCharge PRO 10K 15w\", \"price_sgd\": 85},\n  {\"category\": \"Belkin\", \"brand\": \"Belkin\", \"product\": \"USB-C HUB 7-in-1 SD 3.5 mm audio, USB-C, 2x USB-A, 4K HDMI\", \"variant\": \"AVC009btSGY\", \"price_sgd\": 78},\n  {\"category\": \"Belkin\", \"brand\": \"Belkin\", \"product\": \"CAT.6 Gigabit Network Cable\", \"variant\": \"0.5M\", \"price_sgd\": 3},\n  {\"category\": \"Belkin\", \"brand\": \"Belkin\", \"product\": \"CAT.6 Gigabit Network Cable\", \"variant\": \"1M\", \"price_sgd\": 4},\n  {\"category\": \"Belkin\", \"brand\": \"Belkin\", \"product\": \"CAT.6 Gigabit Network Cable\", \"variant\": \"2M\", \"price_sgd\": 5},\n  {\"category\": \"Belkin\", \"brand\": \"Belkin\", \"product\": \"CAT.6 Gigabit Network Cable\", \"variant\": \"3M\", \"price_sgd\": 6},\n  {\"category\": \"Belkin\", \"brand\": \"Belkin\", \"product\": \"CAT.6 Gigabit Network Cable\", \"variant\": \"5M\", \"price_sgd\": 9},\n  {\"category\": \"Belkin\", \"brand\": \"Belkin\", \"product\": \"CAT.6 Gigabit Network Cable\", \"variant\": \"10M\", \"price_sgd\": 15},\n  {\"category\": \"Belkin\", \"brand\": \"Belkin\", \"product\": \"CAT.6 Gigabit Network Cable\", \"variant\": \"15M\", \"price_sgd\": 19},\n  {\"category\": \"Belkin\", \"brand\": \"Belkin\", \"product\": \"CAT.6 Gigabit Network Cable\", \"variant\": \"20M\", \"price_sgd\": 24},\n  {\"category\": \"Belkin\", \"brand\": \"Belkin\", \"product\": \"CAT.6 Gigabit Network Cable\", \"variant\": \"30M\", \"price_sgd\": 38},\n  {\"category\": \"Belkin\", \"brand\": \"Belkin\", \"product\": \"Cat 6A UTP Round& Slim Ethernet\", \"variant\": \"0.5M\", \"price_sgd\": 3.5},\n  {\"category\": \"Belkin\", \"brand\": \"Belkin\", \"product\": \"Cat 6A UTP Round& Slim Ethernet\", \"variant\": \"1M\", \"price_sgd\": 3.6},\n  {\"category\": \"Belkin\", \"brand\": \"Belkin\", \"product\": \"Cat 6A UTP Round& Slim Ethernet\", \"variant\": \"2M\", \"price_sgd\": 4.5},\n  {\"category\": \"Belkin\", \"brand\": \"Belkin\", \"product\": \"Cat 6A UTP Round& Slim Ethernet\", \"variant\": \"3M\", \"price_sgd\": 5.5},\n  {\"category\": \"Belkin\", \"brand\": \"Belkin\", \"product\": \"Cat 6A UTP Round& Slim Ethernet\", \"variant\": \"5M\", \"price_sgd\": 8},\n  {\"category\": \"Belkin\", \"brand\": \"Belkin\", \"product\": \"Cat 6A UTP Round& Slim Ethernet\", \"variant\": \"10M\", \"price_sgd\": 12},\n  {\"category\": \"Belkin\", \"brand\": \"Belkin\", \"product\": \"CAT 5 Network Cable\", \"variant\": \"5M\", \"price_sgd\": 3},\n  {\"category\": \"Belkin\", \"brand\": \"Belkin\", \"product\": \"CAT.7 F/FTP Ethernet RJ45 Cable\", \"variant\": \"0.5M\", \"price_sgd\": 5},\n  {\"category\": \"Belkin\", \"brand\": \"Belkin\", \"product\": \"CAT.7 F/FTP Ethernet RJ45 Cable\", \"variant\": \"1 M\", \"price_sgd\": 6},\n  {\"category\": \"Belkin\", \"brand\": \"Belkin\", \"product\": \"CAT.7 F/FTP Ethernet RJ45 Cable\", \"variant\": \"2M\", \"price_sgd\": 7},\n  {\"category\": \"Belkin\", \"brand\": \"Belkin\", \"product\": \"CAT.7 F/FTP Ethernet RJ45 Cable\", \"variant\": \"3M\", \"price_sgd\": 8},\n  {\"category\": \"Belkin\", \"brand\": \"Belkin\", \"product\": \"CAT.7 F/FTP Ethernet RJ45 Cable\", \"variant\": \"5M\", \"price_sgd\": 12},\n  {\"category\": \"Belkin\", \"brand\": \"Belkin\", \"product\": \"CAT.7 F/FTP Ethernet RJ45 Cable\", \"variant\": \"10M\", \"price_sgd\": 17},\n  {\"category\": \"Belkin\", \"brand\": \"Belkin\", \"product\": \"CAT.7 F/FTP Ethernet RJ45 Cable\", \"variant\": \"15M\", \"price_sgd\": 23},\n  {\"category\": \"Belkin\", \"brand\": \"Belkin\", \"product\": \"CAT.7 F/FTP Ethernet RJ45 Cable\", \"variant\": \"20M\", \"price_sgd\": 29},\n  {\"category\": \"Belkin\", \"brand\": \"Belkin\", \"product\": \"CAT.7 F/FTP Ethernet RJ45 Cable\", \"variant\": \"30M\", \"price_sgd\": 35},\n  {\"category\": \"KIOXIA\", \"brand\": \"Kioxia\", \"product\": \"Kioxia Micro SD EXCERIA CL10\", \"variant\": \"LMEX1L064GG2 64G\", \"price_sgd\": 6},\n  {\"category\": \"KIOXIA\", \"brand\": \"Kioxia\", \"product\": \"Kioxia Micro SD EXCERIA CL10\", \"variant\": \"LMEX2L128GG2 128G\", \"price_sgd\": 12},\n  {\"category\": \"KIOXIA\", \"brand\": \"Kioxia\", \"product\": \"Kioxia Micro SD EXCERIA CL10\", \"variant\": \"LMEX2L256GG2 256G\", \"price_sgd\": 24},\n  {\"category\": \"KIOXIA\", \"brand\": \"Kioxia\", \"product\": \"Kioxia Micro SD EXCERIA CL10\", \"variant\": \"LMEX2L512GG2 512G\", \"price_sgd\": 65},\n  {\"category\": \"KIOXIA\", \"brand\": \"Kioxia\", \"product\": \"Kioxia Micro SD\", \"variant\": \"LMPL2M128GG2 128G\", \"price_sgd\": 23},\n  {\"category\": \"KIOXIA\", \"brand\": \"Kioxia\", \"product\": \"Kioxia Micro SD\", \"variant\": \"LMPL2M256GG2 256G\", \"price_sgd\": 42},\n  {\"category\": \"KIOXIA\", \"brand\": \"Kioxia\", \"product\": \"Kioxia Micro SD\", \"variant\": \"LMPL2M512GG2 512G\", \"price_sgd\": 82},\n  {\"category\": \"KIOXIA\", \"brand\": \"Kioxia\", \"product\": \"Kioxia Micro SD\", \"variant\": \"LMPL2M001TG2 1TB\", \"price_sgd\": 168},\n  {\"category\": \"KIOXIA\", \"brand\": \"Kioxia\", \"product\": \"High Endurance U3 V30 A1\", \"variant\": \"LMHE1G032GG2 32G\", \"price_sgd\": 13},\n  {\"category\": \"KIOXIA\", \"brand\": \"Kioxia\", \"product\": \"High Endurance U3 V30 A1\", \"variant\": \"LMHE1G064GG2 64G\", \"price_sgd\": 19},\n  {\"category\": \"KIOXIA\", \"brand\": \"Kioxia\", \"product\": \"High Endurance U3 V30 A1\", \"variant\": \"LMHE1G128GG2 128G\", \"price_sgd\": 26},\n  {\"category\": \"KIOXIA\", \"brand\": \"Kioxia\", \"product\": \"High Endurance U3 V30 A1\", \"variant\": \"LMHE1G256GG2 256G\", \"price_sgd\": 42},\n  {\"category\": \"KIOXIA\", \"brand\": \"Kioxia\", \"product\": \"High Endurance U3 V30 A1\", \"variant\": \"LMHE1G512GG2 512G\", \"price_sgd\": 78},\n  {\"category\": \"Kioxia USB TransMemory Drive\", \"brand\": \"Kioxia\", \"product\": \"U301 USB3.2 Gen 1\", \"variant\": \"LU301-064GG4 64G\", \"price_sgd\": 7},\n  {\"category\": \"Kioxia USB TransMemory Drive\", \"brand\": \"Kioxia\", \"product\": \"U301 USB3.2 Gen 1\", \"variant\": \"LU301-128GG4 128G\", \"price_sgd\": 12},\n  {\"category\": \"Kioxia USB TransMemory Drive\", \"brand\": \"Kioxia\", \"product\": \"U301 USB3.2 Gen 1\", \"variant\": \"LU301-256GG4 256G\", \"price_sgd\": 20},\n  {\"category\": \"Kioxia USB TransMemory Drive\", \"brand\": \"Kioxia\", \"product\": \"U365 USB3.2 Gen 1\", \"variant\": \"LU365-064GG4 64G\", \"price_sgd\": 9},\n  {\"category\": \"Kioxia USB TransMemory Drive\", \"brand\": \"Kioxia\", \"product\": \"U365 USB3.2 Gen 1\", \"variant\": \"LU365-128GG4 128G\", \"price_sgd\": 14},\n  {\"category\": \"Kioxia USB TransMemory Drive\", \"brand\": \"Kioxia\", \"product\": \"U365 USB3.2 Gen 1\", \"variant\": \"LU365-256GG4 256G\", \"price_sgd\": 24},\n  {\"category\": \"Kioxia USB TransMemory Drive\", \"brand\": \"Kioxia\", \"product\": \"U366 USB3.2 Gen\", \"variant\": \"LU366-064GG4 64G\", \"price_sgd\": 10},\n  {\"category\": \"Kioxia USB TransMemory Drive\", \"brand\": \"Kioxia\", \"product\": \"U366 USB3.2 Gen\", \"variant\": \"LU366-128GG4 128G\", \"price_sgd\": 13.9},\n  {\"category\": \"FLASH DRIVE SANDISK\", \"brand\": \"SanDisk\", \"product\": \"Dual Drive Go USB3.2 Gen 1 Type C / A, Swivel Design\", \"variant\": \"64 GB\", \"price_sgd\": 13},\n  {\"category\": \"FLASH DRIVE SANDISK\", \"brand\": \"SanDisk\", \"product\": \"Dual Drive Go USB3.2 Gen 1 Type C / A, Swivel Design\", \"variant\": \"128 GB\", \"price_sgd\": 19},\n  {\"category\": \"FLASH DRIVE SANDISK\", \"brand\": \"SanDisk\", \"product\": \"Dual Drive Go USB3.2 Gen 1 Type C / A, Swivel Design\", \"variant\": \"256 GB\", \"price_sgd\": 30},\n  {\"category\": \"FLASH DRIVE SANDISK\", \"brand\": \"SanDisk\", \"product\": \"Dual Drive Go USB3.2 Gen 1 Type C / A, Swivel Design\", \"variant\": \"512 GB\", \"price_sgd\": 55},\n  {\"category\": \"FLASH DRIVE SANDISK\", \"brand\": \"SanDisk\", \"product\": \"Dual Drive Luxe USB3.2 Gen1 Type C / Type A, Metal, Swivel Design\", \"warranty\": \"5Y\", \"variant\": \"64GB\", \"price_sgd\": 13.9},\n  {\"category\": \"FLASH DRIVE SANDISK\", \"brand\": \"SanDisk\", \"product\": \"Dual Drive Luxe USB3.2 Gen1 Type C / Type A, Metal, Swivel Design\", \"warranty\": \"5Y\", \"variant\": \"128 GB\", \"price_sgd\": 22},\n  {\"category\": \"FLASH DRIVE SANDISK\", \"brand\": \"SanDisk\", \"product\": \"Dual Drive Luxe USB3.2 Gen1 Type C / Type A, Metal, Swivel Design\", \"warranty\": \"5Y\", \"variant\": \"256 GB\", \"price_sgd\": 36},\n  {\"category\": \"FLASH DRIVE SANDISK\", \"brand\": \"SanDisk\", \"product\": \"Dual Drive Luxe USB3.2 Gen1 Type C / Type A, Metal, Swivel Design\", \"warranty\": \"5Y\", \"variant\": \"512 GB\", \"price_sgd\": 65},\n  {\"category\": \"FLASH DRIVE SANDISK\", \"brand\": \"SanDisk\", \"product\": \"Dual Drive Luxe USB3.2 Gen1 Type C / Type A, Metal, Swivel Design\", \"warranty\": \"5Y\", \"variant\": \"1 TB\", \"price_sgd\": 132}\n]}"
 }
