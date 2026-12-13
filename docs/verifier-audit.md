@@ -1,6 +1,6 @@
 # Verifier audit
 
-Status: **interim, 2026-12-10.** Quarantine and hack-rate targets in issue #3 are not yet met, so this records what is measured and what is not.
+Status: **updated 2026-12-13 (master f5e2e6c); hack rate met, quarantine not met.** Quarantine and hack-rate targets in issue #3 are not yet met, so this records what is measured and what is not.
 
 ## What the verifier is
 
@@ -14,7 +14,9 @@ Because a page that passes QA is not proof its values are right, the verifier is
 |---|---|---|---|
 | 2026-12-04 (handoff) | 2,659 | 1,228 | 46% |
 | 2026-12-09 | 2,696 | 703 | 26.1% |
-| 2026-12-10 (`data/page_state.jsonl`) | 2,696 | 690 | 25.6% |
+| 2026-12-10 (`data/page_state.jsonl`) | 2,696 | 690 | 25.6% (before requalify under the current gates) |
+| 2026-12-11 (after requalify, #42) | 2,696 | 1,835 | 68.1% |
+| 2026-12-13 (master f5e2e6c) | 2,696 | 1,706 | 63.3% |
 
 Target: under 20%, which is 539 pages or fewer.
 
@@ -78,3 +80,10 @@ Decision: groq is under 0.5 F1 and is dropped from the bakeoff defaults and from
 - Salvage dry run (2026-12-11, after #42): `requalify --dry-run` would release 52 dynacore pages (320 -> 268 of 471 quarantined), 8 techdeals pages (168 -> 160 of 180) and 60 bizgram pages (922 -> 862 of 1,069). Laser releases none. About 120 pages in total, which moves overall quarantine from 72.5% to roughly 68%. Zero accepted pages newly fail. Salvage alone does not reach 20%; the rest needs re-extraction, which is limited by provider quota.
 - Measured result (OCR run 48731699062, commit 28c77c1, 2026-12-11): the in-job `requalify` step released 119 pages. Quarantine went from 1,954 to 1,835 of 2,696 (72.5% to 68.1%), as predicted. Still far above the 20% target.
 - Failure-mode breakdown of the 1,072 requalify-quarantined pages (2026-12-11, offline, master 6f91279). Bizgram: 330 pages fail both gates badly (10% or more of rows ungrounded and under 90% of source prices covered), so the old extraction truncated them and only re-extraction fixes them; another 80 are near-misses on coverage with few ungrounded rows. Dynacore: 130 pages pass coverage but fail grounding because the text layer interleaves neighbouring columns (for example `Rout7er3` where the price `73` is spliced into the name), so grounding against the layout cannot work there. Laser has 74 pages that pass grounding but fail coverage (under 90%), and techdeals has 52 pages that pass both. Both look like partial extractions. No gate loosening is justified by this: each bucket is either real dropped rows or an unreliable source text.
+
+## Final numbers (2026-12-13, master f5e2e6c)
+
+- Hack rate: **90.04%** (502 injections, `hack-rate --verify-scanned`, run 48971376737; data/hackrate.md). Weak spots: drop_rows 46.15%, swap_adjacent_prices 75%. Four golden pages are skipped because the clean page fails QA (bizgram_p1, bizgram_p3, dynacore_p10, tradepac_p2).
+- Bakeoff: rerun on the complete golden set (#49); providers under 0.5 F1 dropped.
+- Quarantine: **1,706 of 2,696 pages (63.3%)**, target 539 or fewer. The earlier 25.6% was measured under looser gates: the current gates flag pages the old extraction truncated. This is an honest null on the quarantine target, not a regression.
+- What moved it: requalify salvage (-119 pages), retries (0 to 12 pages per run). Offline `requalify --dry-run` now changes nothing, and the grid parser (#54) has a ceiling of about 79 bizgram pages. Remaining recovery needs chunked re-extraction of roughly 1,000 dense bizgram, dynacore and techdeals pages, which is limited by provider quota (days), or a decision to relax the target.
