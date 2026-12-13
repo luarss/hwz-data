@@ -3,11 +3,2145 @@
   "vendor": "bizgram",
   "page_number": 18,
   "method": "text_layer_llm",
-  "provider": "requesty",
-  "model": "google/gemma-4-31b-it",
-  "rows": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "rows": [
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG DELTA DAC TYPE-C RGB GAMING HEADSET",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 399.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS EXT 8X BLACK DVD WRITER M-DISC",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": "1Y",
+      "price_sgd": 59.0
+    },
+    {
+      "category": null,
+      "brand": null,
+      "product": "Apple iPhone 15 Plus Silicone Case with MagSafe - 75 Apple iPhone 13 Pro Max Silicone Case with MagSafe - Orange Sorbet MT173FE/A UPC Apple Smart Folio for iPad Pro 12.9-inch",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 120.1
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG DELTA S TYPE-C RGB GAMING HEADSET",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 399.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS EXT 8X SILVER DVD WRITER M-DISC",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": "1Y",
+      "price_sgd": 59.0
+    },
+    {
+      "category": null,
+      "brand": "Canon",
+      "product": "Canon 1955C003 XEED 4K600STZ LCOS Fixed Lens Laser 6000 lumens 4K (4096 x 2400)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 11000.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG STRIX FUSION 500 7.1 GAMING HEADSET",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 359.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS EXTERNAL 8X BLACK DVD WRITER",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": "1Y",
+      "price_sgd": 49.0
+    },
+    {
+      "category": null,
+      "brand": "Canon",
+      "product": "Canon 3899C001 LV-LP43 LV-X350 / WX370 / WU360 Lamps",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 180.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG STRIX FUSION 300 7.1 GAMING HEADSET",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 209.0
+    },
+    {
+      "category": null,
+      "brand": "Canon",
+      "product": "Canon 1907C001 LV-LP42 LV-X420 / HD420 Lamps",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 450.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG STRIX FUSION WIRELESS GAMING HEADSET",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 259.0
+    },
+    {
+      "category": null,
+      "brand": "Canon",
+      "product": "Canon 1035C001 LX-LP02 MW500 / MU500 Lamps",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 900.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS TUF GAMING H7 7.1 WIRELESS HEADSET",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 199.0
+    },
+    {
+      "category": null,
+      "brand": "Canon",
+      "product": "Canon 0953C001 LX-LP01 MU700 Lamps",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2000.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS TUF GAMING H7 7.1 GAMING HEADSET",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 149.0
+    },
+    {
+      "category": null,
+      "brand": "Canon",
+      "product": "Canon 5322B001 LV-LP34 7490 / 8320 Lamps",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 280.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS TUF GAMING H7 CORE (RED) HEADSET",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 129.0
+    },
+    {
+      "category": null,
+      "brand": "Canon",
+      "product": "Canon 5323B001 LV-LP35 7292 / 7290 / 7392 Lamps",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 180.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS TUF GAMING H3 7.1 GAMING HEADSET",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 69.0
+    },
+    {
+      "category": null,
+      "brand": "Canon",
+      "product": "Canon 5806B001 LV-LP36 8235UST Lamps",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 350.0
+    },
+    {
+      "category": null,
+      "brand": "Canon",
+      "product": "Canon 0030C001 LV-LP37 S300 / X300 Lamps",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 300.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG CETRA RGB GAMING EARPHONE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 169.0
+    },
+    {
+      "category": null,
+      "brand": "Canon",
+      "product": "Canon 0031C001 LV-LP38 X300ST / X320 / X310ST Lamps",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 350.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG CETRA GAMING EARPHONE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 159.0
+    },
+    {
+      "category": null,
+      "brand": "Canon",
+      "product": "Canon 0119C001 LV-LP39 WX300 Lamps",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 300.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG CETRA CORE GAMING EARPHONE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 89.0
+    },
+    {
+      "category": null,
+      "brand": "Canon",
+      "product": "Canon 0120C001 LV-LP40 WX300ST / WX320 / WX310ST Lamps",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 350.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG THRONE QI WIRELESS CHARGER (HEADSET STAND)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 219.0
+    },
+    {
+      "category": null,
+      "brand": "Canon",
+      "product": "Canon 0740C001 LV-LP41 WX300UST / WX300USTi Lamps",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 400.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS AI NOISE-CANCELING MIC ADAPTER WITH USB-C TO 3.5MM",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 99.0
+    },
+    {
+      "category": null,
+      "brand": "Canon",
+      "product": "Canon 2406C001 RS-LP12 WUX7500 / WUX6700 / WUX5800 Lamps",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 700.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG STRIX SCOPE TKL EP/RD/US - X803",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 229.0
+    },
+    {
+      "category": null,
+      "brand": "Canon",
+      "product": "Canon 8377B001 RS-LP08 WX520 / WUX400ST / WUX450 / WX450ST / WUX500ST / WUX500 Lamps",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 550.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG STRIX IMPACT II EP MSE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 79.0
+    },
+    {
+      "category": null,
+      "brand": "Canon",
+      "product": "Canon 9963B001 RS-LP09 WUX6000/WUX6010 Lamps",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 550.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG SHEATH EP MOUSEMAT",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 79.0
+    },
+    {
+      "category": null,
+      "brand": "Canon",
+      "product": "Canon 2141C001 RS-LP11 WUX6500 Lamps",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 900.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG STRIX Go 2.4 EP HEADSET",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 319.0
+    },
+    {
+      "category": null,
+      "brand": "Canon",
+      "product": "CANON SCANNER LiDE 300 ASA 2995C012AA",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 149.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG STRIX FLARE RGB MX RED PNK EDITON",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": "2Y",
+      "price_sgd": 399.0
+    },
+    {
+      "category": null,
+      "brand": "Canon",
+      "product": "CANON SCANNER LiDE 400 ASA 2996C012AA",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 189.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG STRIX FUSION 300 PNK EDT 7.1 HEADSET",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": "2Y",
+      "price_sgd": 209.0
+    },
+    {
+      "category": null,
+      "brand": "Canon",
+      "product": "CANON SCANNER P-215 II 9705B002",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 459.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG GLADIUS II ORIGIN PNK EDITION MSE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 109.0
+    },
+    {
+      "category": null,
+      "brand": "Canon",
+      "product": "CANON SCANNER DR-F120 9017B003",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 689.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG SHEATH PNK EDITION GAMING MOUSEMAT",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 49.0
+    },
+    {
+      "category": null,
+      "brand": "Canon",
+      "product": "CANON IMAGEFORMULA 3258C003AD DR-C225 II",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1562.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG STRIX HELIOS GX 601 T.GLASS CASING",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 399.0
+    },
+    {
+      "category": null,
+      "brand": "Canon",
+      "product": "CANON IMAGEFORMULA 0651C003AF DR-C240",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2095.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS TUF GAMING CASE GT501 T.GLASS/RGB FANS",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 199.0
+    },
+    {
+      "category": null,
+      "brand": "Canon",
+      "product": "CANON IMAGEFORMULA 4044C003AC DR-S150",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 2625.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS TUF GAMING CASE GT501VC",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 139.0
+    },
+    {
+      "category": null,
+      "brand": "Canon",
+      "product": "CANON IMAGEFORMULA 2405C003AE DR-M260",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 3474.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS TUF GAMING CASE GT301/BLK/ARGB FAN",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 109.0
+    },
+    {
+      "category": null,
+      "brand": "Canon",
+      "product": "CANON IMAGEFORMULA 1255C003AF ScanFront 400",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 8415.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS GR101 ROG Z11 CASE/BLK",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 399.0
+    },
+    {
+      "category": null,
+      "brand": "Canon",
+      "product": "CANON IMAGEFORMULA 4624B003AJ DR-6030C",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 8800.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG-THOR-1200W 80+PLATINUM OLED PSU",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": "10Y",
+      "price_sgd": 589.0
+    },
+    {
+      "category": null,
+      "brand": "Canon",
+      "product": "CANON IMAGEFORMULA 3150C003AC DR-G2110",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 13788.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG-THOR-850W 80+PLATINUM OLED PSU",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": "10Y",
+      "price_sgd": 399.0
+    },
+    {
+      "category": null,
+      "brand": "Canon",
+      "product": "CANON IMAGEFORMULA 3149C003AC DR-G2140",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 19310.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG-STRIX-1000G GOLD PSU",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": "10Y",
+      "price_sgd": 349.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG-STRIX-850G-WHITE GOLD PSU",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": "10Y",
+      "price_sgd": 329.0
+    },
+    {
+      "category": null,
+      "brand": "Canon",
+      "product": "!A4 size Flatbed Unit 102 (FSU 102)",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1080.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple AirTag Loop - White MX4F2FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 45.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG-STRIX-750G Gold PSU",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": "10Y",
+      "price_sgd": 249.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple AirTag (1 Pack) MX532ZP/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 45.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS TUF-GAMING-750B 80+ BRONZE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": "6Y",
+      "price_sgd": 179.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple AirTag Loop - Pink Citrus MLYY3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 45.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS TUF-GAMING-650B 80+ BRONZE",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": "6Y",
+      "price_sgd": 159.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple AirTag FineWoven Key Ring - Black MT2H3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 55.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG RYUJIN 360 OLED AIO CPU COOLER",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 519.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple AirTag FineWoven Key Ring - Mulberry MT2J3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 55.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG RYUJIN 240 OLED AIO CPU COOLER",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 419.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple AirTag FineWoven Key Ring - Pacific Blue MT2K3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 55.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG STRIX LC 360 RGB WHITE EDITION",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": "5Y",
+      "price_sgd": 399.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple AirTag FineWoven Key Ring - Taupe MT2L3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 55.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG STRIX LC 240 RGB WHITE EDITION",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": "5Y",
+      "price_sgd": 349.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple AirTag FineWoven Key Ring - Coral MT2M3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 55.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG RYUO 240 OLED AIO CPU COOLER",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 359.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple AirTag (4 Pack) MX542ZP/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 149.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS ROG RYUO 120 OLED AIO CPU COOLER",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 309.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 12 mini Silicone Case with MagSafe - Deep Navy MHKU3ZA/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS TUF GAMING LC 240 RGB",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": "5Y",
+      "price_sgd": 229.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 12 mini Silicone Case with MagSafe - White MHKV3ZA/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS EXTERNAL 16X BLU-RAY ODD WRITER",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": "1Y",
+      "price_sgd": 199.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 12 mini Silicone Case with MagSafe - (PRODUCT)RED MHKW3ZA/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS EXTERNAL 6X BLU-RAY ODD WRITER",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": "1Y",
+      "price_sgd": 149.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 12 mini Silicone Case with MagSafe - Black MHKX3ZA/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS EXT 8X DVD WRITER W/7.1 SOUNDCARD",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": "1Y",
+      "price_sgd": 159.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 12 | 12 Pro Silicone Case with MagSafe - Deep Navy MHL43ZA/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS EXT 8X GOLD DVD WRITER W/TYPE-C",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": "1Y",
+      "price_sgd": 65.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 12 | 12 Pro Silicone Case with MagSafe - White MHL53ZA/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS EXT 8X BLACK DVD WRITER W/TYPE-C",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": "1Y",
+      "price_sgd": 65.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 12 | 12 Pro Silicone Case with MagSafe - (PRODUCT)RED MHL63ZA/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "ASUS",
+      "product": "ASUS EXT 8X SILVER DVD WRITER W/TYPE-C",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": "1Y",
+      "price_sgd": 65.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 12 | 12 Pro Silicone Case with MagSafe - Black MHL73ZA/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 12 mini Clear Case with MagSafe MHLL3ZA/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 12 | 12 Pro Clear Case with MagSafe MHLM3ZA/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 13 mini Silicone Case with MagSafe - Chalk Pink MM203FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 13 mini Silicone Case with MagSafe - Abyss Blue MM213FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 13 mini Silicone Case with MagSafe - Midnight MM223FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 13 mini Silicone Case with MagSafe – (PRODUCT)RED MM233FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 13 Silicone Case with MagSafe – Chalk Pink MM283FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 13 Silicone Case with MagSafe – Abyss Blue MM293FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 13 Silicone Case with MagSafe – Midnight MM2A3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 13 Silicone Case with MagSafe – (PRODUCT)RED MM2C3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 13 Pro Silicone Case with MagSafe – Chalk Pink MM2H3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 13 Pro Silicone Case with MagSafe – Abyss Blue MM2J3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 13 Pro Silicone Case with MagSafe – Midnight MM2K3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 13 Pro Silicone Case with MagSafe – (PRODUCT)RED MM2L3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 13 Pro Max Silicone Case with MagSafe – Chalk Pink MM2R3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 13 Pro Max Silicone Case with MagSafe – Abyss Blue MM2T3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 13 Pro Max Silicone Case with MagSafe – Midnight MM2U3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 13 Pro Max Silicone Case with MagSafe – Winter Blue MM193FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 13 Pro Max Silicone Case with MagSafe – (PRODUCT)RED MM2V3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 13 mini Clear Case with MagSafe MM2W3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 13 Clear Case with MagSafe MM2X3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 13 Pro Clear Case with MagSafe MM2Y3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 13 Pro Max Clear Case with MagSafe MM313FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 13 mini Silicone Case with MagSafe - Pink Pomelo MM1V3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 13 mini Silicone Case with MagSafe - Clover MM1X3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 13 Silicone Case with MagSafe – Pink Pomelo MM253FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 14 Silicone Case with MagSafe - Midnight MPRU3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 14 Plus Silicone Case with MagSafe - Midnight MPT33FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 14 Pro Silicone Case with MagSafe - Midnight MPTE3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 14 Pro Max Silicone Case with MagSafe - Midnight MPTP3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 14 Clear Case with MagSafe MPU13FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 14 Plus Clear Case with MagSafe MPU43FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 14 Pro Clear Case with MagSafe MPU63FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 14 Pro Max Clear Case with MagSafe MPU73FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 14 Silicone Case with MagSafe - Storm Blue MPRV3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 14 Silicone Case with MagSafe - (PRODUCT)RED MPRW3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 14 Silicone Case with MagSafe - Chalk Pink MPRX3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 14 Plus Silicone Case with MagSafe - Storm Blue MPT53FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 14 Plus Silicone Case with MagSafe - (PRODUCT)RED MPT63FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 14 Plus Silicone Case with MagSafe - Chalk Pink MPT73FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 14 Pro Silicone Case with MagSafe - Storm Blue MPTF3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 14 Pro Silicone Case with MagSafe - (PRODUCT)RED MPTG3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 14 Pro Silicone Case with MagSafe - Chalk Pink MPTH3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 14 Pro Max Silicone Case with MagSafe - Storm Blue MPTQ3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 14 Pro Max Silicone Case with MagSafe - (PRODUCT)RED MPTR3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 14 Pro Max Silicone Case with MagSafe - Chalk Pink MPTT3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 14 Silicone Case with MagSafe - Canary Yellow MQU73FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 14 Silicone Case with MagSafe - Olive MQU83FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 14 Silicone Case with MagSafe - Sky MQU93FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 14 Silicone Case with MagSafe - Coral MQUA3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 14 Plus Silicone Case with MagSafe - Canary Yellow MQUC3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 14 Plus Silicone Case with MagSafe - Olive MQUD3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 14 Plus Silicone Case with MagSafe - Sky MQUE3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 14 Plus Silicone Case with MagSafe - Iris MQUF3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 14 Pro Silicone Case with MagSafe - Canary Yellow MQUG3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 14 Pro Silicone Case with MagSafe - Olive MQUH3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 14 Pro Silicone Case with MagSafe - Sky MQUJ3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 14 Pro Silicone Case with MagSafe - Iris MQUK3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 14 Pro Max Silicone Case with MagSafe - Canary Yellow MQUL3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 14 Pro Max Silicone Case with MagSafe - Olive MQUN3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 14 Pro Max Silicone Case with MagSafe - Sky MQUP3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 14 Pro Max Silicone Case with MagSafe - Iris MQUQ3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Silicone Case with MagSafe - Black MT0J3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Silicone Case with MagSafe - Storm Blue MT0N3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Silicone Case with MagSafe - Clay MT0Q3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Silicone Case with MagSafe - Light Pink MT0U3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Silicone Case with MagSafe - Guava MT0V3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Silicone Case with MagSafe - Orange Sorbet MT0W3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Silicone Case with MagSafe - Cypress MT0X3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Silicone Case with MagSafe - Winter Blue MT0Y3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Plus Silicone Case with MagSafe - Black MT103FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Plus Silicone Case with MagSafe - Storm Blue MT123FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Plus Silicone Case with MagSafe - Clay MT133FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Plus Silicone Case with MagSafe - Light Pink MT143FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Plus Silicone Case with MagSafe - Guava MT163FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Plus Silicone Case with MagSafe - Orange Sorbet MT173FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Plus Silicone Case with MagSafe - Cypress MT183FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Plus Silicone Case with MagSafe - Midnight MM2U3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Plus Silicone Case with MagSafe - Winter Blue MT193FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Pro Silicone Case with MagSafe - Black MT1A3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Pro Silicone Case with MagSafe - Storm Blue MT1D3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Pro Silicone Case with MagSafe - Clay MT1E3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Pro Silicone Case with MagSafe - Light Pink MT1F3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Pro Silicone Case with MagSafe - Guava MT1G3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Pro Silicone Case with MagSafe - Orange Sorbet MT1H3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Pro Silicone Case with MagSafe - Cypress MT1J3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Pro Silicone Case with MagSafe - Winter Blue MT1L3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Pro Max Silicone Case with MagSafe - Black MT1M3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Pro Max Silicone Case with MagSafe - Storm Blue MT1P3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Pro Max Silicone Case with MagSafe - Clay MT1Q3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Pro Max Silicone Case with MagSafe - Light Pink MT1U3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Pro Max Silicone Case with MagSafe - Guava MT1V3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Pro Max Silicone Case with MagSafe - Orange Sorbet MT1W3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Pro Max Silicone Case with MagSafe - Cypress MT1X3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Pro Max Silicone Case with MagSafe - Winter Blue MT1Y3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Clear Case with MagSafe MT203FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Plus Clear Case with MagSafe MT213FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Pro Clear Case with MagSafe MT223FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Pro Max Clear Case with MagSafe MT233FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone FineWoven Wallet with MagSafe - Taupe MT243FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 89.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone FineWoven Wallet with MagSafe - Mulberry MT253FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 89.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone FineWoven Wallet with MagSafe - Pacific Blue MT263FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 89.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone FineWoven Wallet with MagSafe - Evergreen MT273FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 89.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone FineWoven Wallet with MagSafe - Black MT2N3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 89.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 FineWoven Case with MagSafe - Black MT393FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 89.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 FineWoven Case with MagSafe - Taupe MT3C3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 89.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 FineWoven Case with MagSafe - Mulberry MT3E3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 89.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 FineWoven Case with MagSafe - Pacific Blue MT3G3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 89.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 FineWoven Case with MagSafe - Evergreen MT3J3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 89.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Plus FineWoven Case with MagSafe - Black MT423FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 89.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Plus FineWoven Case with MagSafe - Taupe MT473FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 89.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Plus FineWoven Case with MagSafe - Mulberry MT4A3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 89.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Plus FineWoven Case with MagSafe - Pacific Blue MT4D3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 89.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Plus FineWoven Case with MagSafe - Evergreen MT4F3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 89.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Pro FineWoven Case with MagSafe - Black MT4H3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 89.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Pro FineWoven Case with MagSafe - Taupe MT4J3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 89.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Pro FineWoven Case with MagSafe - Mulberry MT4L3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 89.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Pro FineWoven Case with MagSafe - Pacific Blue MT4Q3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 89.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Pro FineWoven Case with MagSafe - Evergreen MT4U3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 89.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Pro Max FineWoven Case with MagSafe - Black MT4V3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 89.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Pro Max FineWoven Case with MagSafe - Olive MQUN3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 89.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Pro Max FineWoven Case with MagSafe - Taupe MT4W3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 89.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Pro Max FineWoven Case with MagSafe - Mulberry MT4X3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 89.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Pro Max FineWoven Case with MagSafe - Pacific Blue MT4Y3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 89.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 15 Pro Max FineWoven Case with MagSafe - Evergreen MT503FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 89.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone XR Clear Case MRW62FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 59.55
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple Smart Cover for iPad (9th generation) - White MVQ32FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.7
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone XS Max Silicone Case - Papaya MVF72FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 59.55
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 11 Pro Silicone Case - Pomegranate MXM62FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 59.55
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 11 Pro Silicone Case - Beryl MXM72FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 59.55
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple iPhone 11 Pro Max Silicone Case - Beryl MXM92FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 59.55
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple Smart Cover for iPad (9th generation) - Black MX4U2FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 75.7
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple Smart Folio for iPad Air (5th generation) - White MH0A3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 120.1
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple Smart Folio for iPad Air (5th generation) - Black MH0D3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 120.1
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple Smart Folio for iPad Pro 11-inch (4th generation) - Black MJM93FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 120.1
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple Smart Folio for iPad Pro 11-inch (4th generation) - White MJMA3FE/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 120.1
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple 16GB (2x8GB) DDR4 ECC Memory Kit MX1G2G/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 605.6
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple 32GB (2x16GB) DDR4 ECC Memory Kit MX1H2G/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1200.0
+    },
+    {
+      "category": null,
+      "brand": "Apple",
+      "product": "Apple 64GB (2x32GB) DDR4 ECC Memory Kit MX1J2G/A",
+      "variant": null,
+      "bundle_cpu": null,
+      "warranty": null,
+      "price_sgd": 1800.0
+    }
+  ],
   "numeric_tokens_in_source": 519,
   "status": "quarantined",
-  "quarantine_reason": "invalid_response: no JSON value found",
-  "raw_response": ""
+  "quarantine_reason": "rows_grounded: 157/237 not found in source: Apple iPhone 15 Plus Silicone Case with MagSafe - 75 Apple iPhone 13 Pro Max Silicone Case with MagSafe - Orange Sorbet MT173FE/A UPC Apple Smart Folio for iPad Pro 12.9-inch = 120.1, ASUS EXT 8X SILVER DVD WRITER M-DISC = 59, Canon 1955C003 XEED 4K600STZ LCOS Fixed Lens Laser 6000 lumens 4K (4096 x 2400) = 11000; prices_covered: 171/381 source prices covered",
+  "raw_response": "{\"rows\": [\n  {\"brand\": \"ASUS\", \"product\": \"ASUS ROG DELTA DAC TYPE-C RGB GAMING HEADSET\", \"price_sgd\": 399.00},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS EXT 8X BLACK DVD WRITER M-DISC\", \"warranty\": \"1Y\", \"price_sgd\": 59.00},\n  {\"product\": \"Apple iPhone 15 Plus Silicone Case with MagSafe - 75 Apple iPhone 13 Pro Max Silicone Case with MagSafe - Orange Sorbet MT173FE/A UPC Apple Smart Folio for iPad Pro 12.9-inch\", \"price_sgd\": 120.1},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS ROG DELTA S TYPE-C RGB GAMING HEADSET\", \"price_sgd\": 399.00},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS EXT 8X SILVER DVD WRITER M-DISC\", \"warranty\": \"1Y\", \"price_sgd\": 59.00},\n  {\"brand\": \"Canon\", \"product\": \"Canon 1955C003 XEED 4K600STZ LCOS Fixed Lens Laser 6000 lumens 4K (4096 x 2400)\", \"price_sgd\": 11000},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS ROG STRIX FUSION 500 7.1 GAMING HEADSET\", \"price_sgd\": 359.00},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS EXTERNAL 8X BLACK DVD WRITER\", \"warranty\": \"1Y\", \"price_sgd\": 49.00},\n  {\"brand\": \"Canon\", \"product\": \"Canon 3899C001 LV-LP43 LV-X350 / WX370 / WU360 Lamps\", \"price_sgd\": 180},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS ROG STRIX FUSION 300 7.1 GAMING HEADSET\", \"price_sgd\": 209.00},\n  {\"brand\": \"Canon\", \"product\": \"Canon 1907C001 LV-LP42 LV-X420 / HD420 Lamps\", \"price_sgd\": 450},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS ROG STRIX FUSION WIRELESS GAMING HEADSET\", \"price_sgd\": 259.00},\n  {\"brand\": \"Canon\", \"product\": \"Canon 1035C001 LX-LP02 MW500 / MU500 Lamps\", \"price_sgd\": 900},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS TUF GAMING H7 7.1 WIRELESS HEADSET\", \"price_sgd\": 199.00},\n  {\"brand\": \"Canon\", \"product\": \"Canon 0953C001 LX-LP01 MU700 Lamps\", \"price_sgd\": 2000},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS TUF GAMING H7 7.1 GAMING HEADSET\", \"price_sgd\": 149.00},\n  {\"brand\": \"Canon\", \"product\": \"Canon 5322B001 LV-LP34 7490 / 8320 Lamps\", \"price_sgd\": 280},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS TUF GAMING H7 CORE (RED) HEADSET\", \"price_sgd\": 129.00},\n  {\"brand\": \"Canon\", \"product\": \"Canon 5323B001 LV-LP35 7292 / 7290 / 7392 Lamps\", \"price_sgd\": 180},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS TUF GAMING H3 7.1 GAMING HEADSET\", \"price_sgd\": 69.00},\n  {\"brand\": \"Canon\", \"product\": \"Canon 5806B001 LV-LP36 8235UST Lamps\", \"price_sgd\": 350},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS TUF GAMING H3 7.1 GAMING HEADSET\", \"price_sgd\": 69.00},\n  {\"brand\": \"Canon\", \"product\": \"Canon 0030C001 LV-LP37 S300 / X300 Lamps\", \"price_sgd\": 300},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS ROG CETRA RGB GAMING EARPHONE\", \"price_sgd\": 169.00},\n  {\"brand\": \"Canon\", \"product\": \"Canon 0031C001 LV-LP38 X300ST / X320 / X310ST Lamps\", \"price_sgd\": 350},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS ROG CETRA GAMING EARPHONE\", \"price_sgd\": 159.00},\n  {\"brand\": \"Canon\", \"product\": \"Canon 0119C001 LV-LP39 WX300 Lamps\", \"price_sgd\": 300},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS ROG CETRA CORE GAMING EARPHONE\", \"price_sgd\": 89.00},\n  {\"brand\": \"Canon\", \"product\": \"Canon 0120C001 LV-LP40 WX300ST / WX320 / WX310ST Lamps\", \"price_sgd\": 350},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS ROG THRONE QI WIRELESS CHARGER (HEADSET STAND)\", \"price_sgd\": 219.00},\n  {\"brand\": \"Canon\", \"product\": \"Canon 0740C001 LV-LP41 WX300UST / WX300USTi Lamps\", \"price_sgd\": 400},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS AI NOISE-CANCELING MIC ADAPTER WITH USB-C TO 3.5MM\", \"price_sgd\": 99.00},\n  {\"brand\": \"Canon\", \"product\": \"Canon 2406C001 RS-LP12 WUX7500 / WUX6700 / WUX5800 Lamps\", \"price_sgd\": 700},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS ROG STRIX SCOPE TKL EP/RD/US - X803\", \"price_sgd\": 229.00},\n  {\"brand\": \"Canon\", \"product\": \"Canon 8377B001 RS-LP08 WX520 / WUX400ST / WUX450 / WX450ST / WUX500ST / WUX500 Lamps\", \"price_sgd\": 550},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS ROG STRIX IMPACT II EP MSE\", \"price_sgd\": 79.00},\n  {\"brand\": \"Canon\", \"product\": \"Canon 9963B001 RS-LP09 WUX6000/WUX6010 Lamps\", \"price_sgd\": 550},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS ROG SHEATH EP MOUSEMAT\", \"price_sgd\": 79.00},\n  {\"brand\": \"Canon\", \"product\": \"Canon 2141C001 RS-LP11 WUX6500 Lamps\", \"price_sgd\": 900},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS ROG STRIX Go 2.4 EP HEADSET\", \"price_sgd\": 319.00},\n  {\"brand\": \"Canon\", \"product\": \"CANON SCANNER LiDE 300 ASA 2995C012AA\", \"price_sgd\": 149},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS ROG STRIX FLARE RGB MX RED PNK EDITON\", \"warranty\": \"2Y\", \"price_sgd\": 399.00},\n  {\"brand\": \"Canon\", \"product\": \"CANON SCANNER LiDE 400 ASA 2996C012AA\", \"price_sgd\": 189},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS ROG STRIX FUSION 300 PNK EDT 7.1 HEADSET\", \"warranty\": \"2Y\", \"price_sgd\": 209.00},\n  {\"brand\": \"Canon\", \"product\": \"CANON SCANNER P-215 II 9705B002\", \"price_sgd\": 459},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS ROG GLADIUS II ORIGIN PNK EDITION MSE\", \"price_sgd\": 109.00},\n  {\"brand\": \"Canon\", \"product\": \"CANON SCANNER DR-F120 9017B003\", \"price_sgd\": 689},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS ROG SHEATH PNK EDITION GAMING MOUSEMAT\", \"price_sgd\": 49.00},\n  {\"brand\": \"Canon\", \"product\": \"CANON IMAGEFORMULA 3258C003AD DR-C225 II\", \"price_sgd\": 1562},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS ROG STRIX HELIOS GX 601 T.GLASS CASING\", \"price_sgd\": 399.00},\n  {\"brand\": \"Canon\", \"product\": \"CANON IMAGEFORMULA 0651C003AF DR-C240\", \"price_sgd\": 2095},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS TUF GAMING CASE GT501 T.GLASS/RGB FANS\", \"price_sgd\": 199.00},\n  {\"brand\": \"Canon\", \"product\": \"CANON IMAGEFORMULA 4044C003AC DR-S150\", \"price_sgd\": 2625},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS TUF GAMING CASE GT501VC\", \"price_sgd\": 139.00},\n  {\"brand\": \"Canon\", \"product\": \"CANON IMAGEFORMULA 2405C003AE DR-M260\", \"price_sgd\": 3474},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS TUF GAMING CASE GT301/BLK/ARGB FAN\", \"price_sgd\": 109.00},\n  {\"brand\": \"Canon\", \"product\": \"CANON IMAGEFORMULA 1255C003AF ScanFront 400\", \"price_sgd\": 8415},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS GR101 ROG Z11 CASE/BLK\", \"price_sgd\": 399.00},\n  {\"brand\": \"Canon\", \"product\": \"CANON IMAGEFORMULA 4624B003AJ DR-6030C\", \"price_sgd\": 8800},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS ROG-THOR-1200W 80+PLATINUM OLED PSU\", \"warranty\": \"10Y\", \"price_sgd\": 589.00},\n  {\"brand\": \"Canon\", \"product\": \"CANON IMAGEFORMULA 3150C003AC DR-G2110\", \"price_sgd\": 13788},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS ROG-THOR-850W 80+PLATINUM OLED PSU\", \"warranty\": \"10Y\", \"price_sgd\": 399.00},\n  {\"brand\": \"Canon\", \"product\": \"CANON IMAGEFORMULA 3149C003AC DR-G2140\", \"price_sgd\": 19310},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS ROG-STRIX-1000G GOLD PSU\", \"warranty\": \"10Y\", \"price_sgd\": 349.00},\n  {\"brand\": \"Canon\", \"product\": \"CANON IMAGEFORMULA 2417B003AM !DR-X10C\", \"price_sgd\": 28855},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS ROG-STRIX-850G-WHITE GOLD PSU\", \"warranty\": \"10Y\", \"price_sgd\": 329.00},\n  {\"brand\": \"Canon\", \"product\": \"!A4 size Flatbed Unit 102 (FSU 102)\", \"price_sgd\": 1080},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS ROG-STRIX-850G-WHITE GOLD PSU\", \"warranty\": \"10Y\", \"price_sgd\": 329.00},\n  {\"brand\": \"Apple\", \"product\": \"Apple AirTag Loop - White MX4F2FE/A\", \"price_sgd\": 45},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS ROG-STRIX-750G Gold PSU\", \"warranty\": \"10Y\", \"price_sgd\": 249.00},\n  {\"brand\": \"Apple\", \"product\": \"Apple AirTag (1 Pack) MX532ZP/A\", \"price_sgd\": 45},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS TUF-GAMING-750B 80+ BRONZE\", \"warranty\": \"6Y\", \"price_sgd\": 179.00},\n  {\"brand\": \"Apple\", \"product\": \"Apple AirTag Loop - Pink Citrus MLYY3FE/A\", \"price_sgd\": 45},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS TUF-GAMING-650B 80+ BRONZE\", \"warranty\": \"6Y\", \"price_sgd\": 159.00},\n  {\"brand\": \"Apple\", \"product\": \"Apple AirTag FineWoven Key Ring - Black MT2H3FE/A\", \"price_sgd\": 55},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS ROG RYUJIN 360 OLED AIO CPU COOLER\", \"price_sgd\": 519.00},\n  {\"brand\": \"Apple\", \"product\": \"Apple AirTag FineWoven Key Ring - Mulberry MT2J3FE/A\", \"price_sgd\": 55},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS ROG RYUJIN 240 OLED AIO CPU COOLER\", \"price_sgd\": 419.00},\n  {\"brand\": \"Apple\", \"product\": \"Apple AirTag FineWoven Key Ring - Pacific Blue MT2K3FE/A\", \"price_sgd\": 55},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS ROG STRIX LC 360 RGB WHITE EDITION\", \"warranty\": \"5Y\", \"price_sgd\": 399.00},\n  {\"brand\": \"Apple\", \"product\": \"Apple AirTag FineWoven Key Ring - Taupe MT2L3FE/A\", \"price_sgd\": 55},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS ROG STRIX LC 240 RGB WHITE EDITION\", \"warranty\": \"5Y\", \"price_sgd\": 349.00},\n  {\"brand\": \"Apple\", \"product\": \"Apple AirTag FineWoven Key Ring - Coral MT2M3FE/A\", \"price_sgd\": 55},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS ROG RYUO 240 OLED AIO CPU COOLER\", \"price_sgd\": 359.00},\n  {\"brand\": \"Apple\", \"product\": \"Apple AirTag (4 Pack) MX542ZP/A\", \"price_sgd\": 149},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS ROG RYUO 120 OLED AIO CPU COOLER\", \"price_sgd\": 309.00},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 12 mini Silicone Case with MagSafe - Deep Navy MHKU3ZA/A\", \"price_sgd\": 75},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS TUF GAMING LC 240 RGB\", \"warranty\": \"5Y\", \"price_sgd\": 229.00},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 12 mini Silicone Case with MagSafe - White MHKV3ZA/A\", \"price_sgd\": 75},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS EXTERNAL 16X BLU-RAY ODD WRITER\", \"warranty\": \"1Y\", \"price_sgd\": 199.00},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 12 mini Silicone Case with MagSafe - (PRODUCT)RED MHKW3ZA/A\", \"price_sgd\": 75},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS EXTERNAL 6X BLU-RAY ODD WRITER\", \"warranty\": \"1Y\", \"price_sgd\": 149.00},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 12 mini Silicone Case with MagSafe - Black MHKX3ZA/A\", \"price_sgd\": 75},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS EXT 8X DVD WRITER W/7.1 SOUNDCARD\", \"warranty\": \"1Y\", \"price_sgd\": 159.00},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 12 | 12 Pro Silicone Case with MagSafe - Deep Navy MHL43ZA/A\", \"price_sgd\": 75},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS EXT 8X GOLD DVD WRITER W/TYPE-C\", \"warranty\": \"1Y\", \"price_sgd\": 65.00},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 12 | 12 Pro Silicone Case with MagSafe - White MHL53ZA/A\", \"price_sgd\": 75},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS EXT 8X BLACK DVD WRITER W/TYPE-C\", \"warranty\": \"1Y\", \"price_sgd\": 65.00},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 12 | 12 Pro Silicone Case with MagSafe - (PRODUCT)RED MHL63ZA/A\", \"price_sgd\": 75},\n  {\"brand\": \"ASUS\", \"product\": \"ASUS EXT 8X SILVER DVD WRITER W/TYPE-C\", \"warranty\": \"1Y\", \"price_sgd\": 65.00},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 12 | 12 Pro Silicone Case with MagSafe - Black MHL73ZA/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 12 mini Clear Case with MagSafe MHLL3ZA/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 12 | 12 Pro Clear Case with MagSafe MHLM3ZA/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 13 mini Silicone Case with MagSafe - Chalk Pink MM203FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 13 mini Silicone Case with MagSafe - Abyss Blue MM213FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 13 mini Silicone Case with MagSafe - Midnight MM223FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 13 mini Silicone Case with MagSafe – (PRODUCT)RED MM233FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 13 Silicone Case with MagSafe – Chalk Pink MM283FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 13 Silicone Case with MagSafe – Abyss Blue MM293FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 13 Silicone Case with MagSafe – Midnight MM2A3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 13 Silicone Case with MagSafe – (PRODUCT)RED MM2C3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 13 Pro Silicone Case with MagSafe – Chalk Pink MM2H3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 13 Pro Silicone Case with MagSafe – Abyss Blue MM2J3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 13 Pro Silicone Case with MagSafe – Midnight MM2K3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 13 Pro Silicone Case with MagSafe – (PRODUCT)RED MM2L3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 13 Pro Max Silicone Case with MagSafe – Chalk Pink MM2R3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 13 Pro Max Silicone Case with MagSafe – Abyss Blue MM2T3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 13 Pro Max Silicone Case with MagSafe – Midnight MM2U3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 13 Pro Max Silicone Case with MagSafe – Winter Blue MM193FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 13 Pro Max Silicone Case with MagSafe – (PRODUCT)RED MM2V3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 13 mini Clear Case with MagSafe MM2W3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 13 Clear Case with MagSafe MM2X3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 13 Pro Clear Case with MagSafe MM2Y3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 13 Pro Max Clear Case with MagSafe MM313FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 13 mini Silicone Case with MagSafe - Pink Pomelo MM1V3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 13 mini Silicone Case with MagSafe - Clover MM1X3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 13 Silicone Case with MagSafe – Pink Pomelo MM253FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 14 Silicone Case with MagSafe - Midnight MPRU3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 14 Plus Silicone Case with MagSafe - Midnight MPT33FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 14 Pro Silicone Case with MagSafe - Midnight MPTE3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 14 Pro Max Silicone Case with MagSafe - Midnight MPTP3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 14 Clear Case with MagSafe MPU13FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 14 Plus Clear Case with MagSafe MPU43FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 14 Pro Clear Case with MagSafe MPU63FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 14 Pro Max Clear Case with MagSafe MPU73FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 14 Silicone Case with MagSafe - Storm Blue MPRV3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 14 Silicone Case with MagSafe - (PRODUCT)RED MPRW3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 14 Silicone Case with MagSafe - Chalk Pink MPRX3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 14 Plus Silicone Case with MagSafe - Storm Blue MPT53FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 14 Plus Silicone Case with MagSafe - (PRODUCT)RED MPT63FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 14 Plus Silicone Case with MagSafe - Chalk Pink MPT73FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 14 Pro Silicone Case with MagSafe - Storm Blue MPTF3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 14 Pro Silicone Case with MagSafe - (PRODUCT)RED MPTG3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 14 Pro Silicone Case with MagSafe - Chalk Pink MPTH3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 14 Pro Max Silicone Case with MagSafe - Storm Blue MPTQ3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 14 Pro Max Silicone Case with MagSafe - (PRODUCT)RED MPTR3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 14 Pro Max Silicone Case with MagSafe - Chalk Pink MPTT3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 14 Silicone Case with MagSafe - Canary Yellow MQU73FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 14 Silicone Case with MagSafe - Olive MQU83FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 14 Silicone Case with MagSafe - Sky MQU93FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 14 Silicone Case with MagSafe - Coral MQUA3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 14 Plus Silicone Case with MagSafe - Canary Yellow MQUC3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 14 Plus Silicone Case with MagSafe - Olive MQUD3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 14 Plus Silicone Case with MagSafe - Sky MQUE3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 14 Plus Silicone Case with MagSafe - Iris MQUF3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 14 Pro Silicone Case with MagSafe - Canary Yellow MQUG3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 14 Pro Silicone Case with MagSafe - Olive MQUH3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 14 Pro Silicone Case with MagSafe - Sky MQUJ3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 14 Pro Silicone Case with MagSafe - Iris MQUK3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 14 Pro Max Silicone Case with MagSafe - Canary Yellow MQUL3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 14 Pro Max Silicone Case with MagSafe - Olive MQUN3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 14 Pro Max Silicone Case with MagSafe - Sky MQUP3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 14 Pro Max Silicone Case with MagSafe - Iris MQUQ3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Silicone Case with MagSafe - Black MT0J3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Silicone Case with MagSafe - Storm Blue MT0N3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Silicone Case with MagSafe - Clay MT0Q3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Silicone Case with MagSafe - Light Pink MT0U3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Silicone Case with MagSafe - Guava MT0V3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Silicone Case with MagSafe - Orange Sorbet MT0W3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Silicone Case with MagSafe - Cypress MT0X3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Silicone Case with MagSafe - Winter Blue MT0Y3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Plus Silicone Case with MagSafe - Black MT103FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Plus Silicone Case with MagSafe - Storm Blue MT123FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Plus Silicone Case with MagSafe - Clay MT133FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Plus Silicone Case with MagSafe - Light Pink MT143FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Plus Silicone Case with MagSafe - Guava MT163FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Plus Silicone Case with MagSafe - Orange Sorbet MT173FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Plus Silicone Case with MagSafe - Cypress MT183FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Plus Silicone Case with MagSafe - Midnight MM2U3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Plus Silicone Case with MagSafe - Winter Blue MT193FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Pro Silicone Case with MagSafe - Black MT1A3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Pro Silicone Case with MagSafe - Storm Blue MT1D3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Pro Silicone Case with MagSafe - Clay MT1E3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Pro Silicone Case with MagSafe - Light Pink MT1F3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Pro Silicone Case with MagSafe - Guava MT1G3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Pro Silicone Case with MagSafe - Orange Sorbet MT1H3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Pro Silicone Case with MagSafe - Cypress MT1J3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Pro Silicone Case with MagSafe - Winter Blue MT1L3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Pro Max Silicone Case with MagSafe - Black MT1M3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Pro Max Silicone Case with MagSafe - Storm Blue MT1P3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Pro Max Silicone Case with MagSafe - Clay MT1Q3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Pro Max Silicone Case with MagSafe - Light Pink MT1U3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Pro Max Silicone Case with MagSafe - Guava MT1V3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Pro Max Silicone Case with MagSafe - Orange Sorbet MT1W3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Pro Max Silicone Case with MagSafe - Cypress MT1X3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Pro Max Silicone Case with MagSafe - Winter Blue MT1Y3FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Clear Case with MagSafe MT203FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Plus Clear Case with MagSafe MT213FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Pro Clear Case with MagSafe MT223FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Pro Max Clear Case with MagSafe MT233FE/A\", \"price_sgd\": 75},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone FineWoven Wallet with MagSafe - Taupe MT243FE/A\", \"price_sgd\": 89},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone FineWoven Wallet with MagSafe - Mulberry MT253FE/A\", \"price_sgd\": 89},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone FineWoven Wallet with MagSafe - Pacific Blue MT263FE/A\", \"price_sgd\": 89},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone FineWoven Wallet with MagSafe - Evergreen MT273FE/A\", \"price_sgd\": 89},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone FineWoven Wallet with MagSafe - Black MT2N3FE/A\", \"price_sgd\": 89},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 FineWoven Case with MagSafe - Black MT393FE/A\", \"price_sgd\": 89},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 FineWoven Case with MagSafe - Taupe MT3C3FE/A\", \"price_sgd\": 89},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 FineWoven Case with MagSafe - Mulberry MT3E3FE/A\", \"price_sgd\": 89},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 FineWoven Case with MagSafe - Pacific Blue MT3G3FE/A\", \"price_sgd\": 89},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 FineWoven Case with MagSafe - Evergreen MT3J3FE/A\", \"price_sgd\": 89},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Plus FineWoven Case with MagSafe - Black MT423FE/A\", \"price_sgd\": 89},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Plus FineWoven Case with MagSafe - Taupe MT473FE/A\", \"price_sgd\": 89},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Plus FineWoven Case with MagSafe - Mulberry MT4A3FE/A\", \"price_sgd\": 89},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Plus FineWoven Case with MagSafe - Pacific Blue MT4D3FE/A\", \"price_sgd\": 89},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Plus FineWoven Case with MagSafe - Evergreen MT4F3FE/A\", \"price_sgd\": 89},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Pro FineWoven Case with MagSafe - Black MT4H3FE/A\", \"price_sgd\": 89},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Pro FineWoven Case with MagSafe - Taupe MT4J3FE/A\", \"price_sgd\": 89},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Pro FineWoven Case with MagSafe - Mulberry MT4L3FE/A\", \"price_sgd\": 89},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Pro FineWoven Case with MagSafe - Pacific Blue MT4Q3FE/A\", \"price_sgd\": 89},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Pro FineWoven Case with MagSafe - Evergreen MT4U3FE/A\", \"price_sgd\": 89},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Pro Max FineWoven Case with MagSafe - Black MT4V3FE/A\", \"price_sgd\": 89},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Pro Max FineWoven Case with MagSafe - Olive MQUN3FE/A\", \"price_sgd\": 89},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Pro Max FineWoven Case with MagSafe - Taupe MT4W3FE/A\", \"price_sgd\": 89},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Pro Max FineWoven Case with MagSafe - Mulberry MT4X3FE/A\", \"price_sgd\": 89},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Pro Max FineWoven Case with MagSafe - Pacific Blue MT4Y3FE/A\", \"price_sgd\": 89},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 15 Pro Max FineWoven Case with MagSafe - Evergreen MT503FE/A\", \"price_sgd\": 89},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone XR Clear Case MRW62FE/A\", \"price_sgd\": 59.55},\n  {\"brand\": \"Apple\", \"product\": \"Apple Smart Cover for iPad (9th generation) - White MVQ32FE/A\", \"price_sgd\": 75.7},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone XS Max Silicone Case - Papaya MVF72FE/A\", \"price_sgd\": 59.55},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 11 Pro Silicone Case - Pomegranate MXM62FE/A\", \"price_sgd\": 59.55},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 11 Pro Silicone Case - Beryl MXM72FE/A\", \"price_sgd\": 59.55},\n  {\"brand\": \"Apple\", \"product\": \"Apple iPhone 11 Pro Max Silicone Case - Beryl MXM92FE/A\", \"price_sgd\": 59.55},\n  {\"brand\": \"Apple\", \"product\": \"Apple Smart Cover for iPad (9th generation) - Black MX4U2FE/A\", \"price_sgd\": 75.7},\n  {\"brand\": \"Apple\", \"product\": \"Apple Smart Folio for iPad Air (5th generation) - White MH0A3FE/A\", \"price_sgd\": 120.1},\n  {\"brand\": \"Apple\", \"product\": \"Apple Smart Folio for iPad Air (5th generation) - Black MH0D3FE/A\", \"price_sgd\": 120.1},\n  {\"brand\": \"Apple\", \"product\": \"Apple Smart Folio for iPad Pro 11-inch (4th generation) - Black MJM93FE/A\", \"price_sgd\": 120.1},\n  {\"brand\": \"Apple\", \"product\": \"Apple Smart Folio for iPad Pro 11-inch (4th generation) - White MJMA3FE/A\", \"price_sgd\": 120.1},\n  {\"brand\": \"Apple\", \"product\": \"Apple 16GB (2x8GB) DDR4 ECC Memory Kit MX1G2G/A\", \"price_sgd\": 605.6},\n  {\"brand\": \"Apple\", \"product\": \"Apple 32GB (2x16GB) DDR4 ECC Memory Kit MX1H2G/A\", \"price_sgd\": 1200},\n  {\"brand\": \"Apple\", \"product\": \"Apple 64GB (2x32GB) DDR4 ECC Memory Kit MX1J2G/A\", \"price_sgd\": 1800}\n]}"
 }
