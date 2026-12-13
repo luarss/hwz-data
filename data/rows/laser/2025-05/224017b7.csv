@@ -888,3 +888,5 @@ sha256,vendor,month,page_number,item,category,brand,product,variant,bundle_cpu,w
 224017b7671ed3afc3d0a0ab39258ee13938e1af4e9b5d048185e217ab9ebb91,laser,2025-05,2,Tool Free,Logitech R400 Presenter,,Tool Free,,,,35,text_layer,,
 224017b7671ed3afc3d0a0ab39258ee13938e1af4e9b5d048185e217ab9ebb91,laser,2025-05,7,Omada EAP773 BE11000,,TP-Link,Omada EAP773,BE11000,,,339,vision_llm,gemini,gemini-3.5-flash-lite
 224017b7671ed3afc3d0a0ab39258ee13938e1af4e9b5d048185e217ab9ebb91,laser,2025-05,7,Omada EAP723 BE5000,,TP-Link,Omada EAP723,BE5000,,,179,vision_llm,gemini,gemini-3.5-flash-lite
+224017b7671ed3afc3d0a0ab39258ee13938e1af4e9b5d048185e217ab9ebb91,laser,2025-05,8,BE7200 Mesh 10G Wi-Fi 7 Router 10Gbps LAN WAN 4 x 1Gbps LAN Ports,,,BE7200 Mesh 10G Wi-Fi 7 Router,10Gbps LAN WAN 4 x 1Gbps LAN Ports,,,199,text_layer_llm,zai,glm-4.7-flash
+224017b7671ed3afc3d0a0ab39258ee13938e1af4e9b5d048185e217ab9ebb91,laser,2025-05,8,BE7200 Mesh 10G Wi-Fi 7 Router DPN-BE7212GR,,,BE7200 Mesh 10G Wi-Fi 7 Router,DPN-BE7212GR,,,299,text_layer_llm,zai,glm-4.7-flash
