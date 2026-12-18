@@ -1,0 +1,13 @@
+{
+  "sha256": "66224b4b451d1b94d52209bcd108b3298a925d761aa38c2b8240ae5d7a476ac3",
+  "vendor": "laser",
+  "page_number": 7,
+  "method": "text_layer_llm",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "rows": [],
+  "numeric_tokens_in_source": 8,
+  "status": "quarantined",
+  "quarantine_reason": "invalid_response: all 2 rows failed validation",
+  "raw_response": "{\"rows\": [\n  {\"brand\": \"AMD\", \"product\": \"AMD Ryzen AI Max+ 395 EVO X2 AI Mini PC\", \"variant\": \"96GB LPDDR5X / 1TB SSD\", \"price_sgd\": null},\n  {\"brand\": \"AMD\", \"product\": \"AMD Ryzen AI Max+ 395 EVO X2 AI Mini PC\", \"variant\": \"128GB LPDDR5X / 2TB SSD\", \"price_sgd\": null}\n]}"
+}
