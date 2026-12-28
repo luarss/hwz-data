@@ -3,8 +3,8 @@ from pathlib import Path
 
 import pytest
 
-from hwz_ocr.extract_text import extract_layout, parse_rows
-from hwz_ocr.parsers import laser
+from hwz_ocr.extract_text import extract_layout
+from hwz_ocr.parsers import laser, parse_rows
 from hwz_ocr.qa import row_f1
 from hwz_ocr.schema import PriceRow
 
