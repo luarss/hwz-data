@@ -5,6 +5,7 @@ from pathlib import Path
 
 import pdfplumber
 
+from hwz_ocr.parsers import laser
 from hwz_ocr.schema import IMAGE_COVERED_TEXT_VENDORS, MAX_PRICE_SGD, MIN_PRICE_SGD, PriceRow
 
 SIMPLE_TEXT_VENDORS = frozenset({"fuwell", "infinity", "laser", "techdeals"})
@@ -255,6 +256,8 @@ def parse_line(line: str, headers: dict[int, str]) -> list[PriceRow]:
 
 
 def parse_rows(layout_text: str, vendor: str) -> list[PriceRow]:
+    if vendor == "laser":
+        return laser.parse_rows(layout_text)
     if vendor not in SIMPLE_TEXT_VENDORS:
         return []
     headers: dict[int, str] = {}
