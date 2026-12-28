@@ -111,11 +111,21 @@ def test_reads_price_on_its_own_line():
     assert summary(parse_words(words))[2] == (None, "DeskPi Rack Shelf 10inch 1U", 49)
 
 
-def test_reads_fortune_pc_cards():
-    words = [word("Fortune", 30, 10), word("PC", 50, 10), word("Bizgram", 30, 16)]
-    words += [word("AU3", 50, 16), word("MSI", 10, 22), word("B650I", 20, 22)]
-    words += [word("S$1705", 10, 40)]
-    assert summary(parse_words(words)) == [("Fortune PC", "Fortune PC Bizgram AU3", 1705)]
+def card(title: str, name: str, left: float, price: str) -> list[dict]:
+    words = [word(part, left + 20 + index * 22, 10) for index, part in enumerate(title.split())]
+    words += [word(part, left + 18 + index * 22, 16) for index, part in enumerate(name.split())]
+    words += [word("MSI", left, 22), word("B650I", left + 10, 22), word(price, left, 40)]
+    return words
+
+
+def test_reads_system_cards():
+    words = card("Fortune PC", "Bizgram AU3", 10, "S$1705") + card(
+        "Fortune PC", "Bizgram AU4", 110, "S$1465"
+    )
+    assert summary(parse_words(words)) == [
+        ("Fortune PC", "Fortune PC Bizgram AU3", 1705),
+        ("Fortune PC", "Fortune PC Bizgram AU4", 1465),
+    ]
 
 
 def test_returns_nothing_without_prices():

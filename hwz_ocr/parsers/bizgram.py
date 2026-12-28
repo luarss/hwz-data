@@ -35,10 +35,13 @@ SPEC_WORD = re.compile(
     re.IGNORECASE,
 )
 CARD_PRICE = re.compile(rf"^S\${NUMBER}$")
-CARD_TITLE = ("Fortune", "PC")
-CARD_CATEGORY = "Fortune PC"
 CARD_HALF_WIDTH = 70.0
 CARD_NAME_LINES = 1.6
+CARD_GROUP_GAP = 15.0
+CARD_CENTER_TOLERANCE = 8.0
+CARD_ALIGNED_TOLERANCE = 1.0
+CARD_TITLE_MAX_WORDS = 6
+MIN_CARDS_PER_ROW = 2
 RUN_CELL = re.compile(r"^(?:\$?(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d{1,2})?\*?|-)$")
 MIN_RUN_CELLS = 3
 SEGMENT_GAP = 6.0
@@ -311,33 +314,65 @@ def line_pitch(lines: list[Line]) -> float:
 class CardTitle:
     center: float
     top: float
+    category: str
     name: str
 
 
-def title_anchors(line: Line) -> list[tuple[Word, Word]]:
-    return [
-        (first, second)
-        for first, second in zip(line.words, line.words[1:])
-        if (first.text, second.text) == CARD_TITLE
-    ]
+def word_groups(line: Line) -> list[list[Word]]:
+    groups: list[list[Word]] = []
+    for word in line.words:
+        if groups and word.x0 - groups[-1][-1].x1 <= CARD_GROUP_GAP:
+            groups[-1].append(word)
+        else:
+            groups.append([word])
+    return groups
 
 
-def card_name(lines: list[Line], anchor_top: float, center: float, pitch: float) -> str:
-    for line in lines:
-        if 0 < line.top - anchor_top <= pitch * CARD_NAME_LINES:
-            words = [word for word in line.words if abs(word.center - center) < CARD_HALF_WIDTH / 2]
-            return " ".join(word.text for word in words)
-    return ""
+def group_center(group: list[Word]) -> float:
+    return (group[0].x0 + group[-1].x1) / 2
+
+
+def group_text(group: list[Word]) -> str:
+    return " ".join(word.text for word in group)
+
+
+def is_title_group(group: list[Word]) -> bool:
+    return len(group) <= CARD_TITLE_MAX_WORDS and not any(
+        RUN_CELL.match(word.text) or CARD_PRICE.match(word.text) for word in group
+    )
+
+
+def is_title_pair(upper: list[Word], lower: list[Word]) -> bool:
+    return (
+        is_title_group(upper)
+        and is_title_group(lower)
+        and abs(group_center(upper) - group_center(lower)) <= CARD_CENTER_TOLERANCE
+    )
+
+
+def paired_groups(upper: Line, lower: Line) -> list[tuple[list[Word], list[Word]]]:
+    upper_groups, lower_groups = word_groups(upper), word_groups(lower)
+    if len(upper_groups) != len(lower_groups):
+        return []
+    pairs = [pair for pair in zip(upper_groups, lower_groups) if is_title_pair(*pair)]
+    shifted = sum(
+        1 for first, second in pairs if abs(first[0].x0 - second[0].x0) > CARD_ALIGNED_TOLERANCE
+    )
+    if len(pairs) < MIN_CARDS_PER_ROW or shifted * 2 <= len(pairs):
+        return []
+    return pairs
 
 
 def card_titles(lines: list[Line]) -> list[CardTitle]:
     pitch = line_pitch(lines)
     titles = []
-    for line in lines:
-        for first, second in title_anchors(line):
-            center = (first.x0 + second.x1) / 2
-            name = card_name(lines, line.top, center, pitch)
-            titles.append(CardTitle(center, line.top, " ".join([*CARD_TITLE, name]).strip()))
+    for upper, lower in zip(lines, lines[1:]):
+        if lower.top - upper.top > pitch * CARD_NAME_LINES:
+            continue
+        for first, second in paired_groups(upper, lower):
+            category = group_text(first)
+            name = f"{category} {group_text(second)}"
+            titles.append(CardTitle(group_center(first), upper.top, category, name))
     return titles
 
 
@@ -377,7 +412,7 @@ def card_rows(lines: list[Line]) -> tuple[list[PriceRow], set[int]]:
         price_word = card_price(title, prices, titles)
         value = price_value(CARD_PRICE.match(price_word.text)) if price_word else None
         if value is not None:
-            rows.append(PriceRow(category=CARD_CATEGORY, product=title.name, price_sgd=value))
+            rows.append(PriceRow(category=title.category, product=title.name, price_sgd=value))
             consumed |= card_words(lines, title, price_word)
     return rows, consumed
 
