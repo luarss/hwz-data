@@ -318,6 +318,29 @@ def test_name_suffix_cell_and_kit_note_join_the_item_name():
     }
 
 
+def test_capacity_label_or_offer_note_before_a_price_sets_only_that_variant():
+    def header_row(top: float) -> list[Cell]:
+        labels = ["500G", "1TB", "2TB", "4TB"]
+        return [cell("SSD EXT. PORTABLE", 140, top, 175)] + [
+            cell(label, 189 + 16 * index, top, 199 + 16 * index) for index, label in enumerate(labels)
+        ]
+
+    cells = (
+        header_row(100)
+        + [cell("SAMSUNG T5 EVO", 140, 107, 184), cell("8TB", 189, 107, 199)]
+        + [cell("699", 205, 107, 215), cell("239", 221, 107, 231), cell("369", 237, 107, 247)]
+        + [cell("SAMSUNG T5 EVO", 140, 114, 184), cell("8TB @ $699", 187, 114, 216)]
+        + [cell("239", 221, 114, 231), cell("369", 237, 114, 247)]
+    )
+    rows = parse_cells(cells)
+    assert len(rows) == 6
+    assert keys(rows) == {
+        ("SAMSUNG T5 EVO", "8TB", None, 699),
+        ("SAMSUNG T5 EVO", "2TB", None, 239),
+        ("SAMSUNG T5 EVO", "4TB", None, 369),
+    }
+
+
 def test_promotion_flyer_with_usual_prices_gives_no_rows():
     assert parse_cells(card_cells() + [cell("UP: $59", 100, 300)]) == []
 

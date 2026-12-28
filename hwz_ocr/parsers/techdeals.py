@@ -43,6 +43,8 @@ CARD_ANCHOR_SHARE = 0.5
 SYSTEM_CARD_WIDTH = 170.0
 OFFER_PREFIX_GAP = 10.0
 ADJACENT_LABEL_GAP = 15.0
+NOTE_SLACK = 2.0
+OFFER_NOTE_GAP = 25.0
 LABEL_OVERLAP_SLACK = 6.0
 SYSTEM_TITLE_REACH = 30.0
 SYSTEM_TITLE_SIZE_RATIO = 1.25
@@ -51,6 +53,8 @@ MAX_SPLIT_LABEL_WORDS = 3
 USUAL_PRICE_MARKER = re.compile(r"^U(?:\.P\.|\.?P\.?:)")
 TABLE_NEIGHBOUR_GAP = 80.0
 INLINE_OFFER = re.compile(r"([^/@*:(]+?)\s*@\s*\$\s?(\d{1,3}(?:,\d{3})+|\d+)(\.\d{1,2})?")
+OFFER_NOTE = re.compile(r"^\(?\s*" + INLINE_OFFER.pattern + r"\s*\)?$")
+MAX_OFFER_NOTE_WORDS = 4
 
 
 @dataclass(frozen=True)
@@ -210,7 +214,20 @@ class Segment:
     line: Line
     values: list[Cell] = field(default_factory=list)
     labels: list[Cell] = field(default_factory=list)
-    variant_note: str | None = None
+    notes: list[Cell] = field(default_factory=list)
+    offer_notes: list[Cell] = field(default_factory=list)
+
+    @property
+    def right_edge(self) -> float:
+        return max(cell.x1 for cell in [self.name, *self.labels, *self.values])
+
+    def note_for(self, value: Cell) -> Cell | None:
+        notes = [*self.notes, *(self.labels if not self.is_header else [])]
+        for note in notes:
+            following = [other for other in self.values if other.x0 >= note.x1 - NOTE_SLACK]
+            if following and min(following, key=lambda other: other.x0) is value:
+                return note
+        return None
 
     @property
     def is_cpu_header(self) -> bool:
@@ -233,13 +250,26 @@ def accepts_label(segment: Segment | None, cell: Cell) -> bool:
     return not segment.values and is_column_label(cell)
 
 
+def is_offer_note(cell: Cell) -> bool:
+    match = OFFER_NOTE.match(cell.text.strip())
+    return match is not None and len(match.group(1).split()) <= MAX_OFFER_NOTE_WORDS
+
+
+def takes_offer_note(segment: Segment | None, cell: Cell) -> bool:
+    if segment is None or segment.is_header or not is_offer_note(cell):
+        return False
+    return 0 <= cell.x0 - segment.right_edge <= OFFER_NOTE_GAP
+
+
 def split_segments(line: Line, skipped: set[int]) -> list[Segment]:
     segments: list[Segment] = []
     current: Segment | None = None
     for cell in line.cells:
         if is_tag(cell) or id(cell) in skipped:
             continue
-        if accepts_label(current, cell):
+        if takes_offer_note(current, cell):
+            current.offer_notes.append(cell)
+        elif accepts_label(current, cell):
             current.labels.append(cell)
         elif is_value(cell) or (current is not None and current.values and is_column_label(cell)):
             if current is not None:
@@ -405,8 +435,8 @@ def row_for_value(
     elif column is not None and header.is_cpu_grid:
         category = BOARD_CATEGORY if column.board_alone else BUNDLE_CATEGORY
         bundle_cpu = column.bundle_cpu
-    elif segment.variant_note is not None:
-        variant = segment.variant_note
+    elif segment.note_for(value) is not None:
+        variant = segment.note_for(value).text
     elif column is not None and column.text.lower() != PRICE_LABEL:
         variant = column.text
     return PriceRow(
@@ -423,10 +453,23 @@ def rows_for_item(segment: Segment, state: TableState) -> list[PriceRow]:
     if SPEC_ROW_MARKER.search(segment.name.text) or SPEC_VALUE_NAME.match(segment.name.text):
         return []
     header = aligned_header(segment, state.headers)
+    offers = offer_note_rows(segment, header)
     if header is None and len(segment.values) != 1:
-        return []
+        return offers
     rows = [row_for_value(segment, value, header, state) for value in segment.values]
-    return [row for row in rows if row is not None]
+    return [row for row in rows if row is not None] + offers
+
+
+def offer_note_rows(segment: Segment, header: Header | None) -> list[PriceRow]:
+    category = header.category if header and not header.is_cpu_grid else None
+    rows = []
+    for note in segment.offer_notes:
+        for match in INLINE_OFFER.finditer(note.text):
+            price = valid_price(parse_amount(match.group(2) + (match.group(3) or "")))
+            if price is not None:
+                variant = match.group(1).strip() or None
+                rows.append(PriceRow(category=category, product=segment.name.text, variant=variant, price_sgd=price))
+    return rows
 
 
 def remember_inline_labels(segment: Segment, state: TableState) -> None:
@@ -456,6 +499,7 @@ def parse_table_lines(lines: list[Line], skipped: set[int]) -> tuple[list[PriceR
                 remember_inline_labels(segment, state)
             else:
                 lone_cells.append(segment.name)
+                lone_cells.extend(segment.offer_notes)
             previous = segment
     return rows, lone_cells
 
@@ -482,7 +526,7 @@ def joined_with_lone_name(previous: Segment | None, segment: Segment, state: Tab
             size=previous.name.size,
         )
         return Segment(name=name, line=segment.line, values=segment.values)
-    joined.variant_note = segment.name.text
+    joined.notes.append(segment.name)
     return joined
 
 
