@@ -563,3 +563,22 @@ def test_dropped_price_after_a_name_number_is_still_counted():
     layout = leader_layout(["Intel  NUC  13  Rugged .....723", "Anker  334  Charger ..59"])
     report = check_page(leader_rows([make_row("Intel NUC 13 Rugged", 723)]), layout, None)
     assert check_named(report, "prices_covered").detail == "21/22 source prices covered"
+
+
+def test_bay_and_port_counts_are_not_prices():
+    layout = "\n".join(
+        [
+            "Synology DS223J               2 Bay  259",
+            "GS116LP          16 Port PoE Switch  125",
+        ]
+    )
+    rows = [make_row("Synology DS223J 2 Bay", 259), make_row("GS116LP 16 Port PoE Switch", 125)]
+    report = check_page(grounded_vendor_result(rows), layout, None)
+    assert check_named(report, "prices_covered").detail == "2/2 source prices covered"
+    assert check_named(report, "rows_grounded").passed
+
+
+def test_bay_count_does_not_ground_a_row():
+    layout = "Synology DS223J               2 Bay  259"
+    result = grounded_vendor_result([make_row("Synology DS223J 2 Bay", 2)])
+    assert not check_named(check_page(result, layout, None), "rows_grounded").passed

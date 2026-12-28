@@ -28,6 +28,7 @@ SPEC_LINES_BELOW = 5
 SPEC_COLUMN_SLACK = 2
 MIN_HEADER_MODELS = 2
 LEADER_BEFORE_NUMBER = re.compile(r"\.{2,}\s*(?=\d)")
+COUNTED_UNIT = re.compile(r"(?<![\w.$])\d{1,2}(?= ?(?:bays?|ports?)\b)", re.IGNORECASE)
 SHORT_LEADER = re.compile(r"(?<= )\.{1,2}(?=\d{2,5}(?:\.\d{1,2})?(?: |$))")
 NAME_NUMBER = re.compile(
     r"(?:(?<=[A-Za-z™®] )|(?<=[A-Za-z™®]  ))\d{1,4}(?= {1,2}[A-Za-z])"
@@ -166,6 +167,7 @@ def parse_layout(layout_text: str) -> ParsedLayout:
         name_numbers = (
             {match.start() for match in NAME_NUMBER.finditer(raw_line)} if priced_by_leaders else set()
         )
+        name_numbers |= {match.start() for match in COUNTED_UNIT.finditer(line)}
         parse_line(line_index, line, parsed, name_numbers)
     return parsed
 
