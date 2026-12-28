@@ -227,6 +227,20 @@ def test_item_uses_nearest_block_header_and_inline_capacity_label():
     assert all(row.category == "Value Single Stick RAM" for row in rows)
 
 
+def test_spec_row_cells_with_truncated_units_give_no_rows():
+    cells = [
+        cell("ASUS", 19, 100, 75),
+        cell("CPU>", 80, 100, 90),
+        cell("7500F", 96, 100, 106),
+        cell("7600", 112, 100, 122),
+        cell("CACHE MB->", 19, 107, 75),
+        cell("38M", 96, 107, 106),
+        cell("80M", 112, 107, 122),
+        cell("144", 128, 107, 138),
+    ]
+    assert parse_cells(cells) == []
+
+
 def sized_cell(text: str, x0: float, x1: float, top: float, size: float) -> Cell:
     return Cell(text=text, x0=x0, x1=x1, top=top, bottom=top + size, size=size)
 
@@ -254,6 +268,22 @@ def test_system_card_price_takes_title_ending_nearest_its_right_edge():
         sized_cell("$2,248", 473, 507, 1019, 11.9),
     ]
     assert ("Intel Ultra Series Gaming Desktop", None, None, 2248) in keys(parse_cells(cells))
+
+
+def test_banner_prices_take_the_label_just_left_and_leave_table_values_alone():
+    cells = [
+        sized_cell("Archer NX505 AX3000 DB WiFi 5G", 578, 679, 300, 6),
+        sized_cell("5-PORT", 675, 753, 296, 19.4),
+        sized_cell("269", 689, 699, 300, 6),
+        sized_cell("8-PORT", 727, 806, 296, 19.4),
+        sized_cell("$8", 760, 786, 296, 19.4),
+        sized_cell("$12", 813, 852, 296, 19.4),
+    ]
+    assert keys(parse_cells(cells)) == {
+        ("Archer NX505 AX3000 DB WiFi 5G", None, None, 269),
+        ("5-PORT", None, None, 8),
+        ("8-PORT", None, None, 12),
+    }
 
 
 def test_promotion_flyer_with_usual_prices_gives_no_rows():

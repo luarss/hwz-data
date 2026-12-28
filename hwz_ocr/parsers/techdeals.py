@@ -26,6 +26,7 @@ CPU_MODEL = re.compile(r"^(?=(?:\D*\d){3})[0-9A-Z+]+$")
 CPU_TIER = re.compile(r"^(?:i[3579]|R[3579]|U[3579])$")
 GLUED_MODEL_BOUNDARY = re.compile(r"(?<=[A-Z+])(?=\d{4})")
 SPEC_ROW_MARKER = re.compile(r">")
+SPEC_VALUE_NAME = re.compile(r"^\d+(?:\.\d+)?\s?[A-Za-z]{0,3}$")
 DATE_LIKE = re.compile(r"\b(?:20\d\d|\d{1,2}[-/]\d{1,2}|[A-Z][a-z]{2}-\d{2})\b")
 MIN_TIER_CELLS = 3
 
@@ -40,6 +41,9 @@ MAX_TITLE_LINES = 2
 MIN_CARD_ANCHORS = 5
 CARD_ANCHOR_SHARE = 0.5
 SYSTEM_CARD_WIDTH = 170.0
+OFFER_PREFIX_GAP = 10.0
+ADJACENT_LABEL_GAP = 15.0
+LABEL_OVERLAP_SLACK = 6.0
 SYSTEM_TITLE_REACH = 30.0
 SYSTEM_TITLE_SIZE_RATIO = 1.25
 CARD_SYSTEM_REACH = 100.0
@@ -413,7 +417,7 @@ def row_for_value(
 
 
 def rows_for_item(segment: Segment, state: TableState) -> list[PriceRow]:
-    if SPEC_ROW_MARKER.search(segment.name.text):
+    if SPEC_ROW_MARKER.search(segment.name.text) or SPEC_VALUE_NAME.match(segment.name.text):
         return []
     header = aligned_header(segment, state.headers)
     if header is None and len(segment.values) != 1:
@@ -454,7 +458,23 @@ def is_offer_remark(cell: Cell) -> bool:
     return INLINE_OFFER.search(cell.text) is not None
 
 
-def neighbour_label(line: Line, first_index: int, anchor: "Anchor") -> Cell | None:
+def adjacent_label(line: Line, anchor: "Anchor", used: set[int]) -> Cell | None:
+    adjacent = [
+        cell
+        for index, cell in enumerate(line.cells)
+        if index not in used
+        and cell.x0 < anchor.start
+        and anchor.start - ADJACENT_LABEL_GAP <= cell.x1 <= anchor.start + LABEL_OVERLAP_SLACK
+    ]
+    if not adjacent:
+        return None
+    nearest = max(adjacent, key=lambda cell: cell.x1)
+    if is_value(nearest) or is_tag(nearest) or is_offer_remark(nearest):
+        return None
+    return nearest
+
+
+def stream_label(line: Line, first_index: int, anchor: "Anchor") -> Cell | None:
     index = first_index - 1
     reference_x = anchor.start
     while index >= 0 and is_offer_remark(line.cells[index]):
@@ -470,12 +490,16 @@ def neighbour_label(line: Line, first_index: int, anchor: "Anchor") -> Cell | No
     return neighbour
 
 
+def neighbour_label(line: Line, used: set[int], anchor: "Anchor") -> Cell | None:
+    return adjacent_label(line, anchor, used) or stream_label(line, min(used), anchor)
+
+
 def table_anchors(lines: list[Line]) -> tuple[list["Anchor"], set[int]]:
     anchors: list[Anchor] = []
     consumed: set[int] = set()
     for line in lines:
         for anchor, used in anchors_with_cells(line):
-            label = neighbour_label(line, min(used), anchor)
+            label = neighbour_label(line, set(used), anchor)
             if label is not None:
                 anchor.labels.append(label)
                 consumed.add(id(label))
@@ -493,6 +517,18 @@ def overlaps_card(cell: Cell, anchor: "Anchor") -> bool:
     return cell.x1 >= anchor.end - SYSTEM_CARD_WIDTH and cell.x0 <= anchor.end + TITLE_SLACK
 
 
+def starts_card_of(cell: Cell, anchor: "Anchor") -> bool:
+    return cell.x0 < anchor.start and anchor.start - cell.x0 <= SYSTEM_CARD_WIDTH
+
+
+def leads_offer_remark(line: Line, cell: Cell) -> bool:
+    return any(
+        is_offer_remark(other) and 0 <= other.x0 - cell.x1 <= OFFER_PREFIX_GAP
+        for other in line.cells
+        if other is not cell
+    )
+
+
 def system_title(
     lines: list[Line], anchor: "Anchor", body_size: float, reach: float = SYSTEM_TITLE_REACH
 ) -> Cell | None:
@@ -503,8 +539,11 @@ def system_title(
             cell
             for cell in line.cells
             if overlaps_card(cell, anchor)
+            and starts_card_of(cell, anchor)
             and cell.size >= SYSTEM_TITLE_SIZE_RATIO * body_size
             and not is_value(cell)
+            and not is_offer_remark(cell)
+            and not leads_offer_remark(line, cell)
         ]
         if titles:
             return min(titles, key=lambda cell: abs(cell.x1 - anchor.end))
