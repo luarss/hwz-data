@@ -87,6 +87,7 @@ class ColumnState:
     category: str | None = None
     pending: list[str] = field(default_factory=list)
     last_top: float | None = None
+    open_leader: bool = False
 
 
 def is_white(color) -> bool:
@@ -291,8 +292,12 @@ def segment_rows(
             state.pending = []
             continue
         price = line_price(line, edge) or lone_price(line, state)
+        if price is None and state.open_leader:
+            state.pending = []
+        state.open_leader = False
         if price is None:
             state.pending.append(clean_name([word.text for word in line.words]))
+            state.open_leader = bool(LEADER_ONLY.match(line.words[-1].text))
             continue
         price_line = clean_name(line_name(line, price))
         if single_line and price_line and state.pending:

@@ -111,6 +111,21 @@ def test_reads_price_on_its_own_line():
     assert summary(parse_words(words))[2] == (None, "DeskPi Rack Shelf 10inch 1U", 49)
 
 
+def test_drops_item_closed_by_empty_leader():
+    words = list_line("Unitek Y-3026 Dock", "", 10, 100, 10)[:-1]
+    words += list_line("UASP Offline Clone", ".......53.8", 10, 100, 16)
+    words += list_line("Unitek Y-3004 Cable", ".......32.5", 10, 100, 19)
+    words += list_line("Unitek S1203ABK Enclosure", "", 10, 100, 22)[:-1]
+    words += list_line("Unitek", "..........", 10, 100, 28)
+    words += list_line("Unitek U305 Extension", "", 10, 100, 34)[:-1]
+    words += list_line("Cable 5 M", ".......33.9", 10, 100, 40)
+    assert [(row.product, row.price_sgd) for row in parse_words(words)] == [
+        ("Unitek Y-3026 Dock", 53.8),
+        ("Unitek Y-3004 Cable", 32.5),
+        ("Unitek U305 Extension", 33.9),
+    ]
+
+
 def card(title: str, name: str, left: float, price: str) -> list[dict]:
     words = [word(part, left + 20 + index * 22, 10) for index, part in enumerate(title.split())]
     words += [word(part, left + 18 + index * 22, 16) for index, part in enumerate(name.split())]
