@@ -1,9 +1,12 @@
 import json
+import shutil
 from pathlib import Path
 
 import pdfplumber
 import pytest
 
+from hwz_ocr.cli import main
+from hwz_ocr.manifest import load_manifest
 from hwz_ocr.parsers.dynacore import (
     flow_layout,
     parse_page,
@@ -12,7 +15,7 @@ from hwz_ocr.parsers.dynacore import (
     stream_runs,
 )
 from hwz_ocr.qa import check_page, count_numeric_tokens, restrict_to_golden_products, row_f1
-from hwz_ocr.schema import ExtractionMethod, PageResult, PriceRow
+from hwz_ocr.schema import ExtractionMethod, PageResult, PriceRow, QaCheck, QaReport
 
 GOLDEN_DIR = Path(__file__).parent / "golden"
 SAMPLE_PDF = Path("downloads/2026-09/dynacore_15tdWCJ_A5cRM49RAUlx7ea_7cZD1704W.pdf")
@@ -233,3 +236,39 @@ def test_rows_printed_twice_on_a_page_are_kept_once():
         ]
     )
     assert len(parse_words(words)) == 1
+
+
+@pytest.fixture
+def dynacore_workspace(tmp_path):
+    downloads = tmp_path / "downloads"
+    (downloads / "2026-09").mkdir(parents=True)
+    shutil.copy(SAMPLE_PDF, downloads / "2026-09" / SAMPLE_PDF.name)
+    data_dir = tmp_path / "data"
+    common = ["--data-dir", str(data_dir), "--downloads-dir", str(downloads)]
+    assert main([*common, "scan"]) == 0
+    return data_dir, common
+
+
+def test_process_without_llm_uses_dynacore_parser(dynacore_workspace, monkeypatch):
+    data_dir, common = dynacore_workspace
+    parsed = [PriceRow(product="ASUS PRIME Z890-P WIFI7-CSM", bundle_cpu="U5 225F", price_sgd=509)]
+    calls = []
+
+    def fake_parse(pdf_path, page_number):
+        calls.append(page_number)
+        return parsed
+
+    monkeypatch.setattr("hwz_ocr.parsers.dynacore.parse_pdf_page", fake_parse)
+    monkeypatch.setattr("hwz_ocr.qa.check_page", passing_report)
+
+    assert main([*common, "process", "--vendor", "dynacore", "--no-llm", "--max-pages", "1"]) == 0
+
+    entry = next(iter(load_manifest(data_dir / "manifest.jsonl").values()))
+    rows_path = data_dir / "rows" / "dynacore" / "2026-09" / f"{entry.sha256[:8]}.csv"
+    assert calls
+    assert "U5 225F" in rows_path.read_text()
+
+
+def passing_report(result, layout_text, image_png):
+    check = QaCheck(name="fake", passed=True)
+    return QaReport(sha256=result.sha256, page_number=result.page_number, checks=[check])

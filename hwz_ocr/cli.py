@@ -44,6 +44,7 @@ INTEGER_TOKEN = re.compile(r"(?<![\d.])\d+(?![\d.])")
 MIN_PAGE_TEXT_CHARS = 50
 COVERAGE_BASELINE_PATH = DATA_DIR / "coverage_baseline.json"
 GOLDEN_DIR = Path("tests") / "golden"
+WORD_PARSED_VENDORS = frozenset({"dynacore"})
 
 
 @dataclass
@@ -141,10 +142,30 @@ def try_text_parser(entry: ManifestEntry, page_number: int, layout_text: str) ->
     )
 
 
+def try_word_parser(entry: ManifestEntry, page_number: int, layout_text: str) -> PageResult | None:
+    from hwz_ocr.parsers.dynacore import parse_pdf_page
+
+    rows = parse_pdf_page(Path(entry.paths[0]), page_number)
+    if not rows:
+        return None
+    return PageResult(
+        sha256=entry.sha256,
+        vendor=entry.vendor,
+        page_number=page_number,
+        method=ExtractionMethod.TEXT_LAYER,
+        rows=rows,
+        numeric_tokens_in_source=count_numeric_tokens(layout_text),
+    )
+
+
 def deterministic_result(
     entry: ManifestEntry, page_number: int, source: PageSource
 ) -> PageResult | None:
-    if source.layout_text is None or entry.vendor in MATRIX_VENDORS:
+    if source.layout_text is None:
+        return None
+    if entry.vendor in WORD_PARSED_VENDORS:
+        return try_word_parser(entry, page_number, source.layout_text)
+    if entry.vendor in MATRIX_VENDORS:
         return None
     return try_text_parser(entry, page_number, source.layout_text)
 
@@ -245,7 +266,8 @@ def process_page(
 
 
 def parseable_without_llm(entry: ManifestEntry) -> bool:
-    return entry.has_text_layer and entry.vendor in SIMPLE_TEXT_VENDORS
+    parseable = SIMPLE_TEXT_VENDORS | WORD_PARSED_VENDORS
+    return entry.has_text_layer and entry.vendor in parseable
 
 
 def select_entries(
