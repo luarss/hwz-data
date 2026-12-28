@@ -12,7 +12,7 @@ GOLDEN_DIR = ROOT / "tests" / "golden"
 BLACK = (0.0, 0.0, 0.0)
 WHITE = (1.0, 1.0, 1.0)
 CHAR_WIDTH = 2.5
-MIN_GOLDEN_F1 = {"bizgram_p3": 0.95, "bizgram_p5": 0.95}
+MIN_GOLDEN_F1 = {"bizgram_p3": 0.95, "bizgram_p5": 0.95, "bizgram_p9": 0.95}
 
 
 def word(text: str, x0: float, top: float, color=BLACK) -> dict:
@@ -72,11 +72,12 @@ def test_joins_two_line_items():
     for index in range(4):
         top = 10 + index * 12
         words += list_line(f"Xiaomi Mouse {index} Black", "", 10, 100, top)[:-1]
-        words += list_line(f"BHR891{index}GL 1 year", f"........{20 + index}", 10, 100, top + 6)
+        code_line = f"BHR891{index}GL 6941812792{index}16 1 year"
+        words += list_line(code_line, f"........{20 + index}", 10, 100, top + 6)
     rows = parse_words(words)
-    assert summary(rows)[:2] == [
-        (None, "Xiaomi Mouse 0 Black BHR8910GL 1 year", 20),
-        (None, "Xiaomi Mouse 1 Black BHR8911GL 1 year", 21),
+    assert [(row.product, row.variant, row.warranty, row.price_sgd) for row in rows[:2]] == [
+        ("Xiaomi Mouse 0 Black", "BHR8910GL", "1 year", 20),
+        ("Xiaomi Mouse 1 Black", "BHR8911GL", "1 year", 21),
     ]
     assert len(rows) == 4
 
@@ -97,8 +98,24 @@ def test_skips_matrix_number_runs():
     words = list_line("Item One", ".......10", 10, 100, 10)
     words += list_line("Item Two", ".......20", 10, 100, 16)
     words += list_line("Item Three", ".......30", 10, 100, 22)
-    words += list_line("KLEVV DDR5 6000 675", "1429", 10, 100, 28)
+    words += list_line("KLEVV DDR5 6000 675 900", "1429", 10, 100, 28)
     assert [row.product for row in parse_words(words)] == ["Item One", "Item Two", "Item Three"]
+
+
+def test_reads_price_on_its_own_line():
+    words = list_line("DeskPi RackMate T0", ".......249", 10, 100, 10)
+    words += list_line("DeskPi RackMate T1", ".......359", 10, 100, 16)
+    words += list_line("DeskPi Rack Shelf 10inch 1U", "", 10, 100, 22)[:-1]
+    words += [word("49", 10, 28)]
+    words += list_line("DeskPi 12 Port Patch Panel", ".......49", 10, 100, 34)
+    assert summary(parse_words(words))[2] == (None, "DeskPi Rack Shelf 10inch 1U", 49)
+
+
+def test_reads_fortune_pc_cards():
+    words = [word("Fortune", 30, 10), word("PC", 50, 10), word("Bizgram", 30, 16)]
+    words += [word("AU3", 50, 16), word("MSI", 10, 22), word("B650I", 20, 22)]
+    words += [word("S$1705", 10, 40)]
+    assert summary(parse_words(words)) == [("Fortune PC", "Fortune PC Bizgram AU3", 1705)]
 
 
 def test_returns_nothing_without_prices():

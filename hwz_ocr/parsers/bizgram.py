@@ -23,6 +23,25 @@ DOLLAR_PRICE = re.compile(rf"^\${NUMBER}\*?$")
 BARE_PRICE = re.compile(rf"^{NUMBER}\*?$")
 LEADER = re.compile(r"\.{2,}|…+")
 LEADER_ONLY = re.compile(r"^(?:\.{2,}|…+)$")
+BARCODE = re.compile(r"\b(?:UPC\s*)?\d{12,13}\b")
+TRAILING_WARRANTY = re.compile(
+    r"\s*\b(?P<warranty>\d+\s*(?:years?|yrs?|months?|mths?)|no warranty)\s*$", re.IGNORECASE
+)
+MIN_BARE_PRICE = 10
+CURRENCY_WORD = re.compile(r"\b(?:SGD|S\$)(?=\s|$)")
+SPEC_WORD = re.compile(
+    r"^(?:win|windows|gen|layer|usb|ddr\d?|rtx|gtx|rx|i[3579]|ultra|series|type|v|version|pcie"
+    r"|cat|x|ver|wifi|wi-fi|no\.?|model|ryzen|core|office|m\.2)$",
+    re.IGNORECASE,
+)
+CARD_PRICE = re.compile(rf"^S\${NUMBER}$")
+CARD_TITLE = ("Fortune", "PC")
+CARD_CATEGORY = "Fortune PC"
+CARD_HALF_WIDTH = 70.0
+CARD_NAME_LINES = 1.6
+RUN_CELL = re.compile(r"^(?:\$?(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d{1,2})?\*?|-)$")
+MIN_RUN_CELLS = 3
+SEGMENT_GAP = 6.0
 LINE_TOLERANCE = 2.0
 EDGE_TOLERANCE = 3.0
 MIN_EDGE_PRICES = 3
@@ -164,27 +183,50 @@ def line_price(line: Line, edge: float) -> Price | None:
     if price is not None:
         return price
     bare = BARE_PRICE.match(last.text)
-    if bare is None or edge - last.x1 > EDGE_TOLERANCE or previous is None:
+    if bare is None or edge - last.x1 > EDGE_TOLERANCE:
+        return None
+    if previous is not None and SPEC_WORD.match(previous.text):
         return None
     value = price_value(bare)
-    return Price(value, "") if value is not None else None
-
-
-def trailing_number_count(line: Line) -> int:
-    count = 0
-    for word in reversed(line.words):
-        if not BARE_PRICE.match(word.text):
-            break
-        count += 1
-    return count
-
-
-def is_number_run(line: Line) -> bool:
-    return trailing_number_count(line) >= 2
+    if value is None or value < MIN_BARE_PRICE:
+        return None
+    return Price(value, "")
 
 
 def clean_name(parts: list[str]) -> str:
     return " ".join(LEADER.sub(" ", " ".join(parts)).split())
+
+
+def split_warranty(text: str) -> tuple[str, str | None]:
+    cleaned = " ".join(CURRENCY_WORD.sub(" ", BARCODE.sub(" ", text)).split())
+    match = TRAILING_WARRANTY.search(cleaned)
+    if match is None:
+        return cleaned, None
+    return cleaned[: match.start()], match.group("warranty")
+
+
+def build_row(
+    category: str | None, pending: list[str], price_line: str, price: float
+) -> PriceRow | None:
+    remainder, warranty = split_warranty(price_line)
+    description = clean_name(pending)
+    product = description or remainder
+    variant = remainder if description else None
+    if not product:
+        return None
+    return PriceRow(
+        category=category, product=product, variant=variant, warranty=warranty, price_sgd=price
+    )
+
+
+def lone_price(line: Line, state: ColumnState) -> Price | None:
+    if len(line.words) != 1 or not state.pending:
+        return None
+    match = BARE_PRICE.match(line.words[0].text)
+    value = price_value(match) if match else None
+    if value is None or value < MIN_BARE_PRICE:
+        return None
+    return Price(value, "")
 
 
 def line_name(line: Line, price: Price) -> list[str]:
@@ -214,12 +256,30 @@ def starts_new_block(state: ColumnState, line: Line, pitch: float) -> bool:
     return state.last_top is not None and line.top - state.last_top > pitch * BLOCK_GAP_LINES
 
 
+def header_segments(column: list[Line]) -> list[list[Line]]:
+    segments: list[list[Line]] = [[]]
+    for line in column:
+        if line.is_header and segments[-1]:
+            segments.append([])
+        segments[-1].append(line)
+    return segments
+
+
 def column_rows(column: list[Line], edge: float) -> list[PriceRow]:
     pitch = line_pitch(column)
-    single_line = uses_single_line_items(column, edge)
     state = ColumnState()
     rows: list[PriceRow] = []
-    for line in column:
+    for segment in header_segments(column):
+        rows.extend(segment_rows(segment, edge, pitch, state))
+    return rows
+
+
+def segment_rows(
+    segment: list[Line], edge: float, pitch: float, state: ColumnState
+) -> list[PriceRow]:
+    single_line = uses_single_line_items(segment, edge)
+    rows: list[PriceRow] = []
+    for line in segment:
         if starts_new_block(state, line, pitch):
             state.pending = []
         state.last_top = line.top
@@ -227,21 +287,18 @@ def column_rows(column: list[Line], edge: float) -> list[PriceRow]:
             state.category = clean_name([word.text for word in line.words])
             state.pending = []
             continue
-        if is_number_run(line):
-            state.pending = []
-            continue
-        price = line_price(line, edge)
+        price = line_price(line, edge) or lone_price(line, state)
         if price is None:
-            text = clean_name([word.text for word in line.words])
-            if single_line:
-                state.category = text or state.category
-            else:
-                state.pending.append(text)
+            state.pending.append(clean_name([word.text for word in line.words]))
             continue
-        product = clean_name(state.pending + line_name(line, price))
+        price_line = clean_name(line_name(line, price))
+        if single_line and price_line and state.pending:
+            state.category = clean_name(state.pending)
+            state.pending = []
+        row = build_row(state.category, state.pending, price_line, price.value)
         state.pending = []
-        if product:
-            rows.append(PriceRow(category=state.category, product=product, price_sgd=price.value))
+        if row is not None:
+            rows.append(row)
     return rows
 
 
@@ -250,11 +307,130 @@ def line_pitch(lines: list[Line]) -> float:
     return gaps[len(gaps) // 2] if gaps else 1.0
 
 
+@dataclass(frozen=True)
+class CardTitle:
+    center: float
+    top: float
+    name: str
+
+
+def title_anchors(line: Line) -> list[tuple[Word, Word]]:
+    return [
+        (first, second)
+        for first, second in zip(line.words, line.words[1:])
+        if (first.text, second.text) == CARD_TITLE
+    ]
+
+
+def card_name(lines: list[Line], anchor_top: float, center: float, pitch: float) -> str:
+    for line in lines:
+        if 0 < line.top - anchor_top <= pitch * CARD_NAME_LINES:
+            words = [word for word in line.words if abs(word.center - center) < CARD_HALF_WIDTH / 2]
+            return " ".join(word.text for word in words)
+    return ""
+
+
+def card_titles(lines: list[Line]) -> list[CardTitle]:
+    pitch = line_pitch(lines)
+    titles = []
+    for line in lines:
+        for first, second in title_anchors(line):
+            center = (first.x0 + second.x1) / 2
+            name = card_name(lines, line.top, center, pitch)
+            titles.append(CardTitle(center, line.top, " ".join([*CARD_TITLE, name]).strip()))
+    return titles
+
+
+def belongs_to_card(word: Word, title: CardTitle) -> bool:
+    return word.top > title.top and 0 <= title.center - word.x0 <= CARD_HALF_WIDTH
+
+
+def card_price(title: CardTitle, prices: list[Word], titles: list[CardTitle]) -> Word | None:
+    below = sorted((word for word in prices if belongs_to_card(word, title)), key=lambda w: w.top)
+    if not below:
+        return None
+    nearest = below[0]
+    blocked = any(
+        other.top > title.top and other.top < nearest.top and belongs_to_card(nearest, other)
+        for other in titles
+        if other is not title
+    )
+    return None if blocked else nearest
+
+
+def card_words(lines: list[Line], title: CardTitle, price_word: Word) -> set[int]:
+    return {
+        id(word)
+        for line in lines
+        if title.top <= line.top <= price_word.top
+        for word in line.words
+        if abs(word.center - title.center) <= CARD_HALF_WIDTH
+    }
+
+
+def card_rows(lines: list[Line]) -> tuple[list[PriceRow], set[int]]:
+    prices = [word for line in lines for word in line.words if CARD_PRICE.match(word.text)]
+    titles = card_titles(lines)
+    rows = []
+    consumed: set[int] = set()
+    for title in titles:
+        price_word = card_price(title, prices, titles)
+        value = price_value(CARD_PRICE.match(price_word.text)) if price_word else None
+        if value is not None:
+            rows.append(PriceRow(category=CARD_CATEGORY, product=title.name, price_sgd=value))
+            consumed |= card_words(lines, title, price_word)
+    return rows, consumed
+
+
+def without_words(lines: list[Line], removed: set[int]) -> list[Line]:
+    kept = []
+    for line in lines:
+        words = [word for word in line.words if id(word) not in removed]
+        if words:
+            kept.append(Line(top=line.top, words=words))
+    return kept
+
+
+def number_runs(words: list[Word]) -> list[tuple[int, int]]:
+    runs = []
+    start = None
+    for index, word in enumerate(words + [Word("", 0, 0, 0)]):
+        if RUN_CELL.match(word.text):
+            start = index if start is None else start
+            continue
+        if start is not None and index - start >= MIN_RUN_CELLS:
+            runs.append((start, index))
+        start = None
+    return runs
+
+
+def segment_start(words: list[Word], run_start: int) -> int:
+    index = run_start
+    while index > 0:
+        previous = words[index - 1]
+        before = words[index - 2] if index > 1 else None
+        if marked_price(previous, before) or words[index].x0 - previous.x1 > SEGMENT_GAP:
+            break
+        index -= 1
+    return index
+
+
+def matrix_segments(line: Line) -> list[list[Word]]:
+    return [
+        line.words[segment_start(line.words, start) : end] for start, end in number_runs(line.words)
+    ]
+
+
+def matrix_words(lines: list[Line]) -> set[int]:
+    return {id(word) for line in lines for segment in matrix_segments(line) for word in segment}
+
+
 def parse_words(raw_words: list[dict]) -> list[PriceRow]:
     lines = group_lines([to_word(raw) for raw in raw_words if raw["text"].strip()])
-    edges = column_edges(lines)
-    rows: list[PriceRow] = []
-    for column, edge in zip(split_columns(lines, edges), edges):
+    rows, consumed = card_rows(lines)
+    list_lines = without_words(lines, consumed | matrix_words(lines))
+    edges = column_edges(list_lines)
+    for column, edge in zip(split_columns(list_lines, edges), edges):
         rows.extend(column_rows(column, edge))
     return rows
 
