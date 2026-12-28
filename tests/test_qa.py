@@ -582,3 +582,23 @@ def test_bay_count_does_not_ground_a_row():
     layout = "Synology DS223J               2 Bay  259"
     result = grounded_vendor_result([make_row("Synology DS223J 2 Bay", 2)])
     assert not check_named(check_page(result, layout, None), "rows_grounded").passed
+
+
+def test_spec_speeds_and_form_factors_are_not_prices():
+    layout = "\n".join(
+        [
+            "Mini PC One     32GB     DDR5     5600     SO-DIMM     654",
+            "Mini PC Two      1x      M.2      2280     PCIe        552",
+        ]
+    )
+    rows = [make_row("Mini PC One", 654), make_row("Mini PC Two", 552)]
+    result = grounded_vendor_result(rows)
+    assert check_named(check_page(result, layout, None), "prices_covered").detail == (
+        "2/2 source prices covered"
+    )
+
+
+def test_price_after_a_memory_type_is_still_counted():
+    layout = "Kingston DDR4    3200\nCrucial DDR4     59"
+    result = grounded_vendor_result([make_row("Crucial DDR4", 59)])
+    assert not check_named(check_page(result, layout, None), "prices_covered").passed

@@ -29,6 +29,10 @@ SPEC_COLUMN_SLACK = 2
 MIN_HEADER_MODELS = 2
 LEADER_BEFORE_NUMBER = re.compile(r"\.{2,}\s*(?=\d)")
 COUNTED_UNIT = re.compile(r"(?<![\w.$])\d{1,2}(?= ?(?:bays?|ports?)\b)", re.IGNORECASE)
+SPEC_CODE = re.compile(
+    r"(?<![\w.])(?:M\.2 +(?=(?:2230|2242|2260|2280|22110) +[A-Za-z•])"
+    r"|(?:LP)?DDR\dX? +(?=(?:3200|4800|5200|5600|6000|6400|7500|8000) +[A-Za-z•]))"
+)
 SHORT_LEADER = re.compile(r"(?<= )\.{1,2}(?=\d{2,5}(?:\.\d{1,2})?(?: |$))")
 NAME_NUMBER = re.compile(
     r"(?:(?<=[A-Za-z™®] )|(?<=[A-Za-z™®]  ))\d{1,4}(?= {1,2}[A-Za-z])"
@@ -168,6 +172,7 @@ def parse_layout(layout_text: str) -> ParsedLayout:
             {match.start() for match in NAME_NUMBER.finditer(raw_line)} if priced_by_leaders else set()
         )
         name_numbers |= {match.start() for match in COUNTED_UNIT.finditer(line)}
+        name_numbers |= {match.end() for match in SPEC_CODE.finditer(raw_line)}
         parse_line(line_index, line, parsed, name_numbers)
     return parsed
 
