@@ -17,12 +17,14 @@ SLASH_SPEC = re.compile(
     re.IGNORECASE,
 )
 INLINE_NUMBER = re.compile(r"[$=]\s?(\d{1,3}(?:,\d{3})+|\d+)(\.\d{1,2})?")
-SPLIT_DOLLAR = re.compile(r"\$ +(\d{1,2}) (\d{1,2}\.\d{2})\b")
+SPLIT_DOLLAR = re.compile(r"\$ *(\d{1,2}) (\d{1,2}\.\d{2})\b")
 SPLIT_CENTS = re.compile(r"\$ +(\d{1,3}) (\.\d{2})\b")
 SPACED_DOLLAR = re.compile(r"\$ +(?=\d)")
 DOT_LEADER = re.compile(r"\.{3,}|…+")
 PUNCTUATION_TABLE = str.maketrans({character: " " for character in string.punctuation + "“”″’"})
 
+CPU_HEADER_RUN = re.compile(r"CPU>((?:\s*\d{3,5}[A-Z0-9]*(?![\w.]))+)")
+MIN_NAMED_PRICE_WORDS = 3
 CPU_SPEC = re.compile(r"\b(?:\d(?:\.\d+)?\s?GHz|\d{1,2}C/\d{1,2}T)", re.IGNORECASE)
 CPU_MODEL = re.compile(r"(?<!\S)\d{3,5}(?:[A-Z][A-Z0-9]{0,2})?(?!\S)")
 
@@ -139,6 +141,15 @@ def attaches_to_block(current: Block | None, start: int) -> bool:
     return not current.cell_prices or start - current.end <= NUMBER_RUN_GAP
 
 
+def blank_header_run(line: str) -> str:
+    """Blanks the CPU models listed after a "CPU>" column marker."""
+    for match in CPU_HEADER_RUN.finditer(line):
+        start, end = match.span(1)
+        models = CPU_MODEL.sub(lambda m: " " * len(m.group()), line[start:end])
+        line = line[:start] + models + line[end:]
+    return line
+
+
 def sits_above_spec(lines: list[str], index: int, number: re.Match) -> bool:
     """True when the first text under the number, in its own column, is a CPU spec."""
     left = max(number.start() - SPEC_COLUMN_SLACK, 0)
@@ -159,7 +170,7 @@ def blank_cpu_models(lines: list[str]) -> list[str]:
         if len(models) >= MIN_HEADER_MODELS:
             for model in [m for m in models if m.group().isdigit()]:
                 line = line[: model.start()] + " " * len(model.group()) + line[model.end() :]
-        cleaned.append(line)
+        cleaned.append(blank_header_run(line))
     return cleaned
 
 
@@ -371,7 +382,8 @@ class SourceLayout:
         ]
         self.candidate_cache: dict[tuple[str, str | None], list[int]] = {}
         self.stacked_cards = self.build_stacked_cards()
-        prepared = [prepare_line(line) for line in layout_text.splitlines()]
+        self.lines = layout_text.splitlines()
+        prepared = [prepare_line(line) for line in self.lines]
         self.columns = [
             (MatchText.of([header]), tokenize(capacity), price)
             for header, capacity, price in capacity_entries(prepared)
@@ -546,6 +558,16 @@ class SourceLayout:
             for card, prices in self.stacked_cards
         )
 
+    def named_price_grounded(self, row: PriceRow) -> bool:
+        """The full product name is printed with the price directly after it."""
+        words = row.product.split()
+        if len(words) < MIN_NAMED_PRICE_WORDS:
+            return False
+        name = r"\s+".join(map(re.escape, words))
+        price = re.escape(f"{row.price_sgd:g}")
+        printed = re.compile(rf"(?<!\w){name}\s+(?:PROMO\s+)?\$?{price}(?![\w.,/])")
+        return any(printed.search(line) for line in self.lines)
+
     def column_grounded(self, row: PriceRow) -> bool:
         wanted = tokenize(row.product)
         variant = tokenize(row.variant)
@@ -560,7 +582,11 @@ class SourceLayout:
         return any(
             row.price_sgd in self.nearby_prices[index]
             for index in self.candidates(row.product, row.variant)
-        ) or (self.stacked_grounded(row) or self.column_grounded(row))
+        ) or (
+            self.stacked_grounded(row)
+            or self.column_grounded(row)
+            or self.named_price_grounded(row)
+        )
 
 
 def ungrounded_rows(rows: list[PriceRow], layout_text: str) -> list[PriceRow]:

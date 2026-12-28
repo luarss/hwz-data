@@ -308,3 +308,27 @@ def test_capacity_column_rows_are_grounded_by_their_heading():
 def test_capacity_column_rule_rejects_a_swapped_price(variant, price):
     row = column_row("MICROSDHC CL10 Ultra upto 100MB/s", variant, price)
     assert not SourceLayout(CAPACITY_COLUMNS).column_grounded(row)
+
+
+GLUED_PANELS = "\n".join(
+    [
+        "  10  RM650i 650w Gold FM PSU 198 Pulse RX7700XT 12GB  655",
+        "  11  HX750 750w Platinum FM PSU 258 Nitro RX7700XT 12GB  699",
+    ]
+)
+
+
+def test_price_printed_right_after_the_full_name_grounds_the_row():
+    rows = [PriceRow(product="RM650i 650w Gold FM PSU", price_sgd=198)]
+    assert ungrounded_rows(rows, GLUED_PANELS) == []
+
+
+def test_neighbour_price_does_not_follow_the_name():
+    rows = [PriceRow(product="RM650i 650w Gold FM PSU", price_sgd=258)]
+    assert not SourceLayout(GLUED_PANELS).named_price_grounded(rows[0])
+
+
+def test_cpu_column_header_models_are_not_prices():
+    layout = "ASUS   CPU> 12100 12400F 14100  14400\nBoard B760M    320    455"
+    numbers = [block.owned_prices for block in SourceLayout(layout).blocks]
+    assert 14100 not in sum(numbers, [])
