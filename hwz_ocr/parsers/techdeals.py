@@ -42,6 +42,10 @@ CARD_ANCHOR_SHARE = 0.5
 SYSTEM_CARD_WIDTH = 170.0
 SYSTEM_TITLE_REACH = 30.0
 SYSTEM_TITLE_SIZE_RATIO = 1.25
+CARD_SYSTEM_REACH = 100.0
+MAX_SPLIT_LABEL_WORDS = 3
+USUAL_PRICE_MARKER = re.compile(r"^U(?:\.P\.|\.?P\.?:)")
+TABLE_NEIGHBOUR_GAP = 80.0
 INLINE_OFFER = re.compile(r"([^/@*:]+?)\s*@\s*\$\s?(\d{1,3}(?:,\d{3})+|\d+)(\.\d{1,2})?")
 
 
@@ -81,7 +85,13 @@ def read_cells(pdf_path: Path, page_number: int) -> list[Cell]:
     return unique_cells(cells_from_chars(chars))
 
 
+def is_promotion_flyer(cells: list[Cell]) -> bool:
+    return any(USUAL_PRICE_MARKER.match(cell.text) for cell in cells)
+
+
 def parse_cells(cells: list[Cell]) -> list[PriceRow]:
+    if is_promotion_flyer(cells):
+        return []
     lines = group_lines(cells)
     if is_card_layout(lines):
         return parse_card_lines(lines)
@@ -417,7 +427,7 @@ def neighbour_label(line: Line, first_index: int, anchor: "Anchor") -> Cell | No
     neighbour = line.cells[first_index - 1]
     if is_value(neighbour) or is_tag(neighbour):
         return None
-    if anchor.start - neighbour.x1 > MAX_LABEL_GAP:
+    if anchor.start - neighbour.x1 > TABLE_NEIGHBOUR_GAP:
         return None
     return neighbour
 
@@ -445,9 +455,11 @@ def overlaps_card(cell: Cell, anchor: "Anchor") -> bool:
     return cell.x1 >= anchor.end - SYSTEM_CARD_WIDTH and cell.x0 <= anchor.end + TITLE_SLACK
 
 
-def system_title(lines: list[Line], anchor: "Anchor", body_size: float) -> Cell | None:
+def system_title(
+    lines: list[Line], anchor: "Anchor", body_size: float, reach: float = SYSTEM_TITLE_REACH
+) -> Cell | None:
     for line in reversed(lines[: anchor.line.index]):
-        if anchor.line.middle - line.middle > SYSTEM_TITLE_REACH:
+        if anchor.line.middle - line.middle > reach:
             return None
         titles = [
             cell
@@ -457,7 +469,8 @@ def system_title(lines: list[Line], anchor: "Anchor", body_size: float) -> Cell 
             and not is_value(cell)
         ]
         if titles:
-            return titles[0]
+            anchor_center = (anchor.start + anchor.end) / 2
+            return min(titles, key=lambda cell: abs(cell.center - anchor_center))
     return None
 
 
@@ -540,6 +553,7 @@ class CardPage:
     anchors: list[Anchor]
     consumed: set[int]
     row_pitch: float
+    body_size: float
 
 
 def label_left_of(line: Line, anchor: Anchor, used: set[int]) -> int | None:
@@ -582,10 +596,13 @@ def collect_anchors(lines: list[Line]) -> tuple[list[Anchor], set[int]]:
     return anchors, consumed
 
 
-def row_pitch(anchors: list[Anchor]) -> float:
-    middles = sorted({round(anchor.line.middle, 1) for anchor in anchors})
-    gaps = [later - earlier for earlier, later in zip(middles, middles[1:]) if later > earlier]
+def line_pitch(lines: list[Line]) -> float:
+    gaps = [later.middle - earlier.middle for earlier, later in zip(lines, lines[1:])]
     return statistics.median(gaps) if gaps else DEFAULT_ROW_PITCH
+
+
+def is_short_label(cell: Cell) -> bool:
+    return len(cell.text.split()) <= MAX_SPLIT_LABEL_WORDS and not is_value(cell)
 
 
 def adopt_split_labels(page: CardPage) -> None:
@@ -598,7 +615,7 @@ def adopt_split_labels(page: CardPage) -> None:
                 continue
             for cell in line.cells:
                 beside = cell.x1 <= anchor.start + 2 and anchor.start - cell.x1 <= MAX_LABEL_GAP
-                if beside and id(cell) not in page.consumed and not is_value(cell):
+                if beside and id(cell) not in page.consumed and is_short_label(cell):
                     anchor.labels.append(cell)
                     page.consumed.add(id(cell))
 
@@ -638,9 +655,19 @@ def card_product(titles: list[str], labelled: bool) -> str | None:
     return " ".join(titles)
 
 
+def card_title(page: CardPage, anchor: Anchor) -> str | None:
+    if not anchor.labels:
+        system = system_title(page.lines, anchor, page.body_size, CARD_SYSTEM_REACH)
+        if system is not None:
+            return system.text
+    return card_product(title_lines(page, anchor), bool(anchor.labels))
+
+
 def card_rows(page: CardPage, anchor: Anchor) -> list[PriceRow]:
-    product = card_product(title_lines(page, anchor), bool(anchor.labels))
-    if anchor.price is None or product is None:
+    if anchor.price is None:
+        return []
+    product = card_title(page, anchor)
+    if product is None:
         return []
     variants = [label.text for label in anchor.labels] or [None]
     return [PriceRow(product=product, variant=variant, price_sgd=anchor.price) for variant in variants]
@@ -659,7 +686,7 @@ def inline_offer_rows(cells: list[Cell]) -> list[PriceRow]:
 
 def parse_card_lines(lines: list[Line]) -> list[PriceRow]:
     anchors, consumed = collect_anchors(lines)
-    page = CardPage(lines, anchors, consumed, row_pitch(anchors))
+    page = CardPage(lines, anchors, consumed, line_pitch(lines), body_text_size(lines))
     adopt_split_labels(page)
     rows = [row for anchor in anchors for row in card_rows(page, anchor)]
     loose = [cell for line in lines for cell in line.cells if id(cell) not in page.consumed]

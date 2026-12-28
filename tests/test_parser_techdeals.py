@@ -202,6 +202,15 @@ def test_inline_offers_on_card_pages_become_rows():
     assert ("Windows 11 home", None, None, 165) in keys(rows)
 
 
+def test_promotion_flyer_with_usual_prices_gives_no_rows():
+    assert parse_cells(card_cells() + [cell("UP: $59", 100, 300)]) == []
+
+
+def test_up_to_speed_text_does_not_mark_a_promotion_flyer():
+    rows = parse_cells(card_cells() + [cell("up to 400 MB/s", 100, 300)])
+    assert len(rows) == 6
+
+
 GOLDEN_FILES = sorted(GOLDEN_DIR.glob("techdeals_*.json"))
 
 
