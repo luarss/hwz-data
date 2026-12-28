@@ -7,7 +7,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 from hwz_ocr import coverage, injector, requalify
-from hwz_ocr.extract_text import SIMPLE_TEXT_VENDORS, extract_layout, parse_rows
+from hwz_ocr.extract_text import SIMPLE_TEXT_VENDORS, extract_layout
 from hwz_ocr.manifest import (
     PAGE_STATE_PATH,
     load_manifest,
@@ -23,6 +23,7 @@ from hwz_ocr.output import (
     write_page_rows,
     write_quarantine,
 )
+from hwz_ocr.parsers import parse_rows
 from hwz_ocr.pdf_probe import render_page_png
 from hwz_ocr.schema import (
     DATA_DIR,
