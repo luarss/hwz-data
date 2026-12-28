@@ -8,6 +8,7 @@ import pdfplumber
 from hwz_ocr.schema import IMAGE_COVERED_TEXT_VENDORS, MAX_PRICE_SGD, MIN_PRICE_SGD, PriceRow
 
 SIMPLE_TEXT_VENDORS = frozenset({"fuwell", "infinity", "laser", "techdeals"})
+FLOW_LAYOUT_VENDORS = frozenset({"dynacore"})
 
 WORD_X_TOLERANCE = 1.5
 LINE_Y_TOLERANCE = 2.0
@@ -37,6 +38,10 @@ class Cell:
 def extract_layout(pdf_path: Path, page_number: int, vendor: str | None = None) -> str:
     with pdfplumber.open(pdf_path) as pdf:
         page = pdf.pages[page_number - 1]
+        if vendor in FLOW_LAYOUT_VENDORS:
+            from hwz_ocr.parsers.dynacore import flow_layout
+
+            return flow_layout(page)
         words = page.extract_words(x_tolerance=WORD_X_TOLERANCE, extra_attrs=["size"])
         if vendor in IMAGE_COVERED_TEXT_VENDORS:
             words = drop_image_covered_words(words, page.images)
