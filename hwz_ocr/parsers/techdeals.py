@@ -46,7 +46,7 @@ CARD_SYSTEM_REACH = 100.0
 MAX_SPLIT_LABEL_WORDS = 3
 USUAL_PRICE_MARKER = re.compile(r"^U(?:\.P\.|\.?P\.?:)")
 TABLE_NEIGHBOUR_GAP = 80.0
-INLINE_OFFER = re.compile(r"([^/@*:]+?)\s*@\s*\$\s?(\d{1,3}(?:,\d{3})+|\d+)(\.\d{1,2})?")
+INLINE_OFFER = re.compile(r"([^/@*:(]+?)\s*@\s*\$\s?(\d{1,3}(?:,\d{3})+|\d+)(\.\d{1,2})?")
 
 
 @dataclass(frozen=True)
@@ -421,13 +421,22 @@ def parse_table_lines(lines: list[Line], skipped: set[int]) -> tuple[list[PriceR
     return rows, lone_cells
 
 
+def is_offer_remark(cell: Cell) -> bool:
+    return INLINE_OFFER.search(cell.text) is not None
+
+
 def neighbour_label(line: Line, first_index: int, anchor: "Anchor") -> Cell | None:
-    if first_index == 0:
+    index = first_index - 1
+    reference_x = anchor.start
+    while index >= 0 and is_offer_remark(line.cells[index]):
+        reference_x = line.cells[index].x0
+        index -= 1
+    if index < 0:
         return None
-    neighbour = line.cells[first_index - 1]
+    neighbour = line.cells[index]
     if is_value(neighbour) or is_tag(neighbour):
         return None
-    if anchor.start - neighbour.x1 > TABLE_NEIGHBOUR_GAP:
+    if reference_x - neighbour.x1 > TABLE_NEIGHBOUR_GAP:
         return None
     return neighbour
 
@@ -469,8 +478,7 @@ def system_title(
             and not is_value(cell)
         ]
         if titles:
-            anchor_center = (anchor.start + anchor.end) / 2
-            return min(titles, key=lambda cell: abs(cell.center - anchor_center))
+            return min(titles, key=lambda cell: abs(cell.x1 - anchor.end))
     return None
 
 

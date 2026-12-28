@@ -202,6 +202,35 @@ def test_inline_offers_on_card_pages_become_rows():
     assert ("Windows 11 home", None, None, 165) in keys(rows)
 
 
+def sized_cell(text: str, x0: float, x1: float, top: float, size: float) -> Cell:
+    return Cell(text=text, x0=x0, x1=x1, top=top, bottom=top + size, size=size)
+
+
+def test_table_dollar_row_skips_offer_remark_to_reach_its_name():
+    cells = [
+        sized_cell("Asus NUC PRO i7-1260P Barebone System", 530, 655, 500, 5),
+        sized_cell("( NUC12WSH I5-1240P Barebone @ $588 )", 659, 766, 500, 5),
+        sized_cell("$758", 800, 816, 498, 8),
+    ]
+    assert keys(parse_cells(cells)) == {
+        ("Asus NUC PRO i7-1260P Barebone System", None, None, 758),
+        ("NUC12WSH I5-1240P Barebone", None, None, 588),
+    }
+
+
+def test_system_card_price_takes_title_ending_nearest_its_right_edge():
+    cells = [
+        sized_cell("Intel Ultra Series Gaming Desktop", 383, 493, 1006, 8.6),
+        sized_cell("ASUS NUC Mini Compact PC / BareBones", 471, 606, 1006, 8.6),
+        sized_cell("Gigabyte B860M Eagle WiFi6", 361, 440, 1018, 6.5),
+        sized_cell("Intel Core Ultra 7 265K", 361, 430, 1026, 6.5),
+        sized_cell("Kingston 32GB DDR5", 361, 420, 1034, 6.5),
+        sized_cell("Samsung 990 EVO 1TB", 361, 420, 1042, 6.5),
+        sized_cell("$2,248", 473, 507, 1019, 11.9),
+    ]
+    assert ("Intel Ultra Series Gaming Desktop", None, None, 2248) in keys(parse_cells(cells))
+
+
 def test_promotion_flyer_with_usual_prices_gives_no_rows():
     assert parse_cells(card_cells() + [cell("UP: $59", 100, 300)]) == []
 
