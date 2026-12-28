@@ -4,6 +4,7 @@ from collections.abc import Iterable
 from dataclasses import dataclass, field
 from itertools import islice
 
+from hwz_ocr.capacity_columns import capacity_entries
 from hwz_ocr.schema import PriceRow
 
 CELL = re.compile(r"\S+(?: \S+)*")
@@ -17,6 +18,7 @@ SLASH_SPEC = re.compile(
 )
 INLINE_NUMBER = re.compile(r"[$=]\s?(\d{1,3}(?:,\d{3})+|\d+)(\.\d{1,2})?")
 SPLIT_DOLLAR = re.compile(r"\$ +(\d{1,2}) (\d{1,2}\.\d{2})\b")
+SPLIT_CENTS = re.compile(r"\$ +(\d{1,3}) (\.\d{2})\b")
 SPACED_DOLLAR = re.compile(r"\$ +(?=\d)")
 DOT_LEADER = re.compile(r"\.{3,}|…+")
 PUNCTUATION_TABLE = str.maketrans({character: " " for character in string.punctuation + "“”″’"})
@@ -73,7 +75,10 @@ def prepare_line(line: str) -> str:
     joined = SPLIT_DOLLAR.sub(
         lambda match: right_aligned(f"${match.group(1)}{match.group(2)}", match.group()), line
     )
-    spaced = SPACED_DOLLAR.sub(lambda match: right_aligned("$", match.group()), joined)
+    whole = SPLIT_CENTS.sub(
+        lambda match: right_aligned(f"${match.group(1)}{match.group(2)}", match.group()), joined
+    )
+    spaced = SPACED_DOLLAR.sub(lambda match: right_aligned("$", match.group()), whole)
     return DOT_LEADER.sub(lambda match: " " * len(match.group()), spaced)
 
 
@@ -366,6 +371,11 @@ class SourceLayout:
         ]
         self.candidate_cache: dict[tuple[str, str | None], list[int]] = {}
         self.stacked_cards = self.build_stacked_cards()
+        prepared = [prepare_line(line) for line in layout_text.splitlines()]
+        self.columns = [
+            (MatchText.of([header]), tokenize(capacity), price)
+            for header, capacity, price in capacity_entries(prepared)
+        ]
 
     @property
     def has_prices(self) -> bool:
@@ -536,11 +546,21 @@ class SourceLayout:
             for card, prices in self.stacked_cards
         )
 
+    def column_grounded(self, row: PriceRow) -> bool:
+        wanted = tokenize(row.product)
+        variant = tokenize(row.variant)
+        if not wanted or not variant:
+            return False
+        return any(
+            price == row.price_sgd and capacity == variant and header.score(wanted) >= FULL_MATCH
+            for header, capacity, price in self.columns
+        )
+
     def is_grounded(self, row: PriceRow) -> bool:
         return any(
             row.price_sgd in self.nearby_prices[index]
             for index in self.candidates(row.product, row.variant)
-        ) or self.stacked_grounded(row)
+        ) or (self.stacked_grounded(row) or self.column_grounded(row))
 
 
 def ungrounded_rows(rows: list[PriceRow], layout_text: str) -> list[PriceRow]:

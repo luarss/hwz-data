@@ -1,3 +1,5 @@
+import pytest
+
 from hwz_ocr.grounding import SourceLayout, ungrounded_rows
 from hwz_ocr.schema import PriceRow
 
@@ -273,3 +275,36 @@ def test_name_wrapped_over_lines_grounds_the_srp_card_price():
     ok = row("ASUS VY249HGR FHD 1080P 120Hz 1MS FAST IPS GAMING MONITOR", 105)
     wrong = row("ASUS VY249HGR FHD 1080P 120Hz 1MS FAST IPS GAMING MONITOR", 169)
     assert ungrounded_rows([ok, wrong], SRP_LAYOUT) == [wrong]
+
+
+CAPACITY_COLUMNS = "\n".join(
+    [
+        "   MICROSDHC CL10          EXTREME PRO",
+        "   Ultra upto 100MB/s      V30 MICROSD",
+        "     32GB  $  5.70           64GB  $  1 3.40",
+        "     64GB  $  8 .10         128GB  $  2 3.90",
+        "    128GB  $  13.50         256GB  $  3 8.80",
+        "    256GB  $  22.00         512GB  $  7 5.90",
+    ]
+)
+
+
+def column_row(product: str, variant: str, price: float) -> PriceRow:
+    return PriceRow(product=product, variant=variant, price_sgd=price)
+
+
+def test_capacity_column_rows_are_grounded_by_their_heading():
+    rows = [
+        column_row("MICROSDHC CL10 Ultra upto 100MB/s", "256GB", 22),
+        column_row("EXTREME PRO V30 MICROSD", "512GB", 75.9),
+        column_row("MICROSDHC CL10 Ultra upto 100MB/s", "64GB", 8.1),
+    ]
+    assert ungrounded_rows(rows, CAPACITY_COLUMNS) == []
+
+
+@pytest.mark.parametrize(
+    ("variant", "price"), [("128GB", 22), ("256GB", 38.8)], ids=["neighbour row", "other column"]
+)
+def test_capacity_column_rule_rejects_a_swapped_price(variant, price):
+    row = column_row("MICROSDHC CL10 Ultra upto 100MB/s", variant, price)
+    assert not SourceLayout(CAPACITY_COLUMNS).column_grounded(row)
