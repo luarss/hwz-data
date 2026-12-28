@@ -149,3 +149,25 @@ def test_header_scan_ignores_text_of_the_next_panel():
         ("6TB", 265),
         ("8TB", 295),
     ]
+
+
+def test_number_tiers_pair_with_suffix_models():
+    layout = (
+        "                                         7800  9800\n"
+        "AMD for whole System Bundle  8500G 7600  x3D   X3D\n"
+        "ASROCK A620AM-HVS             334   385   719   805\n"
+    )
+    rows = laser.parse_rows(layout)
+    assert [(row.bundle_cpu, row.price_sgd) for row in rows] == [
+        ("8500G", 334),
+        ("7600", 385),
+        ("7800 x3D", 719),
+        ("9800 X3D", 805),
+    ]
+
+
+def test_spaced_letters_in_names_are_joined():
+    layout = "A s u s Prime H610M-A WIFI D4      370\n"
+    assert products_and_prices(laser.parse_rows(layout)) == [
+        ("Asus Prime H610M-A WIFI D4", None, 370)
+    ]

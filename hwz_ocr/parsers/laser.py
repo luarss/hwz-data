@@ -43,6 +43,7 @@ MAX_UNIT_LENGTH = 2
 MAX_VALUE_GAP = 3
 MIN_POSITION_GAP = 3
 MIN_HEADER_WORD = 3
+SPACED_LETTERS = re.compile(r"\b(?:[A-Za-z] ){2,}[A-Za-z]\b")
 NEIGHBOUR_DRIFT = 3
 MIN_PRODUCT_WORDS = 2
 CELL_LEFT_REACH = 6
@@ -173,9 +174,19 @@ class Header:
         )
         labels = []
         for model in models:
-            tier = nearest_cell(self.tier_cells, model.center, tolerance)
+            tier = self.tier_for(model, tolerance)
             labels.append(f"{tier.text} {model.text}" if tier else model.text)
         return labels
+
+    def tier_for(self, model: Cell, tolerance: float) -> Cell | None:
+        ordered_tiers = sorted(self.tier_cells, key=lambda cell: cell.start)
+        ordered_models = sorted(self.model_cells, key=lambda cell: cell.start)
+        if len(ordered_tiers) == len(ordered_models):
+            return ordered_tiers[ordered_models.index(model)]
+        suffixes = [cell for cell in ordered_models if cell.text[0].isalpha()]
+        if suffixes and len(suffixes) == len(ordered_tiers):
+            return ordered_tiers[suffixes.index(model)] if model in suffixes else None
+        return nearest_cell(self.tier_cells, model.center, tolerance)
 
 
 def pitches(cells: list[Cell]) -> list[float]:
@@ -415,7 +426,7 @@ def name_cells(pieces: list[Piece]) -> list[str]:
     cells: list[str] = []
     previous_end = None
     for piece in pieces:
-        text = piece.text.translate(CURLY_QUOTES)
+        text = joined_spaced_letters(piece.text.translate(CURLY_QUOTES))
         if previous_end is not None and piece.start - previous_end <= 1:
             cells[-1] = f"{cells[-1]} {text}"
         else:
@@ -428,6 +439,10 @@ def name_cells(pieces: list[Piece]) -> list[str]:
 
 def segment_name(pieces: list[Piece]) -> str:
     return " ".join(name_cells(pieces))
+
+
+def joined_spaced_letters(text: str) -> str:
+    return SPACED_LETTERS.sub(lambda match: match.group().replace(" ", ""), text)
 
 
 def is_variant_cell(cell: str) -> bool:
@@ -810,6 +825,13 @@ class Heading:
     confirmed: bool = False
 
 
+def without_trailing_labels(text: str) -> str:
+    words = text.split()
+    while len(words) > 1 and is_model_label(Cell(0, len(words[-1]), words[-1])):
+        words.pop()
+    return " ".join(words)
+
+
 def category_for(headings: dict[int, Heading], segment: Segment) -> str | None:
     heading = headings.get(segment.panel)
     if heading is None:
@@ -817,7 +839,7 @@ def category_for(headings: dict[int, Heading], segment: Segment) -> str | None:
     if not heading.confirmed and segment.line - heading.line > HEADING_REACH_LINES:
         return None
     heading.confirmed = True
-    return heading.text.translate(CURLY_QUOTES)
+    return without_trailing_labels(heading.text.translate(CURLY_QUOTES))
 
 
 def page_segments(page: Page) -> list[Segment]:
@@ -841,6 +863,7 @@ def parse_rows(layout_text: str) -> list[PriceRow]:
     rows: list[PriceRow] = []
     for segment in segments:
         if (segment.line, segment.panel) in page.label_lines:
+            headings.pop(segment.panel, None)
             row = label_line_row(segment, page, anchors)
             if row is not None:
                 rows.append(row)
