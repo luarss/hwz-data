@@ -346,13 +346,24 @@ def is_brand_like(cell: Cell) -> bool:
     )
 
 
+def priced_values(segment: Segment) -> list[Cell]:
+    return [value for value in segment.values if valid_price(parse_amount(value.text)) is not None]
+
+
+def starts_same_column(header: Header, segment: Segment) -> bool:
+    return abs(header.name.x0 - segment.name.x0) <= COLUMN_TOLERANCE
+
+
 def aligned_header(segment: Segment, headers: list[Header]) -> Header | None:
+    priced = priced_values(segment)
     for header in reversed(headers):
         if header.line.index >= segment.line.index:
             continue
         if header.name.x0 > segment.name.x0 + COLUMN_TOLERANCE:
             continue
-        if all(header.column_for(value) is not None for value in segment.values):
+        if all(header.column_for(value) is not None for value in priced):
+            return header
+        if starts_same_column(header, segment):
             return header
     return None
 
@@ -361,19 +372,32 @@ def aligned_header(segment: Segment, headers: list[Header]) -> Header | None:
 class TableState:
     headers: list[Header] = field(default_factory=list)
     tiers: list[tuple[Line, Cell]] = field(default_factory=list)
+    inline_labels: list[tuple[Line, Cell]] = field(default_factory=list)
+
+    def inline_label_above(self, segment: Segment, value: Cell) -> Cell | None:
+        for line, label in reversed(self.inline_labels):
+            if line.index == segment.line.index - 1 and abs(label.center - value.center) <= COLUMN_TOLERANCE:
+                return label
+        return None
 
 
 def row_for_value(
-    segment: Segment, value: Cell, header: Header | None, brand: str | None
+    segment: Segment, value: Cell, header: Header | None, state: TableState
 ) -> PriceRow | None:
     price = valid_price(parse_amount(value.text))
     if price is None:
         return None
     column = header.column_for(value) if header else None
     category = header.category if header else None
+    brand = header.brand if header else None
     variant = None
     bundle_cpu = None
-    if column is not None and header.is_cpu_grid:
+    if header is not None and column is None:
+        inline_label = state.inline_label_above(segment, value)
+        if inline_label is None or header.is_cpu_grid:
+            return None
+        variant = inline_label.text
+    elif column is not None and header.is_cpu_grid:
         category = BOARD_CATEGORY if column.board_alone else BUNDLE_CATEGORY
         bundle_cpu = column.bundle_cpu
     elif column is not None and column.text.lower() != PRICE_LABEL:
@@ -394,9 +418,13 @@ def rows_for_item(segment: Segment, state: TableState) -> list[PriceRow]:
     header = aligned_header(segment, state.headers)
     if header is None and len(segment.values) != 1:
         return []
-    brand = header.brand if header else None
-    rows = [row_for_value(segment, value, header, brand) for value in segment.values]
+    rows = [row_for_value(segment, value, header, state) for value in segment.values]
     return [row for row in rows if row is not None]
+
+
+def remember_inline_labels(segment: Segment, state: TableState) -> None:
+    labels = [value for value in segment.values if is_column_label(value)]
+    state.inline_labels.extend((segment.line, label) for label in labels)
 
 
 def remember_tiers(line: Line, state: TableState) -> None:
@@ -416,6 +444,7 @@ def parse_table_lines(lines: list[Line], skipped: set[int]) -> tuple[list[PriceR
                 state.headers.append(build_header(segment, state.tiers, state.headers))
             elif segment.values:
                 rows.extend(rows_for_item(segment, state))
+                remember_inline_labels(segment, state)
             else:
                 lone_cells.append(segment.name)
     return rows, lone_cells

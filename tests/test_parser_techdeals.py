@@ -202,6 +202,31 @@ def test_inline_offers_on_card_pages_become_rows():
     assert ("Windows 11 home", None, None, 165) in keys(rows)
 
 
+def test_item_uses_nearest_block_header_and_inline_capacity_label():
+    def row_cells(texts: list[str], top: float) -> list[Cell]:
+        name = cell(texts[0], 19, top, 80)
+        return [name] + [cell(text, 80 + 16 * index, top, 90 + 16 * index) for index, text in enumerate(texts[1:])]
+
+    cells = (
+        row_cells(["MSI", "CPU>", "7500F", "7600", "7600X"], 100)
+        + row_cells(["B650M GAMING", "400", "430", "460", "480"], 107)
+        + row_cells(["Value Single Stick RAM", "8GB", "16GB", "32GB"], 200)
+        + row_cells(["Crucial 4800MHz", "35", "65", "125", "64GB"], 207)
+        + row_cells(["Crucial 5600MHz", "36", "68", "129", "265"], 214)
+    )
+    rows = [row for row in parse_cells(cells) if row.product.startswith("Crucial")]
+    assert {(row.product, row.variant, row.bundle_cpu, row.price_sgd) for row in rows} == {
+        ("Crucial 4800MHz", "8GB", None, 35),
+        ("Crucial 4800MHz", "16GB", None, 65),
+        ("Crucial 4800MHz", "32GB", None, 125),
+        ("Crucial 5600MHz", "8GB", None, 36),
+        ("Crucial 5600MHz", "16GB", None, 68),
+        ("Crucial 5600MHz", "32GB", None, 129),
+        ("Crucial 5600MHz", "64GB", None, 265),
+    }
+    assert all(row.category == "Value Single Stick RAM" for row in rows)
+
+
 def sized_cell(text: str, x0: float, x1: float, top: float, size: float) -> Cell:
     return Cell(text=text, x0=x0, x1=x1, top=top, bottom=top + size, size=size)
 
