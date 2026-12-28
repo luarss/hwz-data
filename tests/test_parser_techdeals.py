@@ -1,0 +1,217 @@
+import json
+from pathlib import Path
+
+import pytest
+
+from hwz_ocr.grid import BOARD_CATEGORY, BUNDLE_CATEGORY
+from hwz_ocr.parsers.techdeals import (
+    Cell,
+    cells_from_chars,
+    group_lines,
+    is_card_layout,
+    parse_cells,
+    parse_page,
+    split_glued_label,
+)
+from hwz_ocr.qa import row_f1
+from hwz_ocr.schema import PriceRow
+
+ROOT = Path(__file__).parent.parent
+GOLDEN_DIR = ROOT / "tests" / "golden"
+CHAR_WIDTH = 3.0
+CELL_HEIGHT = 6.0
+MIN_GOLDEN_F1 = 0.95
+
+
+def cell(text: str, x0: float, top: float, x1: float | None = None) -> Cell:
+    right = x1 if x1 is not None else x0 + CHAR_WIDTH * len(text)
+    return Cell(text=text, x0=x0, x1=right, top=top, bottom=top + CELL_HEIGHT)
+
+
+def char(text: str, x0: float, top: float = 100.0, size: float = 6.0) -> dict:
+    return {
+        "text": text,
+        "x0": x0,
+        "x1": x0 + CHAR_WIDTH,
+        "top": top,
+        "bottom": top + size,
+        "size": size,
+    }
+
+
+def word_chars(text: str, x0: float, top: float = 100.0, size: float = 6.0) -> list[dict]:
+    return [char(letter, x0 + index * CHAR_WIDTH, top, size) for index, letter in enumerate(text)]
+
+
+def keys(rows: list[PriceRow]) -> set[tuple]:
+    return {(row.product, row.variant, row.bundle_cpu, row.price_sgd) for row in rows}
+
+
+def test_cells_split_on_gap_size_change_and_backward_jump():
+    chars = (
+        word_chars("AB C", 10)
+        + word_chars("199", 50)
+        + word_chars("PROMO", 59, size=5.5)
+        + word_chars("12", 70)
+    )
+    assert [found.text for found in cells_from_chars(chars)] == ["AB C", "199", "PROMO", "12"]
+
+
+def test_cell_text_keeps_spaces_written_as_characters():
+    cells = cells_from_chars(word_chars("RM850x 850w PSU", 10))
+    assert [found.text for found in cells] == ["RM850x 850w PSU"]
+
+
+def test_glued_cpu_labels_split_by_character_position():
+    glued = Cell(
+        text="14600KF14600K",
+        x0=0.0,
+        x1=39.0,
+        top=0.0,
+        bottom=6.0,
+        char_starts=tuple(float(index * 3) for index in range(13)),
+    )
+    pieces = split_glued_label(glued)
+    assert [piece.text for piece in pieces] == ["14600KF", "14600K"]
+    assert pieces[1].x0 == 21.0
+
+
+def grid_cells() -> list[Cell]:
+    return [
+        cell("INTEL ALDER LAKE", 10, 90),
+        cell("i3", 102, 90, 108),
+        cell("i5", 122, 90, 128),
+        cell("i5", 142, 90, 148),
+        cell("ASROCK", 10, 100),
+        cell("CPU>", 80, 100, 92),
+        cell("12100", 98, 100, 112),
+        cell("12400F", 117, 100, 133),
+        cell("14400", 138, 100, 152),
+        cell("upto GHz >", 40, 108),
+        cell("4.3", 100, 108, 110),
+        cell("4.4", 120, 108, 130),
+        cell("H610M-H2/M.2", 10, 116),
+        cell("131", 81, 116, 91),
+        cell("281", 100, 116, 110),
+        cell("286", 120, 116, 130),
+        cell("292", 140, 116, 150),
+    ]
+
+
+def test_grid_rows_carry_bundle_cpu_and_board_alone_price():
+    rows = parse_cells(grid_cells())
+    assert keys(rows) == {
+        ("H610M-H2/M.2", None, None, 131),
+        ("H610M-H2/M.2", None, "i3 12100", 281),
+        ("H610M-H2/M.2", None, "i5 12400F", 286),
+        ("H610M-H2/M.2", None, "i5 14400", 292),
+    }
+    categories = {row.bundle_cpu: row.category for row in rows}
+    assert categories[None] == BOARD_CATEGORY
+    assert categories["i3 12100"] == BUNDLE_CATEGORY
+    assert {row.brand for row in rows} == {"ASROCK"}
+
+
+def test_capacity_columns_become_variants_and_placeholders_are_skipped():
+    cells = [
+        cell("SINGLE STICK RAM", 10, 100),
+        cell("8GB", 80, 100, 90),
+        cell("16GB", 95, 100, 107),
+        cell("ADATA 5600MHz CL46", 10, 110),
+        cell("-", 84, 110, 86),
+        cell("320", 96, 110, 106),
+        cell("Kingston 5600MHz", 10, 120),
+        cell("185", 80, 120, 90),
+        cell("Ask", 96, 120, 106),
+    ]
+    rows = parse_cells(cells)
+    assert keys(rows) == {
+        ("ADATA 5600MHz CL46", "16GB", None, 320),
+        ("Kingston 5600MHz", "8GB", None, 185),
+    }
+    assert {row.category for row in rows} == {"SINGLE STICK RAM"}
+
+
+def test_price_column_list_skips_promo_tags_and_phone_numbers():
+    cells = [
+        cell("+65-8115", 10, 80),
+        cell("0505", 60, 80),
+        cell("MONITOR", 10, 100),
+        cell("PRICE", 130, 100, 144),
+        cell("V247 23.8in FullHD Monitor", 10, 110),
+        cell("PROMO", 110, 110, 128),
+        cell("119", 133, 110, 143),
+        cell("PG27UCDM ROG Swift OLED", 10, 120),
+        cell("1,548", 130, 120, 143),
+    ]
+    rows = parse_cells(cells)
+    assert keys(rows) == {
+        ("V247 23.8in FullHD Monitor", None, None, 119),
+        ("PG27UCDM ROG Swift OLED", None, None, 1548),
+    }
+
+
+def card_cells() -> list[Cell]:
+    return [
+        cell("CPU COOLER", 150, 20),
+        cell("FREEZER III PRO 240", 198, 100, 283),
+        cell("AQUA ELITE V3 ARGB", 318, 100, 403),
+        cell("BLACK", 208, 115, 235),
+        cell("$", 243, 115, 255),
+        cell("120.00", 253, 115, 284),
+        cell("240", 339, 115, 355),
+        cell("$", 363, 115, 381),
+        cell("68.00", 379, 115, 404),
+        cell("360", 339, 130, 355),
+        cell("$", 363, 130, 381),
+        cell("85.00", 379, 130, 404),
+        cell("FREEZER III PRO 240 ARGB", 192, 160, 288),
+        cell("BLACK", 201, 175, 229),
+        cell("$", 243, 183, 255),
+        cell("133.00", 253, 183, 284),
+        cell("WHITE", 202, 190, 228),
+        cell("TIMBER M", 320, 160, 400),
+        cell("BLACK", 330, 175, 355),
+        cell("-", 380, 175, 382),
+        cell("WHITE", 330, 190, 355),
+        cell("$", 363, 190, 381),
+        cell("59.00", 379, 190, 404),
+    ]
+
+
+def test_card_layout_is_detected_by_dollar_anchors():
+    assert is_card_layout(group_lines(card_cells()))
+    assert not is_card_layout(group_lines(grid_cells()))
+
+
+def test_card_rows_take_title_above_and_label_beside():
+    rows = parse_cells(card_cells())
+    assert keys(rows) == {
+        ("FREEZER III PRO 240", "BLACK", None, 120),
+        ("AQUA ELITE V3 ARGB", "240", None, 68),
+        ("AQUA ELITE V3 ARGB", "360", None, 85),
+        ("FREEZER III PRO 240 ARGB", "BLACK", None, 133),
+        ("FREEZER III PRO 240 ARGB", "WHITE", None, 133),
+        ("TIMBER M", "WHITE", None, 59),
+    }
+
+
+def test_inline_offers_on_card_pages_become_rows():
+    cells = card_cells() + [cell("*** Separate buy : Windows 11 home @ $165 ***", 100, 300)]
+    rows = parse_cells(cells)
+    assert ("Windows 11 home", None, None, 165) in keys(rows)
+
+
+GOLDEN_FILES = sorted(GOLDEN_DIR.glob("techdeals_*.json"))
+
+
+@pytest.mark.parametrize("path", GOLDEN_FILES, ids=lambda path: path.stem)
+def test_golden_techdeals_page_f1(path: Path):
+    payload = json.loads(path.read_text())
+    pdf_path = ROOT / payload["pdf"]
+    if not pdf_path.exists():
+        pytest.skip("source PDF not available")
+    golden = [PriceRow.model_validate(row) for row in payload["rows"] if not row.get("uncertain")]
+    rows = parse_page(pdf_path, payload["page_number"])
+    _, _, f1 = row_f1(rows, golden)
+    assert f1 >= MIN_GOLDEN_F1
