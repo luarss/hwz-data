@@ -272,3 +272,14 @@ def test_process_without_llm_uses_dynacore_parser(dynacore_workspace, monkeypatc
 def passing_report(result, layout_text, image_png):
     check = QaCheck(name="fake", passed=True)
     return QaReport(sha256=result.sha256, page_number=result.page_number, checks=[check])
+
+
+def test_price_outside_any_column_does_not_join_next_name():
+    words = words_from_rows(
+        [
+            [("MICE", 120), ("PRICE", 200)],
+            [("Bracket", 0), ("$", 60), ("18", 66), ("Mouse", 120), ("$", 190), ("24", 200)],
+        ]
+    )
+    rows = parse_words(words)
+    assert [(row.product, row.price_sgd) for row in rows] == [("Mouse", 24)]

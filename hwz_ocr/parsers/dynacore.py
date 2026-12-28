@@ -36,6 +36,7 @@ PRICE_HEADER = "PRICE"
 MIN_COLUMN_REACH = 14.0
 COLUMN_REACH = 0.9
 WIDE_GAP_FACTOR = 3.0
+CURRENCY_WORDS = frozenset({"$", "S$"})
 GLUED_PRICE = re.compile(r"^(.*[A-Za-z)\]])(\d{2,5})$")
 BUNDLE_CATEGORY = "Motherboard + CPU Bundle"
 BOARD_CATEGORY = "Motherboard"
@@ -517,6 +518,14 @@ def glued_to_next(line: list[dict], index: int) -> bool:
     return index + 1 < len(line) and is_word_gap(line[index], line[index + 1])
 
 
+def follows_currency(line: list[dict], index: int) -> bool:
+    return index > 0 and line[index - 1]["text"] in CURRENCY_WORDS
+
+
+def is_unplaced_price(line: list[dict], index: int) -> bool:
+    return follows_currency(line, index) and is_value(line[index])
+
+
 def list_row(name: list[dict], price: float, column: PriceColumn) -> PriceRow | None:
     if not has_letters(name):
         return None
@@ -541,7 +550,7 @@ def parse_list_line(line: list[dict], columns: list[PriceColumn]) -> list[PriceR
     name: list[dict] = []
     previous = None
     for index, word in enumerate(line):
-        if is_stray_letter(line, index):
+        if is_stray_letter(line, index) or word["text"] in CURRENCY_WORDS:
             continue
         column = column_holding(columns, word)
         is_price_cell = column is not None and is_value(word) and not glued_to_next(line, index)
@@ -552,7 +561,7 @@ def parse_list_line(line: list[dict], columns: list[PriceColumn]) -> list[PriceR
             row = list_row(name, price, column) if price is not None else None
             rows.extend([row] if row is not None else [])
             name = []
-        elif is_price_header(word):
+        elif is_price_header(word) or is_unplaced_price(line, index):
             name = []
         else:
             name.append(word)
