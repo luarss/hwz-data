@@ -3,7 +3,13 @@ from pathlib import Path
 
 import pytest
 
-from hwz_ocr.parsers.bizgram import parse_page, parse_words
+from hwz_ocr.parsers.bizgram import (
+    Line,
+    Word,
+    parse_page,
+    parse_words,
+    rejoin_split_price,
+)
 from hwz_ocr.qa import row_f1
 from hwz_ocr.schema import PriceRow
 
@@ -160,3 +166,10 @@ def test_golden_list_pages_score_high(name: str):
     rows = parse_page(pdf_path, payload["page_number"])
     _, _, f1 = row_f1(rows, certain_golden_rows(payload))
     assert f1 >= MIN_GOLDEN_F1[name]
+
+
+def test_price_digit_split_onto_the_resolution_is_rejoined():
+    touching = [Word("8MP2", 32, 42, 0), Word("59.99", 42, 54, 0)]
+    apart = [Word("8MP2", 32, 42, 0), Word("59.99", 46, 58, 0)]
+    assert [w.text for w in rejoin_split_price(Line(0, touching)).words] == ["8MP", "259.99"]
+    assert [w.text for w in rejoin_split_price(Line(0, apart)).words] == ["8MP2", "59.99"]

@@ -1,5 +1,5 @@
 import re
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from pathlib import Path
 
 import pdfplumber
@@ -28,6 +28,9 @@ TRAILING_WARRANTY = re.compile(
     r"\s*\b(?P<warranty>\d+\s*(?:years?|yrs?|months?|mths?)|no warranty)\s*$", re.IGNORECASE
 )
 MIN_BARE_PRICE = 10
+TOUCHING_GAP = 0.5
+SPLIT_RESOLUTION = re.compile(r"^(?P<resolution>.*\dMP)(?P<digit>[1-9])$")
+SHORT_CENTS_PRICE = re.compile(r"^\d{2}\.\d{2}$")
 CURRENCY_WORD = re.compile(r"\b(?:SGD|S\$)(?=\s|$)")
 SPEC_WORD = re.compile(
     r"^(?:win|windows|gen|layer|usb|ddr\d?|rtx|gtx|rx|i[3579]|ultra|series|type|v|version|pcie"
@@ -465,8 +468,20 @@ def matrix_words(lines: list[Line]) -> set[int]:
     return {id(word) for line in lines for segment in matrix_segments(line) for word in segment}
 
 
+def rejoin_split_price(line: Line) -> Line:
+    words = list(line.words)
+    for index, (previous, word) in enumerate(zip(words, words[1:])):
+        split = SPLIT_RESOLUTION.match(previous.text)
+        touching = word.x0 - previous.x1 <= TOUCHING_GAP
+        if split and touching and SHORT_CENTS_PRICE.match(word.text):
+            words[index] = replace(previous, text=split.group("resolution"))
+            words[index + 1] = replace(word, text=split.group("digit") + word.text)
+    return Line(line.top, words)
+
+
 def parse_words(raw_words: list[dict]) -> list[PriceRow]:
     lines = group_lines([to_word(raw) for raw in raw_words if raw["text"].strip()])
+    lines = [rejoin_split_price(line) for line in lines]
     rows, consumed = card_rows(lines)
     list_lines = without_words(lines, consumed | matrix_words(lines))
     edges = column_edges(list_lines)
