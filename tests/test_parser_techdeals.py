@@ -5,13 +5,16 @@ import pytest
 
 from hwz_ocr.grid import BOARD_CATEGORY, BUNDLE_CATEGORY
 from hwz_ocr.parsers.techdeals import (
+    Anchor,
     Cell,
+    Line,
     cells_from_chars,
     group_lines,
     is_card_layout,
     parse_cells,
     parse_page,
     split_glued_label,
+    stacked_title,
 )
 from hwz_ocr.qa import row_f1
 from hwz_ocr.schema import PriceRow
@@ -363,3 +366,13 @@ def test_golden_techdeals_page_f1(path: Path):
     rows = parse_page(pdf_path, payload["page_number"])
     _, _, f1 = row_f1(rows, golden)
     assert f1 >= MIN_GOLDEN_F1
+
+
+def test_poster_title_keeps_its_upper_line_and_rating():
+    brand = Cell("microSD", 100, 190, 0, 20, size=20)
+    capacity = Cell("512GB", 110, 180, 12, 32, size=20)
+    rating = Cell("625VA", 115, 145, 34, 40, size=6)
+    lines = [Line(0, 10, [brand]), Line(1, 22, [capacity]), Line(2, 37, [rating])]
+    anchor = Anchor(Line(3, 45, []), 120, 175, 79.0)
+    lines.append(anchor.line)
+    assert stacked_title(lines, anchor, capacity, 6) == "microSD 512GB 625VA"

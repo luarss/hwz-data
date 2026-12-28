@@ -1,6 +1,6 @@
 import re
 import statistics
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from pathlib import Path
 
 import pdfplumber
@@ -47,6 +47,8 @@ NOTE_SLACK = 2.0
 OFFER_NOTE_GAP = 25.0
 LABEL_OVERLAP_SLACK = 6.0
 SYSTEM_TITLE_REACH = 30.0
+SAME_SIZE_SLACK = 0.5
+RATING = re.compile(r"^\d+(?:\.\d+)? ?(?:VA|TB|GB)$", re.IGNORECASE)
 SYSTEM_TITLE_SIZE_RATIO = 1.25
 CARD_SYSTEM_REACH = 100.0
 MAX_SPLIT_LABEL_WORDS = 3
@@ -629,10 +631,26 @@ def system_title(
 def dollar_row(lines: list[Line], anchor: "Anchor", body_size: float) -> PriceRow | None:
     if anchor.price is None:
         return None
-    named = anchor.labels[0] if anchor.labels else system_title(lines, anchor, body_size)
-    if named is None:
+    if anchor.labels:
+        return PriceRow(product=anchor.labels[0].text, price_sgd=anchor.price)
+    title = system_title(lines, anchor, body_size)
+    if title is None:
         return None
-    return PriceRow(product=named.text, price_sgd=anchor.price)
+    return PriceRow(product=stacked_title(lines, anchor, title, body_size), price_sgd=anchor.price)
+
+
+def stacked_title(lines: list[Line], anchor: "Anchor", title: Cell, body_size: float) -> str:
+    title_line = next(line for line in lines if title in line.cells)
+    above = system_title(lines[: title_line.index + 1], replace(anchor, line=title_line), body_size)
+    if above is not None and abs(above.size - title.size) > SAME_SIZE_SLACK:
+        above = None
+    ratings = [
+        cell
+        for line in lines[title_line.index + 1 : anchor.line.index]
+        for cell in line.cells
+        if RATING.match(cell.text) and overlaps_card(cell, anchor) and starts_card_of(cell, anchor)
+    ]
+    return " ".join(cell.text for cell in [above, title, *ratings] if cell is not None)
 
 
 def banner_cells(lines: list[Line], body_size: float, consumed: set[int]) -> list[Cell]:
