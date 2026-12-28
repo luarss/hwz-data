@@ -465,7 +465,9 @@ def joined_with_lone_name(previous: Segment | None, segment: Segment, state: Tab
         return None
     joined = Segment(name=previous.name, line=segment.line, values=segment.values)
     header = aligned_header(joined, state.headers)
-    if header is None or header.is_cpu_grid or not header.columns:
+    if header is None or header is not aligned_header(segment, state.headers):
+        return None
+    if header.is_cpu_grid or not all(header.column_for(value) for value in priced_values(segment)):
         return None
     centers = [column.center for column in header.columns]
     if segment.name.x0 > max(centers):
