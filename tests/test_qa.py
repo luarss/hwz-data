@@ -534,3 +534,32 @@ def test_cpu_model_number_does_not_ground_a_row():
     result = grounded_vendor_result(cpu_bundle_rows([249, 573, 589, 225]))
     report = check_page(result, CPU_HEADER_LAYOUT, None)
     assert not check_named(report, "rows_grounded").passed
+
+
+def leader_layout(extra: list[str]) -> str:
+    listed = [f"{letter_name('Gadget', index)} .....{100 + index}" for index in range(20)]
+    return "\n".join(listed + extra)
+
+
+def leader_rows(extra: list[PriceRow]) -> PageResult:
+    listed = [make_row(letter_name("Gadget", index), 100 + index) for index in range(20)]
+    return grounded_vendor_result(listed + extra).model_copy(update={"vendor": "bizgram"})
+
+
+def test_numbers_inside_a_product_name_are_not_prices_on_dot_leader_pages():
+    layout = leader_layout(["Intel  NUC  13  Rugged .....723"])
+    report = check_page(leader_rows([make_row("Intel NUC 13 Rugged", 723)]), layout, None)
+    assert check_named(report, "prices_covered").detail == "21/21 source prices covered"
+    assert check_named(report, "rows_grounded").passed
+
+
+def test_short_dot_leader_still_grounds_its_price():
+    layout = leader_layout(["Chakram Wireless Gaming Mouse ..198"])
+    report = check_page(leader_rows([make_row("Chakram Wireless Gaming Mouse", 198)]), layout, None)
+    assert check_named(report, "rows_grounded").passed
+
+
+def test_dropped_price_after_a_name_number_is_still_counted():
+    layout = leader_layout(["Intel  NUC  13  Rugged .....723", "Anker  334  Charger ..59"])
+    report = check_page(leader_rows([make_row("Intel NUC 13 Rugged", 723)]), layout, None)
+    assert check_named(report, "prices_covered").detail == "21/22 source prices covered"

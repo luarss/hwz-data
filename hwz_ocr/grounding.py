@@ -27,6 +27,13 @@ CPU_MODEL = re.compile(r"(?<!\S)\d{3,5}(?:[A-Z][A-Z0-9]{0,2})?(?!\S)")
 SPEC_LINES_BELOW = 5
 SPEC_COLUMN_SLACK = 2
 MIN_HEADER_MODELS = 2
+LEADER_BEFORE_NUMBER = re.compile(r"\.{2,}\s*(?=\d)")
+SHORT_LEADER = re.compile(r"(?<= )\.{1,2}(?=\d{2,5}(?:\.\d{1,2})?(?: |$))")
+NAME_NUMBER = re.compile(
+    r"(?:(?<=[A-Za-z™®] )|(?<=[A-Za-z™®]  ))\d{1,4}(?= {1,2}[A-Za-z])"
+)
+
+DOT_LEADER_LAYOUT_MIN_PRICES = 20
 NEARBY_LINES = 3
 CARD_LINES = 8
 LABEL_LINES = 4
@@ -148,8 +155,18 @@ def blank_cpu_models(lines: list[str]) -> list[str]:
 
 def parse_layout(layout_text: str) -> ParsedLayout:
     parsed = ParsedLayout(blocks=[], loose_numbers=[], all_numbers=[])
-    for line_index, raw_line in enumerate(blank_cpu_models(layout_text.splitlines())):
-        parse_line(line_index, prepare_line(raw_line), parsed)
+    lines = blank_cpu_models(layout_text.splitlines())
+    priced_by_leaders = len(LEADER_BEFORE_NUMBER.findall(layout_text)) >= (
+        DOT_LEADER_LAYOUT_MIN_PRICES
+    )
+    for line_index, raw_line in enumerate(lines):
+        line = prepare_line(raw_line)
+        if priced_by_leaders:
+            line = SHORT_LEADER.sub(lambda match: " " * len(match.group()), line)
+        name_numbers = (
+            {match.start() for match in NAME_NUMBER.finditer(raw_line)} if priced_by_leaders else set()
+        )
+        parse_line(line_index, line, parsed, name_numbers)
     return parsed
 
 
@@ -160,10 +177,12 @@ class Piece:
     text: str
 
 
-def split_leading_numbers(match: re.Match) -> tuple[list[Piece], Piece | None]:
+def split_leading_numbers(
+    match: re.Match, name_numbers: set[int]
+) -> tuple[list[Piece], Piece | None]:
     numbers = []
     for word in WORD.finditer(match.group()):
-        if not NUMBER_CELL.match(word.group()):
+        if match.start() + word.start() in name_numbers or not NUMBER_CELL.match(word.group()):
             break
         numbers.append(
             Piece(match.start() + word.start(), match.start() + word.end(), word.group())
@@ -175,26 +194,32 @@ def split_leading_numbers(match: re.Match) -> tuple[list[Piece], Piece | None]:
     return numbers, Piece(match.end() - len(rest), match.end(), rest)
 
 
-def parse_line(line_index: int, line: str, parsed: ParsedLayout) -> None:
+def parse_line(line_index: int, line: str, parsed: ParsedLayout, name_numbers: set[int]) -> None:
     current = None
     for match in CELL.finditer(line):
-        numbers, rest = split_leading_numbers(match)
+        numbers, rest = split_leading_numbers(match, name_numbers)
         for number in numbers:
             current = add_cell(line_index, number, current, parsed)
         if rest is not None:
             lead = " ".join(number.text for number in numbers)
-            current = add_cell(line_index, rest, current, parsed, lead)
+            is_name = rest.start in name_numbers
+            current = add_cell(line_index, rest, current, parsed, lead, is_name)
 
 
 def add_cell(
-    line_index: int, piece: Piece, current: Block | None, parsed: ParsedLayout, lead: str = ""
+    line_index: int,
+    piece: Piece,
+    current: Block | None,
+    parsed: ParsedLayout,
+    lead: str = "",
+    is_name: bool = False,
 ) -> Block | None:
     start, end, text = piece.start, piece.end, piece.text
     if SLASH_PRICES.fullmatch(text):
         for value in slash_values(text):
             current = add_number(line_index, start, end, value, current, parsed)
         return current
-    number = NUMBER_CELL.match(text)
+    number = None if is_name else NUMBER_CELL.match(text)
     if number is None:
         if starts_new_block(current, start):
             current = Block(line_index, start, end, text, text_end=end, lead=lead)
