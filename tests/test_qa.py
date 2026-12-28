@@ -488,3 +488,24 @@ def test_prices_covered_ignores_numbers_below_the_price_floor():
     rows = [make_row("Aerocool Shark 14 Cm LED", 15), make_row("Artic P8 8 cm PWM PST Fan", 12)]
     result = grounded_vendor_result(rows)
     assert check_named(check_page(result, layout, None), "prices_covered").passed
+
+
+BARCODE_LAYOUT = "\n".join(
+    [
+        "   Aerocool Shark 14 Cm LED      15",
+        "   4710700955727",
+        "   Artic P8 8 cm PWM PST Fan     12",
+        "   4895213700610",
+    ]
+)
+
+
+def test_prices_covered_ignores_numbers_no_row_could_hold():
+    rows = [make_row("Aerocool Shark 14 Cm LED", 15), make_row("Artic P8 8 cm PWM PST Fan", 12)]
+    result = grounded_vendor_result(rows)
+    assert check_named(check_page(result, BARCODE_LAYOUT, None), "prices_covered").passed
+
+
+def test_prices_covered_still_flags_a_dropped_price_beside_barcodes():
+    result = grounded_vendor_result([make_row("Aerocool Shark 14 Cm LED", 15)])
+    assert not check_named(check_page(result, BARCODE_LAYOUT, None), "prices_covered").passed
