@@ -526,8 +526,12 @@ def is_unplaced_price(line: list[dict], index: int) -> bool:
     return follows_currency(line, index) and is_value(line[index])
 
 
+def is_spec_line(name: list[dict]) -> bool:
+    return name[0]["text"].endswith(":")
+
+
 def list_row(name: list[dict], price: float, column: PriceColumn) -> PriceRow | None:
-    if not has_letters(name):
+    if not has_letters(name) or is_spec_line(name):
         return None
     product = join_words(name)
     return PriceRow(

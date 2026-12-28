@@ -8,7 +8,9 @@ import pytest
 from hwz_ocr.cli import main
 from hwz_ocr.manifest import load_manifest
 from hwz_ocr.parsers.dynacore import (
+    PriceColumn,
     flow_layout,
+    list_row,
     parse_page,
     parse_words,
     split_overlapping_chars,
@@ -283,3 +285,11 @@ def test_price_outside_any_column_does_not_join_next_name():
     )
     rows = parse_words(words)
     assert [(row.product, row.price_sgd) for row in rows] == [("Mouse", 24)]
+
+
+def test_spec_line_is_not_taken_as_a_product_name():
+    column = PriceColumn(0, 200.0, 240.0, "Power Supplies")
+    spec = [make_word("Antenna:", 10, 0, 0), make_word("External", 37, 0, 1)]
+    product = [make_word("Strider", 10, 0, 0), make_word("550W", 34, 0, 1)]
+    assert list_row(spec, 59.0, column) is None
+    assert list_row(product, 59.0, column).product == "Strider 550W"
