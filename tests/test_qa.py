@@ -509,3 +509,28 @@ def test_prices_covered_ignores_numbers_no_row_could_hold():
 def test_prices_covered_still_flags_a_dropped_price_beside_barcodes():
     result = grounded_vendor_result([make_row("Aerocool Shark 14 Cm LED", 15)])
     assert not check_named(check_page(result, BARCODE_LAYOUT, None), "prices_covered").passed
+
+
+CPU_HEADER_LAYOUT = "\n".join(
+    [
+        "Mainboard              Price    225     235    265K",
+        "",
+        "Bundle                 Alone   3.3GHz  3.4GHz  2.4GHz",
+        "ASUS PRIME B860M-K      249     573     589     704",
+    ]
+)
+
+
+def cpu_bundle_rows(prices: list[int]) -> list[PriceRow]:
+    return [make_row("ASUS PRIME B860M-K", price) for price in prices]
+
+
+def test_prices_covered_ignores_cpu_models_above_their_clock_speeds():
+    result = grounded_vendor_result(cpu_bundle_rows([249, 573, 589, 704]))
+    assert check_named(check_page(result, CPU_HEADER_LAYOUT, None), "prices_covered").passed
+
+
+def test_cpu_model_number_does_not_ground_a_row():
+    result = grounded_vendor_result(cpu_bundle_rows([249, 573, 589, 225]))
+    report = check_page(result, CPU_HEADER_LAYOUT, None)
+    assert not check_named(report, "rows_grounded").passed

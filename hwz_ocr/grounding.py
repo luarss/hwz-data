@@ -2,6 +2,7 @@ import re
 import string
 from collections.abc import Iterable
 from dataclasses import dataclass, field
+from itertools import islice
 
 from hwz_ocr.schema import PriceRow
 
@@ -20,6 +21,12 @@ SPACED_DOLLAR = re.compile(r"\$ +(?=\d)")
 DOT_LEADER = re.compile(r"\.{3,}|…+")
 PUNCTUATION_TABLE = str.maketrans({character: " " for character in string.punctuation + "“”″’"})
 
+CPU_SPEC = re.compile(r"\b(?:\d(?:\.\d+)?\s?GHz|\d{1,2}C/\d{1,2}T)", re.IGNORECASE)
+CPU_MODEL = re.compile(r"(?<!\S)\d{3,5}(?:[A-Z][A-Z0-9]{0,2})?(?!\S)")
+
+SPEC_LINES_BELOW = 5
+SPEC_COLUMN_SLACK = 2
+MIN_HEADER_MODELS = 2
 NEARBY_LINES = 3
 CARD_LINES = 8
 LABEL_LINES = 4
@@ -115,9 +122,33 @@ def attaches_to_block(current: Block | None, start: int) -> bool:
     return not current.cell_prices or start - current.end <= NUMBER_RUN_GAP
 
 
+def sits_above_spec(lines: list[str], index: int, number: re.Match) -> bool:
+    """True when the first text under the number, in its own column, is a CPU spec."""
+    left = max(number.start() - SPEC_COLUMN_SLACK, 0)
+    right = number.end() + SPEC_COLUMN_SLACK
+    for line in islice(lines, index + 1, index + 1 + SPEC_LINES_BELOW):
+        if line[left:right].strip():
+            return any(
+                spec.start() < right and spec.end() > left for spec in CPU_SPEC.finditer(line)
+            )
+    return False
+
+
+def blank_cpu_models(lines: list[str]) -> list[str]:
+    """Blanks header numbers that have a clock speed or core count right below them."""
+    cleaned = []
+    for index, line in enumerate(lines):
+        models = [n for n in CPU_MODEL.finditer(line) if sits_above_spec(lines, index, n)]
+        if len(models) >= MIN_HEADER_MODELS:
+            for model in [m for m in models if m.group().isdigit()]:
+                line = line[: model.start()] + " " * len(model.group()) + line[model.end() :]
+        cleaned.append(line)
+    return cleaned
+
+
 def parse_layout(layout_text: str) -> ParsedLayout:
     parsed = ParsedLayout(blocks=[], loose_numbers=[], all_numbers=[])
-    for line_index, raw_line in enumerate(layout_text.splitlines()):
+    for line_index, raw_line in enumerate(blank_cpu_models(layout_text.splitlines())):
         parse_line(line_index, prepare_line(raw_line), parsed)
     return parsed
 
