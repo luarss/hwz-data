@@ -23,7 +23,7 @@ from hwz_ocr.output import (
     write_page_rows,
     write_quarantine,
 )
-from hwz_ocr.parsers import bizgram, parse_rows
+from hwz_ocr.parsers import bizgram, parse_rows, techdeals
 from hwz_ocr.pdf_probe import render_page_png
 from hwz_ocr.schema import (
     DATA_DIR,
@@ -39,6 +39,7 @@ from hwz_ocr.schema import (
     ManifestEntry,
     PageResult,
     PageStatus,
+    PriceRow,
 )
 
 INTEGER_TOKEN = re.compile(r"(?<![\d.])\d+(?![\d.])")
@@ -129,8 +130,14 @@ def call_llm(entry: ManifestEntry, page_number: int, source: PageSource) -> Page
     return result
 
 
+def text_parser_rows(entry: ManifestEntry, page_number: int, layout_text: str) -> list[PriceRow]:
+    if entry.vendor == "techdeals":
+        return techdeals.parse_page(Path(entry.paths[0]), page_number)
+    return parse_rows(layout_text, entry.vendor)
+
+
 def try_text_parser(entry: ManifestEntry, page_number: int, layout_text: str) -> PageResult | None:
-    rows = parse_rows(layout_text, entry.vendor)
+    rows = text_parser_rows(entry, page_number, layout_text)
     if not rows:
         return None
     return PageResult(
