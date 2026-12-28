@@ -210,6 +210,7 @@ class Segment:
     line: Line
     values: list[Cell] = field(default_factory=list)
     labels: list[Cell] = field(default_factory=list)
+    variant_note: str | None = None
 
     @property
     def is_cpu_header(self) -> bool:
@@ -404,6 +405,8 @@ def row_for_value(
     elif column is not None and header.is_cpu_grid:
         category = BOARD_CATEGORY if column.board_alone else BUNDLE_CATEGORY
         bundle_cpu = column.bundle_cpu
+    elif segment.variant_note is not None:
+        variant = segment.variant_note
     elif column is not None and column.text.lower() != PRICE_LABEL:
         variant = column.text
     return PriceRow(
@@ -443,15 +446,42 @@ def parse_table_lines(lines: list[Line], skipped: set[int]) -> tuple[list[PriceR
     lone_cells: list[Cell] = []
     for line in lines:
         remember_tiers(line, state)
+        previous: Segment | None = None
         for segment in split_segments(line, skipped):
             if segment.is_header:
                 state.headers.append(build_header(segment, state.tiers, state.headers))
             elif segment.values:
-                rows.extend(rows_for_item(segment, state))
+                item = joined_with_lone_name(previous, segment, state) or segment
+                rows.extend(rows_for_item(item, state))
                 remember_inline_labels(segment, state)
             else:
                 lone_cells.append(segment.name)
+            previous = segment
     return rows, lone_cells
+
+
+def joined_with_lone_name(previous: Segment | None, segment: Segment, state: TableState) -> Segment | None:
+    if previous is None or not previous.is_lone:
+        return None
+    joined = Segment(name=previous.name, line=segment.line, values=segment.values)
+    header = aligned_header(joined, state.headers)
+    if header is None or header.is_cpu_grid or not header.columns:
+        return None
+    centers = [column.center for column in header.columns]
+    if segment.name.x0 > max(centers):
+        return None
+    if segment.name.x1 <= min(centers) - COLUMN_TOLERANCE:
+        name = Cell(
+            text=f"{previous.name.text} {segment.name.text}",
+            x0=previous.name.x0,
+            x1=segment.name.x1,
+            top=previous.name.top,
+            bottom=previous.name.bottom,
+            size=previous.name.size,
+        )
+        return Segment(name=name, line=segment.line, values=segment.values)
+    joined.variant_note = segment.name.text
+    return joined
 
 
 def is_offer_remark(cell: Cell) -> bool:
@@ -518,7 +548,7 @@ def overlaps_card(cell: Cell, anchor: "Anchor") -> bool:
 
 
 def starts_card_of(cell: Cell, anchor: "Anchor") -> bool:
-    return cell.x0 < anchor.start and anchor.start - cell.x0 <= SYSTEM_CARD_WIDTH
+    return cell.x0 <= anchor.start + TITLE_SLACK and anchor.start - cell.x0 <= SYSTEM_CARD_WIDTH
 
 
 def leads_offer_remark(line: Line, cell: Cell) -> bool:
@@ -559,12 +589,24 @@ def dollar_row(lines: list[Line], anchor: "Anchor", body_size: float) -> PriceRo
     return PriceRow(product=named.text, price_sgd=anchor.price)
 
 
+def banner_cells(lines: list[Line], body_size: float, consumed: set[int]) -> list[Cell]:
+    if body_size <= 0:
+        return []
+    return [
+        cell
+        for line in lines
+        for cell in line.cells
+        if cell.size >= SYSTEM_TITLE_SIZE_RATIO * body_size and not is_value(cell) and id(cell) not in consumed
+    ]
+
+
 def parse_table_page(lines: list[Line]) -> list[PriceRow]:
     anchors, consumed = table_anchors(lines)
     body_size = body_text_size(lines)
     dollar_rows = [dollar_row(lines, anchor, body_size) for anchor in anchors]
-    table_rows, lone_cells = parse_table_lines(lines, consumed)
-    offers = inline_offer_rows(lone_cells)
+    banners = banner_cells(lines, body_size, consumed)
+    table_rows, lone_cells = parse_table_lines(lines, consumed | {id(cell) for cell in banners})
+    offers = inline_offer_rows(lone_cells + banners)
     return table_rows + [row for row in dollar_rows if row is not None] + offers
 
 

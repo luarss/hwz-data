@@ -286,6 +286,38 @@ def test_banner_prices_take_the_label_just_left_and_leave_table_values_alone():
     }
 
 
+def test_banner_text_over_a_table_row_does_not_take_its_price():
+    cells = [
+        sized_cell("NETWORK IP/WIFI CAMERA", 578, 644, 290, 6),
+        sized_cell("PRICE", 686, 699, 290, 6),
+        sized_cell("DAHUA IMOU C22P Wide Angle IP Cam", 578, 663, 297, 6),
+        sized_cell("2.5GB/s NETWORK SWITCH", 633, 784, 293, 19.4),
+        sized_cell("59", 692, 699, 297, 6),
+    ]
+    assert ("DAHUA IMOU C22P Wide Angle IP Cam", None, None, 59) in keys(parse_cells(cells))
+    assert all(row.price_sgd != 59 or row.product.startswith("DAHUA") for row in parse_cells(cells))
+
+
+def test_name_suffix_cell_and_kit_note_join_the_item_name():
+    def label_row(texts: list[str], top: float) -> list[Cell]:
+        return [cell(texts[0], 140, top, 175)] + [
+            cell(text, 205 + 16 * index, top, 215 + 16 * index) for index, text in enumerate(texts[1:])
+        ]
+
+    cells = (
+        label_row(["SSD M.2 2280 NVMe", "500G", "1TB", "2TB"], 100)
+        + [cell("CRUCIAL P3 PLUS", 140, 107, 160), cell("Gen4", 181, 107, 186)]
+        + [cell("56", 205, 107, 215), cell("95", 221, 107, 231), cell("190", 237, 107, 247)]
+        + [cell("CORSAIR VENG 6000", 140, 114, 175), cell("48GB*2", 215, 114, 225), cell("550", 237, 114, 247)]
+    )
+    assert keys(parse_cells(cells)) == {
+        ("CRUCIAL P3 PLUS Gen4", "500G", None, 56),
+        ("CRUCIAL P3 PLUS Gen4", "1TB", None, 95),
+        ("CRUCIAL P3 PLUS Gen4", "2TB", None, 190),
+        ("CORSAIR VENG 6000", "48GB*2", None, 550),
+    }
+
+
 def test_promotion_flyer_with_usual_prices_gives_no_rows():
     assert parse_cells(card_cells() + [cell("UP: $59", 100, 300)]) == []
 
