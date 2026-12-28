@@ -35,6 +35,24 @@ pc_themes, tradepac and prime_pc are scanned PDFs with no text layer (116 quaran
 
 All five parser authors found the same thing: on several hundred pages the parser extracts correct rows and the QA gates reject them. The gates treat numbers that are not prices as source prices, and grounding searches too narrow an area for a row's price. The owner approved fixing the gates on 2026-12-28, under the rules below.
 
+## Measured after the gate fixes (2026-12-28, commit 51a16fc)
+
+A real `process --no-llm --retry-quarantined` run for the six parser vendors gives 1,154 of 2,734 pages quarantined (42.2%), down from 1,731 (63.3%). The target is not met. The run was not committed.
+
+| Vendor | Recovered | Still quarantined |
+|---|---|---|
+| dynacore | 165 | 107 |
+| bizgram | 169 | 683 |
+| techdeals | 105 | 59 |
+| fuwell | 75 | 19 |
+| laser | 62 | 152 |
+| infinity | 1 | 18 |
+
+- Offline hack rate: 58.30% to 61.82%. `bizgram_p3` is no longer skipped, and no other golden page changed its catch rate. The run with the vision verifier has not been repeated; `hackrate.yaml` checks out `master`, so run it after the merge.
+- `requalify --dry-run` on the same data: `accepted_now_failing` is 173 before the fixes and 60 after. The 60 are all bizgram pages that passed before. They fail because prices after one or two leader dots are now counted, and spot checks show their stored rows lack some of those prices. Nothing demotes them.
+- Tests: 469 passed, 8 skipped, 1 xfailed. `ruff check` passes.
+- Sections 3 and 4 below are not started. Infinity's remaining pages need PDF word positions, because the layout text cannot tell its capacity columns apart.
+
 ## Rules. These do not change.
 
 1. Correct rows come first, pass rate second. Never shape parser output to satisfy a gate. A row must match the PDF: product name, price, and bundle CPU for grid cells.
