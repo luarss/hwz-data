@@ -35,6 +35,7 @@ PHRASE_COLUMN_LIMIT = 2.5
 PRICE_HEADER = "PRICE"
 MIN_COLUMN_REACH = 14.0
 COLUMN_REACH = 0.9
+WIDE_GAP_FACTOR = 3.0
 GLUED_PRICE = re.compile(r"^(.*[A-Za-z)\]])(\d{2,5})$")
 BUNDLE_CATEGORY = "Motherboard + CPU Bundle"
 BOARD_CATEGORY = "Motherboard"
@@ -480,9 +481,10 @@ def crosses_column(
     )
 
 
-def split_glued_price(word: dict, columns: list[PriceColumn]) -> list[dict]:
+def split_glued_price(line: list[dict], index: int, columns: list[PriceColumn]) -> list[dict]:
+    word = line[index]
     match = GLUED_PRICE.match(word["text"])
-    if match is None:
+    if match is None or glued_to_next(line, index):
         return [word]
     char_width = (word["x1"] - word["x0"]) / len(word["text"])
     split_x = word["x1"] - char_width * len(match.group(2))
@@ -492,6 +494,12 @@ def split_glued_price(word: dict, columns: list[PriceColumn]) -> list[dict]:
     if column is None or word["x0"] >= column.left:
         return [word]
     return [name, price]
+
+
+def is_wide_gap(previous: dict | None, word: dict) -> bool:
+    if previous is None:
+        return False
+    return word["x0"] - previous["x1"] > word["size"] * WIDE_GAP_FACTOR
 
 
 def is_stray_letter(line: list[dict], index: int) -> bool:
@@ -518,22 +526,35 @@ def list_row(name: list[dict], price: float, column: PriceColumn) -> PriceRow | 
     )
 
 
+def starts_new_name(
+    columns: list[PriceColumn], previous: dict | None, word: dict, own: PriceColumn | None
+) -> bool:
+    text_after_gap = own is None and is_wide_gap(previous, word)
+    return text_after_gap or crosses_column(columns, previous, word, own)
+
+
 def parse_list_line(line: list[dict], columns: list[PriceColumn]) -> list[PriceRow]:
-    line = [piece for word in line for piece in split_glued_price(word, columns)]
+    line = [
+        piece for index in range(len(line)) for piece in split_glued_price(line, index, columns)
+    ]
     rows: list[PriceRow] = []
     name: list[dict] = []
     previous = None
     for index, word in enumerate(line):
+        if is_stray_letter(line, index):
+            continue
         column = column_holding(columns, word)
         is_price_cell = column is not None and is_value(word) and not glued_to_next(line, index)
-        if crosses_column(columns, previous, word, column if is_price_cell else None):
+        if starts_new_name(columns, previous, word, column if is_price_cell else None):
             name = []
         if is_price_cell:
             price = parse_price(word["text"])
             row = list_row(name, price, column) if price is not None else None
             rows.extend([row] if row is not None else [])
             name = []
-        elif not is_stray_letter(line, index):
+        elif is_price_header(word):
+            name = []
+        else:
             name.append(word)
         previous = word
     return rows
