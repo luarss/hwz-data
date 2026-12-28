@@ -23,7 +23,7 @@ from hwz_ocr.output import (
     write_page_rows,
     write_quarantine,
 )
-from hwz_ocr.parsers import parse_rows
+from hwz_ocr.parsers import bizgram, parse_rows
 from hwz_ocr.pdf_probe import render_page_png
 from hwz_ocr.schema import (
     DATA_DIR,
@@ -145,7 +145,11 @@ def try_text_parser(entry: ManifestEntry, page_number: int, layout_text: str) ->
 def deterministic_result(
     entry: ManifestEntry, page_number: int, source: PageSource
 ) -> PageResult | None:
-    if source.layout_text is None or entry.vendor in MATRIX_VENDORS:
+    if source.layout_text is None:
+        return None
+    if entry.vendor == bizgram.VENDOR:
+        return bizgram.parse_result(entry, page_number, source.layout_text)
+    if entry.vendor in MATRIX_VENDORS:
         return None
     return try_text_parser(entry, page_number, source.layout_text)
 
@@ -246,7 +250,9 @@ def process_page(
 
 
 def parseable_without_llm(entry: ManifestEntry) -> bool:
-    return entry.has_text_layer and entry.vendor in SIMPLE_TEXT_VENDORS
+    return entry.has_text_layer and (
+        entry.vendor in SIMPLE_TEXT_VENDORS or entry.vendor == bizgram.VENDOR
+    )
 
 
 def select_entries(
