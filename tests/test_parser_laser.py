@@ -82,3 +82,70 @@ def test_golden_laser_page_scores_high():
     rows = laser.parse_rows(extract_layout(pdf_path, payload["page_number"], vendor="laser"))
     _, _, f1 = row_f1(rows, golden)
     assert f1 >= MIN_GOLDEN_F1
+
+
+def test_capacity_matrix_maps_prices_to_header_labels():
+    layout = (
+        "  HARD DISK 3.5”          4TB  6TB  8TB\n"
+        "Seagate Barracuda         220  309  399\n"
+        "Seagate Sky Hawk          230\n"
+    )
+    rows = laser.parse_rows(layout)
+    assert [(row.category, row.product, row.variant, row.price_sgd) for row in rows] == [
+        ('HARD DISK 3.5"', "Seagate Barracuda", "4TB", 220),
+        ('HARD DISK 3.5"', "Seagate Barracuda", "6TB", 309),
+        ('HARD DISK 3.5"', "Seagate Barracuda", "8TB", 399),
+        ('HARD DISK 3.5"', "Seagate Sky Hawk", "4TB", 230),
+    ]
+
+
+def test_bundle_grid_uses_tier_and_model_as_bundle_cpu():
+    layout = (
+        "Intel Core Ultra Series 2   U5    U5    U7\n"
+        "DIY whole system Bundle     225F  225   265\n"
+        "ASROCK H810M X WiFi         361   380   644\n"
+    )
+    rows = laser.parse_rows(layout)
+    assert [(row.category, row.product, row.bundle_cpu, row.price_sgd) for row in rows] == [
+        ("Motherboard + CPU Bundle", "ASROCK H810M X WiFi", "U5 225F", 361),
+        ("Motherboard + CPU Bundle", "ASROCK H810M X WiFi", "U5 225", 380),
+        ("Motherboard + CPU Bundle", "ASROCK H810M X WiFi", "U7 265", 644),
+    ]
+
+
+def test_spaced_digits_get_no_position_label():
+    layout = (
+        "  2.5” SSD       256m     1TB  2TB  4TB\n"
+        "ADATA SU650                    3 7 9\n"
+        "Samsung 870 Evo           579  999  1199\n"
+    )
+    rows = laser.parse_rows(layout)
+    assert products_and_prices(rows)[0] == ("ADATA SU650", None, 379)
+
+
+def test_speed_number_in_name_is_not_a_price():
+    layout = (
+        "      S O DIMM DDR4 / DDR5     8GB  16G  32G  48G\n"
+        " Crucial DDR4 3200          21   36   73\n"
+        " Klevv (Sk Hynix) DDR4 3200  26  45   85\n"
+    )
+    rows = laser.parse_rows(layout)
+    assert products_and_prices(rows)[3:] == [
+        ("Klevv (Sk Hynix) DDR4 3200", "8GB", 26),
+        ("Klevv (Sk Hynix) DDR4 3200", "16G", 45),
+        ("Klevv (Sk Hynix) DDR4 3200", "32G", 85),
+    ]
+
+
+def test_header_scan_ignores_text_of_the_next_panel():
+    layout = (
+        "  HARD DISK 3.5”          4TB  6TB  8TB  Asus Prime H610M\n"
+        "Seagate Barracuda         149  225  255  Asus Prime B760M\n"
+        "Toshiba NearLine Enterprise  209  265  295  Asus TUF B760M\n"
+    )
+    rows = [row for row in laser.parse_rows(layout) if row.product == "Toshiba NearLine Enterprise"]
+    assert [(row.variant, row.price_sgd) for row in rows] == [
+        ("4TB", 209),
+        ("6TB", 265),
+        ("8TB", 295),
+    ]
