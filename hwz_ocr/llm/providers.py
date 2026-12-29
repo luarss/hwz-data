@@ -2,9 +2,10 @@ import base64
 import io
 import os
 from collections.abc import Mapping
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 
 import requests
+from openai import Omit
 from PIL import Image
 from tollfree import ChainProvider, complete, resolve_provider
 
@@ -32,6 +33,8 @@ class ProviderSpec:
     timeout_seconds: float = DEFAULT_TIMEOUT_SECONDS
     stream: bool = False
     extra_body: dict | None = None
+    anonymous_env: str = ""
+    min_interval_seconds: float = 0.0
 
 
 PROVIDER_SPECS = (
@@ -147,6 +150,17 @@ PROVIDER_SPECS = (
         max_output_tokens=16384,
         extra_body=ZAI_NO_THINKING,
     ),
+    ProviderSpec(
+        name="ovh",
+        base_url="https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
+        key_env="OVH_AI_ENDPOINTS_TOKEN",
+        anonymous_env="OVH_ANONYMOUS",
+        text_model="Qwen3.5-397B-A17B",
+        vision_model="Qwen3.5-397B-A17B",
+        fallback_models=("Qwen3.8-27B", "Qwen3.6-27B"),
+        daily_limit=2000,
+        min_interval_seconds=31.0,
+    ),
 )
 
 
@@ -161,6 +175,8 @@ class Provider:
     max_output_tokens: int = DEFAULT_MAX_OUTPUT_TOKENS
     fallback_models: tuple[str, ...] = ()
     stream: bool = False
+    min_interval_seconds: float = 0.0
+    anonymous: bool = False
 
 
 def build_chain_provider(spec: ProviderSpec, api_key: str) -> ChainProvider:
@@ -188,16 +204,23 @@ def build_provider(spec: ProviderSpec, api_key: str) -> Provider:
         max_output_tokens=spec.max_output_tokens,
         fallback_models=spec.fallback_models,
         stream=spec.stream,
+        min_interval_seconds=spec.min_interval_seconds,
     )
+
+
+def build_anonymous_provider(spec: ProviderSpec) -> Provider:
+    return replace(build_provider(spec, "anonymous"), anonymous=True)
 
 
 def build_providers(environ: Mapping[str, str] | None = None) -> list[Provider]:
     environ = os.environ if environ is None else environ
-    return [
-        build_provider(spec, environ[spec.key_env])
-        for spec in PROVIDER_SPECS
-        if environ.get(spec.key_env)
-    ]
+    providers = []
+    for spec in PROVIDER_SPECS:
+        if environ.get(spec.key_env):
+            providers.append(build_provider(spec, environ[spec.key_env]))
+        elif spec.anonymous_env and environ.get(spec.anonymous_env) == "true":
+            providers.append(build_anonymous_provider(spec))
+    return providers
 
 
 def png_data_url(image_png: bytes) -> str:
@@ -217,6 +240,8 @@ def build_params(provider: Provider, json_mode: bool) -> dict:
     params = {"temperature": 0, "max_tokens": provider.max_output_tokens}
     if json_mode:
         params["response_format"] = {"type": "json_object"}
+    if provider.anonymous:
+        params["extra_headers"] = {"Authorization": Omit()}
     return params
 
 

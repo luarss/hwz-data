@@ -1,9 +1,17 @@
 from types import SimpleNamespace
 
+from openai import Omit
 from openai.types.chat import ChatCompletion, ChatCompletionChunk
 from tollfree import resolve_provider
 
-from hwz_ocr.llm.providers import PROVIDER_SPECS, Provider, build_provider, call
+from hwz_ocr.llm.providers import (
+    PROVIDER_SPECS,
+    Provider,
+    build_params,
+    build_provider,
+    build_providers,
+    call,
+)
 
 
 class FakeCompletions:
@@ -24,7 +32,11 @@ def completion(content):
             "created": 0,
             "model": "m",
             "choices": [
-                {"index": 0, "message": {"role": "assistant", "content": content}, "finish_reason": "stop"}
+                {
+                    "index": 0,
+                    "message": {"role": "assistant", "content": content},
+                    "finish_reason": "stop",
+                }
             ],
         }
     )
@@ -68,7 +80,9 @@ def fake_provider(name, response, *, stream=False, extra_body=None):
 
 
 def test_call_returns_message_text_with_json_mode_and_limits():
-    provider, completions = fake_provider("zai", completion("{}"), extra_body={"thinking": {"type": "disabled"}})
+    provider, completions = fake_provider(
+        "zai", completion("{}"), extra_body={"thinking": {"type": "disabled"}}
+    )
     assert call(provider, prompt="p", image_png=None, model="m", json_mode=True) == "{}"
     [request] = completions.requests
     assert request["model"] == "m"
@@ -96,5 +110,18 @@ def test_build_provider_carries_spec_into_tollfree_chain():
     nvidia = next(spec for spec in PROVIDER_SPECS if spec.name == "nvidia")
     provider = build_provider(nvidia, "key")
     assert provider.chain.base_url == "https://integrate.api.nvidia.com/v1"
-    assert (provider.chain.timeout, provider.chain.max_retries, provider.chain.stream) == (900, 0, True)
+    assert (provider.chain.timeout, provider.chain.max_retries, provider.chain.stream) == (
+        900,
+        0,
+        True,
+    )
     assert provider.chain.extra_body == {"chat_template_kwargs": {"enable_thinking": False}}
+
+
+def test_anonymous_provider_is_opt_in_and_omits_authorization():
+    assert build_providers({}) == []
+    [provider] = build_providers({"OVH_ANONYMOUS": "true"})
+    params = build_params(provider, json_mode=True)
+
+    assert provider.name == "ovh"
+    assert isinstance(params["extra_headers"]["Authorization"], Omit)

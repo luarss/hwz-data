@@ -108,6 +108,7 @@ class Router:
         self.cooldown_seconds = cooldown_seconds
         self.clock = clock
         self.cooling_until: dict[tuple[str, str], float] = {}
+        self.last_call: dict[tuple[str, str], float] = {}
 
     @classmethod
     def from_env(cls, **options) -> "Router":
@@ -139,6 +140,16 @@ class Router:
     def is_cooling(self, provider: Provider, model: str) -> bool:
         return self.clock() < self.cooling_until.get((provider.name, model), 0.0)
 
+    def pace(self, provider: Provider, model: str) -> None:
+        if not provider.min_interval_seconds:
+            return
+        previous = self.last_call.get((provider.name, model))
+        if previous is not None:
+            wait = previous + provider.min_interval_seconds - self.clock()
+            if wait > 0:
+                self.sleep(wait)
+        self.last_call[(provider.name, model)] = self.clock()
+
     def try_provider(
         self, provider: Provider, *, prompt: str, image_png: bytes | None, model: str
     ) -> str | None:
@@ -148,6 +159,7 @@ class Router:
             if not self.has_quota(provider):
                 return None
             self.ledger.increment(provider.name)
+            self.pace(provider, model)
             try:
                 return self.call_function(
                     provider, prompt=prompt, image_png=image_png, model=model, json_mode=True
