@@ -121,3 +121,11 @@ Open for the owner:
 
 - 49 published dynacore pages fail numeric recall under the new layout text. Nothing demotes them. Demoting them would raise quarantine by 49.
 - `requalify --dry-run` reports 60 accepted bizgram pages that now fail price coverage. Their stored rows lack some prices.
+
+## Table readers (2026-12-29, after #61 and #62)
+
+Bizgram grid and capacity tables (#61) and laser two-line pen-drive names (#62), published with no LLM.
+
+Quarantine: **970 of 2,734 (35.5%)**: bizgram 531, laser 134, dynacore 101, tradepac 69, techdeals 51, pc_themes 47, fuwell 19, infinity 18. The target of 546 is not met.
+
+Hack rate with the vision verifier: **93.01%** (386 injections, at eb9fd5a3, data/hackrate.md). Six golden pages were skipped, three because no verifier provider could answer.
