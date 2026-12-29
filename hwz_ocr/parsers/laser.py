@@ -49,6 +49,7 @@ MIN_PRODUCT_WORDS = 2
 CELL_LEFT_REACH = 6
 NEAREST_PITCH_SHARE = 0.75
 NAME_LEFT_SLACK = 2
+CENTRED_DRIFT = 6
 
 
 def parse_price(text: str) -> float | None:
@@ -851,6 +852,36 @@ def page_segments(page: Page) -> list[Segment]:
     return segments
 
 
+def cell_over(cells: list[Cell], target: Cell) -> Cell | None:
+    return next(
+        (cell for cell in cells if cell.start < target.end and target.start < cell.end), None
+    )
+
+
+def straddled_row(above: list[Cell], cells: list[Cell], below: list[Cell]) -> list[PriceRow]:
+    rows = []
+    for cell in cells:
+        price = parse_price(cell.text)
+        first = cell_over(above, cell)
+        second = None if first is None else cell_over(below, first)
+        if price is None or second is None:
+            continue
+        continued = abs(first.center - second.center) <= CENTRED_DRIFT and "," in first.text
+        if not continued or parse_price(first.text.split()[-1]) or parse_price(second.text):
+            continue
+        rows.append(PriceRow(product=first.text.rstrip(", "), variant=second.text, price_sgd=price))
+    return rows
+
+
+def straddled_rows(raw_lines: list[str]) -> list[PriceRow]:
+    cells = [line_cells(line) for line in raw_lines]
+    return [
+        row
+        for above, middle, below in zip(cells, cells[1:], cells[2:])
+        for row in straddled_row(above, middle, below)
+    ]
+
+
 def parse_rows(layout_text: str) -> list[PriceRow]:
     raw_lines = layout_text.splitlines()
     page = Page(raw_lines, [line_pieces(index, line) for index, line in enumerate(raw_lines)])
@@ -878,4 +909,4 @@ def parse_rows(layout_text: str) -> list[PriceRow]:
                 row = row.model_copy(update={"category": category_for(headings, segment)})
             if row is not None:
                 rows.append(row)
-    return rows
+    return rows + straddled_rows(raw_lines)

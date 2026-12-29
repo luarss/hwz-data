@@ -174,8 +174,19 @@ def test_spaced_letters_in_names_are_joined():
 
 
 def test_spaced_zeroes_under_a_capacity_are_skipped():
-    layout = (
-        "  HARD DISK 3.5           4TB  6TB  8TB\n"
-        "Seagate Barracuda         0 0  309  399\n"
-    )
+    layout = "  HARD DISK 3.5           4TB  6TB  8TB\nSeagate Barracuda         0 0  309  399\n"
     assert all(row.price_sgd >= 1 for row in laser.parse_rows(layout))
+
+
+def test_price_between_two_centred_name_lines_takes_the_first_as_product():
+    layout = "\n".join(
+        [
+            "Dual Drive Luxe USB3.2 Type C / Type A,",
+            "                                      13.9",
+            "     Metal, Swivel Design, 5Y 64GB",
+        ]
+    )
+
+    rows = [(row.product, row.variant, row.price_sgd) for row in laser.parse_rows(layout)]
+
+    assert ("Dual Drive Luxe USB3.2 Type C / Type A", "Metal, Swivel Design, 5Y 64GB", 13.9) in rows
