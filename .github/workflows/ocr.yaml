@@ -139,7 +139,7 @@ jobs:
           commit_user_email: "39641663+luarss@users.noreply.github.com"
           commit_author: "luarss <39641663+luarss@users.noreply.github.com>"
       - name: Continue backfill
-        if: github.event_name == 'workflow_dispatch' && inputs.backfill
+        if: github.event_name == 'workflow_dispatch' && inputs.backfill && (inputs.retry_quarantined || !inputs.no_llm)
         run: |
           args=(-f backfill=true -f max_pages="$INPUT_MAX_PAGES")
           if [ "$INPUT_RETRY_QUARANTINED" = "true" ]; then
