@@ -171,3 +171,11 @@ def test_spaced_letters_in_names_are_joined():
     assert products_and_prices(laser.parse_rows(layout)) == [
         ("Asus Prime H610M-A WIFI D4", None, 370)
     ]
+
+
+def test_spaced_zeroes_under_a_capacity_are_skipped():
+    layout = (
+        "  HARD DISK 3.5           4TB  6TB  8TB\n"
+        "Seagate Barracuda         0 0  309  399\n"
+    )
+    assert all(row.price_sgd >= 1 for row in laser.parse_rows(layout))

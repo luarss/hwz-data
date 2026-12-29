@@ -687,7 +687,7 @@ def labelled_rows(
     return [
         labelled_row(product, value, label, header)
         for value, label in zip(values, labels)
-        if value.kind == Kind.PRICE
+        if value.price is not None
     ]
 
 
