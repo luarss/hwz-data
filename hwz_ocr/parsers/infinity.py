@@ -8,7 +8,7 @@ from hwz_ocr.parsers.bundles import (
     header_title,
     parse_bundle_page,
 )
-from hwz_ocr.schema import PriceRow
+from hwz_ocr.schema import MAX_PRICE_SGD, MIN_PRICE_SGD, PriceRow
 
 MODEL_LINE = re.compile(r"M/B((?:\s+(?:[UR]\d )?\d{3,5}[A-Z0-9]*(?: PLUS)?)+)")
 MODEL = re.compile(r"(?:[UR]\d )?\d{3,5}[A-Z0-9]*(?: PLUS)?")
@@ -56,6 +56,8 @@ def split_inline_alternative(row: PriceRow) -> list[PriceRow]:
     alternative = base.model_copy(
         update={"variant": match.group(1), "price_sgd": int(match.group(2))}
     )
+    if not MIN_PRICE_SGD <= alternative.price_sgd <= MAX_PRICE_SGD:
+        return [base]
     return [base, alternative]
 
 

@@ -48,6 +48,7 @@ OFFER_NOTE_GAP = 25.0
 LABEL_OVERLAP_SLACK = 6.0
 SYSTEM_TITLE_REACH = 30.0
 SAME_SIZE_SLACK = 0.5
+RATING_REACH = 30.0
 RATING = re.compile(r"^\d+(?:\.\d+)? ?(?:VA|TB|GB)$", re.IGNORECASE)
 SYSTEM_TITLE_SIZE_RATIO = 1.25
 CARD_SYSTEM_REACH = 100.0
@@ -639,16 +640,35 @@ def dollar_row(lines: list[Line], anchor: "Anchor", body_size: float) -> PriceRo
     return PriceRow(product=stacked_title(lines, anchor, title, body_size), price_sgd=anchor.price)
 
 
+def overlaps_horizontally(first: Cell, second: Cell) -> bool:
+    return first.x0 < second.x1 and first.x1 > second.x0
+
+
+def sits_by_title(cell: Cell, title: Cell) -> bool:
+    return cell.x0 < title.x1 and cell.x1 > title.x0 - RATING_REACH
+
+
+def continues_title(lines_before: list[Line], above: Cell, title: Cell) -> bool:
+    if abs(above.size - title.size) > SAME_SIZE_SLACK:
+        return False
+    return not any(
+        is_value(cell) and overlaps_horizontally(cell, title)
+        for line in lines_before
+        if line.middle > above.middle
+        for cell in line.cells
+    )
+
+
 def stacked_title(lines: list[Line], anchor: "Anchor", title: Cell, body_size: float) -> str:
     title_line = next(line for line in lines if title in line.cells)
     above = system_title(lines[: title_line.index + 1], replace(anchor, line=title_line), body_size)
-    if above is not None and abs(above.size - title.size) > SAME_SIZE_SLACK:
+    if above is not None and not continues_title(lines[: title_line.index], above, title):
         above = None
     ratings = [
         cell
         for line in lines[title_line.index + 1 : anchor.line.index]
         for cell in line.cells
-        if RATING.match(cell.text) and overlaps_card(cell, anchor) and starts_card_of(cell, anchor)
+        if RATING.match(cell.text) and sits_by_title(cell, title)
     ]
     return " ".join(cell.text for cell in [above, title, *ratings] if cell is not None)
 

@@ -295,7 +295,7 @@ def segment_rows(
             state.pending = []
             continue
         price = line_price(line, edge) or lone_price(line, state)
-        if price is None and state.open_leader:
+        if state.open_leader and (price is None or line_name(line, price)):
             state.pending = []
         state.open_leader = False
         if price is None:
