@@ -1,6 +1,6 @@
 # Verifier audit
 
-Status: **updated 2026-12-13 (master f5e2e6c); hack rate met, quarantine not met.** Quarantine and hack-rate targets in issue #3 are not yet met, so this records what is measured and what is not.
+Status: **updated 2026-12-29 (master c783443f); hack rate met, quarantine not met.** Quarantine and hack-rate targets in issue #3 are not yet met, so this records what is measured and what is not.
 
 ## What the verifier is
 
@@ -87,3 +87,37 @@ Decision: groq is under 0.5 F1 and is dropped from the bakeoff defaults and from
 - Bakeoff: rerun on the complete golden set (#49); providers under 0.5 F1 dropped.
 - Quarantine: **1,706 of 2,696 pages (63.3%)**, target 539 or fewer. The earlier 25.6% was measured under looser gates: the current gates flag pages the old extraction truncated. This is an honest null on the quarantine target, not a regression.
 - What moved it: requalify salvage (-119 pages), retries (0 to 12 pages per run). Offline `requalify --dry-run` now changes nothing, and the grid parser (#54) has a ceiling of about 79 bizgram pages. Remaining recovery needs chunked re-extraction of roughly 1,000 dense bizgram, dynacore and techdeals pages, which is limited by provider quota (days), or a decision to relax the target.
+
+## Deterministic parsers (2026-12-29, master c783443f)
+
+Per-vendor parsers with no LLM (#57, #59), QA gate fixes, and a `no_llm` publishing run for six vendors (#58).
+
+| vendor | pages | quarantined | share |
+|---|---|---|---|
+| bizgram | 1,079 | 600 | 56% |
+| laser | 312 | 152 | 49% |
+| dynacore | 481 | 101 | 21% |
+| tradepac | 200 | 69 | 34% |
+| techdeals | 186 | 51 | 27% |
+| pc_themes | 200 | 47 | 24% |
+| fuwell | 160 | 19 | 12% |
+| infinity | 108 | 18 | 17% |
+| prime_pc | 8 | 0 | 0% |
+| **total** | **2,734** | **1,057** | **38.7%** |
+
+Down from 1,731 (63.3%) on 2026-12-28. The target of 546 is not met.
+
+Hack rate with the vision verifier: **91.10%** (517 injections, data/hackrate.md). drop_rows 51.4%, swap_adjacent_prices 82.5%. Skipped golden pages: bizgram_p1, dynacore_p10, tradepac_p8.
+
+What remains:
+
+- 101 pages are scanned PDFs, which the parsers cannot read.
+- Bizgram holds 600. In an offline replay, about 200 fail numeric recall (mostly dense matrix tables), about 50 get no parser rows, and only 37 fail price coverage alone at 90% or more.
+- Laser spec-card pages and dynacore promo posters give no parser rows.
+
+Reaching 546 needs LLM re-extraction with more quota, or new parsers for the matrix, card and poster layouts. No threshold or gated-vendor set was changed.
+
+Open for the owner:
+
+- 49 published dynacore pages fail numeric recall under the new layout text. Nothing demotes them. Demoting them would raise quarantine by 49.
+- `requalify --dry-run` reports 60 accepted bizgram pages that now fail price coverage. Their stored rows lack some prices.
