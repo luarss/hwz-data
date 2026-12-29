@@ -37,6 +37,7 @@ SPEC_CODE = re.compile(
     r"(?<![\w.])(?:M\.2 +(?=(?:2230|2242|2260|2280|22110) +[A-Za-z•])"
     r"|(?:LP)?DDR\dX? +(?=(?:3200|4800|5200|5600|6000|6400|7500|8000) +[A-Za-z•]))"
 )
+PRINTED_PRICE = r"(?P<price>\d{1,3}(?:,\d{3})+|\d+(?:\.\d{1,2})?)"
 SHORT_LEADER = re.compile(r"(?<= )\.{1,2}(?=\d{2,5}(?:\.\d{1,2})?(?: |$))")
 NAME_NUMBER = re.compile(
     r"(?:(?<=[A-Za-z™®] )|(?<=[A-Za-z™®]  ))\d{1,4}(?= {1,2}[A-Za-z])"
@@ -564,9 +565,14 @@ class SourceLayout:
         if len(words) < MIN_NAMED_PRICE_WORDS:
             return False
         name = r"\s+".join(map(re.escape, words))
-        price = re.escape(f"{row.price_sgd:g}")
-        printed = re.compile(rf"(?<!\w){name}\s+(?:PROMO\s+)?\$?{price}(?![\w.,/])")
-        return any(printed.search(line) for line in self.lines)
+        printed = re.compile(rf"(?<!\w){name}\s+(?:PROMO\s+)?\$?{PRINTED_PRICE}(?![\w/]|[.,]\d)")
+        variant = set(tokenize(row.variant))
+        return any(
+            float(match.group("price").replace(",", "")) == row.price_sgd
+            and variant <= set(tokenize(line))
+            for line in blank_cpu_models(self.lines)
+            for match in printed.finditer(line)
+        )
 
     def column_grounded(self, row: PriceRow) -> bool:
         wanted = tokenize(row.product)

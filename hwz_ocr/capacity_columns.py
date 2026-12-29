@@ -1,7 +1,7 @@
 import re
 from dataclasses import dataclass
 
-CAPACITY_PRICE = re.compile(r"(?<![\w.])(\d+ ?[GT]B) +\$ ?(\d+(?:\.\d{1,2})?)")
+CAPACITY_PRICE = re.compile(r"(?<![\w.])(\d+ ?[GT]B) +\$ ?((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d{1,2})?)(?![\d,])")
 CELL = re.compile(r"\S+(?: \S+)*")
 HEADER_LINES = 16
 COLUMN_SLACK = 4
@@ -18,13 +18,19 @@ class Entry:
         center = (cell.start() + cell.end()) / 2
         return self.start - COLUMN_SLACK <= center <= self.end + COLUMN_SLACK
 
+    def distance(self, cell: re.Match) -> float:
+        return abs((cell.start() + cell.end()) / 2 - (self.start + self.end) / 2)
+
+    def is_nearest(self, cell: re.Match, neighbours: list["Entry"]) -> bool:
+        return self.distance(cell) <= min(other.distance(cell) for other in neighbours)
+
     def shares_column(self, other: "Entry") -> bool:
         return other.start < self.end and other.end > self.start
 
 
 def entries_on(line: str) -> list[Entry]:
     return [
-        Entry(match.start(), match.end(), match.group(1), float(match.group(2)))
+        Entry(match.start(), match.end(), match.group(1), float(match.group(2).replace(",", "")))
         for match in CAPACITY_PRICE.finditer(line)
     ]
 
@@ -36,7 +42,11 @@ def header_above(lines: list[str], entries: list[list[Entry]], index: int, entry
             if header:
                 break
             continue
-        cells = [cell.group() for cell in CELL.finditer(lines[above]) if entry.holds(cell)]
+        cells = [
+            cell.group()
+            for cell in CELL.finditer(lines[above])
+            if entry.holds(cell) and entry.is_nearest(cell, entries[index])
+        ]
         if header and not cells:
             break
         header = cells + header

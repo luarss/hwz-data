@@ -1,5 +1,6 @@
 import pytest
 
+from hwz_ocr.capacity_columns import capacity_entries
 from hwz_ocr.grounding import SourceLayout, ungrounded_rows
 from hwz_ocr.schema import PriceRow
 
@@ -332,3 +333,18 @@ def test_cpu_column_header_models_are_not_prices():
     layout = "ASUS   CPU> 12100 12400F 14100  14400\nBoard B760M    320    455"
     numbers = [block.owned_prices for block in SourceLayout(layout).blocks]
     assert 14100 not in sum(numbers, [])
+
+
+def test_capacity_price_keeps_its_thousands():
+    assert capacity_entries(["Samsung SSD PRO", "    1TB  $1,299"])[0][2] == 1299
+
+
+def test_named_price_must_share_its_line_with_the_variant():
+    layout = SourceLayout("Samsung SSD 990 PRO 365\nSamsung SSD 990 PRO 2TB 689")
+    row = PriceRow(product="Samsung SSD 990 PRO", variant="2TB", price_sgd=365)
+    assert not layout.named_price_grounded(row)
+
+
+def test_named_price_reads_trailing_zeros():
+    layout = SourceLayout("Acme Turbo Cooler 198.50")
+    assert layout.named_price_grounded(PriceRow(product="Acme Turbo Cooler", price_sgd=198.5))
