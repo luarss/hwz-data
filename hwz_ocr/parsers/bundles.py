@@ -98,6 +98,13 @@ def bundle_rows(table: BundleTable, group: Group) -> list[PriceRow]:
     return rows
 
 
+def is_capacity_item(state: BundleState, group: Group) -> bool:
+    if group.name is None or not group.values:
+        return False
+    table = state.table_for(group.values, group.line)
+    return table is not None and abs(table.title.start - group.name.start) <= NAME_COLUMN_SLACK
+
+
 def handle_line(
     state: BundleState,
     line_index: int,
@@ -110,7 +117,7 @@ def handle_line(
     for table in tables:
         state.add_table(table)
     for group in build_groups(line_index, clean_segments(split_segments(line))):
-        bundle = state.bundle_for(group)
+        bundle = None if is_capacity_item(state, group) else state.bundle_for(group)
         if bundle is not None:
             state.rows.extend(bundle_rows(bundle, group))
         else:
