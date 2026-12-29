@@ -9,6 +9,7 @@ from hwz_ocr.schema import IMAGE_COVERED_TEXT_VENDORS, MAX_PRICE_SGD, MIN_PRICE_
 
 SIMPLE_TEXT_VENDORS = frozenset({"fuwell", "infinity", "laser", "techdeals"})
 FLOW_LAYOUT_VENDORS = frozenset({"dynacore"})
+COLUMN_LAYOUT_VENDORS = frozenset({"bizgram"})
 
 WORD_X_TOLERANCE = 1.5
 LINE_Y_TOLERANCE = 2.0
@@ -42,6 +43,12 @@ def extract_layout(pdf_path: Path, page_number: int, vendor: str | None = None) 
             from hwz_ocr.parsers.dynacore import flow_layout
 
             return flow_layout(page)
+        if vendor in COLUMN_LAYOUT_VENDORS:
+            from hwz_ocr.parsers.bizgram import column_layout_text, page_words
+
+            columns = column_layout_text(page_words(page))
+            if columns is not None:
+                return columns
         words = page.extract_words(x_tolerance=WORD_X_TOLERANCE, extra_attrs=["size"])
         if vendor in IMAGE_COVERED_TEXT_VENDORS:
             words = drop_image_covered_words(words, page.images)
