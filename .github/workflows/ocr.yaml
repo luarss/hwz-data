@@ -27,6 +27,11 @@ on:
         type: boolean
         required: false
         default: false
+      no_llm:
+        description: Use only the deterministic parsers, never an LLM provider
+        type: boolean
+        required: false
+        default: false
       after:
         description: Resume cursor (sha256:page) for retry_quarantined
         type: string
@@ -64,6 +69,7 @@ jobs:
       INPUT_MAX_PAGES: ${{ inputs.max_pages || 60 }}
       INPUT_RETRY_QUARANTINED: ${{ inputs.retry_quarantined }}
       INPUT_AFTER: ${{ inputs.after }}
+      INPUT_NO_LLM: ${{ inputs.no_llm }}
     steps:
       - name: Checkout code
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -84,6 +90,9 @@ jobs:
           args=(--max-pages "$INPUT_MAX_PAGES" --budget-minutes 85)
           if [ -n "$INPUT_VENDOR" ]; then
             args+=(--vendor "$INPUT_VENDOR")
+          fi
+          if [ "$INPUT_NO_LLM" = "true" ]; then
+            args+=(--no-llm)
           fi
           if [ "$INPUT_RETRY_QUARANTINED" = "true" ]; then
             args+=(--retry-quarantined)
@@ -130,7 +139,7 @@ jobs:
           commit_user_email: "39641663+luarss@users.noreply.github.com"
           commit_author: "luarss <39641663+luarss@users.noreply.github.com>"
       - name: Continue backfill
-        if: github.event_name == 'workflow_dispatch' && inputs.backfill
+        if: github.event_name == 'workflow_dispatch' && inputs.backfill && (inputs.retry_quarantined || !inputs.no_llm)
         run: |
           args=(-f backfill=true -f max_pages="$INPUT_MAX_PAGES")
           if [ "$INPUT_RETRY_QUARANTINED" = "true" ]; then
@@ -146,5 +155,8 @@ jobs:
           fi
           if [ -n "$INPUT_VENDOR" ]; then
             args+=(-f vendor="$INPUT_VENDOR")
+          fi
+          if [ "$INPUT_NO_LLM" = "true" ]; then
+            args+=(-f no_llm=true)
           fi
           gh workflow run ocr.yaml --repo "$GITHUB_REPOSITORY" --ref master "${args[@]}"
