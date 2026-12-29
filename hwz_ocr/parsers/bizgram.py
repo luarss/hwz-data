@@ -495,7 +495,7 @@ def column_layout_text(raw_words: list[dict]) -> str | None:
     lines = [rejoin_split_price(line) for line in lines]
     edges = column_edges(lines)
     card_page_rows, _ = card_rows(lines)
-    if not edges or card_page_rows:
+    if not edges or card_page_rows or matrix_words(lines):
         return None
     columns = split_columns(lines, [*edges, float("inf")])
     return "\n\n".join(
