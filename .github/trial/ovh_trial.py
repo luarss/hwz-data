@@ -1,46 +1,49 @@
-import json
-import random
-from pathlib import Path
+import base64
+import io
+import time
 
 import requests
+from PIL import Image
 
-from hwz_ocr import cli
-from hwz_ocr.llm.providers import PROVIDER_SPECS
-from hwz_ocr.manifest import load_manifest
+BASE = "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1"
+MODELS = (
+    "Qwen3.5-397B-A17B",
+    "Qwen3.6-27B",
+    "Qwen3.8-27B",
+    "Qwen2.5-VL-72B-Instruct",
+    "Qwen3.5-9B",
+    "gemma-4-26b-a4b",
+    "gpt-oss-120b",
+    "gpt-oss-20b",
+    "Meta-Llama-3_3-70B-Instruct",
+    "Mistral-Small-3.2-24B-Instruct-2506",
+    "nemotron3-omni-30b",
+)
 
-SAMPLE = {"bizgram": 9, "laser": 4, "dynacore": 3, "tradepac": 2, "techdeals": 1, "pc_themes": 1}
-DATA = Path("data")
+buffer = io.BytesIO()
+Image.new("RGB", (400, 400), "white").save(buffer, format="PNG")
+image = "data:image/png;base64," + base64.b64encode(buffer.getvalue()).decode()
+long_text = "Reply with the word ok.\n" + "ASUS PRIME B850M-A  $199\n" * 800
+cases = {
+    "long_text": long_text,
+    "image": [
+        {"type": "text", "text": "Reply with the word ok."},
+        {"type": "image_url", "image_url": {"url": image}},
+    ],
+}
 
-spec = next(s for s in PROVIDER_SPECS if s.name == "ovh")
-models = requests.get(f"{spec.base_url}/models", timeout=30)
-print("models", models.status_code, [m["id"] for m in models.json().get("data", [])], flush=True)
-
-manifest = load_manifest(cli.manifest_path_for(DATA))
-state = [json.loads(line) for line in (DATA / "page_state.jsonl").read_text().splitlines()]
-pages = {vendor: [] for vendor in SAMPLE}
-for record in state:
-    entry = manifest.get(record["sha256"])
-    for number, status in record["pages"].items():
-        if entry and entry.vendor in pages and status == "quarantined":
-            pages[entry.vendor].append((entry.sha256, int(number)))
-chosen = []
-for vendor, count in SAMPLE.items():
-    chosen += random.Random(3).sample(sorted(pages[vendor]), min(count, len(pages[vendor])))
-random.Random(7).shuffle(chosen)
-
-for sha, number in chosen:
-    entry = manifest[sha]
-    report = {"vendor": entry.vendor, "sha": sha[:8], "page": number, "pdf": entry.paths[0]}
-    try:
-        source = cli.load_page_source(entry, number, DATA, True)
-        result = cli.llm_result(entry, number, source, True)
-        report |= {
-            "status": str(result.status) if result else "pending",
-            "reason": result.quarantine_reason if result else None,
-            "method": str(result.method) if result else None,
-            "model": result.model if result else None,
-            "rows": [r.model_dump(exclude_none=True) for r in result.rows] if result else [],
-        }
-    except Exception as error:
-        report |= {"status": "error", "reason": repr(error)[:300], "rows": []}
-    print("PAGE " + json.dumps(report), flush=True)
+for round_number in (1, 2):
+    for name, content in cases.items():
+        for model in MODELS:
+            response = requests.post(
+                f"{BASE}/chat/completions",
+                json={
+                    "model": model,
+                    "messages": [{"role": "user", "content": content}],
+                    "max_tokens": 16,
+                },
+                timeout=120,
+            )
+            detail = response.text[:160].replace("\n", " ") if not response.ok else ""
+            print(f"PROBE r{round_number} {name} {model} {response.status_code} {detail}", flush=True)
+        time.sleep(65)
