@@ -490,10 +490,28 @@ def parse_words(raw_words: list[dict]) -> list[PriceRow]:
     return rows
 
 
+def column_layout_text(raw_words: list[dict]) -> str | None:
+    lines = group_lines([to_word(raw) for raw in raw_words if raw["text"].strip()])
+    lines = [rejoin_split_price(line) for line in lines]
+    edges = column_edges(lines)
+    card_page_rows, _ = card_rows(lines)
+    if not edges or card_page_rows:
+        return None
+    columns = split_columns(lines, [*edges, float("inf")])
+    return "\n\n".join(
+        "\n".join(" ".join(word.text for word in line.words) for line in column)
+        for column in columns
+        if column
+    )
+
+
+def page_words(page) -> list[dict]:
+    return page.extract_words(x_tolerance=WORD_X_TOLERANCE, extra_attrs=WORD_ATTRIBUTES)
+
+
 def read_words(pdf_path: Path, page_number: int) -> list[dict]:
     with pdfplumber.open(pdf_path) as pdf:
-        page = pdf.pages[page_number - 1]
-        return page.extract_words(x_tolerance=WORD_X_TOLERANCE, extra_attrs=WORD_ATTRIBUTES)
+        return page_words(pdf.pages[page_number - 1])
 
 
 def parse_page(pdf_path: Path, page_number: int) -> list[PriceRow]:

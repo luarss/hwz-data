@@ -6,6 +6,7 @@ import pytest
 from hwz_ocr.parsers.bizgram import (
     Line,
     Word,
+    column_layout_text,
     parse_page,
     parse_words,
     rejoin_split_price,
@@ -173,3 +174,25 @@ def test_price_digit_split_onto_the_resolution_is_rejoined():
     apart = [Word("8MP2", 32, 42, 0), Word("59.99", 46, 58, 0)]
     assert [w.text for w in rejoin_split_price(Line(0, touching)).words] == ["8MP", "259.99"]
     assert [w.text for w in rejoin_split_price(Line(0, apart)).words] == ["8MP2", "59.99"]
+
+
+def test_column_layout_keeps_a_wrapped_name_beside_its_price():
+    words = []
+    for index in range(3):
+        top = 10 + index * 20
+        words += [
+            word("Left", 10, top),
+            word("....10", 40, top),
+            word("Right", 100, top + 5),
+            word("Wrapped", 100, top + 10),
+            word("....20", 140, top + 10),
+        ]
+    text = column_layout_text(words)
+    assert "Right\nWrapped ....20" in text
+    assert "Left ....10" in text
+
+
+def test_column_layout_keeps_words_past_the_last_price_column():
+    words = [word("....10", 40, 10 + index * 10) for index in range(3)]
+    words.append(word("Footer", 300, 60))
+    assert "Footer" in column_layout_text(words)
