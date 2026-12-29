@@ -7,7 +7,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 from hwz_ocr import coverage, injector, requalify
-from hwz_ocr.extract_text import SIMPLE_TEXT_VENDORS, extract_layout, parse_rows
+from hwz_ocr.extract_text import SIMPLE_TEXT_VENDORS, extract_layout
 from hwz_ocr.manifest import (
     PAGE_STATE_PATH,
     load_manifest,
@@ -23,6 +23,7 @@ from hwz_ocr.output import (
     write_page_rows,
     write_quarantine,
 )
+from hwz_ocr.parsers import bizgram, parse_rows, techdeals
 from hwz_ocr.pdf_probe import render_page_png
 from hwz_ocr.schema import (
     DATA_DIR,
@@ -38,12 +39,14 @@ from hwz_ocr.schema import (
     ManifestEntry,
     PageResult,
     PageStatus,
+    PriceRow,
 )
 
 INTEGER_TOKEN = re.compile(r"(?<![\d.])\d+(?![\d.])")
 MIN_PAGE_TEXT_CHARS = 50
 COVERAGE_BASELINE_PATH = DATA_DIR / "coverage_baseline.json"
 GOLDEN_DIR = Path("tests") / "golden"
+WORD_PARSED_VENDORS = frozenset({"dynacore"})
 
 
 @dataclass
@@ -127,8 +130,30 @@ def call_llm(entry: ManifestEntry, page_number: int, source: PageSource) -> Page
     return result
 
 
+def text_parser_rows(entry: ManifestEntry, page_number: int, layout_text: str) -> list[PriceRow]:
+    if entry.vendor == "techdeals":
+        return techdeals.parse_page(Path(entry.paths[0]), page_number)
+    return parse_rows(layout_text, entry.vendor)
+
+
 def try_text_parser(entry: ManifestEntry, page_number: int, layout_text: str) -> PageResult | None:
-    rows = parse_rows(layout_text, entry.vendor)
+    rows = text_parser_rows(entry, page_number, layout_text)
+    if not rows:
+        return None
+    return PageResult(
+        sha256=entry.sha256,
+        vendor=entry.vendor,
+        page_number=page_number,
+        method=ExtractionMethod.TEXT_LAYER,
+        rows=rows,
+        numeric_tokens_in_source=count_numeric_tokens(layout_text),
+    )
+
+
+def try_word_parser(entry: ManifestEntry, page_number: int, layout_text: str) -> PageResult | None:
+    from hwz_ocr.parsers.dynacore import parse_pdf_page
+
+    rows = parse_pdf_page(Path(entry.paths[0]), page_number)
     if not rows:
         return None
     return PageResult(
@@ -144,7 +169,13 @@ def try_text_parser(entry: ManifestEntry, page_number: int, layout_text: str) ->
 def deterministic_result(
     entry: ManifestEntry, page_number: int, source: PageSource
 ) -> PageResult | None:
-    if source.layout_text is None or entry.vendor in MATRIX_VENDORS:
+    if source.layout_text is None:
+        return None
+    if entry.vendor == bizgram.VENDOR:
+        return bizgram.parse_result(entry, page_number, source.layout_text)
+    if entry.vendor in WORD_PARSED_VENDORS:
+        return try_word_parser(entry, page_number, source.layout_text)
+    if entry.vendor in MATRIX_VENDORS:
         return None
     return try_text_parser(entry, page_number, source.layout_text)
 
@@ -245,7 +276,8 @@ def process_page(
 
 
 def parseable_without_llm(entry: ManifestEntry) -> bool:
-    return entry.has_text_layer and entry.vendor in SIMPLE_TEXT_VENDORS
+    parseable = SIMPLE_TEXT_VENDORS | WORD_PARSED_VENDORS | {bizgram.VENDOR}
+    return entry.has_text_layer and entry.vendor in parseable
 
 
 def select_entries(

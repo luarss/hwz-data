@@ -488,3 +488,117 @@ def test_prices_covered_ignores_numbers_below_the_price_floor():
     rows = [make_row("Aerocool Shark 14 Cm LED", 15), make_row("Artic P8 8 cm PWM PST Fan", 12)]
     result = grounded_vendor_result(rows)
     assert check_named(check_page(result, layout, None), "prices_covered").passed
+
+
+BARCODE_LAYOUT = "\n".join(
+    [
+        "   Aerocool Shark 14 Cm LED      15",
+        "   4710700955727",
+        "   Artic P8 8 cm PWM PST Fan     12",
+        "   4895213700610",
+    ]
+)
+
+
+def test_prices_covered_ignores_numbers_no_row_could_hold():
+    rows = [make_row("Aerocool Shark 14 Cm LED", 15), make_row("Artic P8 8 cm PWM PST Fan", 12)]
+    result = grounded_vendor_result(rows)
+    assert check_named(check_page(result, BARCODE_LAYOUT, None), "prices_covered").passed
+
+
+def test_prices_covered_still_flags_a_dropped_price_beside_barcodes():
+    result = grounded_vendor_result([make_row("Aerocool Shark 14 Cm LED", 15)])
+    assert not check_named(check_page(result, BARCODE_LAYOUT, None), "prices_covered").passed
+
+
+CPU_HEADER_LAYOUT = "\n".join(
+    [
+        "Mainboard              Price    225     235    265K",
+        "",
+        "Bundle                 Alone   3.3GHz  3.4GHz  2.4GHz",
+        "ASUS PRIME B860M-K      249     573     589     704",
+    ]
+)
+
+
+def cpu_bundle_rows(prices: list[int]) -> list[PriceRow]:
+    return [make_row("ASUS PRIME B860M-K", price) for price in prices]
+
+
+def test_prices_covered_ignores_cpu_models_above_their_clock_speeds():
+    result = grounded_vendor_result(cpu_bundle_rows([249, 573, 589, 704]))
+    assert check_named(check_page(result, CPU_HEADER_LAYOUT, None), "prices_covered").passed
+
+
+def test_cpu_model_number_does_not_ground_a_row():
+    result = grounded_vendor_result(cpu_bundle_rows([249, 573, 589, 225]))
+    report = check_page(result, CPU_HEADER_LAYOUT, None)
+    assert not check_named(report, "rows_grounded").passed
+
+
+def leader_layout(extra: list[str]) -> str:
+    listed = [f"{letter_name('Gadget', index)} .....{100 + index}" for index in range(20)]
+    return "\n".join(listed + extra)
+
+
+def leader_rows(extra: list[PriceRow]) -> PageResult:
+    listed = [make_row(letter_name("Gadget", index), 100 + index) for index in range(20)]
+    return grounded_vendor_result(listed + extra).model_copy(update={"vendor": "bizgram"})
+
+
+def test_numbers_inside_a_product_name_are_not_prices_on_dot_leader_pages():
+    layout = leader_layout(["Intel  NUC  13  Rugged .....723"])
+    report = check_page(leader_rows([make_row("Intel NUC 13 Rugged", 723)]), layout, None)
+    assert check_named(report, "prices_covered").detail == "21/21 source prices covered"
+    assert check_named(report, "rows_grounded").passed
+
+
+def test_short_dot_leader_still_grounds_its_price():
+    layout = leader_layout(["Chakram Wireless Gaming Mouse ..198"])
+    report = check_page(leader_rows([make_row("Chakram Wireless Gaming Mouse", 198)]), layout, None)
+    assert check_named(report, "rows_grounded").passed
+
+
+def test_dropped_price_after_a_name_number_is_still_counted():
+    layout = leader_layout(["Intel  NUC  13  Rugged .....723", "Anker  334  Charger ..59"])
+    report = check_page(leader_rows([make_row("Intel NUC 13 Rugged", 723)]), layout, None)
+    assert check_named(report, "prices_covered").detail == "21/22 source prices covered"
+
+
+def test_bay_and_port_counts_are_not_prices():
+    layout = "\n".join(
+        [
+            "Synology DS223J               2 Bay  259",
+            "GS116LP          16 Port PoE Switch  125",
+        ]
+    )
+    rows = [make_row("Synology DS223J 2 Bay", 259), make_row("GS116LP 16 Port PoE Switch", 125)]
+    report = check_page(grounded_vendor_result(rows), layout, None)
+    assert check_named(report, "prices_covered").detail == "2/2 source prices covered"
+    assert check_named(report, "rows_grounded").passed
+
+
+def test_bay_count_does_not_ground_a_row():
+    layout = "Synology DS223J               2 Bay  259"
+    result = grounded_vendor_result([make_row("Synology DS223J 2 Bay", 2)])
+    assert not check_named(check_page(result, layout, None), "rows_grounded").passed
+
+
+def test_spec_speeds_and_form_factors_are_not_prices():
+    layout = "\n".join(
+        [
+            "Mini PC One     32GB     DDR5     5600     SO-DIMM     654",
+            "Mini PC Two      1x      M.2      2280     PCIe        552",
+        ]
+    )
+    rows = [make_row("Mini PC One", 654), make_row("Mini PC Two", 552)]
+    result = grounded_vendor_result(rows)
+    assert check_named(check_page(result, layout, None), "prices_covered").detail == (
+        "2/2 source prices covered"
+    )
+
+
+def test_price_after_a_memory_type_is_still_counted():
+    layout = "Kingston DDR4    3200\nCrucial DDR4     59"
+    result = grounded_vendor_result([make_row("Crucial DDR4", 59)])
+    assert not check_named(check_page(result, layout, None), "prices_covered").passed

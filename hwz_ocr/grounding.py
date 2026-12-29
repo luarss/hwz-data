@@ -2,7 +2,9 @@ import re
 import string
 from collections.abc import Iterable
 from dataclasses import dataclass, field
+from itertools import islice
 
+from hwz_ocr.capacity_columns import capacity_entries
 from hwz_ocr.schema import PriceRow
 
 CELL = re.compile(r"\S+(?: \S+)*")
@@ -15,11 +17,33 @@ SLASH_SPEC = re.compile(
     re.IGNORECASE,
 )
 INLINE_NUMBER = re.compile(r"[$=]\s?(\d{1,3}(?:,\d{3})+|\d+)(\.\d{1,2})?")
-SPLIT_DOLLAR = re.compile(r"\$ +(\d{1,2}) (\d{1,2}\.\d{2})\b")
+SPLIT_DOLLAR = re.compile(r"\$ *(\d{1,2}) (\d{1,2}\.\d{2})\b")
+SPLIT_CENTS = re.compile(r"\$ +(\d{1,3}) (\.\d{2})\b")
 SPACED_DOLLAR = re.compile(r"\$ +(?=\d)")
 DOT_LEADER = re.compile(r"\.{3,}|…+")
 PUNCTUATION_TABLE = str.maketrans({character: " " for character in string.punctuation + "“”″’"})
 
+CPU_HEADER_RUN = re.compile(r"CPU>((?:\s*\d{3,5}[A-Z0-9]*(?![\w.]))+)")
+MIN_NAMED_PRICE_WORDS = 3
+CPU_SPEC = re.compile(r"\b(?:\d(?:\.\d+)?\s?GHz|\d{1,2}C/\d{1,2}T)", re.IGNORECASE)
+CPU_MODEL = re.compile(r"(?<!\S)\d{3,5}(?:[A-Z][A-Z0-9]{0,2})?(?!\S)")
+
+SPEC_LINES_BELOW = 5
+SPEC_COLUMN_SLACK = 2
+MIN_HEADER_MODELS = 2
+LEADER_BEFORE_NUMBER = re.compile(r"\.{2,}\s*(?=\d)")
+COUNTED_UNIT = re.compile(r"(?<![\w.$])\d{1,2}(?= ?(?:bays?|ports?)\b)", re.IGNORECASE)
+SPEC_CODE = re.compile(
+    r"(?<![\w.])(?:M\.2 +(?=(?:2230|2242|2260|2280|22110) +[A-Za-z•])"
+    r"|(?:LP)?DDR\dX? +(?=(?:3200|4800|5200|5600|6000|6400|7500|8000) +[A-Za-z•]))"
+)
+PRINTED_PRICE = r"(?P<price>\d{1,3}(?:,\d{3})+|\d+(?:\.\d{1,2})?)"
+SHORT_LEADER = re.compile(r"(?<= )\.{1,2}(?=\d{2,5}(?:\.\d{1,2})?(?: |$))")
+NAME_NUMBER = re.compile(
+    r"(?:(?<=[A-Za-z™®] )|(?<=[A-Za-z™®]  ))\d{1,4}(?= {1,2}[A-Za-z])"
+)
+
+DOT_LEADER_LAYOUT_MIN_PRICES = 20
 NEARBY_LINES = 3
 CARD_LINES = 8
 LABEL_LINES = 4
@@ -54,7 +78,10 @@ def prepare_line(line: str) -> str:
     joined = SPLIT_DOLLAR.sub(
         lambda match: right_aligned(f"${match.group(1)}{match.group(2)}", match.group()), line
     )
-    spaced = SPACED_DOLLAR.sub(lambda match: right_aligned("$", match.group()), joined)
+    whole = SPLIT_CENTS.sub(
+        lambda match: right_aligned(f"${match.group(1)}{match.group(2)}", match.group()), joined
+    )
+    spaced = SPACED_DOLLAR.sub(lambda match: right_aligned("$", match.group()), whole)
     return DOT_LEADER.sub(lambda match: " " * len(match.group()), spaced)
 
 
@@ -115,10 +142,55 @@ def attaches_to_block(current: Block | None, start: int) -> bool:
     return not current.cell_prices or start - current.end <= NUMBER_RUN_GAP
 
 
+def blank_header_run(line: str) -> str:
+    """Blanks the CPU models listed after a "CPU>" column marker."""
+    for match in CPU_HEADER_RUN.finditer(line):
+        start, end = match.span(1)
+        models = CPU_MODEL.sub(lambda m: " " * len(m.group()), line[start:end])
+        line = line[:start] + models + line[end:]
+    return line
+
+
+def sits_above_spec(lines: list[str], index: int, number: re.Match) -> bool:
+    """True when the first text under the number, in its own column, is a CPU spec."""
+    left = max(number.start() - SPEC_COLUMN_SLACK, 0)
+    right = number.end() + SPEC_COLUMN_SLACK
+    for line in islice(lines, index + 1, index + 1 + SPEC_LINES_BELOW):
+        if line[left:right].strip():
+            return any(
+                spec.start() < right and spec.end() > left for spec in CPU_SPEC.finditer(line)
+            )
+    return False
+
+
+def blank_cpu_models(lines: list[str]) -> list[str]:
+    """Blanks header numbers that have a clock speed or core count right below them."""
+    cleaned = []
+    for index, line in enumerate(lines):
+        models = [n for n in CPU_MODEL.finditer(line) if sits_above_spec(lines, index, n)]
+        if len(models) >= MIN_HEADER_MODELS:
+            for model in [m for m in models if m.group().isdigit()]:
+                line = line[: model.start()] + " " * len(model.group()) + line[model.end() :]
+        cleaned.append(blank_header_run(line))
+    return cleaned
+
+
 def parse_layout(layout_text: str) -> ParsedLayout:
     parsed = ParsedLayout(blocks=[], loose_numbers=[], all_numbers=[])
-    for line_index, raw_line in enumerate(layout_text.splitlines()):
-        parse_line(line_index, prepare_line(raw_line), parsed)
+    lines = blank_cpu_models(layout_text.splitlines())
+    priced_by_leaders = len(LEADER_BEFORE_NUMBER.findall(layout_text)) >= (
+        DOT_LEADER_LAYOUT_MIN_PRICES
+    )
+    for line_index, raw_line in enumerate(lines):
+        line = prepare_line(raw_line)
+        if priced_by_leaders:
+            line = SHORT_LEADER.sub(lambda match: " " * len(match.group()), line)
+        name_numbers = (
+            {match.start() for match in NAME_NUMBER.finditer(raw_line)} if priced_by_leaders else set()
+        )
+        name_numbers |= {match.start() for match in COUNTED_UNIT.finditer(line)}
+        name_numbers |= {match.end() for match in SPEC_CODE.finditer(raw_line)}
+        parse_line(line_index, line, parsed, name_numbers)
     return parsed
 
 
@@ -129,10 +201,12 @@ class Piece:
     text: str
 
 
-def split_leading_numbers(match: re.Match) -> tuple[list[Piece], Piece | None]:
+def split_leading_numbers(
+    match: re.Match, name_numbers: set[int]
+) -> tuple[list[Piece], Piece | None]:
     numbers = []
     for word in WORD.finditer(match.group()):
-        if not NUMBER_CELL.match(word.group()):
+        if match.start() + word.start() in name_numbers or not NUMBER_CELL.match(word.group()):
             break
         numbers.append(
             Piece(match.start() + word.start(), match.start() + word.end(), word.group())
@@ -144,26 +218,32 @@ def split_leading_numbers(match: re.Match) -> tuple[list[Piece], Piece | None]:
     return numbers, Piece(match.end() - len(rest), match.end(), rest)
 
 
-def parse_line(line_index: int, line: str, parsed: ParsedLayout) -> None:
+def parse_line(line_index: int, line: str, parsed: ParsedLayout, name_numbers: set[int]) -> None:
     current = None
     for match in CELL.finditer(line):
-        numbers, rest = split_leading_numbers(match)
+        numbers, rest = split_leading_numbers(match, name_numbers)
         for number in numbers:
             current = add_cell(line_index, number, current, parsed)
         if rest is not None:
             lead = " ".join(number.text for number in numbers)
-            current = add_cell(line_index, rest, current, parsed, lead)
+            is_name = rest.start in name_numbers
+            current = add_cell(line_index, rest, current, parsed, lead, is_name)
 
 
 def add_cell(
-    line_index: int, piece: Piece, current: Block | None, parsed: ParsedLayout, lead: str = ""
+    line_index: int,
+    piece: Piece,
+    current: Block | None,
+    parsed: ParsedLayout,
+    lead: str = "",
+    is_name: bool = False,
 ) -> Block | None:
     start, end, text = piece.start, piece.end, piece.text
     if SLASH_PRICES.fullmatch(text):
         for value in slash_values(text):
             current = add_number(line_index, start, end, value, current, parsed)
         return current
-    number = NUMBER_CELL.match(text)
+    number = None if is_name else NUMBER_CELL.match(text)
     if number is None:
         if starts_new_block(current, start):
             current = Block(line_index, start, end, text, text_end=end, lead=lead)
@@ -303,6 +383,12 @@ class SourceLayout:
         ]
         self.candidate_cache: dict[tuple[str, str | None], list[int]] = {}
         self.stacked_cards = self.build_stacked_cards()
+        self.lines = layout_text.splitlines()
+        prepared = [prepare_line(line) for line in self.lines]
+        self.columns = [
+            (MatchText.of([header]), tokenize(capacity), price)
+            for header, capacity, price in capacity_entries(prepared)
+        ]
 
     @property
     def has_prices(self) -> bool:
@@ -473,11 +559,40 @@ class SourceLayout:
             for card, prices in self.stacked_cards
         )
 
+    def named_price_grounded(self, row: PriceRow) -> bool:
+        """The full product name is printed with the price directly after it."""
+        words = row.product.split()
+        if len(words) < MIN_NAMED_PRICE_WORDS:
+            return False
+        name = r"\s+".join(map(re.escape, words))
+        printed = re.compile(rf"(?<!\w){name}\s+(?:PROMO\s+)?\$?{PRINTED_PRICE}(?![\w/]|[.,]\d)")
+        variant = set(tokenize(row.variant))
+        return any(
+            float(match.group("price").replace(",", "")) == row.price_sgd
+            and variant <= set(tokenize(line))
+            for line in blank_cpu_models(self.lines)
+            for match in printed.finditer(line)
+        )
+
+    def column_grounded(self, row: PriceRow) -> bool:
+        wanted = tokenize(row.product)
+        variant = tokenize(row.variant)
+        if not wanted or not variant:
+            return False
+        return any(
+            price == row.price_sgd and capacity == variant and header.score(wanted) >= FULL_MATCH
+            for header, capacity, price in self.columns
+        )
+
     def is_grounded(self, row: PriceRow) -> bool:
         return any(
             row.price_sgd in self.nearby_prices[index]
             for index in self.candidates(row.product, row.variant)
-        ) or self.stacked_grounded(row)
+        ) or (
+            self.stacked_grounded(row)
+            or self.column_grounded(row)
+            or self.named_price_grounded(row)
+        )
 
 
 def ungrounded_rows(rows: list[PriceRow], layout_text: str) -> list[PriceRow]:

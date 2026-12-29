@@ -1,3 +1,6 @@
+import pytest
+
+from hwz_ocr.capacity_columns import capacity_entries
 from hwz_ocr.grounding import SourceLayout, ungrounded_rows
 from hwz_ocr.schema import PriceRow
 
@@ -273,3 +276,75 @@ def test_name_wrapped_over_lines_grounds_the_srp_card_price():
     ok = row("ASUS VY249HGR FHD 1080P 120Hz 1MS FAST IPS GAMING MONITOR", 105)
     wrong = row("ASUS VY249HGR FHD 1080P 120Hz 1MS FAST IPS GAMING MONITOR", 169)
     assert ungrounded_rows([ok, wrong], SRP_LAYOUT) == [wrong]
+
+
+CAPACITY_COLUMNS = "\n".join(
+    [
+        "   MICROSDHC CL10          EXTREME PRO",
+        "   Ultra upto 100MB/s      V30 MICROSD",
+        "     32GB  $  5.70           64GB  $  1 3.40",
+        "     64GB  $  8 .10         128GB  $  2 3.90",
+        "    128GB  $  13.50         256GB  $  3 8.80",
+        "    256GB  $  22.00         512GB  $  7 5.90",
+    ]
+)
+
+
+def column_row(product: str, variant: str, price: float) -> PriceRow:
+    return PriceRow(product=product, variant=variant, price_sgd=price)
+
+
+def test_capacity_column_rows_are_grounded_by_their_heading():
+    rows = [
+        column_row("MICROSDHC CL10 Ultra upto 100MB/s", "256GB", 22),
+        column_row("EXTREME PRO V30 MICROSD", "512GB", 75.9),
+        column_row("MICROSDHC CL10 Ultra upto 100MB/s", "64GB", 8.1),
+    ]
+    assert ungrounded_rows(rows, CAPACITY_COLUMNS) == []
+
+
+@pytest.mark.parametrize(
+    ("variant", "price"), [("128GB", 22), ("256GB", 38.8)], ids=["neighbour row", "other column"]
+)
+def test_capacity_column_rule_rejects_a_swapped_price(variant, price):
+    row = column_row("MICROSDHC CL10 Ultra upto 100MB/s", variant, price)
+    assert not SourceLayout(CAPACITY_COLUMNS).column_grounded(row)
+
+
+GLUED_PANELS = "\n".join(
+    [
+        "  10  RM650i 650w Gold FM PSU 198 Pulse RX7700XT 12GB  655",
+        "  11  HX750 750w Platinum FM PSU 258 Nitro RX7700XT 12GB  699",
+    ]
+)
+
+
+def test_price_printed_right_after_the_full_name_grounds_the_row():
+    rows = [PriceRow(product="RM650i 650w Gold FM PSU", price_sgd=198)]
+    assert ungrounded_rows(rows, GLUED_PANELS) == []
+
+
+def test_neighbour_price_does_not_follow_the_name():
+    rows = [PriceRow(product="RM650i 650w Gold FM PSU", price_sgd=258)]
+    assert not SourceLayout(GLUED_PANELS).named_price_grounded(rows[0])
+
+
+def test_cpu_column_header_models_are_not_prices():
+    layout = "ASUS   CPU> 12100 12400F 14100  14400\nBoard B760M    320    455"
+    numbers = [block.owned_prices for block in SourceLayout(layout).blocks]
+    assert 14100 not in sum(numbers, [])
+
+
+def test_capacity_price_keeps_its_thousands():
+    assert capacity_entries(["Samsung SSD PRO", "    1TB  $1,299"])[0][2] == 1299
+
+
+def test_named_price_must_share_its_line_with_the_variant():
+    layout = SourceLayout("Samsung SSD 990 PRO 365\nSamsung SSD 990 PRO 2TB 689")
+    row = PriceRow(product="Samsung SSD 990 PRO", variant="2TB", price_sgd=365)
+    assert not layout.named_price_grounded(row)
+
+
+def test_named_price_reads_trailing_zeros():
+    layout = SourceLayout("Acme Turbo Cooler 198.50")
+    assert layout.named_price_grounded(PriceRow(product="Acme Turbo Cooler", price_sgd=198.5))

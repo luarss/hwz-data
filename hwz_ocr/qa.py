@@ -291,7 +291,9 @@ def check_prices_covered(result: PageResult, layout_text: str | None) -> QaCheck
         return QaCheck(name="prices_covered", passed=True, detail="not checked")
     blocks = []
     for block in SourceLayout(layout_text).blocks:
-        prices = [price for price in block.owned_prices if price >= MIN_COVERED_PRICE]
+        prices = [
+            price for price in block.owned_prices if MIN_COVERED_PRICE <= price <= MAX_PRICE_SGD
+        ]
         if prices:
             blocks.append(prices)
     if not blocks:
