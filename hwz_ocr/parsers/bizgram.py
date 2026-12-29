@@ -4,6 +4,7 @@ from pathlib import Path
 
 import pdfplumber
 
+from hwz_ocr.parsers.bizgram_tables import parse_tables
 from hwz_ocr.qa import count_numeric_tokens
 from hwz_ocr.schema import (
     MAX_PRICE_SGD,
@@ -483,6 +484,9 @@ def parse_words(raw_words: list[dict]) -> list[PriceRow]:
     lines = group_lines([to_word(raw) for raw in raw_words if raw["text"].strip()])
     lines = [rejoin_split_price(line) for line in lines]
     rows, consumed = card_rows(lines)
+    table_rows, table_words = parse_tables(without_words(lines, consumed))
+    rows.extend(table_rows)
+    consumed |= table_words
     list_lines = without_words(lines, consumed | matrix_words(lines))
     edges = column_edges(list_lines)
     for column, edge in zip(split_columns(list_lines, edges), edges):
